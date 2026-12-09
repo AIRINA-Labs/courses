@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AIRINA Labs — Cours</title>
+  <meta name="description" content="Catalogue des cours d'AIRINA Labs : deux pistes complémentaires — mathématiques pures (piste académique) et intelligence artificielle, science des données et applications (piste appliquée).">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='78' font-size='88'%3E%F0%9F%93%9A%3C/text%3E%3C/svg%3E">
+  <style>
+    :root { --ink:#1a1a1a; --paper:#fafaf7; --rule:#d9d6cd; --accent:#8b2500; --muted:#666; }
+    * { box-sizing:border-box; margin:0; padding:0 }
+    body { font-family:ui-serif, Georgia, "Times New Roman", serif; background:var(--paper); color:var(--ink); line-height:1.6; }
+    header, main, footer { max-width:860px; margin:0 auto; padding:0 1.5rem; }
+    header { padding-top:4rem; padding-bottom:3rem; border-bottom:1px solid var(--rule); }
+    .eyebrow { font-family:ui-sans-serif, system-ui, sans-serif; text-transform:uppercase; letter-spacing:0.12em; font-size:0.75rem; color:var(--muted); margin-bottom:0.75rem; }
+    h1 { font-size:2.5rem; font-weight:500; letter-spacing:-0.02em; margin-bottom:1rem; }
+    .lede { font-size:1.15rem; color:var(--muted); max-width:650px; }
+    main { padding-top:3rem; padding-bottom:5rem; }
+    .tracks { display:grid; grid-template-columns:1fr; gap:1.5rem; margin-top:1rem; }
+    @media(min-width:720px){ .tracks { grid-template-columns:1fr 1fr; } }
+    .track { display:block; padding:2rem 1.75rem; background:#fff; border:1px solid var(--rule); text-decoration:none; color:var(--ink); transition:border-color 0.15s; }
+    .track:hover { border-color:var(--accent); }
+    .track h2 { font-size:1.4rem; margin-bottom:0.6rem; }
+    .track .count { font-family:ui-sans-serif, system-ui, sans-serif; font-size:0.85rem; color:var(--muted); margin-bottom:0.8rem; }
+    .track p { color:var(--muted); font-size:0.95rem; }
+    .arrow { display:inline-block; margin-top:1rem; font-family:ui-sans-serif, system-ui, sans-serif; font-size:0.9rem; color:var(--accent); }
+    footer { padding:2rem 1.5rem 3rem; border-top:1px solid var(--rule); font-family:ui-sans-serif, system-ui, sans-serif; font-size:0.85rem; color:var(--muted); }
+    footer a { color:var(--muted); }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="eyebrow">AIRINA Labs</div>
+    <h1>Cours</h1>
+    <p class="lede">Un catalogue vivant, pensé en deux registres. La piste académique couvre les mathématiques pures telles qu'elles sont enseignées à l'université. La piste appliquée couvre l'intelligence artificielle, la science des données et les mathématiques utiles aux praticiens.</p>
+  </header>
+  <main>
+    <div class="tracks">
+      <a class="track" href="academic/">
+        <h2>Piste académique</h2>
+        <div class="count">22 cours</div>
+        <p>Algèbre, analyse, topologie, mesure et intégration, probabilités, géométrie, systèmes dynamiques, théories des catégories et des nombres.</p>
+        <span class="arrow">→ Parcourir</span>
+      </a>
+      <a class="track" href="applied/">
+        <h2>Piste appliquée</h2>
+        <div class="count">20 cours</div>
+        <p>Apprentissage automatique, apprentissage profond, apprentissage par renforcement, data science, MLOps, finance quantitative, NLP, TDA, séries temporelles.</p>
+        <span class="arrow">→ Parcourir</span>
+      </a>
+    </div>
+  </main>
+  <footer>
+    <p>Enseigné par <a href="https://gabayae.github.io/">Prof. Yaé Ulrich Gaba</a>. Hébergé par <a href="https://airina-labs.github.io/AIRINA-Labs/">AIRINA Labs</a>.</p>
+  </footer>
+</body>
+</html>
