@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{seaborn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{sns}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{train\PYGZus{}test\PYGZus{}split}\PYG{p}{,} \PYG{n}{cross\PYGZus{}val\PYGZus{}score}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.preprocessing}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{StandardScaler}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.linear\PYGZus{}model}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{LogisticRegression}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.tree}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DecisionTreeClassifier}\PYG{p}{,} \PYG{n}{plot\PYGZus{}tree}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.ensemble}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{RandomForestClassifier}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}\PYG{n}{classification\PYGZus{}report}\PYG{p}{,} \PYG{n}{confusion\PYGZus{}matrix}\PYG{p}{,}
+                             \PYG{n}{roc\PYGZus{}curve}\PYG{p}{,} \PYG{n}{roc\PYGZus{}auc\PYGZus{}score}\PYG{p}{,} \PYG{n}{RocCurveDisplay}\PYG{p}{)}
+\end{MintedVerbatim}

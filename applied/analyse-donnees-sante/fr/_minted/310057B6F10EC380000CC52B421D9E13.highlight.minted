@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Ratio de mortalite maternelle par pays}
+\PYG{n}{url} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}https://apps.who.int/gho/athena/api/GHO/MDG\PYGZus{}0000000026?format=csv\PYGZdq{}}
+\PYG{n}{mmr} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{)}
+\PYG{n}{mmr}\PYG{o}{.}\PYG{n}{head}\PYG{p}{()}
+\end{MintedVerbatim}

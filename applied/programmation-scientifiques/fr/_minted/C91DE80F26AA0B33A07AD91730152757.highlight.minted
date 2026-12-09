@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Constantes physiques (ne doivent pas changer)}
+\PYG{n}{constantes} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}vitesse lumière\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{299\PYGZus{}792\PYGZus{}458}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}m/s\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{constantes}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{constantes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{constantes}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Déballage (unpacking)}
+\PYG{n}{nom}\PYG{p}{,} \PYG{n}{valeur}\PYG{p}{,} \PYG{n}{unite} \PYG{o}{=} \PYG{n}{constantes}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{nom}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{valeur}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{unite}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Tentative de modification → erreur}
+\PYG{c+c1}{\PYGZsh{} constantes[1] = 300\PYGZus{}000\PYGZus{}000  \PYGZsh{} TypeError !}
+\end{MintedVerbatim}

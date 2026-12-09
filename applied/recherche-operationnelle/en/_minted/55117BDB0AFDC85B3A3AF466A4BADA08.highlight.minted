@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.optimize}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{linprog}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{n}{c} \PYG{o}{=} \PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{4}\PYG{p}{]}  \PYG{c+c1}{\PYGZsh{} max 5x1 + 4x2}
+\PYG{n}{A\PYGZus{}ub} \PYG{o}{=} \PYG{p}{[[}\PYG{l+m+mi}{6}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{]]}
+\PYG{n}{b\PYGZus{}ub} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mi}{24}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{]}
+\PYG{n}{bounds} \PYG{o}{=} \PYG{p}{[(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{k+kc}{None}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{k+kc}{None}\PYG{p}{)]}
+
+\PYG{c+c1}{\PYGZsh{} Base solution}
+\PYG{n}{res} \PYG{o}{=} \PYG{n}{linprog}\PYG{p}{(}\PYG{n}{c}\PYG{p}{,} \PYG{n}{A\PYGZus{}ub}\PYG{o}{=}\PYG{n}{A\PYGZus{}ub}\PYG{p}{,} \PYG{n}{b\PYGZus{}ub}\PYG{o}{=}\PYG{n}{b\PYGZus{}ub}\PYG{p}{,} \PYG{n}{bounds}\PYG{o}{=}\PYG{n}{bounds}\PYG{p}{,}
+              \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}highs\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}z* = }\PYG{l+s+si}{\PYGZob{}}\PYG{o}{\PYGZhy{}}\PYG{n}{res}\PYG{o}{.}\PYG{n}{fun}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, x* = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{res}\PYG{o}{.}\PYG{n}{x}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Sensitivity on b1}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Variation of b1:\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{delta} \PYG{o+ow}{in} \PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{12}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{6}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{,} \PYG{l+m+mi}{12}\PYG{p}{]:}
+    \PYG{n}{b\PYGZus{}new} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mi}{24} \PYG{o}{+} \PYG{n}{delta}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{]}
+    \PYG{n}{r} \PYG{o}{=} \PYG{n}{linprog}\PYG{p}{(}\PYG{n}{c}\PYG{p}{,} \PYG{n}{A\PYGZus{}ub}\PYG{o}{=}\PYG{n}{A\PYGZus{}ub}\PYG{p}{,} \PYG{n}{b\PYGZus{}ub}\PYG{o}{=}\PYG{n}{b\PYGZus{}new}\PYG{p}{,} \PYG{n}{bounds}\PYG{o}{=}\PYG{n}{bounds}\PYG{p}{,}
+                \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}highs\PYGZsq{}}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  b1=}\PYG{l+s+si}{\PYGZob{}}\PYG{l+m+mi}{24}\PYG{o}{+}\PYG{n}{delta}\PYG{l+s+si}{:}\PYG{l+s+s2}{3d}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZhy{}\PYGZgt{} z*=}\PYG{l+s+si}{\PYGZob{}}\PYG{o}{\PYGZhy{}}\PYG{n}{r}\PYG{o}{.}\PYG{n}{fun}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}x*=[}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{r}\PYG{o}{.}\PYG{n}{x}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{r}\PYG{o}{.}\PYG{n}{x}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Sensitivity on c1}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Variation of c1:\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{c1} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{]:}
+    \PYG{n}{c\PYGZus{}new} \PYG{o}{=} \PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{n}{c1}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{4}\PYG{p}{]}
+    \PYG{n}{r} \PYG{o}{=} \PYG{n}{linprog}\PYG{p}{(}\PYG{n}{c\PYGZus{}new}\PYG{p}{,} \PYG{n}{A\PYGZus{}ub}\PYG{o}{=}\PYG{n}{A\PYGZus{}ub}\PYG{p}{,} \PYG{n}{b\PYGZus{}ub}\PYG{o}{=}\PYG{n}{b\PYGZus{}ub}\PYG{p}{,} \PYG{n}{bounds}\PYG{o}{=}\PYG{n}{bounds}\PYG{p}{,}
+                \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}highs\PYGZsq{}}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  c1=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{c1}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZhy{}\PYGZgt{} z*=}\PYG{l+s+si}{\PYGZob{}}\PYG{o}{\PYGZhy{}}\PYG{n}{r}\PYG{o}{.}\PYG{n}{fun}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}x*=[}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{r}\PYG{o}{.}\PYG{n}{x}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{r}\PYG{o}{.}\PYG{n}{x}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

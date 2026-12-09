@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+       deep  great  is  learning  love  machine  of  subset  too
+Doc 1     0      0   0         1     1        1   0       0    0
+Doc 2     0      1   1         1     0        1   0       0    0
+Doc 3     1      0   0         1     1        0   0       0    1
+Doc 4     1      0   1         2     0        1   1       1    0
+\end{MintedVerbatim}

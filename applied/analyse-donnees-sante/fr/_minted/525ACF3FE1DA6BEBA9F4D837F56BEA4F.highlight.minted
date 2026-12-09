@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{data\PYGZus{}quality\PYGZus{}report}\PYG{p}{(}\PYG{n}{df}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Generer un resume des problemes de qualite des donnees.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{report} \PYG{o}{=} \PYG{p}{[]}
+    \PYG{k}{for} \PYG{n}{col} \PYG{o+ow}{in} \PYG{n}{df}\PYG{o}{.}\PYG{n}{columns}\PYG{p}{:}
+        \PYG{n}{n\PYGZus{}missing} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]}\PYG{o}{.}\PYG{n}{isnull}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+        \PYG{n}{pct\PYGZus{}missing} \PYG{o}{=} \PYG{n}{n\PYGZus{}missing} \PYG{o}{/} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{100}
+        \PYG{n}{n\PYGZus{}unique} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]}\PYG{o}{.}\PYG{n}{nunique}\PYG{p}{()}
+
+        \PYG{n}{row} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+            \PYG{l+s+s2}{\PYGZdq{}column\PYGZdq{}}\PYG{p}{:} \PYG{n}{col}\PYG{p}{,}
+            \PYG{l+s+s2}{\PYGZdq{}dtype\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]}\PYG{o}{.}\PYG{n}{dtype}\PYG{p}{),}
+            \PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}missing\PYGZdq{}}\PYG{p}{:} \PYG{n}{n\PYGZus{}missing}\PYG{p}{,}
+            \PYG{l+s+s2}{\PYGZdq{}pct\PYGZus{}missing\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{pct\PYGZus{}missing}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{),}
+            \PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}unique\PYGZdq{}}\PYG{p}{:} \PYG{n}{n\PYGZus{}unique}\PYG{p}{,}
+        \PYG{p}{\PYGZcb{}}
+
+        \PYG{k}{if} \PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]}\PYG{o}{.}\PYG{n}{dtype} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}float64\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}int64\PYGZdq{}}\PYG{p}{]:}
+            \PYG{n}{row}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}min\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]}\PYG{o}{.}\PYG{n}{min}\PYG{p}{()}
+            \PYG{n}{row}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}max\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]}\PYG{o}{.}\PYG{n}{max}\PYG{p}{()}
+            \PYG{n}{row}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}mean\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(),} \PYG{l+m+mi}{2}\PYG{p}{)}
+
+        \PYG{n}{report}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{row}\PYG{p}{)}
+
+    \PYG{k}{return} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{report}\PYG{p}{)}
+
+\PYG{n}{quality} \PYG{o}{=} \PYG{n}{data\PYGZus{}quality\PYGZus{}report}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{quality}\PYG{o}{.}\PYG{n}{to\PYGZus{}string}\PYG{p}{(}\PYG{n}{index}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{))}
+\end{MintedVerbatim}

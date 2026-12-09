@@ -1,0 +1,37 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{e3nn}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{o3}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{e3nn.nn.models.gate\PYGZus{}points\PYGZus{}2101}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Network}
+
+\PYG{c+c1}{\PYGZsh{} Configuration du reseau}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{Network}\PYG{p}{(}
+    \PYG{n}{irreps\PYGZus{}in}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}5x0e\PYGZdq{}}\PYG{p}{,}           \PYG{c+c1}{\PYGZsh{} 5 scalaires en entree}
+    \PYG{n}{irreps\PYGZus{}hidden}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}32x0e + 8x1o + 4x2e\PYGZdq{}}\PYG{p}{,}  \PYG{c+c1}{\PYGZsh{} representations cachees}
+    \PYG{n}{irreps\PYGZus{}out}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}1x0e\PYGZdq{}}\PYG{p}{,}          \PYG{c+c1}{\PYGZsh{} 1 scalaire en sortie (energie)}
+    \PYG{n}{irreps\PYGZus{}node\PYGZus{}attr}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}1x0e\PYGZdq{}}\PYG{p}{,}    \PYG{c+c1}{\PYGZsh{} attributs de noeud}
+    \PYG{n}{irreps\PYGZus{}edge\PYGZus{}attr}\PYG{o}{=}\PYG{n}{o3}\PYG{o}{.}\PYG{n}{Irreps}\PYG{o}{.}\PYG{n}{spherical\PYGZus{}harmonics}\PYG{p}{(}\PYG{n}{lmax}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{),}
+    \PYG{n}{layers}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{,}
+    \PYG{n}{max\PYGZus{}radius}\PYG{o}{=}\PYG{l+m+mf}{5.0}\PYG{p}{,}
+    \PYG{n}{number\PYGZus{}of\PYGZus{}basis}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{,}
+    \PYG{n}{radial\PYGZus{}layers}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,}
+    \PYG{n}{radial\PYGZus{}neurons}\PYG{o}{=}\PYG{l+m+mi}{64}\PYG{p}{,}
+    \PYG{n}{num\PYGZus{}neighbors}\PYG{o}{=}\PYG{l+m+mi}{12}\PYG{p}{,}
+    \PYG{n}{num\PYGZus{}nodes}\PYG{o}{=}\PYG{l+m+mi}{20}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Donnees : positions 3D et attributs}
+\PYG{n}{positions} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{20}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{)}
+\PYG{n}{node\PYGZus{}features} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{20}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{node\PYGZus{}attrs} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{l+m+mi}{20}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Verification de l\PYGZsq{}equivariance}
+\PYG{n}{R} \PYG{o}{=} \PYG{n}{o3}\PYG{o}{.}\PYG{n}{rand\PYGZus{}matrix}\PYG{p}{()}  \PYG{c+c1}{\PYGZsh{} rotation aleatoire}
+\PYG{n}{out\PYGZus{}original} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}node\PYGZus{}input\PYGZdq{}}\PYG{p}{:} \PYG{n}{node\PYGZus{}features}\PYG{p}{,}
+                       \PYG{l+s+s2}{\PYGZdq{}positions\PYGZdq{}}\PYG{p}{:} \PYG{n}{positions}\PYG{p}{,}
+                       \PYG{l+s+s2}{\PYGZdq{}node\PYGZus{}attrs\PYGZdq{}}\PYG{p}{:} \PYG{n}{node\PYGZus{}attrs}\PYG{p}{\PYGZcb{})}
+\PYG{n}{out\PYGZus{}rotated} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}node\PYGZus{}input\PYGZdq{}}\PYG{p}{:} \PYG{n}{node\PYGZus{}features}\PYG{p}{,}
+                      \PYG{l+s+s2}{\PYGZdq{}positions\PYGZdq{}}\PYG{p}{:} \PYG{n}{positions} \PYG{o}{@} \PYG{n}{R}\PYG{o}{.}\PYG{n}{T}\PYG{p}{,}
+                      \PYG{l+s+s2}{\PYGZdq{}node\PYGZus{}attrs\PYGZdq{}}\PYG{p}{:} \PYG{n}{node\PYGZus{}attrs}\PYG{p}{\PYGZcb{})}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Invariance scalaire: \PYGZdq{}}
+      \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{allclose}\PYG{p}{(}\PYG{n}{out\PYGZus{}original}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{out\PYGZus{}rotated}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{atol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}4}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

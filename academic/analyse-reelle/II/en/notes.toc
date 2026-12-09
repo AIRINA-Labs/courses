@@ -1,0 +1,73 @@
+\contentsline {chapter}{Preface}{vii}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Riemann Integration}{1}{chapter.1}%
+\contentsline {section}{Motivation}{1}{section*.3}%
+\contentsline {section}{\numberline {1.1}Partitions and Darboux Sums}{2}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Refinement Inequalities}{3}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Upper and Lower Integrals; Riemann Integrability}{3}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Integrability Criterion}{4}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Continuous Functions Are Integrable}{5}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Monotone Functions Are Integrable}{5}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Piecewise Continuous Functions}{6}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Properties of the Riemann Integral}{6}{section.1.8}%
+\contentsline {section}{\numberline {1.9}The Triangle Inequality for Integrals}{8}{section.1.9}%
+\contentsline {section}{\numberline {1.10}The Fundamental Theorem of Calculus}{8}{section.1.10}%
+\contentsline {subsection}{\numberline {1.10.1}First Fundamental Theorem}{8}{subsection.1.10.1}%
+\contentsline {subsection}{\numberline {1.10.2}Second Fundamental Theorem (Newton--Leibniz formula)}{10}{subsection.1.10.2}%
+\contentsline {section}{\numberline {1.11}Integration Techniques}{10}{section.1.11}%
+\contentsline {subsection}{\numberline {1.11.1}Integration by Parts}{10}{subsection.1.11.1}%
+\contentsline {subsection}{\numberline {1.11.2}Integration by Substitution}{11}{subsection.1.11.2}%
+\contentsline {section}{\numberline {1.12}Improper Integrals}{11}{section.1.12}%
+\contentsline {section}{\numberline {1.13}Wallis and Stirling Formulas}{13}{section.1.13}%
+\contentsline {section}{\numberline {1.14}Exercises}{13}{section.1.14}%
+\contentsline {chapter}{\numberline {2}Sequences and Series of Functions}{17}{chapter.2}%
+\contentsline {section}{Motivation}{17}{section*.4}%
+\contentsline {section}{\numberline {2.1}Pointwise and Uniform Convergence}{17}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Uniform Cauchy Criterion}{18}{section.2.2}%
+\contentsline {section}{\numberline {2.3}A Fundamental Counterexample}{19}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Uniform Limit of Continuous Functions}{19}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Interchange of Limit and Integral}{20}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Interchange of Limit and Derivative}{21}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Series of Functions}{22}{section.2.7}%
+\contentsline {section}{\numberline {2.8}The Weierstrass $M$-Test}{22}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Interchange Theorems for Series}{22}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Power Series}{23}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Abel's Theorem}{24}{section.2.11}%
+\contentsline {section}{\numberline {2.12}The Weierstrass Approximation Theorem}{25}{section.2.12}%
+\contentsline {section}{\numberline {2.13}Counterexamples for Failed Interchanges}{26}{section.2.13}%
+\contentsline {section}{\numberline {2.14}Exercises}{26}{section.2.14}%
+\contentsline {chapter}{\numberline {3}Introduction to Multivariable Differential Calculus}{29}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Topology of $\mathbb {R}^n$}{29}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Norms on $\mathbb {R}^n$}{29}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Open sets, closed sets, and balls}{30}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Sequences in $\mathbb {R}^n$}{31}{subsection.3.1.3}%
+\contentsline {section}{\numberline {3.2}Limits and Continuity in $\mathbb {R}^n$}{31}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Partial Derivatives}{32}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Differentiability}{32}{section.3.4}%
+\contentsline {section}{\numberline {3.5}The Chain Rule}{34}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Gradient and Geometric Interpretation}{35}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Higher-Order Partial Derivatives and Schwarz's Theorem}{36}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Taylor's Formula in Several Variables}{37}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Extrema of Functions of Several Variables}{37}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Exercises}{39}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Multiple Integrals and Change of Variables}{41}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Double Integrals over Rectangles}{41}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Fubini's Theorem}{42}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Integration over Bounded Domains}{42}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Change of Variables}{43}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Polar Coordinates}{44}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Triple Integrals}{45}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Cylindrical and Spherical Coordinates}{45}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Cylindrical coordinates}{45}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Spherical coordinates}{45}{subsection.4.7.2}%
+\contentsline {section}{\numberline {4.8}Exercises}{46}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Curves and Line Integrals}{49}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Parametric Curves}{49}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Examples of Curves}{50}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Arc Length}{50}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Arc Length Parameterisation}{51}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Scalar Line Integrals}{51}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Vector Line Integrals (Work)}{52}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Gradient Fields and Potentials}{52}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Green's Theorem}{53}{section.5.8}%
+\contentsline {section}{\numberline {5.9}A Closed Form That Is Not Exact}{54}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Exercises}{55}{section.5.10}%

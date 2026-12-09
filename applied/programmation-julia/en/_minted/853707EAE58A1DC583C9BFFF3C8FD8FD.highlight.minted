@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Element\PYGZhy{}wise operations with dot}
+\PYG{n}{a}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{]}
+\PYG{n}{b}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{10}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{20}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{30}\PYG{p}{]}
+
+\PYG{n}{a}\PYG{+w}{ }\PYG{o}{.+}\PYG{+w}{ }\PYG{n}{b}\PYG{+w}{               }\PYG{c}{\PYGZsh{} [11, 22, 33]}
+\PYG{n}{a}\PYG{+w}{ }\PYG{o}{.*}\PYG{+w}{ }\PYG{n}{b}\PYG{+w}{               }\PYG{c}{\PYGZsh{} [10, 40, 90]}
+\PYG{n}{a}\PYG{+w}{ }\PYG{o}{.\PYGZca{}}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{+w}{               }\PYG{c}{\PYGZsh{} [1, 4, 9]}
+\PYG{n}{sin}\PYG{o}{.}\PYG{p}{(}\PYG{n}{a}\PYG{p}{)}\PYG{+w}{              }\PYG{c}{\PYGZsh{} [sin(1), sin(2), sin(3)]}
+
+\PYG{c}{\PYGZsh{} Broadcasting a scalar}
+\PYG{n}{a}\PYG{+w}{ }\PYG{o}{.+}\PYG{+w}{ }\PYG{l+m+mi}{10}\PYG{+w}{              }\PYG{c}{\PYGZsh{} [11, 12, 13]}
+
+\PYG{c}{\PYGZsh{} Fused broadcasting with @. (one allocation for the whole expression)}
+\PYG{n+nd}{@.}\PYG{+w}{ }\PYG{n}{result}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{sin}\PYG{p}{(}\PYG{n}{a}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{cos}\PYG{p}{(}\PYG{n}{b}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{a}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}
+
+\PYG{c}{\PYGZsh{} Broadcasting with matrices}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{]}
+\PYG{n}{v}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{10}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{20}\PYG{p}{]}
+
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{.+}\PYG{+w}{ }\PYG{n}{v}\PYG{+w}{               }\PYG{c}{\PYGZsh{} adds v to each column}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{.+}\PYG{+w}{ }\PYG{n}{v}\PYG{o}{\PYGZsq{}}\PYG{+w}{              }\PYG{c}{\PYGZsh{} adds v\PYGZsq{} to each row (v\PYGZsq{} is a 1×2 matrix)}
+
+\PYG{c}{\PYGZsh{} Comparison broadcasting}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{.\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{+w}{               }\PYG{c}{\PYGZsh{} [false false; true true]}
+\end{MintedVerbatim}

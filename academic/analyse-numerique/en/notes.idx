@@ -1,0 +1,78 @@
+\indexentry{floating-point number|hyperpage}{1}
+\indexentry{IEEE 754|hyperpage}{2}
+\indexentry{machine epsilon|hyperpage}{2}
+\indexentry{absolute error|hyperpage}{2}
+\indexentry{relative error|hyperpage}{2}
+\indexentry{condition number|hyperpage}{2}
+\indexentry{matrix condition number|hyperpage}{2}
+\indexentry{stability|hyperpage}{3}
+\indexentry{bisection|hyperpage}{5}
+\indexentry{Newton|hyperpage}{6}
+\indexentry{secant method|hyperpage}{7}
+\indexentry{fixed point|hyperpage}{7}
+\indexentry{LU factorisation|hyperpage}{11}
+\indexentry{LU|hyperpage}{11}
+\indexentry{partial pivoting|hyperpage}{12}
+\indexentry{Cholesky|hyperpage}{12}
+\indexentry{Jacobi|hyperpage}{16}
+\indexentry{Gauss--Seidel|hyperpage}{16}
+\indexentry{SOR|hyperpage}{16}
+\indexentry{conjugate gradient|hyperpage}{16}
+\indexentry{Lagrange|hyperpage}{21}
+\indexentry{Newton!interpolation|hyperpage}{22}
+\indexentry{Chebyshev!nodes|hyperpage}{23}
+\indexentry{spline|hyperpage}{23}
+\indexentry{approximation|hyperpage}{27}
+\indexentry{least squares!discrete|hyperpage}{28}
+\indexentry{normal equations|hyperpage}{28}
+\indexentry{QR factorization!least squares|hyperpage}{29}
+\indexentry{least squares!continuous|hyperpage}{29}
+\indexentry{orthogonal polynomials|hyperpage}{29}
+\indexentry{three-term recurrence|hyperpage}{29}
+\indexentry{Chebyshev polynomials|hyperpage}{30}
+\indexentry{minimax property|hyperpage}{30}
+\indexentry{best uniform approximation|hyperpage}{30}
+\indexentry{equioscillation theorem|hyperpage}{31}
+\indexentry{finite differences|hyperpage}{35}
+\indexentry{truncation error!finite differences|hyperpage}{36}
+\indexentry{trapezoidal rule|hyperpage}{37}
+\indexentry{trapezoidal rule!composite|hyperpage}{37}
+\indexentry{Simpson's rule|hyperpage}{38}
+\indexentry{Simpson's rule!composite|hyperpage}{38}
+\indexentry{Richardson extrapolation|hyperpage}{38}
+\indexentry{Romberg integration|hyperpage}{38}
+\indexentry{quadrature rule|hyperpage}{43}
+\indexentry{degree of exactness|hyperpage}{43}
+\indexentry{Gauss quadrature|hyperpage}{44}
+\indexentry{Gauss--Legendre quadrature|hyperpage}{44}
+\indexentry{interval change|hyperpage}{45}
+\indexentry{Gauss quadrature!error|hyperpage}{45}
+\indexentry{Gauss--Laguerre quadrature|hyperpage}{45}
+\indexentry{Gauss--Hermite quadrature|hyperpage}{46}
+\indexentry{Cauchy problem|hyperpage}{51}
+\indexentry{initial value problem|hyperpage}{51}
+\indexentry{Picard--Lindel\"of theorem|hyperpage}{51}
+\indexentry{Euler method!explicit|hyperpage}{52}
+\indexentry{Euler method!error|hyperpage}{52}
+\indexentry{Euler method!implicit|hyperpage}{53}
+\indexentry{A-stability|hyperpage}{53}
+\indexentry{Runge--Kutta method|hyperpage}{53}
+\indexentry{Butcher tableau|hyperpage}{53}
+\indexentry{Runge--Kutta method!RK4|hyperpage}{54}
+\indexentry{test equation|hyperpage}{54}
+\indexentry{stability region|hyperpage}{54}
+\indexentry{amplification factor|hyperpage}{55}
+\indexentry{Lorenz system|hyperpage}{59}
+\indexentry{spectrum|hyperpage}{61}
+\indexentry{Gerschgorin theorem|hyperpage}{62}
+\indexentry{power iteration|hyperpage}{63}
+\indexentry{power iteration!convergence|hyperpage}{63}
+\indexentry{inverse iteration|hyperpage}{64}
+\indexentry{Rayleigh quotient iteration|hyperpage}{65}
+\indexentry{QR algorithm|hyperpage}{65}
+\indexentry{Hessenberg form|hyperpage}{65}
+\indexentry{QR algorithm!shift|hyperpage}{66}
+\indexentry{Wilkinson shift|hyperpage}{66}
+\indexentry{singular value decomposition|hyperpage}{66}
+\indexentry{SVD|hyperxindexformat{\see{singular value decomposition}}}{66}
+\indexentry{Eckart--Young theorem|hyperpage}{67}

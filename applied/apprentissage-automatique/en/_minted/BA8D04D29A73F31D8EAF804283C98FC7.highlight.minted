@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Best params: \PYGZob{}\PYGZsq{}C\PYGZsq{}: 1, \PYGZsq{}gamma\PYGZsq{}: \PYGZsq{}scale\PYGZsq{}, \PYGZsq{}kernel\PYGZsq{}: \PYGZsq{}rbf\PYGZsq{}\PYGZcb{}
+CV accuracy: 0.919
+Test accuracy: 0.922
+Support vectors per class: [32 35]
+Total support vectors: 67 / 210
+\end{MintedVerbatim}

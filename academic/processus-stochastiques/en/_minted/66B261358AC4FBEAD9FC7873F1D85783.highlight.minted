@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{euler\PYGZus{}maruyama}\PYG{p}{(}\PYG{n}{b}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{,} \PYG{n}{x0}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{n\PYGZus{}steps}\PYG{p}{,} \PYG{n}{n\PYGZus{}paths}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Euler\PYGZhy{}Maruyama scheme for a scalar SDE.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{dt} \PYG{o}{=} \PYG{n}{T} \PYG{o}{/} \PYG{n}{n\PYGZus{}steps}
+    \PYG{n}{sqrt\PYGZus{}dt} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{dt}\PYG{p}{)}
+    \PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{n\PYGZus{}paths}\PYG{p}{,} \PYG{n}{n\PYGZus{}steps} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{))}
+    \PYG{n}{X}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{n}{x0}
+    \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}steps}\PYG{p}{):}
+        \PYG{n}{Z} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{n\PYGZus{}paths}\PYG{p}{)}
+        \PYG{n}{X}\PYG{p}{[:,} \PYG{n}{k}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{=} \PYG{p}{(}\PYG{n}{X}\PYG{p}{[:,} \PYG{n}{k}\PYG{p}{]} \PYG{o}{+} \PYG{n}{b}\PYG{p}{(}\PYG{n}{X}\PYG{p}{[:,} \PYG{n}{k}\PYG{p}{])} \PYG{o}{*} \PYG{n}{dt}
+                     \PYG{o}{+} \PYG{n}{sigma}\PYG{p}{(}\PYG{n}{X}\PYG{p}{[:,} \PYG{n}{k}\PYG{p}{])} \PYG{o}{*} \PYG{n}{sqrt\PYGZus{}dt} \PYG{o}{*} \PYG{n}{Z}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{X}
+
+\PYG{c+c1}{\PYGZsh{} Example: geometric Brownian motion}
+\PYG{n}{mu\PYGZus{}val}\PYG{p}{,} \PYG{n}{sigma\PYGZus{}val}\PYG{p}{,} \PYG{n}{S0} \PYG{o}{=} \PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{l+m+mf}{100.0}
+\PYG{n}{paths} \PYG{o}{=} \PYG{n}{euler\PYGZus{}maruyama}\PYG{p}{(}
+    \PYG{n}{b}\PYG{o}{=}\PYG{k}{lambda} \PYG{n}{x}\PYG{p}{:} \PYG{n}{mu\PYGZus{}val} \PYG{o}{*} \PYG{n}{x}\PYG{p}{,}
+    \PYG{n}{sigma}\PYG{o}{=}\PYG{k}{lambda} \PYG{n}{x}\PYG{p}{:} \PYG{n}{sigma\PYGZus{}val} \PYG{o}{*} \PYG{n}{x}\PYG{p}{,}
+    \PYG{n}{x0}\PYG{o}{=}\PYG{n}{S0}\PYG{p}{,} \PYG{n}{T}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{n}{n\PYGZus{}steps}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{,} \PYG{n}{n\PYGZus{}paths}\PYG{o}{=}\PYG{l+m+mi}{10000}
+\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} Call option price by Monte Carlo}
+\PYG{n}{K} \PYG{o}{=} \PYG{l+m+mf}{105.0}
+\PYG{n}{r} \PYG{o}{=} \PYG{l+m+mf}{0.03}
+\PYG{n}{call\PYGZus{}price} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{n}{r}\PYG{p}{)} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{maximum}\PYG{p}{(}\PYG{n}{paths}\PYG{p}{[:,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{\PYGZhy{}} \PYG{n}{K}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{))}
+\end{MintedVerbatim}

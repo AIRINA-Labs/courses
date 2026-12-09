@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{sqlite3}
+
+\PYG{n}{conn} \PYG{o}{=} \PYG{n}{sqlite3}\PYG{o}{.}\PYG{n}{connect}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}university.db\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{cur} \PYG{o}{=} \PYG{n}{conn}\PYG{o}{.}\PYG{n}{cursor}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Join: students and their courses}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}
+\PYG{l+s+s1}{    SELECT s.last\PYGZus{}name, c.title, e.grade}
+\PYG{l+s+s1}{    FROM Students s}
+\PYG{l+s+s1}{    JOIN Enrollments e ON s.student\PYGZus{}id = e.student\PYGZus{}id}
+\PYG{l+s+s1}{    JOIN Courses c ON e.course\PYGZus{}id = c.course\PYGZus{}id}
+\PYG{l+s+s1}{    WHERE e.grade \PYGZgt{} ?}
+\PYG{l+s+s1}{    ORDER BY e.grade DESC}
+\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}\PYG{p}{,} \PYG{p}{(}\PYG{l+m+mi}{80}\PYG{p}{,))}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Students with grade \PYGZgt{} 80:\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{name}\PYG{p}{,} \PYG{n}{course}\PYG{p}{,} \PYG{n}{grade} \PYG{o+ow}{in} \PYG{n}{cur}\PYG{o}{.}\PYG{n}{fetchall}\PYG{p}{():}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{name}\PYG{l+s+si}{:}\PYG{l+s+s2}{10}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ | }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{course}\PYG{l+s+si}{:}\PYG{l+s+s2}{20}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ | }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{grade}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Subquery: students above average}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}
+\PYG{l+s+s1}{    SELECT last\PYGZus{}name, first\PYGZus{}name FROM Students}
+\PYG{l+s+s1}{    WHERE student\PYGZus{}id IN (}
+\PYG{l+s+s1}{        SELECT student\PYGZus{}id FROM Enrollments}
+\PYG{l+s+s1}{        WHERE grade \PYGZgt{} (SELECT AVG(grade) FROM Enrollments)}
+\PYG{l+s+s1}{    )}
+\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Above average:\PYGZdq{}}\PYG{p}{,} \PYG{n}{cur}\PYG{o}{.}\PYG{n}{fetchall}\PYG{p}{())}
+
+\PYG{n}{conn}\PYG{o}{.}\PYG{n}{close}\PYG{p}{()}
+\end{MintedVerbatim}

@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.nn}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{PointNetConv}\PYG{p}{,} \PYG{n}{fps}\PYG{p}{,} \PYG{n}{radius}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{PointNetPPLayer}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}A Set Abstraction layer from PointNet++.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{ratio}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{nn}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{ratio} \PYG{o}{=} \PYG{n}{ratio}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{r} \PYG{o}{=} \PYG{n}{r}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv} \PYG{o}{=} \PYG{n}{PointNetConv}\PYG{p}{(}\PYG{n}{nn}\PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{pos}\PYG{p}{,} \PYG{n}{batch}\PYG{p}{):}
+        \PYG{c+c1}{\PYGZsh{} Farthest Point Sampling}
+        \PYG{n}{idx} \PYG{o}{=} \PYG{n}{fps}\PYG{p}{(}\PYG{n}{pos}\PYG{p}{,} \PYG{n}{batch}\PYG{p}{,} \PYG{n}{ratio}\PYG{o}{=}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{ratio}\PYG{p}{)}
+        \PYG{c+c1}{\PYGZsh{} Ball query}
+        \PYG{n}{row}\PYG{p}{,} \PYG{n}{col} \PYG{o}{=} \PYG{n}{radius}\PYG{p}{(}
+            \PYG{n}{pos}\PYG{p}{,} \PYG{n}{pos}\PYG{p}{[}\PYG{n}{idx}\PYG{p}{],} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{r}\PYG{p}{,} \PYG{n}{batch}\PYG{p}{,} \PYG{n}{batch}\PYG{p}{[}\PYG{n}{idx}\PYG{p}{]}
+        \PYG{p}{)}
+        \PYG{n}{edge\PYGZus{}index} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{stack}\PYG{p}{([}\PYG{n}{col}\PYG{p}{,} \PYG{n}{row}\PYG{p}{],} \PYG{n}{dim}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{)}
+        \PYG{c+c1}{\PYGZsh{} Local PointNet}
+        \PYG{n}{x\PYGZus{}out} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{p}{(}\PYG{n}{pos}\PYG{p}{,} \PYG{n}{pos}\PYG{p}{[}\PYG{n}{idx}\PYG{p}{]),} \PYG{n}{edge\PYGZus{}index}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n}{x\PYGZus{}out}\PYG{p}{,} \PYG{n}{pos}\PYG{p}{[}\PYG{n}{idx}\PYG{p}{],} \PYG{n}{batch}\PYG{p}{[}\PYG{n}{idx}\PYG{p}{]}
+\end{MintedVerbatim}

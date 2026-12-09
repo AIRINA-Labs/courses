@@ -1,0 +1,1011 @@
+\indexentry{normed vector space|hyperpage}{9}
+\indexentry{Banach space|hyperpage}{9}
+\indexentry{Banach, Stefan|hyperpage}{9}
+\indexentry{norm|hyperpage}{10}
+\indexentry{positive definiteness|hyperpage}{10}
+\indexentry{homogeneity|hyperpage}{10}
+\indexentry{triangle inequality|hyperpage}{10}
+\indexentry{metric|hyperpage}{10}
+\indexentry{open ball|hyperpage}{10}
+\indexentry{closed ball|hyperpage}{10}
+\indexentry{unit ball|hyperpage}{10}
+\indexentry{seminorm|hyperpage}{10}
+\indexentry{Euclidean space|hyperpage}{11}
+\indexentry{Rn@$\R^n$|hyperpage}{11}
+\indexentry{Euclidean norm|hyperpage}{11}
+\indexentry{Minkowski's inequality|hyperpage}{11}
+\indexentry{ell-p@$\ell^p$|hyperpage}{11}
+\indexentry{sequence space|hyperpage}{11}
+\indexentry{c0@$c_0$|hyperpage}{11}
+\indexentry{c@$c$|hyperpage}{11}
+\indexentry{C(K)@$C(K)$|hyperpage}{11}
+\indexentry{continuous functions, space of|hyperpage}{11}
+\indexentry{compact space|hyperpage}{11}
+\indexentry{supremum norm|hyperpage}{11}
+\indexentry{C([a,b])@$C([a,b])$|hyperpage}{11}
+\indexentry{Lp@$L^p$|hyperpage}{11}
+\indexentry{measure space|hyperpage}{11}
+\indexentry{almost everywhere|hyperpage}{11}
+\indexentry{Holder's inequality@H\"older's inequality|hyperpage}{12}
+\indexentry{Young's inequality|hyperpage}{12}
+\indexentry{Minkowski's inequality|hyperpage}{12}
+\indexentry{convergence!in normed spaces|hyperpage}{13}
+\indexentry{Cauchy sequence|hyperpage}{13}
+\indexentry{series!in normed spaces|hyperpage}{13}
+\indexentry{absolute convergence|hyperpage}{13}
+\indexentry{Banach space!definition|hyperpage}{14}
+\indexentry{completeness|hyperpage}{14}
+\indexentry{ell-p@$\ell^p$!completeness|hyperpage}{14}
+\indexentry{C(K)@$C(K)$!completeness|hyperpage}{14}
+\indexentry{uniform convergence|hyperpage}{15}
+\indexentry{incomplete normed space|hyperpage}{15}
+\indexentry{equivalence of norms|hyperpage}{15}
+\indexentry{finite-dimensional space!equivalence of norms|hyperpage}{15}
+\indexentry{finite-dimensional space!completeness|hyperpage}{16}
+\indexentry{unit ball!compactness|hyperpage}{16}
+\indexentry{finite-dimensional space!compact unit ball|hyperpage}{16}
+\indexentry{Heine--Borel theorem|hyperpage}{16}
+\indexentry{Riesz's lemma|hyperpage}{16}
+\indexentry{codimension|hyperpage}{17}
+\indexentry{bounded linear map|hyperpage}{17}
+\indexentry{linear map!bounded|hyperpage}{17}
+\indexentry{bounded linear map!equivalence with continuity|hyperpage}{17}
+\indexentry{Lipschitz map|hyperpage}{17}
+\indexentry{operator norm|hyperpage}{18}
+\indexentry{L(E,F)@$\mathcal{L}(E,F)$|hyperpage}{18}
+\indexentry{dual space|hyperpage}{18}
+\indexentry{E*@$E^*$|hyperpage}{18}
+\indexentry{L(E,F)@$\mathcal{L}(E,F)$!completeness|hyperpage}{18}
+\indexentry{dual space!completeness|hyperpage}{18}
+\indexentry{absolute convergence!characterization of completeness|hyperpage}{19}
+\indexentry{Banach space!characterization via series|hyperpage}{19}
+\indexentry{quotient space|hyperpage}{19}
+\indexentry{quotient norm|hyperpage}{19}
+\indexentry{canonical projection|hyperpage}{20}
+\indexentry{completion|hyperpage}{20}
+\indexentry{normed space!completion|hyperpage}{20}
+\indexentry{completion!construction|hyperpage}{20}
+\indexentry{BLT theorem|hyperpage}{20}
+\indexentry{norm!continuity|hyperpage}{21}
+\indexentry{closed subspace!Banach|hyperpage}{21}
+\indexentry{c0@$c_0$!closedness|hyperpage}{21}
+\indexentry{ell-p@$\ell^p$!separability|hyperpage}{21}
+\indexentry{separable space|hyperpage}{21}
+\indexentry{operator norm!properties|hyperpage}{21}
+\indexentry{Neumann series|hyperpage}{21}
+\indexentry{invertibility|hyperpage}{21}
+\indexentry{invertible operators!openness|hyperpage}{22}
+\indexentry{dual space!of $\ell^1$|hyperpage}{22}
+\indexentry{quotient space!and completion|hyperpage}{22}
+\indexentry{parallelogram law|hyperpage}{22}
+\indexentry{Jordan--von Neumann theorem|hyperpage}{22}
+\indexentry{ell-p@$\ell^p$!not Hilbert for $p\ne 2$|hyperpage}{22}
+\indexentry{Riesz's lemma!$\theta=1$ impossible|hyperpage}{22}
+\indexentry{Lp@$L^p$!as completion|hyperpage}{23}
+\indexentry{Cc@$C_c(\R)$|hyperpage}{23}
+\indexentry{Hilbert space|hyperpage}{25}
+\indexentry{orthogonal projection|hyperpage}{25}
+\indexentry{Riesz representation theorem|hyperpage}{25}
+\indexentry{orthonormal basis|hyperpage}{25}
+\indexentry{L2@$L^2$|hyperpage}{25}
+\indexentry{quantum mechanics|hyperpage}{25}
+\indexentry{signal processing|hyperpage}{25}
+\indexentry{inner product|hyperpage}{26}
+\indexentry{linearity|hyperpage}{26}
+\indexentry{conjugate symmetry|hyperpage}{26}
+\indexentry{pre-Hilbert space|hyperpage}{26}
+\indexentry{inner product space|hyperpage}{26}
+\indexentry{physicist's convention|hyperpage}{26}
+\indexentry{norm!from inner product|hyperpage}{26}
+\indexentry{orthogonality|hyperpage}{26}
+\indexentry{Cauchy--Schwarz inequality|hyperpage}{26}
+\indexentry{polarization identity|hyperpage}{27}
+\indexentry{parallelogram law|hyperpage}{27}
+\indexentry{Jordan--von Neumann theorem|hyperpage}{27}
+\indexentry{Hilbert space!definition|hyperpage}{28}
+\indexentry{Kn@$\K^n$!Hilbert space|hyperpage}{28}
+\indexentry{ell-2@$\ell^2$|hyperpage}{28}
+\indexentry{L2@$L^2$!Hilbert space|hyperpage}{28}
+\indexentry{Sobolev space!$H^1$|hyperpage}{28}
+\indexentry{projection!onto closed convex set|hyperpage}{29}
+\indexentry{closed convex set|hyperpage}{29}
+\indexentry{PC@$P_C$|hyperpage}{30}
+\indexentry{projection!contraction|hyperpage}{30}
+\indexentry{closed subspace|hyperpage}{30}
+\indexentry{projection!onto closed subspace|hyperpage}{30}
+\indexentry{orthogonal complement|hyperpage}{30}
+\indexentry{orthogonal complement!definition|hyperpage}{30}
+\indexentry{self-adjoint operator|hyperpage}{30}
+\indexentry{orthogonal complement!double|hyperpage}{31}
+\indexentry{Riesz representation theorem|hyperpage}{31}
+\indexentry{Riesz--Fr\'echet theorem|hyperpage}{31}
+\indexentry{conjugate-linear map|hyperpage}{31}
+\indexentry{kernel|hyperpage}{32}
+\indexentry{self-dual|hyperpage}{32}
+\indexentry{Hilbert space!self-duality|hyperpage}{32}
+\indexentry{Lax--Milgram theorem|hyperpage}{32}
+\indexentry{elliptic PDE|hyperpage}{32}
+\indexentry{orthonormal system|hyperpage}{33}
+\indexentry{Kronecker delta|hyperpage}{33}
+\indexentry{Hilbert basis|hyperpage}{33}
+\indexentry{orthonormal basis|hyperpage}{33}
+\indexentry{Fourier coefficients|hyperpage}{33}
+\indexentry{best approximation|hyperpage}{33}
+\indexentry{Bessel's inequality|hyperpage}{34}
+\indexentry{Parseval's theorem|hyperpage}{34}
+\indexentry{Parseval's identity|hyperpage}{34}
+\indexentry{polarization identity|hyperpage}{35}
+\indexentry{Hilbert basis!existence|hyperpage}{35}
+\indexentry{Zorn's lemma|hyperpage}{35}
+\indexentry{separable Hilbert space|hyperpage}{35}
+\indexentry{Hilbert basis!countable|hyperpage}{35}
+\indexentry{Hilbert space!isomorphism theorem|hyperpage}{35}
+\indexentry{Fischer--Riesz theorem|hyperpage}{36}
+\indexentry{L2@$L^2$!completeness|hyperpage}{36}
+\indexentry{monotone convergence theorem|hyperpage}{36}
+\indexentry{dominated convergence theorem|hyperpage}{36}
+\indexentry{Hilbert direct sum|hyperpage}{36}
+\indexentry{direct sum!Hilbert|hyperpage}{36}
+\indexentry{Hilbert direct sum!completeness|hyperpage}{37}
+\indexentry{adjoint operator|hyperpage}{37}
+\indexentry{operator!adjoint|hyperpage}{37}
+\indexentry{adjoint operator!properties|hyperpage}{37}
+\indexentry{self-adjoint operator|hyperpage}{38}
+\indexentry{normal operator|hyperpage}{38}
+\indexentry{unitary operator|hyperpage}{38}
+\indexentry{Hermitian operator|hyperpage}{38}
+\indexentry{isometry|hyperpage}{38}
+\indexentry{self-adjoint operator!real inner products|hyperpage}{38}
+\indexentry{self-adjoint operator!real case|hyperpage}{39}
+\indexentry{inner product!continuity|hyperpage}{39}
+\indexentry{Pythagorean theorem|hyperpage}{39}
+\indexentry{projection!explicit formula|hyperpage}{39}
+\indexentry{Gram--Schmidt process|hyperpage}{39}
+\indexentry{trigonometric system|hyperpage}{39}
+\indexentry{Fourier series|hyperpage}{39}
+\indexentry{Riesz representation theorem!application|hyperpage}{40}
+\indexentry{adjoint operator!matrix representation|hyperpage}{40}
+\indexentry{normal operator!characterization|hyperpage}{40}
+\indexentry{unitary operator!characterization|hyperpage}{40}
+\indexentry{weak convergence!in Hilbert space|hyperpage}{40}
+\indexentry{Hilbert direct sum!universal property|hyperpage}{41}
+\indexentry{compact operator!preview|hyperpage}{41}
+\indexentry{compact operator|hyperpage}{41}
+\indexentry{strictly convex norm|hyperpage}{41}
+\indexentry{Lax--Milgram theorem!proof|hyperpage}{41}
+\indexentry{bounded linear operator|hyperpage}{44}
+\indexentry{operator!bounded linear|hyperpage}{44}
+\indexentry{operator!bounded|hyperpage}{44}
+\indexentry{bounded linear operator!definition|hyperpage}{44}
+\indexentry{operator norm|hyperpage}{44}
+\indexentry{L(E,F)@$\mathcal{L}(E,F)$|hyperpage}{44}
+\indexentry{L(E)@$\mathcal{L}(E)$|hyperpage}{44}
+\indexentry{L(E,F)@$\mathcal{L}(E,F)$!completeness|hyperpage}{44}
+\indexentry{multiplication operator|hyperpage}{44}
+\indexentry{operator!multiplication|hyperpage}{44}
+\indexentry{integral operator|hyperpage}{44}
+\indexentry{operator!integral|hyperpage}{44}
+\indexentry{Cauchy--Schwarz inequality|hyperpage}{45}
+\indexentry{operator!composition|hyperpage}{45}
+\indexentry{composition of operators|hyperpage}{45}
+\indexentry{Banach algebra|hyperpage}{45}
+\indexentry{operator algebra|hyperpage}{45}
+\indexentry{finite-rank operator|hyperpage}{45}
+\indexentry{compact operator|hyperpage}{45}
+\indexentry{finite-rank operator!definition|hyperpage}{45}
+\indexentry{operator!finite-rank|hyperpage}{45}
+\indexentry{F(E,F)@$\mathcal{F}(E,F)$|hyperpage}{45}
+\indexentry{rank!of an operator|hyperpage}{45}
+\indexentry{rank-one operator|hyperpage}{45}
+\indexentry{tensor product!rank-one operator|hyperpage}{45}
+\indexentry{compact operator!definition|hyperpage}{45}
+\indexentry{operator!compact|hyperpage}{45}
+\indexentry{K(E,F)@$\mathcal{K}(E,F)$|hyperpage}{45}
+\indexentry{compact operator!properties|hyperpage}{46}
+\indexentry{compact operator!closedness|hyperpage}{46}
+\indexentry{Hilbert--Schmidt operator|hyperpage}{46}
+\indexentry{compact operator!Hilbert--Schmidt|hyperpage}{46}
+\indexentry{compact operator!vs.\ finite-rank|hyperpage}{47}
+\indexentry{spectrum|hyperpage}{47}
+\indexentry{resolvent|hyperpage}{47}
+\indexentry{resolvent set|hyperpage}{47}
+\indexentry{spectrum!definition|hyperpage}{47}
+\indexentry{spectrum|hyperpage}{47}
+\indexentry{resolvent operator|hyperpage}{47}
+\indexentry{spectrum!point|hyperpage}{47}
+\indexentry{eigenvalue|hyperpage}{47}
+\indexentry{spectrum!continuous|hyperpage}{47}
+\indexentry{spectrum!residual|hyperpage}{47}
+\indexentry{Neumann series|hyperpage}{48}
+\indexentry{Neumann series!theorem|hyperpage}{48}
+\indexentry{invertibility!Neumann series|hyperpage}{48}
+\indexentry{Fredholm integral equation|hyperpage}{48}
+\indexentry{Neumann series!application|hyperpage}{48}
+\indexentry{invertibility!open set|hyperpage}{49}
+\indexentry{GL(E)@$\mathrm{GL}(E)$|hyperpage}{49}
+\indexentry{spectrum!compactness|hyperpage}{49}
+\indexentry{spectrum!bounded|hyperpage}{49}
+\indexentry{spectrum!non-empty|hyperpage}{49}
+\indexentry{Liouville's theorem|hyperpage}{49}
+\indexentry{spectral radius|hyperpage}{49}
+\indexentry{spectral radius!definition|hyperpage}{50}
+\indexentry{spectral radius!formula|hyperpage}{50}
+\indexentry{Gelfand's formula|hyperpage}{50}
+\indexentry{spectral radius!lower bound|hyperpage}{50}
+\indexentry{Fekete's lemma|hyperpage}{50}
+\indexentry{spectral radius!upper bound|hyperpage}{50}
+\indexentry{analytic continuation|hyperpage}{50}
+\indexentry{uniform boundedness principle|hyperpage}{50}
+\indexentry{nilpotent operator|hyperpage}{51}
+\indexentry{spectral radius!nilpotent|hyperpage}{51}
+\indexentry{shift operator!spectral radius|hyperpage}{51}
+\indexentry{perturbation!of invertible operators|hyperpage}{51}
+\indexentry{perturbation!bound|hyperpage}{51}
+\indexentry{invertibility!perturbation|hyperpage}{51}
+\indexentry{perturbation!of the identity|hyperpage}{51}
+\indexentry{resolvent!analytic dependence|hyperpage}{52}
+\indexentry{resolvent identity|hyperpage}{52}
+\indexentry{adjoint!operator|hyperpage}{52}
+\indexentry{Hilbert space!operators on|hyperpage}{52}
+\indexentry{adjoint!existence|hyperpage}{52}
+\indexentry{Riesz representation theorem!and adjoint|hyperpage}{52}
+\indexentry{Riesz representation theorem|hyperpage}{52}
+\indexentry{adjoint!properties|hyperpage}{53}
+\indexentry{adjoint!linearity|hyperpage}{53}
+\indexentry{adjoint!composition|hyperpage}{53}
+\indexentry{adjoint!double|hyperpage}{53}
+\indexentry{adjoint!norm identity|hyperpage}{53}
+\indexentry{C*-identity@$C^*$-identity|hyperpage}{53}
+\indexentry{C*-identity@$C^*$-identity|hyperpage}{54}
+\indexentry{C*-algebra@$C^*$-algebra|hyperpage}{54}
+\indexentry{normal operator|hyperpage}{54}
+\indexentry{self-adjoint operator|hyperpage}{54}
+\indexentry{unitary operator|hyperpage}{54}
+\indexentry{normal operator!definition|hyperpage}{54}
+\indexentry{self-adjoint operator!definition|hyperpage}{54}
+\indexentry{Hermitian operator|hyperpage}{54}
+\indexentry{unitary operator!definition|hyperpage}{54}
+\indexentry{orthogonal projection!operator|hyperpage}{54}
+\indexentry{normal operator!characterization|hyperpage}{54}
+\indexentry{polarization identity|hyperpage}{54}
+\indexentry{self-adjoint operator!properties|hyperpage}{54}
+\indexentry{self-adjoint operator!spectrum|hyperpage}{55}
+\indexentry{spectrum!self-adjoint operator|hyperpage}{55}
+\indexentry{spectrum!real|hyperpage}{55}
+\indexentry{spectrum!endpoints|hyperpage}{55}
+\indexentry{unitary operator!spectrum|hyperpage}{56}
+\indexentry{spectrum!unitary operator|hyperpage}{56}
+\indexentry{orthogonal projection!characterization|hyperpage}{56}
+\indexentry{adjoint!kernel and range|hyperpage}{56}
+\indexentry{kernel!of adjoint|hyperpage}{56}
+\indexentry{range!of adjoint|hyperpage}{56}
+\indexentry{adjoint!matrix|hyperpage}{57}
+\indexentry{matrix!adjoint|hyperpage}{57}
+\indexentry{multiplication operator!adjoint|hyperpage}{57}
+\indexentry{adjoint!multiplication operator|hyperpage}{57}
+\indexentry{shift operator!adjoint|hyperpage}{57}
+\indexentry{adjoint!shift operator|hyperpage}{57}
+\indexentry{operator norm!matrix|hyperpage}{57}
+\indexentry{Frobenius norm|hyperpage}{57}
+\indexentry{compact operator!diagonal|hyperpage}{57}
+\indexentry{shift operator!spectrum|hyperpage}{58}
+\indexentry{Neumann series!application|hyperpage}{58}
+\indexentry{spectral radius!compact operator|hyperpage}{58}
+\indexentry{adjoint!kernel and range|hyperpage}{58}
+\indexentry{normal operator!eigenspaces|hyperpage}{58}
+\indexentry{Volterra operator!spectrum|hyperpage}{58}
+\indexentry{Volterra operator|hyperpage}{58}
+\indexentry{positive operator|hyperpage}{58}
+\indexentry{self-adjoint operator!positive|hyperpage}{58}
+\indexentry{approximate eigenvalue|hyperpage}{59}
+\indexentry{spectrum!approximate point spectrum|hyperpage}{59}
+\indexentry{unitary operator!characterization|hyperpage}{59}
+\indexentry{resolvent!bound|hyperpage}{59}
+\indexentry{compact operator!spectrum|hyperpage}{59}
+\indexentry{numerical range|hyperpage}{59}
+\indexentry{compact operator!self-adjoint|hyperpage}{59}
+\indexentry{Hahn--Banach theorem!analytic form|hyperpage}{62}
+\indexentry{Hahn--Banach theorem!real case|hyperpage}{62}
+\indexentry{sublinear functional|hyperpage}{62}
+\indexentry{Hahn--Banach theorem!real analytic form|hyperpage}{62}
+\indexentry{Hahn--Banach theorem!one-step extension|hyperpage}{62}
+\indexentry{Zorn's lemma!in Hahn--Banach proof|hyperpage}{62}
+\indexentry{Zorn's lemma|hyperpage}{63}
+\indexentry{Hahn--Banach theorem!complex case|hyperpage}{63}
+\indexentry{Hahn--Banach theorem!complex analytic form|hyperpage}{63}
+\indexentry{Hahn--Banach theorem!complex from real|hyperpage}{63}
+\indexentry{Hahn--Banach theorem!consequences|hyperpage}{64}
+\indexentry{Hahn--Banach theorem!extension of functionals|hyperpage}{64}
+\indexentry{bounded linear functional!extension|hyperpage}{64}
+\indexentry{Hahn--Banach theorem!separation of points|hyperpage}{64}
+\indexentry{separation!of points|hyperpage}{64}
+\indexentry{dual space!separates points|hyperpage}{64}
+\indexentry{annihilator|hyperpage}{64}
+\indexentry{Hahn--Banach theorem!geometric form|hyperpage}{65}
+\indexentry{separation!of convex sets|hyperpage}{65}
+\indexentry{hyperplane|hyperpage}{65}
+\indexentry{closed hyperplane|hyperpage}{65}
+\indexentry{supporting hyperplane|hyperpage}{65}
+\indexentry{Minkowski functional|hyperpage}{65}
+\indexentry{gauge function|hyperpage}{65}
+\indexentry{gauge|hyperpage}{65}
+\indexentry{Minkowski functional!properties|hyperpage}{65}
+\indexentry{separation!point and convex set|hyperpage}{66}
+\indexentry{Hahn--Banach theorem!separation|hyperpage}{66}
+\indexentry{separation!strict|hyperpage}{66}
+\indexentry{Hahn--Banach theorem!strict separation|hyperpage}{66}
+\indexentry{separation!complex case|hyperpage}{67}
+\indexentry{supporting hyperplane!theorem|hyperpage}{67}
+\indexentry{dual space!applications of Hahn--Banach|hyperpage}{68}
+\indexentry{dual space!of $\ell^p$|hyperpage}{68}
+\indexentry{lp spaces@$\ell^p$ spaces!dual|hyperpage}{68}
+\indexentry{H\"older's inequality|hyperpage}{68}
+\indexentry{dual space!surjectivity of identification|hyperpage}{68}
+\indexentry{Riesz--Markov theorem|hyperpage}{68}
+\indexentry{dual space!of $C([0,1])$|hyperpage}{68}
+\indexentry{bidual|hyperpage}{69}
+\indexentry{canonical embedding|hyperpage}{69}
+\indexentry{bidual!definition|hyperpage}{69}
+\indexentry{canonical embedding!isometry|hyperpage}{69}
+\indexentry{bidual!canonical embedding|hyperpage}{69}
+\indexentry{reflexive space|hyperpage}{69}
+\indexentry{reflexive space!definition|hyperpage}{69}
+\indexentry{reflexive space!examples|hyperpage}{69}
+\indexentry{reflexive space!closed subspace|hyperpage}{69}
+\indexentry{reflexive space!quotient|hyperpage}{70}
+\indexentry{reflexive space!characterizations|hyperpage}{70}
+\indexentry{subdifferential|hyperpage}{70}
+\indexentry{convex function!subdifferential|hyperpage}{70}
+\indexentry{subdifferential!definition|hyperpage}{70}
+\indexentry{subgradient|hyperpage}{70}
+\indexentry{subdifferential!non-emptiness|hyperpage}{71}
+\indexentry{epigraph|hyperpage}{71}
+\indexentry{subdifferential!of the norm|hyperpage}{71}
+\indexentry{norm!subdifferential|hyperpage}{71}
+\indexentry{Banach--Alaoglu theorem|hyperpage}{71}
+\indexentry{weak* topology|hyperpage}{71}
+\indexentry{weak* convergence|hyperpage}{71}
+\indexentry{Banach--Alaoglu theorem!statement|hyperpage}{71}
+\indexentry{Banach--Alaoglu theorem!consequences|hyperpage}{72}
+\indexentry{Goldstine's theorem|hyperpage}{72}
+\indexentry{reflexive space!weak compactness|hyperpage}{72}
+\indexentry{Hahn--Banach theorem!exercise|hyperpage}{72}
+\indexentry{Hahn--Banach theorem!finite-dimensional|hyperpage}{73}
+\indexentry{dual space!of $c_0$|hyperpage}{73}
+\indexentry{annihilator!properties|hyperpage}{73}
+\indexentry{separation!exercise|hyperpage}{73}
+\indexentry{reflexive space!non-examples|hyperpage}{73}
+\indexentry{James' theorem (exercise)|hyperpage}{73}
+\indexentry{Minkowski functional!exercise|hyperpage}{73}
+\indexentry{subdifferential!exercise|hyperpage}{74}
+\indexentry{Hahn--Banach theorem!quotient space|hyperpage}{74}
+\indexentry{weak* topology!metrizability|hyperpage}{74}
+\indexentry{Hahn--Banach theorem!uniqueness of extension|hyperpage}{74}
+\indexentry{strictly convex norm|hyperpage}{74}
+\indexentry{bidual!of $\ell^1$|hyperpage}{74}
+\indexentry{reflexive space!dual of reflexive|hyperpage}{74}
+\indexentry{Mazur's theorem (exercise)|hyperpage}{74}
+\indexentry{separation!two convex sets|hyperpage}{74}
+\indexentry{Banach limit|hyperpage}{75}
+\indexentry{Hahn--Banach theorem!Banach limits|hyperpage}{75}
+\indexentry{total subset|hyperpage}{75}
+\indexentry{weak* topology!total subset|hyperpage}{75}
+\indexentry{norm-attaining functional|hyperpage}{75}
+\indexentry{Hahn--Banach theorem!history|hyperpage}{75}
+\indexentry{uniform boundedness principle|hyperpage}{77}
+\indexentry{Banach--Steinhaus theorem|hyperpage}{77}
+\indexentry{Baire category theorem|hyperpage}{77}
+\indexentry{nowhere dense set|hyperpage}{78}
+\indexentry{nowhere dense set!examples|hyperpage}{78}
+\indexentry{Cantor set|hyperpage}{78}
+\indexentry{meagre set|hyperpage}{78}
+\indexentry{set of first category|hyperxindexformat{\see{meagre set}}}{78}
+\indexentry{residual set|hyperpage}{78}
+\indexentry{set of second category|hyperpage}{78}
+\indexentry{Baire category!terminology|hyperpage}{79}
+\indexentry{Baire category theorem!complete metric spaces|hyperpage}{79}
+\indexentry{Baire category theorem!proof|hyperpage}{79}
+\indexentry{Baire category theorem!locally compact spaces|hyperpage}{80}
+\indexentry{Baire category theorem!consequences|hyperpage}{80}
+\indexentry{$G_\delta$ set|hyperpage}{81}
+\indexentry{rational numbers!not a $G_\delta$|hyperpage}{81}
+\indexentry{Osgood's theorem|hyperpage}{81}
+\indexentry{Banach space|hyperpage}{81}
+\indexentry{Banach--Steinhaus theorem!statement|hyperpage}{81}
+\indexentry{uniform boundedness principle!statement|hyperpage}{81}
+\indexentry{bounded linear operator|hyperpage}{81}
+\indexentry{pointwise bounded family|hyperpage}{81}
+\indexentry{uniformly bounded family|hyperpage}{81}
+\indexentry{Banach--Steinhaus theorem!proof|hyperpage}{82}
+\indexentry{uniform boundedness principle!completeness is essential|hyperpage}{82}
+\indexentry{$c_{00}$ (finitely supported sequences)|hyperpage}{82}
+\indexentry{pointwise limit of operators|hyperpage}{82}
+\indexentry{pointwise bounded!functionals|hyperpage}{83}
+\indexentry{weak convergence!implies norm boundedness|hyperpage}{83}
+\indexentry{weak$^*$ convergence!implies norm boundedness|hyperpage}{83}
+\indexentry{strong operator convergence|hyperpage}{84}
+\indexentry{uniform operator convergence|hyperpage}{84}
+\indexentry{strong operator convergence!vs.\ uniform convergence|hyperpage}{84}
+\indexentry{Banach--Steinhaus theorem!strong convergence|hyperpage}{84}
+\indexentry{equicontinuity|hyperpage}{84}
+\indexentry{du Bois-Reymond|hyperpage}{85}
+\indexentry{Fourier series!partial sums|hyperpage}{85}
+\indexentry{Dirichlet kernel|hyperpage}{85}
+\indexentry{Dirichlet kernel!$L^1$ norm|hyperpage}{85}
+\indexentry{$C([-\pi,\pi])$|hyperpage}{86}
+\indexentry{du Bois-Reymond theorem|hyperpage}{86}
+\indexentry{Fourier series!divergence|hyperpage}{86}
+\indexentry{du Bois-Reymond theorem!proof|hyperpage}{86}
+\indexentry{Fourier series!generic divergence|hyperpage}{87}
+\indexentry{Carleson's theorem|hyperpage}{87}
+\indexentry{Gibbs phenomenon|(hyperpage}{87}
+\indexentry{sine integral|hyperpage}{88}
+\indexentry{Gibbs phenomenon!overshoot|hyperpage}{88}
+\indexentry{Gibbs phenomenon|)hyperpage}{88}
+\indexentry{condensation of singularities|hyperpage}{88}
+\indexentry{Banach--Steinhaus theorem!condensation|hyperpage}{88}
+\indexentry{condensation of singularities!proof|hyperpage}{88}
+\indexentry{Fourier series!condensation of divergence|hyperpage}{89}
+\indexentry{uniform boundedness principle!for operator families|hyperpage}{89}
+\indexentry{bilinear form!uniform boundedness|hyperpage}{90}
+\indexentry{bilinear form!joint boundedness proof|hyperpage}{90}
+\indexentry{nowhere dense set!exercises|hyperpage}{90}
+\indexentry{Baire category theorem!in $\ell^p$|hyperpage}{90}
+\indexentry{strong operator convergence!exercises|hyperpage}{91}
+\indexentry{Fourier series!exercises|hyperpage}{91}
+\indexentry{Toeplitz matrix|hyperpage}{91}
+\indexentry{condensation of singularities!exercises|hyperpage}{91}
+\indexentry{nowhere differentiable function|hyperpage}{91}
+\indexentry{Weierstrass function|hyperpage}{91}
+\indexentry{Banach--Steinhaus theorem!Hilbert space version|hyperpage}{91}
+\indexentry{weak$^*$ topology!sequential completeness|hyperpage}{92}
+\indexentry{hypercyclic operator|hyperpage}{92}
+\indexentry{hypercyclic operator|hyperpage}{92}
+\indexentry{uniform boundedness principle!integration|hyperpage}{92}
+\indexentry{open mapping theorem|hyperpage}{94}
+\indexentry{Banach--Schauder theorem|hyperpage}{94}
+\indexentry{closed graph theorem|hyperpage}{94}
+\indexentry{big four theorems|hyperpage}{94}
+\indexentry{open mapping|hyperpage}{94}
+\indexentry{open mapping lemma|hyperpage}{94}
+\indexentry{open mapping lemma!proof|hyperpage}{94}
+\indexentry{open mapping theorem!statement and proof|hyperpage}{95}
+\indexentry{Banach--Schauder theorem|hyperxindexformat{\see{open mapping theorem}}}{95}
+\indexentry{open mapping theorem!proof|hyperpage}{95}
+\indexentry{open mapping theorem!completeness hypotheses|hyperpage}{96}
+\indexentry{Banach isomorphism theorem|hyperpage}{96}
+\indexentry{inverse mapping theorem|hyperpage}{96}
+\indexentry{equivalent norms!Banach space criterion|hyperpage}{96}
+\indexentry{Banach isomorphism theorem!applications|hyperpage}{97}
+\indexentry{bounded below operator|hyperpage}{97}
+\indexentry{open range|hyperpage}{97}
+\indexentry{graph of an operator|hyperpage}{97}
+\indexentry{domain of an operator|hyperpage}{97}
+\indexentry{closed operator|hyperpage}{98}
+\indexentry{closed operator!vs.\ continuous operator|hyperpage}{98}
+\indexentry{differentiation operator!closed|hyperpage}{98}
+\indexentry{closed graph theorem!statement and proof|hyperpage}{98}
+\indexentry{closed graph theorem!proof|hyperpage}{98}
+\indexentry{closed graph theorem!equivalent formulation|hyperpage}{99}
+\indexentry{automatic continuity|hyperpage}{99}
+\indexentry{Hellinger--Toeplitz theorem|hyperpage}{99}
+\indexentry{unbounded operator|hyperpage}{100}
+\indexentry{densely defined operator|hyperpage}{100}
+\indexentry{closed operator!with closed domain|hyperpage}{100}
+\indexentry{unbounded operator!domain|hyperpage}{100}
+\indexentry{Laplacian!as unbounded operator|hyperpage}{100}
+\indexentry{Sobolev space|hyperpage}{100}
+\indexentry{graph norm|hyperpage}{100}
+\indexentry{automatic continuity!Banach algebra homomorphisms|hyperpage}{101}
+\indexentry{Banach algebra|hyperpage}{101}
+\indexentry{semisimple Banach algebra|hyperpage}{101}
+\indexentry{Jacobson radical|hyperpage}{101}
+\indexentry{Johnson, B.~E.|hyperpage}{101}
+\indexentry{annihilator|hyperpage}{101}
+\indexentry{preannihilator|hyperpage}{101}
+\indexentry{closed range theorem|hyperpage}{101}
+\indexentry{range!closed|hyperpage}{101}
+\indexentry{closed range theorem!proof|hyperpage}{102}
+\indexentry{surjective operator!characterization|hyperpage}{103}
+\indexentry{minimum modulus|hyperpage}{103}
+\indexentry{closed range!characterization|hyperpage}{103}
+\indexentry{minimum modulus!and closed range|hyperpage}{103}
+\indexentry{closed range!stability under perturbation|hyperpage}{104}
+\indexentry{factorization principle|hyperpage}{104}
+\indexentry{open mapping theorem!factorization|hyperpage}{104}
+\indexentry{Fr\'echet space|hyperpage}{105}
+\indexentry{Fr\'echet space!definition|hyperpage}{105}
+\indexentry{seminorm|hyperpage}{105}
+\indexentry{Fr\'echet space!examples|hyperpage}{105}
+\indexentry{$C^\infty([0,1])$|hyperpage}{105}
+\indexentry{Schwartz space|hyperpage}{105}
+\indexentry{holomorphic functions|hyperpage}{105}
+\indexentry{$\omega$ (sequence space)|hyperpage}{105}
+\indexentry{open mapping theorem!Fr\'echet spaces|hyperpage}{105}
+\indexentry{closed graph theorem!Fr\'echet spaces|hyperpage}{106}
+\indexentry{webbed space|hyperpage}{106}
+\indexentry{De Wilde's theorem|hyperpage}{106}
+\indexentry{ultrabornological space|hyperpage}{106}
+\indexentry{LF-space|hyperpage}{106}
+\indexentry{closed graph theorem!failure|hyperpage}{106}
+\indexentry{open mapping theorem!exercises|hyperpage}{106}
+\indexentry{equivalent norms!exercises|hyperpage}{107}
+\indexentry{projection operator!exercises|hyperpage}{107}
+\indexentry{closed graph theorem!exercises|hyperpage}{107}
+\indexentry{Hellinger--Toeplitz theorem!exercise|hyperpage}{107}
+\indexentry{Neumann series|hyperpage}{107}
+\indexentry{perturbation of invertible operator|hyperpage}{107}
+\indexentry{closed range theorem!exercises|hyperpage}{108}
+\indexentry{Fr\'echet space!exercises|hyperpage}{108}
+\indexentry{Schauder's theorem|hyperpage}{108}
+\indexentry{operators on $\ell^p$|hyperpage}{108}
+\indexentry{complemented subspace|hyperpage}{109}
+\indexentry{Banach isomorphism theorem!exercises|hyperpage}{109}
+\indexentry{three-space property|hyperpage}{109}
+\indexentry{uniform boundedness principle!via open mapping|hyperpage}{109}
+\indexentry{quotient map!openness|hyperpage}{109}
+\indexentry{predual!uniqueness|hyperpage}{109}
+\indexentry{closed graph theorem!multilinear maps|hyperpage}{110}
+\indexentry{open mapping theorem!non-surjective case|hyperpage}{110}
+\indexentry{differential equations!closed graph application|hyperpage}{110}
+\indexentry{Mittag-Leffler theorem|hyperpage}{110}
+\indexentry{open mapping theorem!counterexample|hyperpage}{111}
+\indexentry{Fredholm operator|hyperpage}{111}
+\indexentry{Fredholm index|hyperpage}{111}
+\indexentry{dual space!topological|hyperpage}{114}
+\indexentry{topological dual|hyperpage}{114}
+\indexentry{dual!topological|hyperxindexformat{\see{topological dual}}}{114}
+\indexentry{continuous linear functional|hyperpage}{114}
+\indexentry{dual space!is Banach|hyperpage}{114}
+\indexentry{Hahn--Banach theorem|hyperpage}{114}
+\indexentry{Hahn--Banach theorem!norm-preserving extension|hyperpage}{114}
+\indexentry{Hahn--Banach theorem!separation of points|hyperpage}{114}
+\indexentry{conjugate exponent|hyperpage}{115}
+\indexentry{dual space!of $\ell^p$|hyperpage}{115}
+\indexentry{$\ell^p$ space!dual of|hyperpage}{115}
+\indexentry{H\"older's inequality|hyperpage}{115}
+\indexentry{standard basis!of $\ell^p$|hyperpage}{116}
+\indexentry{dual space!of $c_0$|hyperpage}{116}
+\indexentry{$c_0$ space!dual of|hyperpage}{116}
+\indexentry{density!finite sequences in $c_0$|hyperpage}{117}
+\indexentry{dual space!of $L^p$|hyperpage}{117}
+\indexentry{Riesz representation theorem!for $L^p$|hyperpage}{117}
+\indexentry{Radon--Nikod\'ym theorem|hyperpage}{117}
+\indexentry{bidual|hyperpage}{118}
+\indexentry{canonical injection|hyperpage}{118}
+\indexentry{$J$, canonical injection|hyperpage}{118}
+\indexentry{canonical injection!is isometry|hyperpage}{118}
+\indexentry{reflexive space|hyperpage}{118}
+\indexentry{space!reflexive|hyperpage}{118}
+\indexentry{James' space|hyperpage}{118}
+\indexentry{reflexive space!examples|hyperpage}{119}
+\indexentry{$\ell^p$ space!reflexivity|hyperpage}{119}
+\indexentry{reflexive space!$\ell^p$|hyperpage}{119}
+\indexentry{$\ell^1$ space!not reflexive|hyperpage}{119}
+\indexentry{ultrafilter|hyperpage}{120}
+\indexentry{$c_0$ space!not reflexive|hyperpage}{120}
+\indexentry{James' theorem|hyperpage}{120}
+\indexentry{reflexive space!James' characterization|hyperpage}{120}
+\indexentry{reflexive space!closed subspace|hyperpage}{121}
+\indexentry{reflexive space!quotient|hyperpage}{121}
+\indexentry{quotient space!of reflexive space|hyperpage}{121}
+\indexentry{quotient map|hyperpage}{121}
+\indexentry{annihilator|hyperpage}{121}
+\indexentry{reflexive space!dual of|hyperpage}{122}
+\indexentry{Eberlein--\v{S}mulian theorem|hyperpage}{123}
+\indexentry{weak compactness!sequential characterization|hyperpage}{123}
+\indexentry{Eberlein--\v{S}mulian theorem!significance of|hyperpage}{123}
+\indexentry{uniformly convex space|hyperpage}{123}
+\indexentry{space!uniformly convex|hyperpage}{123}
+\indexentry{modulus of convexity|hyperpage}{123}
+\indexentry{uniformly convex space!examples|hyperpage}{123}
+\indexentry{parallelogram law|hyperpage}{123}
+\indexentry{Clarkson's inequalities|hyperpage}{124}
+\indexentry{strictly convex space|hyperpage}{124}
+\indexentry{uniformly convex space!is strictly convex|hyperpage}{124}
+\indexentry{Milman--Pettis theorem|hyperpage}{124}
+\indexentry{uniformly convex space!is reflexive|hyperpage}{124}
+\indexentry{$L^p$ space!reflexivity|hyperpage}{126}
+\indexentry{dual space!finite-dimensional|hyperpage}{126}
+\indexentry{annihilator|hyperpage}{126}
+\indexentry{separable space!dual of|hyperpage}{126}
+\indexentry{reflexive space!separability|hyperpage}{126}
+\indexentry{$\ell^\infty$ space!not reflexive|hyperpage}{127}
+\indexentry{norm-attaining functional|hyperpage}{127}
+\indexentry{uniformly convex space!nearest point|hyperpage}{127}
+\indexentry{Day's theorem|hyperpage}{127}
+\indexentry{dual space!of direct sum|hyperpage}{127}
+\indexentry{canonical injection!range|hyperpage}{127}
+\indexentry{James' space|hyperpage}{127}
+\indexentry{initial topology|hyperpage}{129}
+\indexentry{topology!initial|hyperpage}{129}
+\indexentry{initial topology!convergence in|hyperpage}{130}
+\indexentry{initial topology!Hausdorff|hyperpage}{130}
+\indexentry{weak topology|hyperpage}{130}
+\indexentry{topology!weak|hyperpage}{130}
+\indexentry{$\sigma(E,E')$|hyperpage}{130}
+\indexentry{weak topology!neighborhood base|hyperpage}{130}
+\indexentry{weak topology!is Hausdorff|hyperpage}{130}
+\indexentry{weak topology!coarser than norm topology|hyperpage}{131}
+\indexentry{weak topology!non-metrizable|hyperpage}{131}
+\indexentry{weak convergence|hyperpage}{132}
+\indexentry{convergence!weak|hyperpage}{132}
+\indexentry{$\weakto$|hyperpage}{132}
+\indexentry{weak convergence!of sequences|hyperpage}{132}
+\indexentry{weak convergence!vs.\ norm convergence|hyperpage}{132}
+\indexentry{weak convergence!examples|hyperpage}{132}
+\indexentry{Riemann--Lebesgue lemma|hyperpage}{132}
+\indexentry{weak convergence!boundedness|hyperpage}{133}
+\indexentry{Banach--Steinhaus theorem!application to weak convergence|hyperpage}{133}
+\indexentry{Banach--Steinhaus theorem|hyperpage}{133}
+\indexentry{norm!weak lower semicontinuity|hyperpage}{133}
+\indexentry{lower semicontinuity!of norm|hyperpage}{133}
+\indexentry{weak convergence!and norm convergence|hyperpage}{133}
+\indexentry{weak-$*$ topology|hyperpage}{134}
+\indexentry{topology!weak-$*$|hyperpage}{134}
+\indexentry{$\sigma(E',E)$|hyperpage}{134}
+\indexentry{weak-$*$ topology!vs.\ weak topology|hyperpage}{134}
+\indexentry{weak-$*$ convergence|hyperpage}{134}
+\indexentry{convergence!weak-$*$|hyperpage}{134}
+\indexentry{$\weakstarto$|hyperpage}{134}
+\indexentry{weak-$*$ topology!is Hausdorff|hyperpage}{134}
+\indexentry{weak-$*$ topology!neighborhood base|hyperpage}{134}
+\indexentry{Banach--Alaoglu theorem|hyperpage}{135}
+\indexentry{compactness!weak-$*$|hyperpage}{135}
+\indexentry{Tychonoff's theorem|hyperpage}{135}
+\indexentry{Banach--Alaoglu theorem!for bounded sets|hyperpage}{136}
+\indexentry{weak-$*$ convergence!subsequences in separable spaces|hyperpage}{136}
+\indexentry{weak-$*$ topology!metrizability on bounded sets|hyperpage}{136}
+\indexentry{Banach--Alaoglu theorem!vs.\ Heine--Borel|hyperpage}{136}
+\indexentry{Goldstine's theorem|hyperpage}{137}
+\indexentry{Goldstine's theorem!consequences|hyperpage}{138}
+\indexentry{Kakutani's theorem|hyperpage}{138}
+\indexentry{reflexive space!Kakutani characterization|hyperpage}{138}
+\indexentry{Kakutani's theorem!significance|hyperpage}{138}
+\indexentry{Mazur's theorem|hyperpage}{139}
+\indexentry{convex set!weak closure|hyperpage}{139}
+\indexentry{Hahn--Banach theorem!geometric form|hyperpage}{139}
+\indexentry{Mazur's theorem!convex combinations|hyperpage}{139}
+\indexentry{weak convergence!and convex combinations|hyperpage}{139}
+\indexentry{calculus of variations!direct method|hyperpage}{140}
+\indexentry{direct method|hyperpage}{140}
+\indexentry{minimizer!existence of|hyperpage}{140}
+\indexentry{minimizer!of norm|hyperpage}{140}
+\indexentry{energy functional|hyperpage}{141}
+\indexentry{calculus of variations!energy minimization|hyperpage}{141}
+\indexentry{Sobolev space|hyperpage}{141}
+\indexentry{Poincar\'e inequality|hyperpage}{141}
+\indexentry{weak-$*$ topology!continuous functionals|hyperpage}{141}
+\indexentry{linear functional!kernel containment|hyperpage}{141}
+\indexentry{weak-$*$ topology!and reflexivity|hyperpage}{141}
+\indexentry{weak-$*$ convergence!in separable spaces|hyperpage}{142}
+\indexentry{weak-$*$ topology!closed subspaces|hyperpage}{142}
+\indexentry{weak convergence!in $\ell^p$|hyperpage}{142}
+\indexentry{weak topology!subbasis|hyperpage}{142}
+\indexentry{weak topology!closure vs.\ sequential closure|hyperpage}{143}
+\indexentry{weak-$*$ convergence!examples|hyperpage}{143}
+\indexentry{Banach--Alaoglu theorem!necessity of weak-$*$|hyperpage}{143}
+\indexentry{Riesz's lemma|hyperpage}{143}
+\indexentry{Mazur's theorem!application|hyperpage}{143}
+\indexentry{weak-$*$ topology!equals weak on reflexive|hyperpage}{143}
+\indexentry{Schur's theorem|hyperpage}{144}
+\indexentry{$\ell^1$ space!Schur property|hyperpage}{144}
+\indexentry{Kakutani's theorem!application|hyperpage}{144}
+\indexentry{Goldstine's theorem!application|hyperpage}{144}
+\indexentry{weak compactness!implies boundedness|hyperpage}{144}
+\indexentry{Dunford--Pettis theorem|hyperpage}{144}
+\indexentry{weak compactness!in $L^1$|hyperpage}{144}
+\indexentry{weak topology!closed sets|hyperpage}{144}
+\indexentry{convex function!weak lower semicontinuity|hyperpage}{145}
+\indexentry{minimizer!in $L^p$|hyperpage}{145}
+\indexentry{calculus of variations!in $L^p$|hyperpage}{145}
+\indexentry{compact operator!and weak convergence|hyperpage}{145}
+\indexentry{bidual!iterated|hyperpage}{145}
+\indexentry{compact operator|(hyperpage}{147}
+\indexentry{operator!compact|(hyperpage}{147}
+\indexentry{compact operator!definition|hyperpage}{148}
+\indexentry{K(E,F)@$\mathcal{K}(E,F)$|hyperpage}{148}
+\indexentry{finite-rank operator|hyperpage}{148}
+\indexentry{operator!finite-rank|hyperpage}{148}
+\indexentry{Bolzano--Weierstrass theorem|hyperpage}{148}
+\indexentry{integral operator!compact|hyperpage}{148}
+\indexentry{operator!integral|hyperpage}{148}
+\indexentry{operator!diagonal|hyperpage}{148}
+\indexentry{compact operator!space of|hyperpage}{149}
+\indexentry{ideal!of compact operators|hyperpage}{149}
+\indexentry{diagonal argument|hyperpage}{149}
+\indexentry{approximation property|hyperpage}{149}
+\indexentry{Enflo counterexample|hyperpage}{149}
+\indexentry{Fredholm alternative|(hyperpage}{150}
+\indexentry{Fredholm alternative!theorem|hyperpage}{150}
+\indexentry{kernel!of Id minus compact|hyperpage}{150}
+\indexentry{Riesz theorem!finite dimension|hyperpage}{150}
+\indexentry{range!closed|hyperpage}{150}
+\indexentry{Riesz lemma!ascending chains|hyperpage}{151}
+\indexentry{Riesz lemma|hyperpage}{151}
+\indexentry{Fredholm alternative!proof|hyperpage}{151}
+\indexentry{Hahn--Banach theorem|hyperpage}{151}
+\indexentry{Fredholm alternative|)hyperpage}{151}
+\indexentry{Fredholm equation|hyperpage}{152}
+\indexentry{Riesz--Schauder theory|(hyperpage}{152}
+\indexentry{spectrum!of compact operator|(hyperpage}{152}
+\indexentry{Riesz--Schauder theorem|hyperpage}{152}
+\indexentry{eigenvalue!of compact operator|hyperpage}{152}
+\indexentry{eigenvalue!finite multiplicity|hyperpage}{152}
+\indexentry{spectrum!countable|hyperpage}{152}
+\indexentry{Riesz--Schauder theory|)hyperpage}{153}
+\indexentry{spectrum!of compact operator|)hyperpage}{153}
+\indexentry{spectral theorem!compact self-adjoint|(hyperpage}{153}
+\indexentry{spectral theorem!compact self-adjoint!statement|hyperpage}{153}
+\indexentry{norm!attained on spectrum|hyperpage}{153}
+\indexentry{polarization identity|hyperpage}{153}
+\indexentry{spectral theorem!compact self-adjoint!proof|hyperpage}{154}
+\indexentry{spectral theorem!compact self-adjoint|)hyperpage}{154}
+\indexentry{Hilbert--Schmidt operator|(hyperpage}{154}
+\indexentry{Hilbert--Schmidt theorem|(hyperpage}{154}
+\indexentry{Hilbert--Schmidt operator!definition|hyperpage}{154}
+\indexentry{Hilbert--Schmidt theorem!statement|hyperpage}{155}
+\indexentry{Hilbert--Schmidt theorem!proof|hyperpage}{155}
+\indexentry{Parseval's identity|hyperpage}{155}
+\indexentry{Hilbert--Schmidt operator!integral|hyperpage}{155}
+\indexentry{Hilbert--Schmidt operator|)hyperpage}{155}
+\indexentry{Hilbert--Schmidt theorem|)hyperpage}{155}
+\indexentry{Fredholm integral equation|(hyperpage}{155}
+\indexentry{Fredholm integral equation!solvability|hyperpage}{155}
+\indexentry{Fredholm integral equation|)hyperpage}{156}
+\indexentry{compact operator!weakly convergent sequences|hyperpage}{156}
+\indexentry{Volterra operator|hyperpage}{156}
+\indexentry{trace class operator|hyperpage}{156}
+\indexentry{Mercer's theorem|hyperpage}{157}
+\indexentry{Schauder fixed-point theorem|hyperpage}{157}
+\indexentry{min-max principle|hyperpage}{157}
+\indexentry{Fredholm operator!index|hyperpage}{157}
+\indexentry{compact operator|)hyperpage}{157}
+\indexentry{operator!compact|)hyperpage}{157}
+\indexentry{functional calculus!continuous|(hyperpage}{159}
+\indexentry{continuous functional calculus|(hyperpage}{159}
+\indexentry{continuous functional calculus!theorem|hyperpage}{160}
+\indexentry{functional calculus!continuous!theorem|hyperpage}{160}
+\indexentry{spectral mapping theorem|hyperpage}{160}
+\indexentry{Weierstrass approximation theorem|hyperpage}{160}
+\indexentry{functional calculus!continuous|)hyperpage}{160}
+\indexentry{continuous functional calculus|)hyperpage}{160}
+\indexentry{spectral measure|(hyperpage}{161}
+\indexentry{resolution of the identity|(hyperpage}{161}
+\indexentry{spectral measure!definition|hyperpage}{161}
+\indexentry{spectral measure!scalar|hyperpage}{161}
+\indexentry{resolution of the identity!definition|hyperpage}{161}
+\indexentry{spectral theorem!bounded self-adjoint|(hyperpage}{162}
+\indexentry{spectral theorem!bounded self-adjoint!statement|hyperpage}{162}
+\indexentry{spectral theorem!bounded self-adjoint!proof|hyperpage}{162}
+\indexentry{Riesz representation theorem!for measures|hyperpage}{162}
+\indexentry{polarization identity|hyperpage}{162}
+\indexentry{monotone class theorem|hyperpage}{163}
+\indexentry{spectral theorem!bounded self-adjoint|)hyperpage}{163}
+\indexentry{functional calculus!Borel|(hyperpage}{163}
+\indexentry{Borel functional calculus|(hyperpage}{163}
+\indexentry{Borel functional calculus!definition|hyperpage}{163}
+\indexentry{Borel functional calculus!properties|hyperpage}{163}
+\indexentry{functional calculus!Borel|)hyperpage}{164}
+\indexentry{Borel functional calculus|)hyperpage}{164}
+\indexentry{positive operator|(hyperpage}{164}
+\indexentry{square root!of positive operator|(hyperpage}{164}
+\indexentry{positive operator!definition|hyperpage}{164}
+\indexentry{square root!existence and uniqueness|hyperpage}{164}
+\indexentry{positive operator|)hyperpage}{165}
+\indexentry{square root!of positive operator|)hyperpage}{165}
+\indexentry{polar decomposition|(hyperpage}{165}
+\indexentry{absolute value!of operator|hyperpage}{165}
+\indexentry{polar decomposition!theorem|hyperpage}{165}
+\indexentry{partial isometry|hyperpage}{165}
+\indexentry{polar decomposition|)hyperpage}{165}
+\indexentry{unbounded operator|(hyperpage}{165}
+\indexentry{unbounded operator!definition|hyperpage}{166}
+\indexentry{domain|hyperpage}{166}
+\indexentry{graph!of operator|hyperpage}{166}
+\indexentry{closed operator|hyperpage}{166}
+\indexentry{operator!closed|hyperpage}{166}
+\indexentry{closable operator|hyperpage}{166}
+\indexentry{self-adjoint operator!unbounded|hyperpage}{166}
+\indexentry{symmetric operator|hyperpage}{166}
+\indexentry{symmetric vs.\ self-adjoint|hyperpage}{166}
+\indexentry{Laplacian|hyperpage}{166}
+\indexentry{operator!Laplacian|hyperpage}{166}
+\indexentry{Sobolev space|hyperpage}{166}
+\indexentry{Fourier transform|hyperpage}{167}
+\indexentry{momentum operator|hyperpage}{167}
+\indexentry{self-adjoint operator!criteria|hyperpage}{167}
+\indexentry{spectral theorem!unbounded self-adjoint|(hyperpage}{168}
+\indexentry{spectral theorem!unbounded self-adjoint!statement|hyperpage}{168}
+\indexentry{Cayley transform|hyperpage}{168}
+\indexentry{spectral theorem!unbounded self-adjoint|)hyperpage}{168}
+\indexentry{quantum mechanics|(hyperpage}{168}
+\indexentry{observable|hyperpage}{168}
+\indexentry{quantum mechanics!formalism|hyperpage}{168}
+\indexentry{Heisenberg uncertainty principle|hyperpage}{169}
+\indexentry{quantum mechanics|)hyperpage}{169}
+\indexentry{spectral projection|hyperpage}{169}
+\indexentry{square root!computation|hyperpage}{169}
+\indexentry{multiplication operator!spectral measure|hyperpage}{169}
+\indexentry{self-adjoint extension|hyperpage}{169}
+\indexentry{Stone's theorem|hyperpage}{170}
+\indexentry{Kato--Rellich theorem|hyperpage}{170}
+\indexentry{hydrogen atom|hyperpage}{170}
+\indexentry{Holder inequality@H\"older inequality|(hyperpage}{171}
+\indexentry{Minkowski inequality|(hyperpage}{171}
+\indexentry{conjugate exponent|hyperpage}{171}
+\indexentry{Young's inequality!for products|hyperpage}{171}
+\indexentry{Holder inequality@H\"older inequality!statement|hyperpage}{172}
+\indexentry{Minkowski inequality!statement|hyperpage}{172}
+\indexentry{Holder inequality@H\"older inequality|)hyperpage}{172}
+\indexentry{Minkowski inequality|)hyperpage}{172}
+\indexentry{Riesz--Fischer theorem|(hyperpage}{173}
+\indexentry{Lp space@$L^p$ space!completeness|(hyperpage}{173}
+\indexentry{Riesz--Fischer theorem!statement|hyperpage}{173}
+\indexentry{Riesz--Fischer theorem!proof|hyperpage}{173}
+\indexentry{monotone convergence theorem|hyperpage}{173}
+\indexentry{dominated convergence theorem|hyperpage}{173}
+\indexentry{Riesz--Fischer theorem|)hyperpage}{173}
+\indexentry{Lp space@$L^p$ space!completeness|)hyperpage}{173}
+\indexentry{density!of smooth functions|(hyperpage}{174}
+\indexentry{Cc infty@$C_c^\infty$!density in $L^p$|(hyperpage}{174}
+\indexentry{Cc infty@$C_c^\infty$!density in $L^p$!statement|hyperpage}{174}
+\indexentry{mollifier|hyperpage}{174}
+\indexentry{approximation to the identity|hyperpage}{174}
+\indexentry{convolution|(hyperpage}{174}
+\indexentry{convolution!definition|hyperpage}{174}
+\indexentry{Young's inequality!for convolutions|hyperpage}{174}
+\indexentry{Fubini theorem|hyperpage}{174}
+\indexentry{mollifier!approximation|hyperpage}{175}
+\indexentry{Minkowski integral inequality|hyperpage}{175}
+\indexentry{convolution|)hyperpage}{175}
+\indexentry{density!of smooth functions|)hyperpage}{175}
+\indexentry{Cc infty@$C_c^\infty$!density in $L^p$|)hyperpage}{175}
+\indexentry{dual space!of $L^p$|(hyperpage}{175}
+\indexentry{Lp space@$L^p$ space!dual|(hyperpage}{175}
+\indexentry{dual space!of $L^p$!theorem|hyperpage}{175}
+\indexentry{dual space!of $L^p$!proof|hyperpage}{175}
+\indexentry{Radon--Nikodym theorem|hyperpage}{176}
+\indexentry{dual space!of $L^\infty$|hyperpage}{176}
+\indexentry{Linfty@$L^\infty$!dual|hyperpage}{176}
+\indexentry{Lp space@$L^p$ space!reflexive|hyperpage}{176}
+\indexentry{reflexive!$L^p$ spaces|hyperpage}{176}
+\indexentry{L2 space@$L^2$ space!Hilbert space|hyperpage}{177}
+\indexentry{Riesz representation theorem!Hilbert space|hyperpage}{177}
+\indexentry{Radon--Nikodym theorem|(hyperpage}{177}
+\indexentry{Radon--Nikodym theorem!statement|hyperpage}{177}
+\indexentry{Radon--Nikodym derivative|hyperpage}{177}
+\indexentry{Radon--Nikodym theorem!proof|hyperpage}{177}
+\indexentry{Radon--Nikodym theorem|)hyperpage}{177}
+\indexentry{Riesz--Thorin theorem|(hyperpage}{178}
+\indexentry{interpolation|(hyperpage}{178}
+\indexentry{Riesz--Thorin theorem!statement|hyperpage}{178}
+\indexentry{Riesz--Thorin theorem!proof|hyperpage}{178}
+\indexentry{Hadamard three-lines lemma|hyperpage}{178}
+\indexentry{Riesz--Thorin theorem|)hyperpage}{178}
+\indexentry{interpolation|)hyperpage}{178}
+\indexentry{Fourier transform|(hyperpage}{179}
+\indexentry{Fourier transform!on $L^1$|hyperpage}{179}
+\indexentry{Plancherel theorem|hyperpage}{179}
+\indexentry{Fourier transform!on $L^2$|hyperpage}{179}
+\indexentry{Hausdorff--Young inequality|hyperpage}{179}
+\indexentry{Fourier transform|)hyperpage}{179}
+\indexentry{Lp space@$L^p$ space!inclusions|hyperpage}{179}
+\indexentry{Lp space@$L^p$ space!separability|hyperpage}{180}
+\indexentry{weak convergence!in $L^p$|hyperpage}{180}
+\indexentry{dual space!of $\ell^1$|hyperpage}{180}
+\indexentry{Dunford--Pettis theorem|hyperpage}{180}
+\indexentry{Fourier transform!on Schwartz space|hyperpage}{180}
+\indexentry{Marcinkiewicz interpolation|hyperpage}{180}
+\indexentry{Banach algebra|(hyperpage}{182}
+\indexentry{Banach algebra!definition|hyperpage}{182}
+\indexentry{Banach algebra!unital|hyperpage}{182}
+\indexentry{Banach algebra!examples|hyperpage}{182}
+\indexentry{C(K)@$C(K)$!Banach algebra|hyperpage}{182}
+\indexentry{ell1(Z)@$\ell^1(\Z)$!Banach algebra|hyperpage}{182}
+\indexentry{L1(R)@$L^1(\R)$!Banach algebra|hyperpage}{182}
+\indexentry{spectrum!in Banach algebra|(hyperpage}{182}
+\indexentry{spectral radius|(hyperpage}{182}
+\indexentry{spectrum!in Banach algebra!definition|hyperpage}{182}
+\indexentry{Neumann series|hyperpage}{183}
+\indexentry{spectral radius!formula|hyperpage}{183}
+\indexentry{spectral radius!formula!proof|hyperpage}{183}
+\indexentry{Liouville's theorem|hyperpage}{183}
+\indexentry{spectrum!in Banach algebra|)hyperpage}{183}
+\indexentry{spectral radius|)hyperpage}{183}
+\indexentry{Banach algebra!ideal|(hyperpage}{184}
+\indexentry{Banach algebra!quotient|(hyperpage}{184}
+\indexentry{ideal!in Banach algebra|hyperpage}{184}
+\indexentry{maximal ideal|hyperpage}{184}
+\indexentry{Banach algebra!quotient!construction|hyperpage}{184}
+\indexentry{Banach algebra!morphism|hyperpage}{184}
+\indexentry{Banach algebra!ideal|)hyperpage}{184}
+\indexentry{Banach algebra!quotient|)hyperpage}{184}
+\indexentry{Gelfand theory|(hyperpage}{184}
+\indexentry{character|(hyperpage}{184}
+\indexentry{character!definition|hyperpage}{184}
+\indexentry{multiplicative linear functional|hyperpage}{184}
+\indexentry{character!properties|hyperpage}{184}
+\indexentry{Gelfand space|hyperpage}{185}
+\indexentry{weak-* topology!on Gelfand space|hyperpage}{185}
+\indexentry{Gelfand space!compactness|hyperpage}{185}
+\indexentry{Banach--Alaoglu theorem|hyperpage}{185}
+\indexentry{Gelfand transform|(hyperpage}{185}
+\indexentry{Gelfand transform!definition|hyperpage}{185}
+\indexentry{Gelfand transform!properties|hyperpage}{185}
+\indexentry{radical|hyperpage}{185}
+\indexentry{Gelfand transform|)hyperpage}{186}
+\indexentry{character|)hyperpage}{186}
+\indexentry{Gelfand theory|)hyperpage}{186}
+\indexentry{C*-algebra@$C^*$-algebra|(hyperpage}{186}
+\indexentry{C*-algebra@$C^*$-algebra!definition|hyperpage}{186}
+\indexentry{involution|hyperpage}{186}
+\indexentry{C*-algebra@$C^*$-algebra!examples|hyperpage}{186}
+\indexentry{C*-algebra@$C^*$-algebra!spectral radius|hyperpage}{186}
+\indexentry{Gelfand--Naimark theorem!commutative|(hyperpage}{187}
+\indexentry{Gelfand--Naimark theorem!commutative!statement|hyperpage}{187}
+\indexentry{Gelfand--Naimark theorem!commutative!proof|hyperpage}{187}
+\indexentry{Stone--Weierstrass theorem|hyperpage}{187}
+\indexentry{Gelfand--Naimark theorem!commutative|)hyperpage}{187}
+\indexentry{functional calculus!in $C^*$-algebras|(hyperpage}{188}
+\indexentry{functional calculus!in $C^*$-algebras!theorem|hyperpage}{188}
+\indexentry{functional calculus!in $C^*$-algebras|)hyperpage}{188}
+\indexentry{state!on $C^*$-algebra|(hyperpage}{188}
+\indexentry{positive linear functional|(hyperpage}{188}
+\indexentry{positive linear functional!definition|hyperpage}{188}
+\indexentry{state!definition|hyperpage}{188}
+\indexentry{state space|hyperpage}{188}
+\indexentry{state!properties|hyperpage}{188}
+\indexentry{state!on $C^*$-algebra|)hyperpage}{189}
+\indexentry{positive linear functional|)hyperpage}{189}
+\indexentry{GNS construction|(hyperpage}{189}
+\indexentry{Gelfand--Naimark--Segal construction|hyperxindexformat{\see{GNS construction}}}{189}
+\indexentry{GNS construction!theorem|hyperpage}{189}
+\indexentry{cyclic vector|hyperpage}{189}
+\indexentry{GNS construction!proof|hyperpage}{189}
+\indexentry{Gelfand--Naimark theorem!general|hyperpage}{190}
+\indexentry{GNS construction|)hyperpage}{190}
+\indexentry{quantum mechanics!algebraic formulation|(hyperpage}{190}
+\indexentry{observable!algebra of|hyperpage}{190}
+\indexentry{symmetry breaking|hyperpage}{190}
+\indexentry{superselection sectors|hyperpage}{190}
+\indexentry{quantum mechanics!algebraic formulation|)hyperpage}{190}
+\indexentry{spectrum!computation|hyperpage}{191}
+\indexentry{Gelfand transform!of $\ell^1(\Z)$|hyperpage}{191}
+\indexentry{C*-algebra@$C^*$-algebra!uniqueness of norm|hyperpage}{191}
+\indexentry{positive element!in $C^*$-algebra|hyperpage}{191}
+\indexentry{pure state|hyperpage}{191}
+\indexentry{Gelfand--Naimark theorem!noncommutative|hyperpage}{191}
+\indexentry{Wiener's lemma|hyperpage}{191}
+\indexentry{Kadison--Schwarz inequality|hyperpage}{191}
+\indexentry{spectral permanence|hyperpage}{191}
+\indexentry{C*-algebra@$C^*$-algebra|)hyperpage}{192}
+\indexentry{Banach algebra|)hyperpage}{192}
+\indexentry{appendix|(hyperpage}{193}
+\indexentry{Baire category theorem|(hyperpage}{193}
+\indexentry{Baire category theorem!statement|hyperpage}{193}
+\indexentry{Baire category theorem|)hyperpage}{194}
+\indexentry{Zorn's lemma|(hyperpage}{194}
+\indexentry{Zorn's lemma!statement|hyperpage}{194}
+\indexentry{axiom of choice|hyperpage}{194}
+\indexentry{Zorn's lemma|)hyperpage}{194}
+\indexentry{Tychonoff's theorem|(hyperpage}{194}
+\indexentry{Tychonoff's theorem!statement|hyperpage}{194}
+\indexentry{Alexander's subbasis theorem|hyperpage}{194}
+\indexentry{Banach--Alaoglu theorem|hyperpage}{195}
+\indexentry{Tychonoff's theorem|)hyperpage}{195}
+\indexentry{Lebesgue measure|(hyperpage}{195}
+\indexentry{Lebesgue integral|(hyperpage}{195}
+\indexentry{measurable function|hyperpage}{195}
+\indexentry{monotone convergence theorem|hyperpage}{195}
+\indexentry{dominated convergence theorem|hyperpage}{195}
+\indexentry{Fatou's lemma|hyperpage}{195}
+\indexentry{Fubini theorem|hyperpage}{195}
+\indexentry{Tonelli theorem|hyperpage}{195}
+\indexentry{Lebesgue measure|)hyperpage}{196}
+\indexentry{Lebesgue integral|)hyperpage}{196}
+\indexentry{Urysohn's lemma|hyperpage}{196}
+\indexentry{partition of unity|hyperpage}{196}
+\indexentry{Arzela--Ascoli theorem@Arzel\`a--Ascoli theorem|hyperpage}{196}
+\indexentry{Stone--Weierstrass theorem|hyperpage}{196}
+\indexentry{appendix|)hyperpage}{196}

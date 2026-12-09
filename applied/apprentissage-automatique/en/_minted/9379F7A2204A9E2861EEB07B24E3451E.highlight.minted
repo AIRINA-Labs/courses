@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{svm\PYGZus{}sgd}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{y}\PYG{p}{,} \PYG{n}{C}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{n}{eta0}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{n}{n\PYGZus{}iter}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Train a linear SVM using subgradient descent on the}
+\PYG{l+s+sd}{    primal hinge loss: (1/2)||w||\PYGZca{}2 + C * sum max(0, 1\PYGZhy{}y\PYGZus{}i(w.x\PYGZus{}i+b)).\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{n}\PYG{p}{,} \PYG{n}{p} \PYG{o}{=} \PYG{n}{X}\PYG{o}{.}\PYG{n}{shape}
+    \PYG{n}{w} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{p}\PYG{p}{)}
+    \PYG{n}{b} \PYG{o}{=} \PYG{l+m+mf}{0.0}
+    \PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{n\PYGZus{}iter} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{):}
+        \PYG{n}{eta} \PYG{o}{=} \PYG{n}{eta0} \PYG{o}{/} \PYG{n}{t}  \PYG{c+c1}{\PYGZsh{} decaying learning rate}
+        \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n}\PYG{p}{):}
+            \PYG{n}{margin} \PYG{o}{=} \PYG{n}{y}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{*} \PYG{p}{(}\PYG{n}{X}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{@} \PYG{n}{w} \PYG{o}{+} \PYG{n}{b}\PYG{p}{)}
+            \PYG{k}{if} \PYG{n}{margin} \PYG{o}{\PYGZlt{}} \PYG{l+m+mi}{1}\PYG{p}{:}
+                \PYG{n}{w} \PYG{o}{\PYGZhy{}=} \PYG{n}{eta} \PYG{o}{*} \PYG{p}{(}\PYG{n}{w} \PYG{o}{\PYGZhy{}} \PYG{n}{C} \PYG{o}{*} \PYG{n}{y}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{*} \PYG{n}{X}\PYG{p}{[}\PYG{n}{i}\PYG{p}{])}
+                \PYG{n}{b} \PYG{o}{+=} \PYG{n}{eta} \PYG{o}{*} \PYG{n}{C} \PYG{o}{*} \PYG{n}{y}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]}
+            \PYG{k}{else}\PYG{p}{:}
+                \PYG{n}{w} \PYG{o}{\PYGZhy{}=} \PYG{n}{eta} \PYG{o}{*} \PYG{n}{w}
+    \PYG{k}{return} \PYG{n}{w}\PYG{p}{,} \PYG{n}{b}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{svm\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{w}\PYG{p}{,} \PYG{n}{b}\PYG{p}{):}
+    \PYG{k}{return} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sign}\PYG{p}{(}\PYG{n}{X} \PYG{o}{@} \PYG{n}{w} \PYG{o}{+} \PYG{n}{b}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Train and evaluate}
+\PYG{n}{y\PYGZus{}train\PYGZus{}svm} \PYG{o}{=} \PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{y\PYGZus{}train} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}  \PYG{c+c1}{\PYGZsh{} convert \PYGZob{}0,1\PYGZcb{} \PYGZhy{}\PYGZgt{} \PYGZob{}\PYGZhy{}1,+1\PYGZcb{}}
+\PYG{n}{y\PYGZus{}test\PYGZus{}svm} \PYG{o}{=} \PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{y\PYGZus{}test} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}
+
+\PYG{n}{w}\PYG{p}{,} \PYG{n}{b} \PYG{o}{=} \PYG{n}{svm\PYGZus{}sgd}\PYG{p}{(}\PYG{n}{X\PYGZus{}tr}\PYG{p}{,} \PYG{n}{y\PYGZus{}train\PYGZus{}svm}\PYG{p}{,} \PYG{n}{C}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{n}{eta0}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{n}{n\PYGZus{}iter}\PYG{o}{=}\PYG{l+m+mi}{500}\PYG{p}{)}
+\PYG{n}{preds} \PYG{o}{=} \PYG{n}{svm\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}te}\PYG{p}{,} \PYG{n}{w}\PYG{p}{,} \PYG{n}{b}\PYG{p}{)}
+\PYG{n}{acc} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{preds} \PYG{o}{==} \PYG{n}{y\PYGZus{}test\PYGZus{}svm}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}From\PYGZhy{}scratch SVM accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{acc}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

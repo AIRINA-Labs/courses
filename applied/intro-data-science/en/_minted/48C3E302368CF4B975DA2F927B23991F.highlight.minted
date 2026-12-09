@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Contingency table:
+survived    0    1
+sex
+female     81  233
+male      468  109
+
+Chi2 = 260.72
+p\PYGZhy{}value = 1.20e\PYGZhy{}58
+Degrees of freedom = 1
+=\PYGZgt{} Significant dependence
+\end{MintedVerbatim}

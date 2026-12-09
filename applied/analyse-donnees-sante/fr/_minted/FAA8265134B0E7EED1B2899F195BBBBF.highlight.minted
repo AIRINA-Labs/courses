@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Taux de mortalite brut}
+\PYG{n}{deaths} \PYG{o}{=} \PYG{l+m+mi}{1250}
+\PYG{n}{population} \PYG{o}{=} \PYG{l+m+mi}{500\PYGZus{}000}
+\PYG{n}{mortality\PYGZus{}rate} \PYG{o}{=} \PYG{n}{deaths} \PYG{o}{/} \PYG{n}{population} \PYG{o}{*} \PYG{l+m+mi}{100\PYGZus{}000}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Taux de mortalite brut : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mortality\PYGZus{}rate}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ pour 100 000\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Taux de letalite (TL)}
+\PYG{n}{total\PYGZus{}cases} \PYG{o}{=} \PYG{l+m+mi}{3200}
+\PYG{n}{deaths\PYGZus{}among\PYGZus{}cases} \PYG{o}{=} \PYG{l+m+mi}{128}
+\PYG{n}{cfr} \PYG{o}{=} \PYG{n}{deaths\PYGZus{}among\PYGZus{}cases} \PYG{o}{/} \PYG{n}{total\PYGZus{}cases} \PYG{o}{*} \PYG{l+m+mi}{100}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Taux de letalite : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{cfr}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{}\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

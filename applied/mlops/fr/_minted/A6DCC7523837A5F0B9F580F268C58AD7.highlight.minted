@@ -1,0 +1,41 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n+nt}{stages}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{preprocess}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{cmd}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{python src/preprocess.py}
+\PYG{+w}{    }\PYG{n+nt}{deps}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{src/preprocess.py}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{data/raw/}
+\PYG{+w}{    }\PYG{n+nt}{outs}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{data/processed/}
+\PYG{+w}{    }\PYG{n+nt}{params}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{preprocess.test\PYGZus{}size}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{preprocess.seed}
+
+\PYG{+w}{  }\PYG{n+nt}{train}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{cmd}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{python src/train.py}
+\PYG{+w}{    }\PYG{n+nt}{deps}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{src/train.py}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{data/processed/}
+\PYG{+w}{    }\PYG{n+nt}{outs}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{models/model.pkl}
+\PYG{+w}{    }\PYG{n+nt}{params}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{train.n\PYGZus{}estimators}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{train.learning\PYGZus{}rate}
+\PYG{+w}{    }\PYG{n+nt}{metrics}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{metrics.json}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{cache}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{false}
+
+\PYG{+w}{  }\PYG{n+nt}{evaluate}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{cmd}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{python src/evaluate.py}
+\PYG{+w}{    }\PYG{n+nt}{deps}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{src/evaluate.py}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{models/model.pkl}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{data/processed/test.csv}
+\PYG{+w}{    }\PYG{n+nt}{metrics}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{eval\PYGZus{}metrics.json}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{cache}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{false}
+\PYG{+w}{    }\PYG{n+nt}{plots}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{plots/confusion\PYGZus{}matrix.csv}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{x}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{predicted}
+\PYG{+w}{          }\PYG{n+nt}{y}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{actual}
+\end{MintedVerbatim}

@@ -1,0 +1,117 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Le Processus de Mod\'elisation}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Qu'est-ce qu'un mod\`ele math\'ematique\,?}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Les \'etapes du processus de mod\'elisation}{5}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Classification des mod\`eles}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Principes fondamentaux de construction}{7}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Lois de conservation}{7}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Lois constitutives}{7}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Principes variationnels}{8}{subsection.1.4.3}%
+\contentsline {section}{\numberline {1.5}Qualit\'es d'un bon mod\`ele}{8}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Sensibilit\'e et incertitude}{8}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Ajustement aux donn\'ees}{9}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exemple complet : refroidissement d'une tasse de caf\'e}{10}{section.1.8}%
+\contentsline {paragraph}{\'Etape 1 : Observation.}{10}{section*.11}%
+\contentsline {paragraph}{\'Etape 2 : Hypoth\`eses.}{10}{section*.12}%
+\contentsline {paragraph}{\'Etape 3 : Mod\`ele.}{10}{section*.13}%
+\contentsline {paragraph}{\'Etape 4 : R\'esolution.}{10}{section*.14}%
+\contentsline {paragraph}{\'Etape 5 : Validation.}{11}{section*.15}%
+\contentsline {section}{\numberline {1.9}Limites et pi\`eges courants}{12}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercices}{12}{section.1.10}%
+\contentsline {chapter}{\numberline {2}Analyse Dimensionnelle et Mise \`a l'\'Echelle}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Dimensions et unit\'es}{15}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Le th\'eor\`eme de Buckingham $\Pi $}{16}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}M\'ethode pratique}{16}{subsection.2.3.1}%
+\contentsline {section}{\numberline {2.4}Adimensionnement des \'equations}{17}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Lois d'\'echelle et similitude}{17}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Application : \'equation de diffusion}{18}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Perturbations r\'eguli\`eres et ordres de grandeur}{19}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Analyse d'ordres de grandeur}{19}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercices}{20}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Mod\`eles de Dynamique des Populations}{21}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{21}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Croissance exponentielle : le mod\`ele de Malthus}{22}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Croissance logistique : le mod\`ele de Verhulst}{22}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Analyse qualitative}{23}{subsection.3.3.1}%
+\contentsline {section}{\numberline {3.4}Le mod\`ele proie--pr\'edateur de Lotka--Volterra}{24}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Points d'\'equilibre}{24}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Stabilit\'e lin\'eaire}{25}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Int\'egrale premi\`ere et trajectoires ferm\'ees}{25}{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}Extensions du mod\`ele de Lotka--Volterra}{26}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}R\'eponse fonctionnelle de Holling}{26}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Comp\'etition intersp\'ecifique}{27}{subsection.3.5.2}%
+\contentsline {section}{\numberline {3.6}Mod\`eles discrets : l'\'equation de Beverton--Holt}{27}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Limites des mod\`eles de populations}{27}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercices}{28}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Mod\`eles \'Epid\'emiologiques}{29}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction}{29}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Le mod\`ele SIR de Kermack--McKendrick}{29}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}D\'erivation du mod\`ele}{30}{subsection.4.2.1}%
+\contentsline {section}{\numberline {4.3}Le nombre de reproduction de base $\mathcal {R}_0$}{30}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Analyse qualitative du mod\`ele SIR}{31}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}R\'eduction \`a deux \'equations}{31}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Taille finale de l'\'epid\'emie}{31}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Vaccination et immunit\'e de groupe}{32}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Le mod\`ele SEIR}{33}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Extensions et mod\`eles avanc\'es}{34}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Mod\`ele SIR avec d\'emographie}{34}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Mod\`ele SIRS (perte d'immunit\'e)}{34}{subsection.4.7.2}%
+\contentsline {section}{\numberline {4.8}Ajustement aux donn\'ees r\'eelles}{34}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Limites des mod\`eles compartimentaux}{35}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercices}{36}{section.4.10}%
+\contentsline {chapter}{\numberline {5}Syst\`emes Dynamiques Discrets et Chaos}{37}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Introduction}{37}{section.5.1}%
+\contentsline {section}{\numberline {5.2}It\'erations et orbites}{37}{section.5.2}%
+\contentsline {section}{\numberline {5.3}L'application logistique}{38}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Points fixes}{38}{subsection.5.3.1}%
+\contentsline {section}{\numberline {5.4}Cascade de doublements de p\'eriode}{39}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Chaos d\'eterministe}{39}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Exposants de Lyapunov}{40}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Fen\^etres de p\'eriodicit\'e}{41}{section.5.7}%
+\contentsline {section}{\numberline {5.8}L'application de H\'enon}{41}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Chaos en temps continu : aper\c {c}u du syst\`eme de Lorenz}{42}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Exercices}{42}{section.5.10}%
+\contentsline {chapter}{\numberline {6}Mod\`eles de Diffusion et de Transport}{45}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Introduction}{45}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Loi de Fick et \'equation de diffusion}{46}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Conditions aux limites}{46}{section.6.3}%
+\contentsline {section}{\numberline {6.4}M\'ethode des diff\'erences finies}{47}{section.6.4}%
+\contentsline {section}{\numberline {6.5}\'Equation d'advection-diffusion}{48}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Diffusion en dimensions sup\'erieures}{49}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Mod\`ele de r\'eaction-diffusion}{49}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Syst\`emes de Turing}{50}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercices}{50}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Mod\'elisation \'Economique et Financi\`ere}{53}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Introduction}{53}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Mod\`ele de croissance de Solow}{53}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Capital par t\^ete}{54}{subsection.7.2.1}%
+\contentsline {section}{\numberline {7.3}\'Equilibre offre-demande}{55}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Mod\`ele du cobweb (toile d'araign\'ee)}{55}{subsection.7.3.1}%
+\contentsline {section}{\numberline {7.4}Mod\`ele de Black--Scholes}{55}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Simulation Monte Carlo}{57}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Mod\`ele de Markowitz}{57}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Mod\`ele de r\'eseau d'entreprises}{57}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Limites des mod\`eles financiers}{58}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Exercices}{58}{section.7.9}%
+\contentsline {chapter}{\numberline {8}Optimisation et Mod\`eles Variationnels}{59}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Introduction}{59}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Programmation lin\'eaire}{60}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Optimisation non lin\'eaire sans contraintes}{60}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Optimisation sous contraintes : conditions KKT}{62}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Calcul des variations}{62}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Probl\`emes isop\'erim\'etriques}{64}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercices}{64}{section.8.7}%
+\contentsline {chapter}{\numberline {9}Mod\`eles Stochastiques}{65}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Processus de naissance et de mort}{65}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Th\'eorie des files d'attente}{66}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Marches al\'eatoires}{67}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Algorithme de Gillespie}{67}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Simulation de Monte Carlo}{68}{section.9.5}%
+\contentsline {chapter}{\numberline {10}\'Etudes de Cas et Projets}{71}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Mod\'elisation \'epid\'emiologique~: SIR et SEIR}{71}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Dynamique des populations~: Lotka--Volterra}{73}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Mod\`eles de trafic routier}{73}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Introduction \`a la mod\'elisation climatique}{74}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Comparaison et validation de mod\`eles}{74}{section.10.5}%

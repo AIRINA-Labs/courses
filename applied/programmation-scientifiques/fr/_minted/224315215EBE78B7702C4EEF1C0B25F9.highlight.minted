@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Indexation (commence `a 1 !)}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{mesures}\PYG{p}{[}\PYG{l+m}{1}\PYG{p}{])}\PYG{+w}{    }\PYG{c+c1}{\PYGZsh{} Premier \PYGZbs{}\PYGZsq{}el\PYGZbs{}\PYGZsq{}ement}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{mesures}\PYG{p}{[}\PYG{l+m}{2}\PYG{o}{:}\PYG{l+m}{4}\PYG{p}{])}\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} \PYGZbs{}\PYGZsq{}El\PYGZbs{}\PYGZsq{}ements 2 `a 4 (inclus !)}
+
+\PYG{c+c1}{\PYGZsh{} S\PYGZbs{}\PYGZsq{}equences et r\PYGZbs{}\PYGZsq{}ep\PYGZbs{}\PYGZsq{}etitions}
+\PYG{n}{indices}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{l+m}{1}\PYG{o}{:}\PYG{l+m}{10}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{indices}\PYG{p}{)}
+\PYG{n}{repetitions}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{rep}\PYG{p}{(}\PYG{l+m}{0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{5}\PYG{p}{)}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{repetitions}\PYG{p}{)}
+\end{MintedVerbatim}

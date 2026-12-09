@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Reproduire le pipeline (seules les etapes modifiees)}
+dvc\PYG{+w}{ }repro
+
+\PYG{c+c1}{\PYGZsh{} Comparer les metriques avec la branche principale}
+dvc\PYG{+w}{ }metrics\PYG{+w}{ }diff\PYG{+w}{ }main
+
+\PYG{c+c1}{\PYGZsh{} Afficher les parametres}
+dvc\PYG{+w}{ }params\PYG{+w}{ }diff\PYG{+w}{ }main
+\end{MintedVerbatim}

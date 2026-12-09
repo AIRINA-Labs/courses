@@ -1,0 +1,129 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Processus de D\'ecision Markovien}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{7}{section.1.1}%
+\contentsline {section}{\numberline {1.2}D\'efinition formelle}{7}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Politique}{8}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Fonctions de valeur}{8}{section.1.4}%
+\contentsline {section}{\numberline {1.5}\'Equations de Bellman}{9}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Politique optimale et \'equations de Bellman d'optimalit\'e}{10}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Op\'erateur de Bellman et contraction}{10}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Fonction avantage}{11}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exemples de MDP}{11}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Impl\'ementation en Python}{12}{section.1.10}%
+\contentsline {section}{\numberline {1.11}R\'esolution alg\'ebrique directe}{13}{section.1.11}%
+\contentsline {section}{\numberline {1.12}Extensions du mod\`ele MDP}{14}{section.1.12}%
+\contentsline {section}{\numberline {1.13}Exercices}{14}{section.1.13}%
+\contentsline {chapter}{\numberline {2}Programmation Dynamique}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Principe de la programmation dynamique}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}\'Evaluation de politique}{15}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Am\'elioration de politique}{16}{section.2.3}%
+\contentsline {section}{\numberline {2.4}It\'eration sur la politique}{17}{section.2.4}%
+\contentsline {section}{\numberline {2.5}It\'eration sur la valeur}{17}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Comparaison des m\'ethodes}{18}{section.2.6}%
+\contentsline {section}{\numberline {2.7}It\'eration sur la politique g\'en\'eralis\'ee (GPI)}{18}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Impl\'ementation en Python}{18}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercices}{21}{section.2.9}%
+\contentsline {chapter}{\numberline {3}M\'ethodes Monte Carlo et Diff\'erences Temporelles}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Apprentissage sans mod\`ele}{23}{section.3.1}%
+\contentsline {section}{\numberline {3.2}M\'ethodes Monte Carlo}{24}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Estimation MC de la valeur}{24}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Estimation MC de la fonction Q}{24}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}MC avec politique $\epsilon $-gloutonne}{25}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}MC hors-politique avec \'echantillonnage d'importance}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Diff\'erences temporelles --- TD(0)}{25}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Comparaison MC vs TD}{26}{section.3.5}%
+\contentsline {section}{\numberline {3.6}TD($\lambda $) et traces d'\'eligibilit\'e}{27}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Impl\'ementation en Python}{27}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercices}{29}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Q-Learning et SARSA}{31}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Contr\^ole TD --- Cadre g\'en\'eral}{31}{section.4.1}%
+\contentsline {section}{\numberline {4.2}SARSA --- Contr\^ole en-politique}{31}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Q-Learning --- Contr\^ole hors-politique}{32}{section.4.3}%
+\contentsline {section}{\numberline {4.4}SARSA vs Q-Learning~: l'exemple de la falaise}{33}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Expected SARSA}{33}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Double Q-Learning}{33}{section.4.6}%
+\contentsline {section}{\numberline {4.7}SARSA($\lambda $) et Q($\lambda $)}{34}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Impl\'ementation en Python}{34}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Exercices}{37}{section.4.9}%
+\contentsline {chapter}{\numberline {5}Deep Q-Network et Variantes}{39}{chapter.5}%
+\contentsline {section}{\numberline {5.1}De Q tabulaire \`a l'approximation de fonction}{39}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Architecture DQN}{40}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Am\'eliorations de DQN}{41}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Double DQN}{41}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Dueling DQN}{41}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Prioritized Experience Replay}{41}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {5.3.4}Noisy Networks}{41}{subsection.5.3.4}%
+\contentsline {subsection}{\numberline {5.3.5}Rainbow}{41}{subsection.5.3.5}%
+\contentsline {section}{\numberline {5.4}DQN distributional --- C51}{42}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Impl\'ementation PyTorch}{42}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Analyse th\'eorique}{45}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Exercices}{45}{section.5.7}%
+\contentsline {chapter}{\numberline {6}Gradients de Politique --- REINFORCE}{47}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation}{47}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Objectif et th\'eor\`eme du gradient de politique}{48}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Algorithme REINFORCE}{48}{section.6.3}%
+\contentsline {section}{\numberline {6.4}R\'eduction de variance~: la ligne de base}{49}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Politique gaussienne pour actions continues}{49}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Politique softmax pour actions discr\`etes}{50}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Causalit\'e et r\'eduction de variance suppl\'ementaire}{50}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Impl\'ementation PyTorch}{50}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Analyse de la variance}{53}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercices}{53}{section.6.10}%
+\contentsline {chapter}{\numberline {7}M\'ethodes Acteur-Critique}{55}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Cadre acteur-critique}{55}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Estimateurs de l'avantage}{56}{section.7.2}%
+\contentsline {section}{\numberline {7.3}A2C --- Advantage Actor-Critic}{56}{section.7.3}%
+\contentsline {section}{\numberline {7.4}A3C --- Asynchronous Advantage Actor-Critic}{57}{section.7.4}%
+\contentsline {section}{\numberline {7.5}PPO --- Proximal Policy Optimization}{57}{section.7.5}%
+\contentsline {section}{\numberline {7.6}TRPO --- Trust Region Policy Optimization}{58}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Impl\'ementation PyTorch de PPO}{58}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Exercices}{61}{section.7.8}%
+\contentsline {chapter}{\numberline {8}Algorithmes d'\'Etat de l'Art}{63}{chapter.8}%
+\contentsline {section}{\numberline {8.1}DDPG --- Deep Deterministic Policy Gradient}{63}{section.8.1}%
+\contentsline {section}{\numberline {8.2}TD3 --- Twin Delayed DDPG}{64}{section.8.2}%
+\contentsline {section}{\numberline {8.3}SAC --- Soft Actor-Critic}{65}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Comparaison des algorithmes}{66}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Impl\'ementation PyTorch de SAC}{66}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Exercices}{69}{section.8.6}%
+\contentsline {chapter}{\numberline {9}RL Multi-Agents}{71}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Jeux stochastiques et cadres formels}{71}{section.9.1}%
+\contentsline {section}{\numberline {9.2}D\'efis du MARL}{72}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Paradigmes d'entra\^inement}{72}{section.9.3}%
+\contentsline {subsection}{\numberline {9.3.1}Apprentissage ind\'ependant (IQL)}{72}{subsection.9.3.1}%
+\contentsline {subsection}{\numberline {9.3.2}CTDE --- Centralized Training, Decentralized Execution}{72}{subsection.9.3.2}%
+\contentsline {section}{\numberline {9.4}MADDPG}{73}{section.9.4}%
+\contentsline {section}{\numberline {9.5}QMIX et d\'ecomposition de la valeur}{73}{section.9.5}%
+\contentsline {section}{\numberline {9.6}MAPPO}{74}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Communication apprise}{74}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Self-Play}{74}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Impl\'ementation --- MARL simple}{74}{section.9.9}%
+\contentsline {section}{\numberline {9.10}Exercices}{76}{section.9.10}%
+\contentsline {chapter}{\numberline {10}RL avec Contraintes et S\'ecurit\'e}{77}{chapter.10}%
+\contentsline {section}{\numberline {10.1}MDP contraint (CMDP)}{77}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Approche lagrangienne}{78}{section.10.2}%
+\contentsline {section}{\numberline {10.3}CPO --- Constrained Policy Optimization}{78}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Approches par barri\`ere et p\'enalit\'e}{79}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Safe RL --- S\'ecurit\'e pendant l'apprentissage}{79}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Fonctions barri\`ere de contr\^ole (CBF)}{79}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Impl\'ementation}{80}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Exercices}{81}{section.10.8}%
+\contentsline {chapter}{\numberline {11}Applications}{83}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Robotique}{83}{section.11.1}%
+\contentsline {subsection}{\numberline {11.1.1}D\'efis du RL en robotique}{83}{subsection.11.1.1}%
+\contentsline {subsection}{\numberline {11.1.2}Sim-to-Real et randomisation de domaine}{83}{subsection.11.1.2}%
+\contentsline {subsection}{\numberline {11.1.3}Contr\^ole locomoteur}{84}{subsection.11.1.3}%
+\contentsline {subsection}{\numberline {11.1.4}Manipulation robotique}{85}{subsection.11.1.4}%
+\contentsline {section}{\numberline {11.2}Jeux}{85}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}Atari et DQN}{85}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}Go --- AlphaGo et AlphaZero}{85}{subsection.11.2.2}%
+\contentsline {subsection}{\numberline {11.2.3}Strat\'egie en temps r\'eel --- StarCraft}{86}{subsection.11.2.3}%
+\contentsline {section}{\numberline {11.3}Finance}{86}{section.11.3}%
+\contentsline {subsection}{\numberline {11.3.1}Gestion de portefeuille}{86}{subsection.11.3.1}%
+\contentsline {subsection}{\numberline {11.3.2}Ex\'ecution optimale d'ordres}{87}{subsection.11.3.2}%
+\contentsline {section}{\numberline {11.4}Autres applications}{88}{section.11.4}%
+\contentsline {subsection}{\numberline {11.4.1}RLHF --- Alignement de mod\`eles de langage}{88}{subsection.11.4.1}%
+\contentsline {subsection}{\numberline {11.4.2}D\'ecouverte de m\'edicaments}{88}{subsection.11.4.2}%
+\contentsline {subsection}{\numberline {11.4.3}Contr\^ole de plasma de fusion}{88}{subsection.11.4.3}%
+\contentsline {section}{\numberline {11.5}Bonnes pratiques}{88}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Exercices}{89}{section.11.6}%

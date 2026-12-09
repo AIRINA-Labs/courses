@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Rapports des cotes avec intervalles de confiance a 95\PYGZpc{}}
+\PYG{n}{odds\PYGZus{}ratios} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{logit\PYGZus{}model}\PYG{o}{.}\PYG{n}{params}\PYG{p}{)}
+\PYG{n}{ci} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{logit\PYGZus{}model}\PYG{o}{.}\PYG{n}{conf\PYGZus{}int}\PYG{p}{())}
+
+\PYG{n}{or\PYGZus{}df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}Rapport des cotes\PYGZdq{}}\PYG{p}{:} \PYG{n}{odds\PYGZus{}ratios}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}IC 95}\PYG{l+s+si}{\PYGZpc{} i}\PYG{l+s+s2}{nf\PYGZdq{}}\PYG{p}{:} \PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}IC 95}\PYG{l+s+si}{\PYGZpc{} s}\PYG{l+s+s2}{up\PYGZdq{}}\PYG{p}{:} \PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}Valeur p\PYGZdq{}}\PYG{p}{:} \PYG{n}{logit\PYGZus{}model}\PYG{o}{.}\PYG{n}{pvalues}
+\PYG{p}{\PYGZcb{})}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{or\PYGZus{}df}\PYG{p}{)}
+\end{MintedVerbatim}

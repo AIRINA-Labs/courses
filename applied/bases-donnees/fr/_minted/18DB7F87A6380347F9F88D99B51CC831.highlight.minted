@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} ERREUR : prenom n\PYGZsq{}est ni dans GROUP BY ni agrege}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{prenom}\PYG{p}{,}\PYG{+w}{ }\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{note}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Inscriptions}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{p}{...}\PYG{+w}{ }\PYG{k}{GROUP}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{nom}\PYG{p}{;}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} CORRECT :}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{prenom}\PYG{p}{,}\PYG{+w}{ }\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{note}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Inscriptions}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{p}{...}\PYG{+w}{ }\PYG{k}{GROUP}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{prenom}\PYG{p}{;}
+\end{MintedVerbatim}

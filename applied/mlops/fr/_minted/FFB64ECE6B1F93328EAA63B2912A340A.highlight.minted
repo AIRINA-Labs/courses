@@ -1,0 +1,54 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Streamlit demo for the Iris classification model.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{streamlit}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{st}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{requests}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{json}
+
+\PYG{n}{API\PYGZus{}URL} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}http://localhost:8000\PYGZdq{}}
+
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{set\PYGZus{}page\PYGZus{}config}\PYG{p}{(}\PYG{n}{page\PYGZus{}title}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Iris Classifier\PYGZdq{}}\PYG{p}{,} \PYG{n}{page\PYGZus{}icon}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}🌸\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Classification Iris\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{markdown}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Entrez les mesures de la fleur pour obtenir une prediction.\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Sidebar pour les parametres}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{header}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Parametres de la fleur\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{sepal\PYGZus{}length} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{slider}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Longueur sepale (cm)\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{4.0}\PYG{p}{,} \PYG{l+m+mf}{8.0}\PYG{p}{,} \PYG{l+m+mf}{5.1}\PYG{p}{)}
+\PYG{n}{sepal\PYGZus{}width} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{slider}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Largeur sepale (cm)\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{2.0}\PYG{p}{,} \PYG{l+m+mf}{4.5}\PYG{p}{,} \PYG{l+m+mf}{3.5}\PYG{p}{)}
+\PYG{n}{petal\PYGZus{}length} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{slider}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Longueur petale (cm)\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mf}{7.0}\PYG{p}{,} \PYG{l+m+mf}{1.4}\PYG{p}{)}
+\PYG{n}{petal\PYGZus{}width} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{slider}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Largeur petale (cm)\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{l+m+mf}{2.5}\PYG{p}{,} \PYG{l+m+mf}{0.2}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Bouton de prediction}
+\PYG{k}{if} \PYG{n}{st}\PYG{o}{.}\PYG{n}{button}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Predire\PYGZdq{}}\PYG{p}{):}
+    \PYG{n}{payload} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}sepal\PYGZus{}length\PYGZdq{}}\PYG{p}{:} \PYG{n}{sepal\PYGZus{}length}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}sepal\PYGZus{}width\PYGZdq{}}\PYG{p}{:} \PYG{n}{sepal\PYGZus{}width}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}petal\PYGZus{}length\PYGZdq{}}\PYG{p}{:} \PYG{n}{petal\PYGZus{}length}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}petal\PYGZus{}width\PYGZdq{}}\PYG{p}{:} \PYG{n}{petal\PYGZus{}width}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{}}
+
+    \PYG{k}{try}\PYG{p}{:}
+        \PYG{n}{response} \PYG{o}{=} \PYG{n}{requests}\PYG{o}{.}\PYG{n}{post}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{API\PYGZus{}URL}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{/predict\PYGZdq{}}\PYG{p}{,} \PYG{n}{json}\PYG{o}{=}\PYG{n}{payload}\PYG{p}{)}
+        \PYG{n}{response}\PYG{o}{.}\PYG{n}{raise\PYGZus{}for\PYGZus{}status}\PYG{p}{()}
+        \PYG{n}{result} \PYG{o}{=} \PYG{n}{response}\PYG{o}{.}\PYG{n}{json}\PYG{p}{()}
+
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{success}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Prediction : **}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{result}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}class\PYGZus{}name\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{**\PYGZdq{}}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} Afficher les probabilites}
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{subheader}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Probabilites par classe\PYGZdq{}}\PYG{p}{)}
+        \PYG{n}{class\PYGZus{}names} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}setosa\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}versicolor\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}virginica\PYGZdq{}}\PYG{p}{]}
+        \PYG{k}{for} \PYG{n}{name}\PYG{p}{,} \PYG{n}{prob} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{class\PYGZus{}names}\PYG{p}{,} \PYG{n}{result}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}probabilities\PYGZdq{}}\PYG{p}{]):}
+            \PYG{n}{st}\PYG{o}{.}\PYG{n}{progress}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,} \PYG{n}{text}\PYG{o}{=}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{name}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{prob}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{k}{except} \PYG{n}{requests}\PYG{o}{.}\PYG{n}{exceptions}\PYG{o}{.}\PYG{n}{ConnectionError}\PYG{p}{:}
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{error}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Impossible de se connecter a l\PYGZsq{}API. \PYGZdq{}}
+                 \PYG{l+s+s2}{\PYGZdq{}Verifiez que le serveur tourne.\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Health check}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{markdown}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{if} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{button}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Verifier l\PYGZsq{}API\PYGZdq{}}\PYG{p}{):}
+    \PYG{k}{try}\PYG{p}{:}
+        \PYG{n}{health} \PYG{o}{=} \PYG{n}{requests}\PYG{o}{.}\PYG{n}{get}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{API\PYGZus{}URL}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{/health\PYGZdq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{json}\PYG{p}{()}
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{json}\PYG{p}{(}\PYG{n}{health}\PYG{p}{)}
+    \PYG{k}{except} \PYG{n}{requests}\PYG{o}{.}\PYG{n}{exceptions}\PYG{o}{.}\PYG{n}{ConnectionError}\PYG{p}{:}
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{error}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}API indisponible\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

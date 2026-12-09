@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Install pip\PYGZhy{}tools}
+pip\PYG{+w}{ }install\PYG{+w}{ }pip\PYGZhy{}tools
+
+\PYG{c+c1}{\PYGZsh{} requirements.in (direct dependencies only)}
+\PYG{c+c1}{\PYGZsh{} numpy\PYGZgt{}=1.24}
+\PYG{c+c1}{\PYGZsh{} pandas\PYGZgt{}=2.0}
+\PYG{c+c1}{\PYGZsh{} scikit\PYGZhy{}learn\PYGZgt{}=1.3}
+
+\PYG{c+c1}{\PYGZsh{} Compile (resolve and lock)}
+pip\PYGZhy{}compile\PYG{+w}{ }requirements.in\PYG{+w}{ }\PYGZhy{}o\PYG{+w}{ }requirements.txt
+
+\PYG{c+c1}{\PYGZsh{} Install exactly the locked versions}
+pip\PYGZhy{}sync\PYG{+w}{ }requirements.txt
+\end{MintedVerbatim}

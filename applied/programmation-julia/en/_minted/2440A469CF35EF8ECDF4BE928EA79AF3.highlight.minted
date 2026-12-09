@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{f}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{x}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{y}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}
+
+\PYG{n+nd}{@code\PYGZus{}warntype}\PYG{+w}{ }\PYG{n}{f}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} MOST USEFUL: red=instability, blue=stable}
+\PYG{n+nd}{@code\PYGZus{}typed}\PYG{+w}{ }\PYG{n}{f}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{)}\PYG{+w}{      }\PYG{c}{\PYGZsh{} typed intermediate representation}
+\PYG{n+nd}{@code\PYGZus{}llvm}\PYG{+w}{ }\PYG{n}{f}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{)}\PYG{+w}{       }\PYG{c}{\PYGZsh{} LLVM IR}
+\PYG{n+nd}{@code\PYGZus{}native}\PYG{+w}{ }\PYG{n}{f}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{)}\PYG{+w}{     }\PYG{c}{\PYGZsh{} machine assembly}
+\end{MintedVerbatim}

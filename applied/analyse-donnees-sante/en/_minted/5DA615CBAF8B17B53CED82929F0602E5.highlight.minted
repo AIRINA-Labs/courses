@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{missingno}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{msno}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+
+\PYG{c+c1}{\PYGZsh{} Matrix plot: white bars = missing}
+\PYG{n}{msno}\PYG{o}{.}\PYG{n}{matrix}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Missing data pattern\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Bar chart: count of non\PYGZhy{}null values per column}
+\PYG{n}{msno}\PYG{o}{.}\PYG{n}{bar}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Heatmap: correlations between missingness of different columns}
+\PYG{c+c1}{\PYGZsh{} If two columns tend to be missing together, they will show high correlation}
+\PYG{n}{msno}\PYG{o}{.}\PYG{n}{heatmap}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

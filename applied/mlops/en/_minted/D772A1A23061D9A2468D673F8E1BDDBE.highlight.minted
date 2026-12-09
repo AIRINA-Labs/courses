@@ -1,0 +1,25 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{joblib}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{onnxruntime}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{ort}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} scikit\PYGZhy{}learn with joblib \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{joblib}\PYG{o}{.}\PYG{n}{dump}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}model.joblib\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{joblib}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.joblib\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} PyTorch with TorchScript \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{scripted} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{jit}\PYG{o}{.}\PYG{n}{script}\PYG{p}{(}\PYG{n}{model}\PYG{p}{)}
+\PYG{n}{scripted}\PYG{o}{.}\PYG{n}{save}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.pt\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{loaded} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{jit}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.pt\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} ONNX export from PyTorch \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{dummy\PYGZus{}input} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{)}
+\PYG{n}{torch}\PYG{o}{.}\PYG{n}{onnx}\PYG{o}{.}\PYG{n}{export}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{n}{dummy\PYGZus{}input}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}model.onnx\PYGZdq{}}\PYG{p}{,}
+                   \PYG{n}{input\PYGZus{}names}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}input\PYGZdq{}}\PYG{p}{],}
+                   \PYG{n}{output\PYGZus{}names}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}output\PYGZdq{}}\PYG{p}{],}
+                   \PYG{n}{dynamic\PYGZus{}axes}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}input\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+m+mi}{0}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}batch\PYGZdq{}}\PYG{p}{\PYGZcb{}\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} ONNX inference \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{session} \PYG{o}{=} \PYG{n}{ort}\PYG{o}{.}\PYG{n}{InferenceSession}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.onnx\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{session}\PYG{o}{.}\PYG{n}{run}\PYG{p}{(}\PYG{k+kc}{None}\PYG{p}{,} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}input\PYGZdq{}}\PYG{p}{:} \PYG{n}{input\PYGZus{}array}\PYG{p}{\PYGZcb{})}
+\end{MintedVerbatim}

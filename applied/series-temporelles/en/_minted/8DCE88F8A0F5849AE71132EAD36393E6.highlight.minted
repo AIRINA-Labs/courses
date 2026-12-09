@@ -1,0 +1,28 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{arch}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{arch\PYGZus{}model}
+
+\PYG{c+c1}{\PYGZsh{} Simuler des rendements type financier}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{2000}
+\PYG{n}{omega}\PYG{p}{,} \PYG{n}{alpha}\PYG{p}{,} \PYG{n}{beta} \PYG{o}{=} \PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{l+m+mf}{0.08}\PYG{p}{,} \PYG{l+m+mf}{0.90}
+\PYG{n}{sigma2} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{r} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{sigma2}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{n}{omega} \PYG{o}{/} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{alpha} \PYG{o}{\PYGZhy{}} \PYG{n}{beta}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{n}\PYG{p}{):}
+    \PYG{n}{sigma2}\PYG{p}{[}\PYG{n}{t}\PYG{p}{]} \PYG{o}{=} \PYG{n}{omega} \PYG{o}{+} \PYG{n}{alpha} \PYG{o}{*} \PYG{n}{r}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{o}{+} \PYG{n}{beta} \PYG{o}{*} \PYG{n}{sigma2}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}
+    \PYG{n}{r}\PYG{p}{[}\PYG{n}{t}\PYG{p}{]} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{sigma2}\PYG{p}{[}\PYG{n}{t}\PYG{p}{])} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{standard\PYGZus{}t}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Estimer GARCH(1,1) avec innovations t de Student}
+\PYG{n}{am} \PYG{o}{=} \PYG{n}{arch\PYGZus{}model}\PYG{p}{(}\PYG{n}{r} \PYG{o}{*} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{n}{vol}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Garch\PYGZsq{}}\PYG{p}{,} \PYG{n}{p}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{q}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{dist}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}t\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{res} \PYG{o}{=} \PYG{n}{am}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{disp}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}off\PYGZsq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} VaR 1\PYGZpc{}}
+\PYG{n}{forecasts} \PYG{o}{=} \PYG{n}{res}\PYG{o}{.}\PYG{n}{forecast}\PYG{p}{(}\PYG{n}{horizon}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{sigma\PYGZus{}next} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{forecasts}\PYG{o}{.}\PYG{n}{variance}\PYG{o}{.}\PYG{n}{values}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{])}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.stats}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{t} \PYG{k}{as} \PYG{n}{t\PYGZus{}dist}
+\PYG{n}{nu} \PYG{o}{=} \PYG{n}{res}\PYG{o}{.}\PYG{n}{params}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}nu\PYGZsq{}}\PYG{p}{]}
+\PYG{n}{VaR\PYGZus{}01} \PYG{o}{=} \PYG{n}{sigma\PYGZus{}next} \PYG{o}{*} \PYG{n}{t\PYGZus{}dist}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{n}{nu}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}VaR 1\PYGZpc{} = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{VaR\PYGZus{}01}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{}\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

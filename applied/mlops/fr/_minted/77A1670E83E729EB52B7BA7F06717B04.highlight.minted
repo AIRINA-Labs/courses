@@ -1,0 +1,41 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Image de base avec Python}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{l+s}{python:3.11\PYGZhy{}slim}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{l+s}{base}
+
+\PYG{c}{\PYGZsh{} Metadonnees}
+\PYG{k}{LABEL}\PYG{+w}{ }\PYG{n+nv}{maintainer}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}equipe\PYGZhy{}ml@example.com\PYGZdq{}}
+\PYG{k}{LABEL}\PYG{+w}{ }\PYG{n+nv}{description}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}ML training and inference image\PYGZdq{}}
+
+\PYG{c}{\PYGZsh{} Variables d\PYGZsq{}environnement}
+\PYG{k}{ENV}\PYG{+w}{ }\PYG{n+nv}{PYTHONDONTWRITEBYTECODE}\PYG{o}{=}\PYG{l+m}{1}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{n+nv}{PYTHONUNBUFFERED}\PYG{o}{=}\PYG{l+m}{1}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{n+nv}{PIP\PYGZus{}NO\PYGZus{}CACHE\PYGZus{}DIR}\PYG{o}{=}\PYG{l+m}{1}
+
+\PYG{c}{\PYGZsh{} Dependances systeme}
+\PYG{k}{RUN}\PYG{+w}{ }apt\PYGZhy{}get\PYG{+w}{ }update\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }apt\PYGZhy{}get\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}y\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}install\PYGZhy{}recommends\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }build\PYGZhy{}essential\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }curl\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }rm\PYG{+w}{ }\PYGZhy{}rf\PYG{+w}{ }/var/lib/apt/lists/*
+
+\PYG{c}{\PYGZsh{} Creer un utilisateur non\PYGZhy{}root}
+\PYG{k}{RUN}\PYG{+w}{ }useradd\PYG{+w}{ }\PYGZhy{}\PYGZhy{}create\PYGZhy{}home\PYG{+w}{ }mluser
+\PYG{k}{WORKDIR}\PYG{+w}{ }\PYG{l+s}{/home/mluser/app}
+
+\PYG{c}{\PYGZsh{} Installer les dependances Python d\PYGZsq{}abord (cache Docker)}
+\PYG{k}{COPY}\PYG{+w}{ }requirements.txt\PYG{+w}{ }.
+\PYG{k}{RUN}\PYG{+w}{ }pip\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}cache\PYGZhy{}dir\PYG{+w}{ }\PYGZhy{}r\PYG{+w}{ }requirements.txt
+
+\PYG{c}{\PYGZsh{} Copier le code source}
+\PYG{k}{COPY}\PYG{+w}{ }src/\PYG{+w}{ }./src/
+\PYG{k}{COPY}\PYG{+w}{ }configs/\PYG{+w}{ }./configs/
+
+\PYG{c}{\PYGZsh{} Changer de proprietaire et d\PYGZsq{}utilisateur}
+\PYG{k}{RUN}\PYG{+w}{ }chown\PYG{+w}{ }\PYGZhy{}R\PYG{+w}{ }mluser:mluser\PYG{+w}{ }/home/mluser/app
+\PYG{k}{USER}\PYG{+w}{ }\PYG{l+s}{mluser}
+
+\PYG{c}{\PYGZsh{} Port pour l\PYGZsq{}API (si applicable)}
+\PYG{k}{EXPOSE}\PYG{+w}{ }\PYG{l+s}{8000}
+
+\PYG{c}{\PYGZsh{} Commande par defaut}
+\PYG{k}{CMD}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}python\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}src/train.py\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}config\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}configs/config.yaml\PYGZdq{}}\PYG{p}{]}
+\end{MintedVerbatim}

@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{LinearAlgebra}
+
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{A}\PYG{o}{\PYGZsq{}}\PYG{+w}{  }\PYG{c}{\PYGZsh{} make symmetric positive definite (approximately)}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{+=}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{n}{I}\PYG{+w}{     }\PYG{c}{\PYGZsh{} add 5 to diagonal to ensure positive definiteness}
+
+\PYG{c}{\PYGZsh{} LU factorization}
+\PYG{n}{F}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{lu}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+\PYG{n}{F}\PYG{o}{.}\PYG{n}{L}\PYG{+w}{          }\PYG{c}{\PYGZsh{} lower triangular}
+\PYG{n}{F}\PYG{o}{.}\PYG{n}{U}\PYG{+w}{          }\PYG{c}{\PYGZsh{} upper triangular}
+\PYG{n}{F}\PYG{o}{.}\PYG{n}{p}\PYG{+w}{          }\PYG{c}{\PYGZsh{} permutation vector}
+\PYG{n}{F}\PYG{o}{.}\PYG{n}{L}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{F}\PYG{o}{.}\PYG{n}{U}\PYG{+w}{ }\PYG{o}{≈}\PYG{+w}{ }\PYG{n}{A}\PYG{p}{[}\PYG{n}{F}\PYG{o}{.}\PYG{n}{p}\PYG{p}{,}\PYG{+w}{ }\PYG{o}{:}\PYG{p}{]}\PYG{+w}{   }\PYG{c}{\PYGZsh{} true}
+
+\PYG{c}{\PYGZsh{} Cholesky factorization (for symmetric positive definite)}
+\PYG{n}{C}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{cholesky}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+\PYG{n}{C}\PYG{o}{.}\PYG{n}{L}\PYG{+w}{          }\PYG{c}{\PYGZsh{} lower triangular factor}
+\PYG{n}{C}\PYG{o}{.}\PYG{n}{L}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{C}\PYG{o}{.}\PYG{n}{L}\PYG{o}{\PYGZsq{}}\PYG{+w}{ }\PYG{o}{≈}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{   }\PYG{c}{\PYGZsh{} true}
+
+\PYG{c}{\PYGZsh{} QR factorization}
+\PYG{n}{Q}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{R}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{qr}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Solve with factorizations (efficient for multiple right\PYGZhy{}hand sides)}
+\PYG{n}{F}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{lu}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+\PYG{n}{x1}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{F}\PYG{+w}{ }\PYG{o}{\PYGZbs{}}\PYG{+w}{ }\PYG{n}{b1}\PYG{+w}{    }\PYG{c}{\PYGZsh{} reuses the factorization}
+\PYG{n}{x2}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{F}\PYG{+w}{ }\PYG{o}{\PYGZbs{}}\PYG{+w}{ }\PYG{n}{b2}
+\end{MintedVerbatim}

@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} configs/experiment.yaml}
+\PYG{n+nt}{experiment}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}fraud\PYGZhy{}detection\PYGZhy{}v2\PYGZdq{}}
+\PYG{+w}{  }\PYG{n+nt}{seed}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{42}
+\PYG{+w}{  }\PYG{n+nt}{deterministic}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{true}
+
+\PYG{n+nt}{data}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{path}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}data/transactions.csv\PYGZdq{}}
+\PYG{+w}{  }\PYG{n+nt}{dvc\PYGZus{}hash}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}a1b2c3d4\PYGZdq{}}\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} DVC file hash for traceability}
+\PYG{+w}{  }\PYG{n+nt}{test\PYGZus{}size}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{0.2}
+\PYG{+w}{  }\PYG{n+nt}{stratify}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}target\PYGZdq{}}
+
+\PYG{n+nt}{model}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{type}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}xgboost\PYGZdq{}}
+\PYG{+w}{  }\PYG{n+nt}{params}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{n\PYGZus{}estimators}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{500}
+\PYG{+w}{    }\PYG{n+nt}{max\PYGZus{}depth}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{8}
+\PYG{+w}{    }\PYG{n+nt}{learning\PYGZus{}rate}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{0.05}
+\PYG{+w}{    }\PYG{n+nt}{random\PYGZus{}state}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{42}
+
+\PYG{n+nt}{training}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{n\PYGZus{}runs}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{5}\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} Multiple runs for confidence intervals}
+\PYG{+w}{  }\PYG{n+nt}{seeds}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{[}\PYG{n+nv}{42}\PYG{p+pIndicator}{,}\PYG{+w}{ }\PYG{n+nv}{123}\PYG{p+pIndicator}{,}\PYG{+w}{ }\PYG{n+nv}{456}\PYG{p+pIndicator}{,}\PYG{+w}{ }\PYG{n+nv}{789}\PYG{p+pIndicator}{,}\PYG{+w}{ }\PYG{n+nv}{1024}\PYG{p+pIndicator}{]}
+
+\PYG{n+nt}{environment}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{python}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}3.11.7\PYGZdq{}}
+\PYG{+w}{  }\PYG{n+nt}{gpu}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}NVIDIA}\PYG{n+nv}{ }\PYG{l+s}{A100\PYGZdq{}}
+\PYG{+w}{  }\PYG{n+nt}{cuda}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}12.1\PYGZdq{}}
+\PYG{+w}{  }\PYG{n+nt}{requirements\PYGZus{}hash}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}sha256:e5f6...\PYGZdq{}}
+\end{MintedVerbatim}

@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DifferentialEquations}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Plots}
+
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{lotka\PYGZus{}volterra!}\PYG{p}{(}\PYG{n}{du}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{u}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{p}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{t}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{u}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{α}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{β}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{δ}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{γ}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{p}
+\PYG{+w}{    }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{α}\PYG{o}{*}\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{β}\PYG{o}{*}\PYG{n}{x}\PYG{o}{*}\PYG{n}{y}
+\PYG{+w}{    }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{δ}\PYG{o}{*}\PYG{n}{x}\PYG{o}{*}\PYG{n}{y}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{γ}\PYG{o}{*}\PYG{n}{y}
+\PYG{k}{end}
+
+\PYG{n}{prob}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{ODEProblem}\PYG{p}{(}\PYG{n}{lotka\PYGZus{}volterra!}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{10.0}\PYG{p}{,}\PYG{l+m+mf}{10.0}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{0.0}\PYG{p}{,}\PYG{l+m+mf}{100.0}\PYG{p}{),}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{1.1}\PYG{p}{,}\PYG{l+m+mf}{0.4}\PYG{p}{,}\PYG{l+m+mf}{0.1}\PYG{p}{,}\PYG{l+m+mf}{0.4}\PYG{p}{))}
+\PYG{n}{sol}\PYG{+w}{  }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Tsit5}\PYG{p}{())}
+\PYG{c}{\PYGZsh{} Your work: create plots, add noise, analyze sensitivity}
+\end{MintedVerbatim}

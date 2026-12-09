@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Moyenne     : 19.79
+Médiane     : 17.80
+Mode        : 13.42
+Variance    : 79.25
+Écart\PYGZhy{}type  : 8.90
+Q1, Q3      : 13.35, 24.13
+Asymétrie   : 1.13
+Kurtosis    : 1.22
+\end{MintedVerbatim}

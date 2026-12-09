@@ -1,0 +1,47 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.kernel\PYGZus{}ridge}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KernelRidge}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.svm}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{SVR}\PYG{p}{,} \PYG{n}{SVC}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.decomposition}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KernelPCA}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{make\PYGZus{}moons}\PYG{p}{,} \PYG{n}{make\PYGZus{}regression}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{cross\PYGZus{}val\PYGZus{}score}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.preprocessing}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{StandardScaler}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Kernel Ridge Regression \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{X\PYGZus{}reg}\PYG{p}{,} \PYG{n}{y\PYGZus{}reg} \PYG{o}{=} \PYG{n}{make\PYGZus{}regression}\PYG{p}{(}\PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{200}\PYG{p}{,} \PYG{n}{n\PYGZus{}features}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{,}
+                                \PYG{n}{noise}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}reg} \PYG{o}{=} \PYG{n}{StandardScaler}\PYG{p}{()}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X\PYGZus{}reg}\PYG{p}{)}
+
+\PYG{n}{kernels} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}linear\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}rbf\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}poly\PYGZdq{}}\PYG{p}{]}
+\PYG{k}{for} \PYG{n}{kern} \PYG{o+ow}{in} \PYG{n}{kernels}\PYG{p}{:}
+    \PYG{n}{krr} \PYG{o}{=} \PYG{n}{KernelRidge}\PYG{p}{(}\PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{n}{kernel}\PYG{o}{=}\PYG{n}{kern}\PYG{p}{)}
+    \PYG{n}{scores} \PYG{o}{=} \PYG{n}{cross\PYGZus{}val\PYGZus{}score}\PYG{p}{(}\PYG{n}{krr}\PYG{p}{,} \PYG{n}{X\PYGZus{}reg}\PYG{p}{,} \PYG{n}{y\PYGZus{}reg}\PYG{p}{,} \PYG{n}{cv}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{,}
+                              \PYG{n}{scoring}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}neg\PYGZus{}mean\PYGZus{}squared\PYGZus{}error\PYGZdq{}}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}KRR (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{kern}\PYG{l+s+si}{:}\PYG{l+s+s2}{6s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{): MSE = }\PYG{l+s+si}{\PYGZob{}}\PYG{o}{\PYGZhy{}}\PYG{n}{scores}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ +/\PYGZhy{} \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{scores}\PYG{o}{.}\PYG{n}{std}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Kernel SVM \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{X\PYGZus{}cls}\PYG{p}{,} \PYG{n}{y\PYGZus{}cls} \PYG{o}{=} \PYG{n}{make\PYGZus{}moons}\PYG{p}{(}\PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{500}\PYG{p}{,} \PYG{n}{noise}\PYG{o}{=}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}cls} \PYG{o}{=} \PYG{n}{StandardScaler}\PYG{p}{()}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X\PYGZus{}cls}\PYG{p}{)}
+
+\PYG{k}{for} \PYG{n}{kern} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}linear\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}rbf\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}poly\PYGZdq{}}\PYG{p}{]:}
+    \PYG{n}{svc} \PYG{o}{=} \PYG{n}{SVC}\PYG{p}{(}\PYG{n}{kernel}\PYG{o}{=}\PYG{n}{kern}\PYG{p}{,} \PYG{n}{C}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{)}
+    \PYG{n}{scores} \PYG{o}{=} \PYG{n}{cross\PYGZus{}val\PYGZus{}score}\PYG{p}{(}\PYG{n}{svc}\PYG{p}{,} \PYG{n}{X\PYGZus{}cls}\PYG{p}{,} \PYG{n}{y\PYGZus{}cls}\PYG{p}{,} \PYG{n}{cv}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{,}
+                              \PYG{n}{scoring}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}SVM (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{kern}\PYG{l+s+si}{:}\PYG{l+s+s2}{6s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{): accuracy = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{scores}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Kernel PCA \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{kpca} \PYG{o}{=} \PYG{n}{KernelPCA}\PYG{p}{(}\PYG{n}{n\PYGZus{}components}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{kernel}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}rbf\PYGZdq{}}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{2.0}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}kpca} \PYG{o}{=} \PYG{n}{kpca}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X\PYGZus{}cls}\PYG{p}{)}
+
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{figure}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{))}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplot}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{X\PYGZus{}cls}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{X\PYGZus{}cls}\PYG{p}{[:,} \PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{c}\PYG{o}{=}\PYG{n}{y\PYGZus{}cls}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}coolwarm\PYGZdq{}}\PYG{p}{,} \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Original (2D)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplot}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{X\PYGZus{}kpca}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{X\PYGZus{}kpca}\PYG{p}{[:,} \PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{c}\PYG{o}{=}\PYG{n}{y\PYGZus{}cls}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}coolwarm\PYGZdq{}}\PYG{p}{,} \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Kernel PCA (RBF)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}figures/ch12\PYGZus{}kernel\PYGZus{}pca.pdf\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

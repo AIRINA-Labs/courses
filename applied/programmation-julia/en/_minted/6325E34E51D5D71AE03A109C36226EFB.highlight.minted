@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{Plots}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{CSV}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrames}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Downloads}
+
+\PYG{n}{url}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}https://raw.githubusercontent.com/plotly/datasets/\PYGZdq{}}\PYG{+w}{ }\PYG{o}{*}
+\PYG{+w}{      }\PYG{l+s}{\PYGZdq{}master/gapminderDataFiveYear.csv\PYGZdq{}}
+\PYG{n}{Downloads}\PYG{o}{.}\PYG{n}{download}\PYG{p}{(}\PYG{n}{url}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}gapminder.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{gm}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{CSV}\PYG{o}{.}\PYG{n}{read}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}gapminder.csv\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{)}
+
+\PYG{n}{anim}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@animate}\PYG{+w}{ }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{yr}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{n}{sort}\PYG{p}{(}\PYG{n}{unique}\PYG{p}{(}\PYG{n}{gm}\PYG{o}{.}\PYG{n}{year}\PYG{p}{))}
+\PYG{+w}{    }\PYG{n}{df\PYGZus{}yr}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{filter}\PYG{p}{(}\PYG{l+s+ss}{:year}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{o}{==}\PYG{p}{(}\PYG{n}{yr}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{gm}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{df\PYGZus{}yr}\PYG{o}{.}\PYG{n}{gdpPercap}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{df\PYGZus{}yr}\PYG{o}{.}\PYG{n}{lifeExp}\PYG{p}{,}
+\PYG{+w}{        }\PYG{n}{markersize}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{sqrt}\PYG{o}{.}\PYG{p}{(}\PYG{n}{df\PYGZus{}yr}\PYG{o}{.}\PYG{n}{pop}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{./}\PYG{+w}{ }\PYG{l+m+mi}{5000}\PYG{p}{,}
+\PYG{+w}{        }\PYG{n}{group}\PYG{o}{=}\PYG{n}{df\PYGZus{}yr}\PYG{o}{.}\PYG{n}{continent}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{xlabel}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}GDP per capita (USD)\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{        }\PYG{n}{ylabel}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}Life expectancy (years)\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{title}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}Year: }\PYG{l+s+si}{\PYGZdl{}yr}\PYG{l+s}{\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{        }\PYG{n}{xlims}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{l+m+mi}{50\PYGZus{}000}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{ylims}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{20}\PYG{p}{,}\PYG{l+m+mi}{90}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{xscale}\PYG{o}{=}\PYG{l+s+ss}{:log10}\PYG{p}{,}
+\PYG{+w}{        }\PYG{n}{legend}\PYG{o}{=}\PYG{l+s+ss}{:bottomright}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.7}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{size}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{900}\PYG{p}{,}\PYG{l+m+mi}{550}\PYG{p}{))}
+\PYG{k}{end}
+\PYG{n}{gif}\PYG{p}{(}\PYG{n}{anim}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}gapminder.gif\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{fps}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+\end{MintedVerbatim}

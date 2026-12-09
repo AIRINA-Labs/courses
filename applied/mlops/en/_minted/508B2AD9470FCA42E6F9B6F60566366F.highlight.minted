@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{mlflow.tracking}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{MlflowClient}
+
+\PYG{n}{client} \PYG{o}{=} \PYG{n}{MlflowClient}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Register a model from a run}
+\PYG{n}{model\PYGZus{}uri} \PYG{o}{=} \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}runs:/}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{run\PYGZus{}id}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{/random\PYGZhy{}forest\PYGZhy{}model\PYGZdq{}}
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{register\PYGZus{}model}\PYG{p}{(}\PYG{n}{model\PYGZus{}uri}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}IrisClassifier\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Version: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{result}\PYG{o}{.}\PYG{n}{version}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Transition to staging}
+\PYG{n}{client}\PYG{o}{.}\PYG{n}{transition\PYGZus{}model\PYGZus{}version\PYGZus{}stage}\PYG{p}{(}
+    \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}IrisClassifier\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{version}\PYG{o}{=}\PYG{n}{result}\PYG{o}{.}\PYG{n}{version}\PYG{p}{,}
+    \PYG{n}{stage}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Staging\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Promote to production}
+\PYG{n}{client}\PYG{o}{.}\PYG{n}{transition\PYGZus{}model\PYGZus{}version\PYGZus{}stage}\PYG{p}{(}
+    \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}IrisClassifier\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{version}\PYG{o}{=}\PYG{n}{result}\PYG{o}{.}\PYG{n}{version}\PYG{p}{,}
+    \PYG{n}{stage}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Production\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Load a production model for inference}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{pyfunc}\PYG{o}{.}\PYG{n}{load\PYGZus{}model}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}models:/IrisClassifier/Production\PYGZdq{}}
+\PYG{p}{)}
+\PYG{n}{predictions} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{)}
+\end{MintedVerbatim}

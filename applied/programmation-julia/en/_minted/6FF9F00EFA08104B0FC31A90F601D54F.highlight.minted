@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{MLJ}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrames}
+\PYG{n}{iris}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{load\PYGZus{}iris}\PYG{p}{()}
+\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{iris}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{iris}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{]}\PYG{+w}{   }\PYG{c}{\PYGZsh{} features and target}
+\PYG{n}{train}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{test}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{partition}\PYG{p}{(}\PYG{n}{eachindex}\PYG{p}{(}\PYG{n}{y}\PYG{p}{),}\PYG{+w}{ }\PYG{l+m+mf}{0.7}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{shuffle}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rng}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Decision tree}
+\PYG{n}{DecisionTreeClassifier}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@load}\PYG{+w}{ }\PYG{n}{DecisionTreeClassifier}\PYG{+w}{ }\PYG{n}{pkg}\PYG{o}{=}\PYG{n}{DecisionTree}
+\PYG{n}{dtc}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{DecisionTreeClassifier}\PYG{p}{(}\PYG{n}{max\PYGZus{}depth}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{mach}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{machine}\PYG{p}{(}\PYG{n}{dtc}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{)}
+\PYG{n}{fit!}\PYG{p}{(}\PYG{n}{mach}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rows}\PYG{o}{=}\PYG{n}{train}\PYG{p}{)}
+
+\PYG{n}{y\PYGZus{}pred}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{predict\PYGZus{}mode}\PYG{p}{(}\PYG{n}{mach}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rows}\PYG{o}{=}\PYG{n}{test}\PYG{p}{)}
+\PYG{n}{acc}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{(}\PYG{n}{y\PYGZus{}pred}\PYG{+w}{ }\PYG{o}{.==}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{[}\PYG{n}{test}\PYG{p}{])}\PYG{+w}{ }\PYG{o}{/}\PYG{+w}{ }\PYG{n}{length}\PYG{p}{(}\PYG{n}{test}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Decision tree accuracy: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{round}\PYG{p}{(}\PYG{n}{acc}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{digits}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{))}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

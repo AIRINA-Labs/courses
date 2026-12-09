@@ -1,0 +1,62 @@
+\begin{theindex}
+
+  \item ADMM, \hyperpage{59}
+
+  \indexspace
+
+  \item barri\`ere logarithmique, \hyperpage{64}
+
+  \indexspace
+
+  \item chemin central, \hyperpage{64}
+  \item complexit\'e polynomiale, \hyperpage{65}
+  \item compressed sensing, \hyperpage{68}
+
+  \indexspace
+
+  \item Douglas-Rachford, \hyperpage{60}
+
+  \indexspace
+
+  \item FISTA, \hyperpage{59}
+
+  \indexspace
+
+  \item ISTA, \hyperpage{59}
+
+  \indexspace
+
+  \item Kantorovich, \hyperpage{69}
+
+  \indexspace
+
+  \item LASSO, \hyperpage{60}, \hyperpage{68}
+
+  \indexspace
+
+  \item m\'ethode \`a pas court, \hyperpage{65}
+  \item m\'ethode \`a pas long, \hyperpage{65}
+  \item m\'ethode de barri\`ere, \hyperpage{64}
+  \item Markowitz, \hyperpage{69}
+
+  \indexspace
+
+  \item op\'erateur proximal, \hyperpage{58}
+  \item optimisation de portefeuille, \hyperpage{69}
+
+  \indexspace
+
+  \item r\'egression logistique, \hyperpage{70}
+  \item r\'egularisation entropique, \hyperpage{69}
+  \item r\'esolvante de Moreau, \hyperpage{58}
+  \item reconstruction $\ell_1$, \hyperpage{68}
+
+  \indexspace
+
+  \item SVM, \hyperpage{70}
+
+  \indexspace
+
+  \item transport optimal, \hyperpage{69}
+
+\end{theindex}

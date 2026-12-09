@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Installer Feast}
+pip\PYG{+w}{ }install\PYG{+w}{ }feast
+
+\PYG{c+c1}{\PYGZsh{} Initialiser un projet}
+feast\PYG{+w}{ }init\PYG{+w}{ }feature\PYGZus{}repo
+\PYG{n+nb}{cd}\PYG{+w}{ }feature\PYGZus{}repo
+
+\PYG{c+c1}{\PYGZsh{} Appliquer les definitions}
+feast\PYG{+w}{ }apply
+
+\PYG{c+c1}{\PYGZsh{} Materialiser les features dans le store online}
+feast\PYG{+w}{ }materialize\PYG{+w}{ }\PYG{l+m}{2025}\PYGZhy{}01\PYGZhy{}01T00:00:00\PYG{+w}{ }\PYG{l+m}{2025}\PYGZhy{}12\PYGZhy{}31T23:59:59
+
+\PYG{c+c1}{\PYGZsh{} Lister les feature views}
+feast\PYG{+w}{ }feature\PYGZhy{}views\PYG{+w}{ }list
+\end{MintedVerbatim}

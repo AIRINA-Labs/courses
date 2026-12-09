@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Example: coffee drinking and heart disease}
+\PYG{c+c1}{\PYGZsh{} Both are associated with smoking (the confounder)}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{500}
+\PYG{n}{smoking} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{binomial}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+\PYG{n}{coffee} \PYG{o}{=} \PYG{l+m+mf}{1.5} \PYG{o}{+} \PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{smoking} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mf}{1.5}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} smokers drink more coffee}
+\PYG{n}{heart\PYGZus{}disease\PYGZus{}risk} \PYG{o}{=} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{smoking} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} smoking causes HD}
+
+\PYG{c+c1}{\PYGZsh{} Unadjusted: coffee appears to predict heart disease}
+\PYG{n}{r\PYGZus{}unadjusted}\PYG{p}{,} \PYG{n}{p\PYGZus{}unadjusted} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{pearsonr}\PYG{p}{(}\PYG{n}{coffee}\PYG{p}{,} \PYG{n}{heart\PYGZus{}disease\PYGZus{}risk}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Unadjusted correlation (coffee vs HD risk): r = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{r\PYGZus{}unadjusted}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}unadjusted}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Adjusted regression: coffee effect disappears}
+\PYG{n}{df\PYGZus{}conf} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}coffee\PYGZdq{}}\PYG{p}{:} \PYG{n}{coffee}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}smoking\PYGZdq{}}\PYG{p}{:} \PYG{n}{smoking}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}hd\PYGZus{}risk\PYGZdq{}}\PYG{p}{:} \PYG{n}{heart\PYGZus{}disease\PYGZus{}risk}\PYG{p}{\PYGZcb{})}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{add\PYGZus{}constant}\PYG{p}{(}\PYG{n}{df\PYGZus{}conf}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}coffee\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}smoking\PYGZdq{}}\PYG{p}{]])}
+\PYG{n}{model\PYGZus{}adj} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{OLS}\PYG{p}{(}\PYG{n}{df\PYGZus{}conf}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}hd\PYGZus{}risk\PYGZdq{}}\PYG{p}{],} \PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Adjusted model:\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Coffee coefficient: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{model\PYGZus{}adj}\PYG{o}{.}\PYG{n}{params}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}coffee\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ (p = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{model\PYGZus{}adj}\PYG{o}{.}\PYG{n}{pvalues}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}coffee\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{)\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Smoking coefficient: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{model\PYGZus{}adj}\PYG{o}{.}\PYG{n}{params}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}smoking\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ (p = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{model\PYGZus{}adj}\PYG{o}{.}\PYG{n}{pvalues}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}smoking\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{)\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

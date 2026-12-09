@@ -1,0 +1,69 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gymnasium}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{gym}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{train\PYGZus{}dqn}\PYG{p}{(}\PYG{n}{env\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}CartPole\PYGZhy{}v1\PYGZdq{}}\PYG{p}{,} \PYG{n}{n\PYGZus{}episodes}\PYG{o}{=}\PYG{l+m+mi}{500}\PYG{p}{,}
+              \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{,} \PYG{n}{batch\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{64}\PYG{p}{,}
+              \PYG{n}{buffer\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{100000}\PYG{p}{,} \PYG{n}{target\PYGZus{}update}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{,}
+              \PYG{n}{epsilon\PYGZus{}start}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{n}{epsilon\PYGZus{}end}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{,}
+              \PYG{n}{epsilon\PYGZus{}decay}\PYG{o}{=}\PYG{l+m+mf}{0.995}\PYG{p}{):}
+    \PYG{n}{env} \PYG{o}{=} \PYG{n}{gym}\PYG{o}{.}\PYG{n}{make}\PYG{p}{(}\PYG{n}{env\PYGZus{}name}\PYG{p}{)}
+    \PYG{n}{obs\PYGZus{}dim} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{observation\PYGZus{}space}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{n}{n\PYGZus{}actions} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{n}
+
+    \PYG{n}{q\PYGZus{}net} \PYG{o}{=} \PYG{n}{DQN}\PYG{p}{(}\PYG{n}{obs\PYGZus{}dim}\PYG{p}{,} \PYG{n}{n\PYGZus{}actions}\PYG{p}{)}
+    \PYG{n}{target\PYGZus{}net} \PYG{o}{=} \PYG{n}{DQN}\PYG{p}{(}\PYG{n}{obs\PYGZus{}dim}\PYG{p}{,} \PYG{n}{n\PYGZus{}actions}\PYG{p}{)}
+    \PYG{n}{target\PYGZus{}net}\PYG{o}{.}\PYG{n}{load\PYGZus{}state\PYGZus{}dict}\PYG{p}{(}\PYG{n}{q\PYGZus{}net}\PYG{o}{.}\PYG{n}{state\PYGZus{}dict}\PYG{p}{())}
+    \PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{q\PYGZus{}net}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr}\PYG{p}{)}
+    \PYG{n}{buffer} \PYG{o}{=} \PYG{n}{ReplayBuffer}\PYG{p}{(}\PYG{n}{buffer\PYGZus{}size}\PYG{p}{)}
+    \PYG{n}{epsilon} \PYG{o}{=} \PYG{n}{epsilon\PYGZus{}start}
+
+    \PYG{k}{for} \PYG{n}{ep} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}episodes}\PYG{p}{):}
+        \PYG{n}{state}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{reset}\PYG{p}{()}
+        \PYG{n}{total\PYGZus{}reward} \PYG{o}{=} \PYG{l+m+mi}{0}
+        \PYG{n}{done} \PYG{o}{=} \PYG{k+kc}{False}
+
+        \PYG{k}{while} \PYG{o+ow}{not} \PYG{n}{done}\PYG{p}{:}
+            \PYG{c+c1}{\PYGZsh{} Epsilon\PYGZhy{}greedy}
+            \PYG{k}{if} \PYG{n}{random}\PYG{o}{.}\PYG{n}{random}\PYG{p}{()} \PYG{o}{\PYGZlt{}} \PYG{n}{epsilon}\PYG{p}{:}
+                \PYG{n}{action} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{()}
+            \PYG{k}{else}\PYG{p}{:}
+                \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+                    \PYG{n}{q\PYGZus{}vals} \PYG{o}{=} \PYG{n}{q\PYGZus{}net}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{state}\PYG{p}{))}
+                    \PYG{n}{action} \PYG{o}{=} \PYG{n}{q\PYGZus{}vals}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+
+            \PYG{n}{next\PYGZus{}state}\PYG{p}{,} \PYG{n}{reward}\PYG{p}{,} \PYG{n}{terminated}\PYG{p}{,} \PYG{n}{truncated}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{step}\PYG{p}{(}\PYG{n}{action}\PYG{p}{)}
+            \PYG{n}{done} \PYG{o}{=} \PYG{n}{terminated} \PYG{o+ow}{or} \PYG{n}{truncated}
+            \PYG{n}{buffer}\PYG{o}{.}\PYG{n}{push}\PYG{p}{(}\PYG{n}{state}\PYG{p}{,} \PYG{n}{action}\PYG{p}{,} \PYG{n}{reward}\PYG{p}{,} \PYG{n}{next\PYGZus{}state}\PYG{p}{,} \PYG{n}{terminated}\PYG{p}{)}
+            \PYG{n}{state} \PYG{o}{=} \PYG{n}{next\PYGZus{}state}
+            \PYG{n}{total\PYGZus{}reward} \PYG{o}{+=} \PYG{n}{reward}
+
+            \PYG{c+c1}{\PYGZsh{} Entrainement}
+            \PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{buffer}\PYG{p}{)} \PYG{o}{\PYGZgt{}=} \PYG{n}{batch\PYGZus{}size}\PYG{p}{:}
+                \PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{s2}\PYG{p}{,} \PYG{n}{d} \PYG{o}{=} \PYG{n}{buffer}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{n}{batch\PYGZus{}size}\PYG{p}{)}
+                \PYG{n}{s\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{s}\PYG{p}{)}
+                \PYG{n}{a\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{LongTensor}\PYG{p}{(}\PYG{n}{a}\PYG{p}{)}
+                \PYG{n}{r\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{r}\PYG{p}{)}
+                \PYG{n}{s2\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{s2}\PYG{p}{)}
+                \PYG{n}{d\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{d}\PYG{p}{)}
+
+                \PYG{n}{q\PYGZus{}values} \PYG{o}{=} \PYG{n}{q\PYGZus{}net}\PYG{p}{(}\PYG{n}{s\PYGZus{}t}\PYG{p}{)}\PYG{o}{.}\PYG{n}{gather}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{a\PYGZus{}t}\PYG{o}{.}\PYG{n}{unsqueeze}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}\PYG{o}{.}\PYG{n}{squeeze}\PYG{p}{()}
+                \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+                    \PYG{n}{next\PYGZus{}q} \PYG{o}{=} \PYG{n}{target\PYGZus{}net}\PYG{p}{(}\PYG{n}{s2\PYGZus{}t}\PYG{p}{)}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)[}\PYG{l+m+mi}{0}\PYG{p}{]}
+                    \PYG{n}{targets} \PYG{o}{=} \PYG{n}{r\PYGZus{}t} \PYG{o}{+} \PYG{n}{gamma} \PYG{o}{*} \PYG{n}{next\PYGZus{}q} \PYG{o}{*} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{d\PYGZus{}t}\PYG{p}{)}
+
+                \PYG{n}{loss} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{MSELoss}\PYG{p}{()(}\PYG{n}{q\PYGZus{}values}\PYG{p}{,} \PYG{n}{targets}\PYG{p}{)}
+                \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+                \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+                \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+        \PYG{n}{epsilon} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{epsilon\PYGZus{}end}\PYG{p}{,} \PYG{n}{epsilon} \PYG{o}{*} \PYG{n}{epsilon\PYGZus{}decay}\PYG{p}{)}
+        \PYG{k}{if} \PYG{n}{ep} \PYG{o}{\PYGZpc{}} \PYG{n}{target\PYGZus{}update} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{:}
+            \PYG{n}{target\PYGZus{}net}\PYG{o}{.}\PYG{n}{load\PYGZus{}state\PYGZus{}dict}\PYG{p}{(}\PYG{n}{q\PYGZus{}net}\PYG{o}{.}\PYG{n}{state\PYGZus{}dict}\PYG{p}{())}
+
+        \PYG{k}{if} \PYG{n}{ep} \PYG{o}{\PYGZpc{}} \PYG{l+m+mi}{50} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{:}
+            \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Episode }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ep}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Reward: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{total\PYGZus{}reward}\PYG{l+s+si}{:}\PYG{l+s+s2}{.0f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+                  \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Epsilon: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{epsilon}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{q\PYGZus{}net}
+
+\PYG{n}{q\PYGZus{}net} \PYG{o}{=} \PYG{n}{train\PYGZus{}dqn}\PYG{p}{()}
+\end{MintedVerbatim}

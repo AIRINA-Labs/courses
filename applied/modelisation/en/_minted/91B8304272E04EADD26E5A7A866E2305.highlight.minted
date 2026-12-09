@@ -1,0 +1,28 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.integrate}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{solve\PYGZus{}ivp}
+
+\PYG{n}{N} \PYG{o}{=} \PYG{l+m+mi}{10000}
+\PYG{n}{beta}\PYG{p}{,} \PYG{n}{gamma} \PYG{o}{=} \PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{l+m+mf}{0.1}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{sir\PYGZus{}vacc}\PYG{p}{(}\PYG{n}{t}\PYG{p}{,} \PYG{n}{y}\PYG{p}{):}
+    \PYG{n}{S}\PYG{p}{,} \PYG{n}{I}\PYG{p}{,} \PYG{n}{R} \PYG{o}{=} \PYG{n}{y}
+    \PYG{k}{return} \PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{n}{beta}\PYG{o}{*}\PYG{n}{S}\PYG{o}{*}\PYG{n}{I}\PYG{o}{/}\PYG{n}{N}\PYG{p}{,} \PYG{n}{beta}\PYG{o}{*}\PYG{n}{S}\PYG{o}{*}\PYG{n}{I}\PYG{o}{/}\PYG{n}{N} \PYG{o}{\PYGZhy{}} \PYG{n}{gamma}\PYG{o}{*}\PYG{n}{I}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{*}\PYG{n}{I}\PYG{p}{]}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{12}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{))}
+\PYG{n}{vaccination\PYGZus{}rates} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{l+m+mf}{0.6}\PYG{p}{,} \PYG{l+m+mf}{0.75}\PYG{p}{]}
+
+\PYG{k}{for} \PYG{n}{ax}\PYG{p}{,} \PYG{n}{p} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{axes}\PYG{o}{.}\PYG{n}{flat}\PYG{p}{,} \PYG{n}{vaccination\PYGZus{}rates}\PYG{p}{):}
+    \PYG{n}{S0} \PYG{o}{=} \PYG{n}{N} \PYG{o}{*} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{p}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{10}
+    \PYG{n}{R0\PYGZus{}init} \PYG{o}{=} \PYG{n}{N} \PYG{o}{*} \PYG{n}{p}
+    \PYG{n}{I0} \PYG{o}{=} \PYG{l+m+mi}{10}
+    \PYG{n}{sol} \PYG{o}{=} \PYG{n}{solve\PYGZus{}ivp}\PYG{p}{(}\PYG{n}{sir\PYGZus{}vacc}\PYG{p}{,} \PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{200}\PYG{p}{],} \PYG{p}{[}\PYG{n}{S0}\PYG{p}{,} \PYG{n}{I0}\PYG{p}{,} \PYG{n}{R0\PYGZus{}init}\PYG{p}{],}
+                    \PYG{n}{t\PYGZus{}eval}\PYG{o}{=}\PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{200}\PYG{p}{,} \PYG{l+m+mi}{500}\PYG{p}{))}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{sol}\PYG{o}{.}\PYG{n}{t}\PYG{p}{,} \PYG{n}{sol}\PYG{o}{.}\PYG{n}{y}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],} \PYG{l+s+s1}{\PYGZsq{}r\PYGZhy{}\PYGZsq{}}\PYG{p}{,} \PYG{n}{lw}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}p = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p}\PYG{l+s+si}{:}\PYG{l+s+s1}{.0\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{\PYGZdl{}, \PYGZdl{}I\PYGZus{}}\PYG{l+s+se}{\PYGZob{}\PYGZob{}\PYGZbs{}\PYGZbs{}}\PYG{l+s+s1}{max}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}\PYG{l+s+s1}{ = }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{sol}\PYG{o}{.}\PYG{n}{y}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{])}\PYG{l+s+si}{:}\PYG{l+s+s1}{.0f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{\PYGZdl{}\PYGZsq{}}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xlabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Time\PYGZsq{}}\PYG{p}{);} \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}ylabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}I(t)\PYGZdl{}\PYGZsq{}}\PYG{p}{)}
+
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{suptitle}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}Effect of Vaccination (\PYGZdl{}}\PYG{l+s+se}{\PYGZbs{}\PYGZbs{}}\PYG{l+s+s1}{mathcal}\PYG{l+s+se}{\PYGZob{}\PYGZob{}}\PYG{l+s+s1}{R}\PYG{l+s+se}{\PYGZcb{}\PYGZcb{}}\PYG{l+s+s1}{\PYGZus{}0 = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{beta}\PYG{o}{/}\PYG{n}{gamma}\PYG{l+s+si}{:}\PYG{l+s+s1}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{\PYGZdl{})\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{();} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}vaccination.pdf\PYGZsq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+         Deceased  Survived  Total
+sex
+female       81        233    314
+male        468        109    577
+Total       549        342    891
+
+Correlation Matrix:
+          survived  pclass    age  sibsp  parch   fare
+survived      1.00   \PYGZhy{}0.34  \PYGZhy{}0.08  \PYGZhy{}0.04   0.08   0.26
+pclass       \PYGZhy{}0.34    1.00  \PYGZhy{}0.37   0.08   0.02  \PYGZhy{}0.55
+age          \PYGZhy{}0.08   \PYGZhy{}0.37   1.00  \PYGZhy{}0.31  \PYGZhy{}0.19   0.10
+fare          0.26   \PYGZhy{}0.55   0.10  \PYGZhy{}0.24   0.22   1.00
+\end{MintedVerbatim}

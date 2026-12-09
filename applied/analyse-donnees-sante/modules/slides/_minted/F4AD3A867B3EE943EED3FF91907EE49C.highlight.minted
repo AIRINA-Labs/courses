@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Range checks}
+\PYG{n}{ranges} \PYG{o}{=} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{120}\PYG{p}{),} \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{60}\PYG{p}{,} \PYG{l+m+mi}{300}\PYG{p}{),}
+          \PYG{l+s+s2}{\PYGZdq{}hba1c\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mf}{2.0}\PYG{p}{,} \PYG{l+m+mf}{20.0}\PYG{p}{),} \PYG{l+s+s2}{\PYGZdq{}bmi\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{80}\PYG{p}{)\PYGZcb{}}
+
+\PYG{k}{for} \PYG{n}{col}\PYG{p}{,} \PYG{p}{(}\PYG{n}{low}\PYG{p}{,} \PYG{n}{high}\PYG{p}{)} \PYG{o+ow}{in} \PYG{n}{ranges}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n}{out} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[(}\PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]} \PYG{o}{\PYGZlt{}} \PYG{n}{low}\PYG{p}{)} \PYG{o}{|} \PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]} \PYG{o}{\PYGZgt{}} \PYG{n}{high}\PYG{p}{)]}
+    \PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{out}\PYG{p}{)} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}WARNING: }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{out}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ values in \PYGZdq{}}
+              \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}\PYGZsq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{col}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZsq{} outside [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{low}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{high}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Cross\PYGZhy{}field: diastolic \PYGZlt{} systolic}
+\PYG{n}{bp\PYGZus{}errors} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}diastolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}=} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{]]}
+\end{MintedVerbatim}

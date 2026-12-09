@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Statistique de test: écart\PYGZhy{}type des données}
+\PYG{n}{T\PYGZus{}obs} \PYG{o}{=} \PYG{n}{data}\PYG{o}{.}\PYG{n}{std}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Simuler des répliques}
+\PYG{n}{T\PYGZus{}rep} \PYG{o}{=} \PYG{p}{[]}
+\PYG{n}{mu\PYGZus{}samples} \PYG{o}{=} \PYG{n}{trace}\PYG{o}{.}\PYG{n}{posterior}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}mu\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{values}\PYG{o}{.}\PYG{n}{flatten}\PYG{p}{()}
+\PYG{n}{sigma\PYGZus{}samples} \PYG{o}{=} \PYG{n}{trace}\PYG{o}{.}\PYG{n}{posterior}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}sigma\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{values}\PYG{o}{.}\PYG{n}{flatten}\PYG{p}{()}
+\PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{mu\PYGZus{}samples}\PYG{p}{)):}
+    \PYG{n}{x\PYGZus{}rep} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{n}{mu\PYGZus{}samples}\PYG{p}{[}\PYG{n}{i}\PYG{p}{],}
+                              \PYG{n}{sigma\PYGZus{}samples}\PYG{p}{[}\PYG{n}{i}\PYG{p}{],} \PYG{n}{n}\PYG{p}{)}
+    \PYG{n}{T\PYGZus{}rep}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{x\PYGZus{}rep}\PYG{o}{.}\PYG{n}{std}\PYG{p}{())}
+\PYG{n}{T\PYGZus{}rep} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{(}\PYG{n}{T\PYGZus{}rep}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} p\PYGZhy{}valeur prédictive}
+\PYG{n}{p\PYGZus{}B} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{T\PYGZus{}rep} \PYG{o}{\PYGZgt{}=} \PYG{n}{T\PYGZus{}obs}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}T(x\PYGZus{}obs) = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{T\PYGZus{}obs}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}p\PYGZhy{}valeur prédictive = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}B}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Visualisation}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{figure}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{))}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{hist}\PYG{p}{(}\PYG{n}{T\PYGZus{}rep}\PYG{p}{,} \PYG{n}{bins}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{n}{density}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{,}
+         \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}T(x\PYGZus{}rep)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{axvline}\PYG{p}{(}\PYG{n}{T\PYGZus{}obs}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}red\PYGZdq{}}\PYG{p}{,}
+            \PYG{n}{label}\PYG{o}{=}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}T(x\PYGZus{}obs) = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{T\PYGZus{}obs}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{xlabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Écart\PYGZhy{}type\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{ylabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Densité\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}p\PYGZhy{}valeur prédictive = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}B}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ppc\PYGZus{}pvalue.pdf\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

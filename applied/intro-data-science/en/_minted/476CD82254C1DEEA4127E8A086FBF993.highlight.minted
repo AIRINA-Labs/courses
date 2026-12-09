@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+             Missing  Percentage
+age              177        19.9
+embarked           2         0.2
+deck             688        77.2
+embark\PYGZus{}town        2         0.2
+\end{MintedVerbatim}

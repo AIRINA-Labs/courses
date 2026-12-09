@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pymc}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pm}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{arviz}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{az}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+
+\PYG{c+c1}{\PYGZsh{} Bayesian model}
+\PYG{k}{with} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Model}\PYG{p}{()} \PYG{k}{as} \PYG{n}{model\PYGZus{}test}\PYG{p}{:}
+    \PYG{n}{mu} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}mu\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}
+    \PYG{n}{y} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}y\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu}\PYG{o}{=}\PYG{n}{mu}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{n}{sigma}\PYG{p}{,}
+                  \PYG{n}{observed}\PYG{o}{=}\PYG{n}{data}\PYG{p}{)}
+    \PYG{n}{trace} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{l+m+mi}{3000}\PYG{p}{,} \PYG{n}{random\PYGZus{}seed}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} HDI and ROPE}
+\PYG{n}{hdi} \PYG{o}{=} \PYG{n}{az}\PYG{o}{.}\PYG{n}{hdi}\PYG{p}{(}\PYG{n}{trace}\PYG{p}{,} \PYG{n}{var\PYGZus{}names}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}mu\PYGZdq{}}\PYG{p}{],} \PYG{n}{hdi\PYGZus{}prob}\PYG{o}{=}\PYG{l+m+mf}{0.95}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}95\PYGZpc{} HDI for mu:\PYGZdq{}}\PYG{p}{,} \PYG{n}{hdi}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} ROPE test}
+\PYG{n}{rope} \PYG{o}{=} \PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{l+m+mf}{0.1}\PYG{p}{]}
+\PYG{n}{az}\PYG{o}{.}\PYG{n}{plot\PYGZus{}posterior}\PYG{p}{(}\PYG{n}{trace}\PYG{p}{,} \PYG{n}{var\PYGZus{}names}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}mu\PYGZdq{}}\PYG{p}{],}
+                 \PYG{n}{rope}\PYG{o}{=}\PYG{n}{rope}\PYG{p}{,} \PYG{n}{ref\PYGZus{}val}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{,}
+                 \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{))}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}rope\PYGZus{}test.pdf\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Proportion of posterior in ROPE}
+\PYG{n}{mu\PYGZus{}samples} \PYG{o}{=} \PYG{n}{trace}\PYG{o}{.}\PYG{n}{posterior}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}mu\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{values}\PYG{o}{.}\PYG{n}{flatten}\PYG{p}{()}
+\PYG{n}{in\PYGZus{}rope} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{((}\PYG{n}{mu\PYGZus{}samples} \PYG{o}{\PYGZgt{}=} \PYG{n}{rope}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{])} \PYG{o}{\PYGZam{}}
+                   \PYG{p}{(}\PYG{n}{mu\PYGZus{}samples} \PYG{o}{\PYGZlt{}=} \PYG{n}{rope}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}P(mu in ROPE | data) = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{in\PYGZus{}rope}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

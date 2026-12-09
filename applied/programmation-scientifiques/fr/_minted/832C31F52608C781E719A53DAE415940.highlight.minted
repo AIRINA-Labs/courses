@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Conditions multiples : d\PYGZbs{}\PYGZca{}iners du dimanche avec pourboire \PYGZgt{} 5 €}
+\PYG{n}{filtre} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[(}\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}day\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}Sun\PYGZdq{}}\PYG{p}{)} \PYG{o}{\PYGZam{}} \PYG{p}{(}\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}tip\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{5}\PYG{p}{)]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Nombre de r}\PYG{l+s+se}{\PYGZbs{}\PYGZsq{}}\PYG{l+s+s2}{esultats : }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{filtre}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{filtre}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}bill\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}tip\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}day\PYGZdq{}}\PYG{p}{]]}\PYG{o}{.}\PYG{n}{head}\PYG{p}{())}
+\end{MintedVerbatim}

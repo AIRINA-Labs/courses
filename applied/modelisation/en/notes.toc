@@ -1,0 +1,117 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}The Modelling Process}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}What Is a Mathematical Model?}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Steps in the Modelling Process}{5}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Classification of Models}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Fundamental Construction Principles}{7}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Conservation Laws}{7}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Constitutive Laws}{7}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Variational Principles}{7}{subsection.1.4.3}%
+\contentsline {section}{\numberline {1.5}Qualities of a Good Model}{8}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Sensitivity and Uncertainty}{8}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Fitting Models to Data}{9}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Complete Example: Cooling of a Cup of Coffee}{10}{section.1.8}%
+\contentsline {paragraph}{Step 1: Observation.}{10}{section*.11}%
+\contentsline {paragraph}{Step 2: Assumptions.}{10}{section*.12}%
+\contentsline {paragraph}{Step 3: Model.}{10}{section*.13}%
+\contentsline {paragraph}{Step 4: Solution.}{10}{section*.14}%
+\contentsline {paragraph}{Step 5: Validation.}{10}{section*.15}%
+\contentsline {section}{\numberline {1.9}Limitations and Common Pitfalls}{11}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercises}{11}{section.1.10}%
+\contentsline {chapter}{\numberline {2}Dimensional Analysis and Scaling}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction}{13}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Dimensions and Units}{14}{section.2.2}%
+\contentsline {section}{\numberline {2.3}The Buckingham $\Pi $ Theorem}{14}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Practical Procedure}{14}{subsection.2.3.1}%
+\contentsline {section}{\numberline {2.4}Non-dimensionalisation of Equations}{15}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Scaling Laws and Similitude}{16}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Application: Diffusion Equation}{16}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Regular Perturbations and Orders of Magnitude}{17}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Order-of-Magnitude Analysis}{18}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercises}{18}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Population Dynamics Models}{19}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{19}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Exponential Growth: The Malthus Model}{20}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Logistic Growth: The Verhulst Model}{20}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Qualitative Analysis}{21}{subsection.3.3.1}%
+\contentsline {section}{\numberline {3.4}The Lotka--Volterra Predator--Prey Model}{22}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Equilibria}{22}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Linear Stability}{22}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}First Integral and Closed Trajectories}{23}{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}Extensions of the Lotka--Volterra Model}{24}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Holling Functional Response}{24}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Interspecific Competition}{24}{subsection.3.5.2}%
+\contentsline {section}{\numberline {3.6}Discrete Models: Beverton--Holt Equation}{25}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Limitations of Population Models}{25}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercises}{25}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Epidemiological Models}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction}{27}{section.4.1}%
+\contentsline {section}{\numberline {4.2}The Kermack--McKendrick SIR Model}{27}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Model Derivation}{28}{subsection.4.2.1}%
+\contentsline {section}{\numberline {4.3}The Basic Reproduction Number $\mathcal {R}_0$}{28}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Qualitative Analysis of the SIR Model}{29}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Reduction to Two Equations}{29}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Final Size of the Epidemic}{29}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Vaccination and Herd Immunity}{30}{section.4.5}%
+\contentsline {section}{\numberline {4.6}The SEIR Model}{31}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Extensions and Advanced Models}{32}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}SIR with Demography}{32}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}SIRS Model (Waning Immunity)}{32}{subsection.4.7.2}%
+\contentsline {section}{\numberline {4.8}Fitting to Real Data}{32}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Limitations of Compartmental Models}{33}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercises}{33}{section.4.10}%
+\contentsline {chapter}{\numberline {5}Discrete Dynamical Systems and Chaos}{35}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Introduction}{35}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Iterations and Orbits}{35}{section.5.2}%
+\contentsline {section}{\numberline {5.3}The Logistic Map}{36}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Fixed Points}{36}{subsection.5.3.1}%
+\contentsline {section}{\numberline {5.4}Period-Doubling Cascade}{37}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Deterministic Chaos}{37}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Lyapunov Exponents}{38}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Periodic Windows}{39}{section.5.7}%
+\contentsline {section}{\numberline {5.8}The H\'enon Map}{39}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Continuous-Time Chaos: The Lorenz System}{40}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Exercises}{40}{section.5.10}%
+\contentsline {chapter}{\numberline {6}Diffusion and Transport Models}{43}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Introduction}{43}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Fick's Law and the Diffusion Equation}{44}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Boundary Conditions}{44}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Finite Difference Methods}{45}{section.6.4}%
+\contentsline {section}{\numberline {6.5}The Advection-Diffusion Equation}{46}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Diffusion in Higher Dimensions}{46}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Reaction-Diffusion Models}{47}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Turing Patterns}{48}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercises}{48}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Economic and Financial Models}{49}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Introduction}{49}{section.7.1}%
+\contentsline {section}{\numberline {7.2}The Solow Growth Model}{49}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Per-Capita Capital}{50}{subsection.7.2.1}%
+\contentsline {section}{\numberline {7.3}Supply-Demand Equilibrium}{51}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Cobweb Model}{51}{subsection.7.3.1}%
+\contentsline {section}{\numberline {7.4}The Black--Scholes Model}{51}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Monte Carlo Simulation}{52}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Markowitz Portfolio Optimisation}{53}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Leontief Input-Output Model}{53}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Limitations of Financial Models}{54}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Exercises}{54}{section.7.9}%
+\contentsline {chapter}{\numberline {8}Optimization and Variational Models}{55}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Introduction}{55}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Linear Programming}{55}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Unconstrained Nonlinear Optimisation}{56}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Constrained Optimisation: KKT Conditions}{57}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Calculus of Variations}{58}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Isoperimetric Problems}{59}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercises}{60}{section.8.7}%
+\contentsline {chapter}{\numberline {9}Stochastic Models}{61}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Birth-Death Processes}{61}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Queueing Theory}{62}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Random Walks}{63}{section.9.3}%
+\contentsline {section}{\numberline {9.4}The Gillespie Algorithm}{63}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Monte Carlo Simulation}{64}{section.9.5}%
+\contentsline {chapter}{\numberline {10}Case Studies and Projects}{67}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Epidemiological Modeling: SIR and SEIR}{67}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Population Dynamics: Lotka--Volterra}{69}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Traffic Flow Models}{69}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Introduction to Climate Modeling}{70}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Model Comparison and Validation}{70}{section.10.5}%

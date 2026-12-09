@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn.functional}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{F}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{generate\PYGZus{}top\PYGZus{}p}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{n}{input\PYGZus{}ids}\PYG{p}{,} \PYG{n}{max\PYGZus{}new\PYGZus{}tokens}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{n}{temperature}\PYG{o}{=}\PYG{l+m+mf}{0.8}\PYG{p}{,}
+                   \PYG{n}{top\PYGZus{}p}\PYG{o}{=}\PYG{l+m+mf}{0.9}\PYG{p}{):}
+    \PYG{n}{generated} \PYG{o}{=} \PYG{n}{input\PYGZus{}ids}\PYG{o}{.}\PYG{n}{clone}\PYG{p}{()}
+    \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{max\PYGZus{}new\PYGZus{}tokens}\PYG{p}{):}
+        \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+            \PYG{n}{outputs} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{n}{generated}\PYG{p}{)}
+            \PYG{n}{logits} \PYG{o}{=} \PYG{n}{outputs}\PYG{o}{.}\PYG{n}{logits}\PYG{p}{[:,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{p}{:]} \PYG{o}{/} \PYG{n}{temperature}
+
+        \PYG{c+c1}{\PYGZsh{} Top\PYGZhy{}p filtering}
+        \PYG{n}{sorted\PYGZus{}logits}\PYG{p}{,} \PYG{n}{sorted\PYGZus{}indices} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{sort}\PYG{p}{(}\PYG{n}{logits}\PYG{p}{,} \PYG{n}{descending}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+        \PYG{n}{cumulative\PYGZus{}probs} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cumsum}\PYG{p}{(}\PYG{n}{F}\PYG{o}{.}\PYG{n}{softmax}\PYG{p}{(}\PYG{n}{sorted\PYGZus{}logits}\PYG{p}{,} \PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{),} \PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{n}{mask} \PYG{o}{=} \PYG{n}{cumulative\PYGZus{}probs} \PYG{o}{\PYGZhy{}} \PYG{n}{F}\PYG{o}{.}\PYG{n}{softmax}\PYG{p}{(}\PYG{n}{sorted\PYGZus{}logits}\PYG{p}{,} \PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{\PYGZgt{}=} \PYG{n}{top\PYGZus{}p}
+        \PYG{n}{sorted\PYGZus{}logits}\PYG{p}{[}\PYG{n}{mask}\PYG{p}{]} \PYG{o}{=} \PYG{n+nb}{float}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}\PYGZhy{}inf\PYGZsq{}}\PYG{p}{)}
+        \PYG{n}{logits}\PYG{o}{.}\PYG{n}{scatter\PYGZus{}}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{sorted\PYGZus{}indices}\PYG{p}{,} \PYG{n}{sorted\PYGZus{}logits}\PYG{p}{)}
+
+        \PYG{n}{probs} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{softmax}\PYG{p}{(}\PYG{n}{logits}\PYG{p}{,} \PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{n}{next\PYGZus{}token} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{multinomial}\PYG{p}{(}\PYG{n}{probs}\PYG{p}{,} \PYG{n}{num\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{n}{generated} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cat}\PYG{p}{([}\PYG{n}{generated}\PYG{p}{,} \PYG{n}{next\PYGZus{}token}\PYG{p}{],} \PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+
+        \PYG{k}{if} \PYG{n}{next\PYGZus{}token}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()} \PYG{o}{==} \PYG{n}{tokenizer}\PYG{o}{.}\PYG{n}{eos\PYGZus{}token\PYGZus{}id}\PYG{p}{:}
+            \PYG{k}{break}
+    \PYG{k}{return} \PYG{n}{generated}
+\end{MintedVerbatim}

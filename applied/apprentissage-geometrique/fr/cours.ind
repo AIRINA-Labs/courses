@@ -1,0 +1,100 @@
+\begin{theindex}
+
+  \item \'equivariance SO(3), \hyperpage{69}
+
+  \indexspace
+
+  \item apprentissage auto-supervis\'e, \hyperpage{83}
+  \item apprentissage contrastif, \hyperpage{83}
+
+  \indexspace
+
+  \item classification 3D, \hyperpage{70}
+  \item complexe simplicial, \hyperpage{79}
+  \item convolution continue, \hyperpage{69}
+  \item Cora, \hyperpage{75}
+  \item CW Network, \hyperpage{79}
+
+  \indexspace
+
+  \item Deep Sets, \hyperpage{67}
+  \item diffusion riemannienne, \hyperpage{82}
+
+  \indexspace
+
+  \item expressivit\'e WL, \hyperpage{79}
+
+  \indexspace
+
+  \item features topologiques, \hyperpage{78}
+  \item filtration apprise, \hyperpage{80}
+
+  \indexspace
+
+  \item GNS, \hyperpage{75}
+  \item Graph Transformer, \hyperpage{82}
+  \item GraphCast, \hyperpage{76}
+  \item graphe mol\'eculaire, \hyperpage{73}
+
+  \indexspace
+
+  \item Hamiltonian GNN, \hyperpage{75}
+  \item homologie persistante, \hyperpage{77}
+
+  \indexspace
+
+  \item invariance par permutation, \hyperpage{67}
+
+  \indexspace
+
+  \item KPConv, \hyperpage{69}
+
+  \indexspace
+
+  \item message passing simplicial, \hyperpage{79}
+  \item mod\`ele de fondation, \hyperpage{81}
+
+  \indexspace
+
+  \item nuage de points, \hyperpage{67}
+
+  \indexspace
+
+  \item over-smoothing, \hyperpage{75}
+  \item over-squashing, \hyperpage{84}
+
+  \indexspace
+
+  \item PinSage, \hyperpage{75}
+  \item PointNet, \hyperpage{68}
+  \item PointNet++, \hyperpage{68}
+  \item pr\'ediction mol\'eculaire, \hyperpage{73}
+  \item probl\`emes ouverts, \hyperpage{84}
+
+  \indexspace
+
+  \item r\'eseau social, \hyperpage{74}
+
+  \indexspace
+
+  \item SchNet, \hyperpage{74}
+  \item segmentation s\'emantique, \hyperpage{70}
+  \item Set Abstraction, \hyperpage{69}
+  \item simulation physique, \hyperpage{75}
+  \item syst\`eme de recommandation, \hyperpage{75}
+
+  \indexspace
+
+  \item TDA, \hyperpage{77}
+  \item Tensor Field Networks, \hyperpage{70}
+  \item Transformer g\'eom\'etrique, \hyperpage{82}
+
+  \indexspace
+
+  \item universalit\'e mol\'eculaire, \hyperpage{74}
+
+  \indexspace
+
+  \item Weisfeiler-Leman, \hyperpage{79}
+
+\end{theindex}

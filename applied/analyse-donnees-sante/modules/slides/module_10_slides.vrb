@@ -1,0 +1,18 @@
+\frametitle{Today: get started}
+\textbf{Complete this checklist before you leave:}
+\begin{enumerate}
+  \item Choose your project (1--5 or custom)
+  \item Download dataset, run \texttt{.head()} and \texttt{.shape}
+  \item Write your research question in one sentence
+  \item List 3 planned visualizations and 1 statistical test
+  \item Identify potential data problems
+  \item Create your project folder:
+\begin{minted}{text}
+capstone_project/
+    data/raw/
+    data/cleaned/
+    notebooks/
+    figures/
+    report.pdf
+\end{minted}
+\end{enumerate}

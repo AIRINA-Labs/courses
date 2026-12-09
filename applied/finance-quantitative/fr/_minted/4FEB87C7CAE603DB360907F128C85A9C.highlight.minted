@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{implied\PYGZus{}vol}\PYG{p}{(}\PYG{n}{market\PYGZus{}price}\PYG{p}{,} \PYG{n}{S}\PYG{p}{,} \PYG{n}{K}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{option}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}call\PYGZsq{}}\PYG{p}{,}
+                \PYG{n}{tol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}8}\PYG{p}{,} \PYG{n}{max\PYGZus{}iter}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Volatilit\PYGZbs{}\PYGZsq{}e implicite par Newton\PYGZhy{}Raphson.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{sigma} \PYG{o}{=} \PYG{l+m+mf}{0.20}  \PYG{c+c1}{\PYGZsh{} initial guess}
+    \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{max\PYGZus{}iter}\PYG{p}{):}
+        \PYG{n}{price} \PYG{o}{=} \PYG{n}{bs\PYGZus{}price}\PYG{p}{(}\PYG{n}{S}\PYG{p}{,} \PYG{n}{K}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{,} \PYG{n}{option}\PYG{p}{)}
+        \PYG{n}{d1} \PYG{o}{=} \PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{S}\PYG{o}{/}\PYG{n}{K}\PYG{p}{)} \PYG{o}{+} \PYG{p}{(}\PYG{n}{r} \PYG{o}{+} \PYG{l+m+mf}{0.5}\PYG{o}{*}\PYG{n}{sigma}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{o}{*}\PYG{n}{T}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{sigma}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{T}\PYG{p}{))}
+        \PYG{n}{vega} \PYG{o}{=} \PYG{n}{S} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{T}\PYG{p}{)} \PYG{o}{*} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{pdf}\PYG{p}{(}\PYG{n}{d1}\PYG{p}{)}
+        \PYG{k}{if} \PYG{n}{vega} \PYG{o}{\PYGZlt{}} \PYG{l+m+mf}{1e\PYGZhy{}12}\PYG{p}{:}
+            \PYG{k}{break}
+        \PYG{n}{sigma} \PYG{o}{\PYGZhy{}=} \PYG{p}{(}\PYG{n}{price} \PYG{o}{\PYGZhy{}} \PYG{n}{market\PYGZus{}price}\PYG{p}{)} \PYG{o}{/} \PYG{n}{vega}
+        \PYG{k}{if} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{price} \PYG{o}{\PYGZhy{}} \PYG{n}{market\PYGZus{}price}\PYG{p}{)} \PYG{o}{\PYGZlt{}} \PYG{n}{tol}\PYG{p}{:}
+            \PYG{k}{return} \PYG{n}{sigma}
+    \PYG{k}{return} \PYG{n}{sigma}
+
+\PYG{c+c1}{\PYGZsh{} Exemple: retrouver sigma a partir d\PYGZsq{}un prix}
+\PYG{n}{C\PYGZus{}mkt} \PYG{o}{=} \PYG{n}{bs\PYGZus{}price}\PYG{p}{(}\PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{l+m+mf}{0.25}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}call\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{iv} \PYG{o}{=} \PYG{n}{implied\PYGZus{}vol}\PYG{p}{(}\PYG{n}{C\PYGZus{}mkt}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mf}{0.05}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Vol implicite retrouvee: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{iv}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

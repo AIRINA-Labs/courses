@@ -1,0 +1,168 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Préface}{2}{chapter*.1}%
+\contentsline {chapter}{Notations}{4}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Divisibilité et Algorithme d'Euclide}{12}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction historique}{12}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Divisibilité dans $\mathbb {Z}$}{12}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Division euclidienne}{13}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Plus grand commun diviseur}{14}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Algorithme d'Euclide}{15}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Identité de Bézout}{17}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Algorithme d'Euclide étendu}{18}{subsection.1.6.1}%
+\contentsline {section}{\numberline {1.7}Plus petit commun multiple}{19}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Entiers premiers entre eux et lemme de Gauss}{19}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Diagramme du treillis de divisibilité}{20}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Connexion avec la cryptographie~: le système RSA}{21}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Exercices}{21}{section.1.11}%
+\contentsline {section}{\numberline {1.12}Résumé du chapitre}{22}{section.1.12}%
+\contentsline {chapter}{\numberline {2}Nombres Premiers --- Infinité, Distribution, Crible d'Ératosthène}{23}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction historique}{23}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Définitions fondamentales}{23}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Le théorème fondamental de l'arithmétique}{24}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Infinitude des nombres premiers}{25}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Première preuve~: par l'absurde (Euclide)}{26}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Deuxième preuve~: par la divergence de $\DOTSB \sum@ \slimits@ 1/p$ (Euler)}{26}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Troisième preuve~: par les nombres de Fermat}{27}{subsection.2.4.3}%
+\contentsline {section}{\numberline {2.5}Le crible d'Ératosthène}{27}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Description de l'algorithme}{27}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Visualisation du crible}{28}{subsection.2.5.2}%
+\contentsline {section}{\numberline {2.6}La fonction de comptage $\pi (x)$}{28}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Le théorème des nombres premiers}{29}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Nombres premiers remarquables}{30}{section.2.8}%
+\contentsline {subsection}{\numberline {2.8.1}Nombres premiers de Mersenne}{30}{subsection.2.8.1}%
+\contentsline {subsection}{\numberline {2.8.2}Nombres premiers de Fermat}{30}{subsection.2.8.2}%
+\contentsline {subsection}{\numberline {2.8.3}Nombres premiers jumeaux et conjecture de Goldbach}{30}{subsection.2.8.3}%
+\contentsline {section}{\numberline {2.9}Visualisations}{31}{section.2.9}%
+\contentsline {subsection}{\numberline {2.9.1}Spirale d'Ulam}{31}{subsection.2.9.1}%
+\contentsline {subsection}{\numberline {2.9.2}Graphe de la fonction $\pi (x)$}{32}{subsection.2.9.2}%
+\contentsline {section}{\numberline {2.10}Connexions avec la cryptographie~: le système RSA}{32}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercices}{32}{section.2.11}%
+\contentsline {section}{\numberline {2.12}Résumé du chapitre}{33}{section.2.12}%
+\contentsline {chapter}{\numberline {3}Congruences et Arithmétique Modulaire}{35}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction historique}{35}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Définition et propriétés élémentaires}{35}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Arithmétique des congruences}{36}{section.3.3}%
+\contentsline {section}{\numberline {3.4}L'anneau $\mathbb {Z}/n\mathbb {Z}$}{37}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Visualisation de l'arithmétique modulaire}{38}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Congruences linéaires}{39}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Systèmes de congruences}{40}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Critères de divisibilité par congruences}{41}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Exponentiation modulaire rapide}{42}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Connexion avec la cryptographie}{42}{section.3.10}%
+\contentsline {section}{\numberline {3.11}Exercices}{43}{section.3.11}%
+\contentsline {section}{Résumé du chapitre}{43}{section*.4}%
+\contentsline {chapter}{\numberline {4}Théorèmes de Fermat, Euler et Wilson}{44}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction historique}{44}{section.4.1}%
+\contentsline {section}{\numberline {4.2}La fonction indicatrice d'Euler $\varphi (n)$}{44}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Le théorème d'Euler}{46}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Le petit théorème de Fermat}{46}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Applications du petit théorème de Fermat}{47}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Calcul de grandes puissances modulaires}{47}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Test de primalité de Fermat}{47}{subsection.4.5.2}%
+\contentsline {section}{\numberline {4.6}Le théorème de Wilson}{48}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Racines primitives}{49}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Ordre d'un élément}{49}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Définition et existence des racines primitives}{49}{subsection.4.7.2}%
+\contentsline {subsection}{\numberline {4.7.3}Dénombrement des racines primitives}{50}{subsection.4.7.3}%
+\contentsline {subsection}{\numberline {4.7.4}Visualisation du groupe multiplicatif $(\mathbb {Z}/p\mathbb {Z})^\times $}{51}{subsection.4.7.4}%
+\contentsline {section}{\numberline {4.8}Le cryptosystème RSA}{51}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Génération des clés}{51}{subsection.4.8.1}%
+\contentsline {subsection}{\numberline {4.8.2}Chiffrement et déchiffrement}{52}{subsection.4.8.2}%
+\contentsline {subsection}{\numberline {4.8.3}Preuve de correction}{52}{subsection.4.8.3}%
+\contentsline {subsection}{\numberline {4.8.4}Exemple numérique complet}{52}{subsection.4.8.4}%
+\contentsline {subsection}{\numberline {4.8.5}Considérations pratiques}{53}{subsection.4.8.5}%
+\contentsline {section}{\numberline {4.9}L'échange de clés de Diffie--Hellman}{53}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercices}{54}{section.4.10}%
+\contentsline {section}{Résumé du chapitre}{54}{section*.5}%
+\contentsline {chapter}{\numberline {5}Restes Chinois et Applications}{56}{chapter.5}%
+\contentsline {section}{Perspective historique}{56}{section*.6}%
+\contentsline {section}{\numberline {5.1}Systèmes de congruences simultanées}{56}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Le théorème des restes chinois}{57}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Exemples détaillés}{58}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Interprétation algébrique}{59}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Conséquences pour la fonction d'Euler}{60}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Applications}{60}{section.5.6}%
+\contentsline {subsection}{\numberline {5.6.1}Calcul calendaire}{60}{subsection.5.6.1}%
+\contentsline {subsection}{\numberline {5.6.2}Partage de secret}{60}{subsection.5.6.2}%
+\contentsline {subsection}{\numberline {5.6.3}Codes détecteurs d'erreurs}{61}{subsection.5.6.3}%
+\contentsline {subsection}{\numberline {5.6.4}Accélération CRT de RSA}{61}{subsection.5.6.4}%
+\contentsline {section}{\numberline {5.7}Exercices}{62}{section.5.7}%
+\contentsline {section}{Résumé du chapitre}{62}{section*.8}%
+\contentsline {chapter}{\numberline {6}Résidus Quadratiques et Réciprocité Quadratique}{63}{chapter.6}%
+\contentsline {section}{Perspective historique}{63}{section*.9}%
+\contentsline {section}{\numberline {6.1}Résidus quadratiques modulo un premier}{63}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Critère d'Euler}{64}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Le symbole de Legendre}{64}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Le lemme de Gauss}{65}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Premier supplément~: $\left (\frac {-1}{p}\right )$}{67}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Second supplément~: $\left (\frac {2}{p}\right )$}{67}{section.6.6}%
+\contentsline {section}{\numberline {6.7}La loi de réciprocité quadratique}{68}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Exemples de calcul du symbole de Legendre}{69}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Le symbole de Jacobi}{71}{section.6.9}%
+\contentsline {subsection}{\numberline {6.9.1}Calcul efficace du symbole de Jacobi}{72}{subsection.6.9.1}%
+\contentsline {section}{\numberline {6.10}Visualisation des résidus quadratiques}{72}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Connexion avec les formes quadratiques}{73}{section.6.11}%
+\contentsline {section}{\numberline {6.12}Exercices}{73}{section.6.12}%
+\contentsline {section}{Résumé du chapitre}{74}{section*.12}%
+\contentsline {chapter}{\numberline {7}Représentations par des Formes Quadratiques}{75}{chapter.7}%
+\contentsline {section}{Introduction historique}{75}{section*.13}%
+\contentsline {section}{\numberline {7.1}Formes quadratiques binaires}{75}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Sommes de deux carrés}{76}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Identité de Brahmagupta}{76}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Entiers de Gauss}{76}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}Théorème de Fermat sur les sommes de deux carrés}{78}{subsection.7.2.3}%
+\contentsline {subsection}{\numberline {7.2.4}Dénombrement des représentations}{78}{subsection.7.2.4}%
+\contentsline {subsection}{\numberline {7.2.5}Visualisation : points entiers sur des cercles}{79}{subsection.7.2.5}%
+\contentsline {section}{\numberline {7.3}Sommes de quatre carrés}{79}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Le problème de Waring}{81}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Formes ternaires et théorème de Legendre}{81}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Équivalence et réduction de formes}{81}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Exercices}{82}{section.7.7}%
+\contentsline {section}{Résumé du chapitre}{82}{section*.17}%
+\contentsline {chapter}{\numberline {8}Fonctions Arithmétiques}{84}{chapter.8}%
+\contentsline {section}{Introduction}{84}{section*.18}%
+\contentsline {section}{\numberline {8.1}Définitions et exemples fondamentaux}{84}{section.8.1}%
+\contentsline {section}{\numberline {8.2}L'indicatrice d'Euler $\varphi (n)$}{85}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Fonctions de diviseurs}{86}{section.8.3}%
+\contentsline {section}{\numberline {8.4}La fonction de Möbius $\mu (n)$}{87}{section.8.4}%
+\contentsline {section}{\numberline {8.5}La fonction de Liouville $\lambda (n)$}{88}{section.8.5}%
+\contentsline {section}{\numberline {8.6}La fonction de von Mangoldt $\Lambda (n)$}{88}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Le produit de Dirichlet}{89}{section.8.7}%
+\contentsline {subsection}{\numberline {8.7.1}Visualisation : treillis des diviseurs}{91}{subsection.8.7.1}%
+\contentsline {section}{\numberline {8.8}La formule d'inversion de Möbius}{91}{section.8.8}%
+\contentsline {subsection}{\numberline {8.8.1}Applications de l'inversion de Möbius}{92}{subsection.8.8.1}%
+\contentsline {subsection}{\numberline {8.8.2}Forme sommatoire de l'inversion de Möbius}{93}{subsection.8.8.2}%
+\contentsline {section}{\numberline {8.9}Introduction aux séries de Dirichlet}{93}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Tableau récapitulatif}{94}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Exemples de calcul}{94}{section.8.11}%
+\contentsline {section}{\numberline {8.12}Exercices}{95}{section.8.12}%
+\contentsline {section}{Résumé du chapitre}{96}{section*.22}%
+\contentsline {chapter}{\numberline {9}Introduction aux Nombres $p$-adiques}{97}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Introduction historique}{97}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Valuation $p$-adique}{97}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Valeur absolue $p$-adique}{98}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Métrique $p$-adique et convergence}{100}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Entiers $p$-adiques et corps $\mathbb {Q}_p$}{100}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Lemme de Hensel}{101}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Applications du lemme de Hensel}{103}{section.9.7}%
+\contentsline {subsection}{\numberline {9.7.1}Résolution de $x^2 = -1$ dans $\mathbb {Q}_5$}{103}{subsection.9.7.1}%
+\contentsline {subsection}{\numberline {9.7.2}Principe local-global}{103}{subsection.9.7.2}%
+\contentsline {section}{\numberline {9.8}Théorème d'Ostrowski}{104}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Exemples détaillés}{104}{section.9.9}%
+\contentsline {section}{\numberline {9.10}Résumé du chapitre}{105}{section.9.10}%
+\contentsline {section}{\numberline {9.11}Exercices}{105}{section.9.11}%
+\contentsline {chapter}{\numberline {10}Aperçu sur la Théorie Analytique des Nombres}{107}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Introduction historique}{107}{section.10.1}%
+\contentsline {section}{\numberline {10.2}La fonction zêta de Riemann}{107}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Produit eulérien}{108}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}Valeurs spéciales de $\zeta $}{109}{subsection.10.2.2}%
+\contentsline {section}{\numberline {10.3}$L$-fonctions de Dirichlet}{109}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Théorème de Dirichlet sur les progressions arithmétiques}{110}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Le théorème des nombres premiers}{110}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Fonctions de Tchebychev}{111}{section.10.6}%
+\contentsline {section}{\numberline {10.7}L'hypothèse de Riemann}{112}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Problèmes ouverts célèbres}{113}{section.10.8}%
+\contentsline {subsection}{\numberline {10.8.1}Conjecture de Goldbach}{114}{subsection.10.8.1}%
+\contentsline {subsection}{\numberline {10.8.2}Conjecture des nombres premiers jumeaux}{114}{subsection.10.8.2}%
+\contentsline {section}{\numberline {10.9}Résumé du chapitre}{114}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Exercices}{115}{section.10.10}%

@@ -1,0 +1,21 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Preface}{5}{chapter*.2}%
+\contentsline {chapter}{Notation and Conventions}{7}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Categories, Functors, and Natural Transformations}{9}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Categories}{9}{section.1.1}%
+\contentsline {section}{\numberline {1.2}First examples of categories}{10}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Small and locally small categories}{12}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Monomorphisms, epimorphisms, and isomorphisms}{12}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Initial and terminal objects}{14}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Functors}{15}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Faithful, full, and essentially surjective functors}{16}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Natural transformations}{17}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Functor categories}{19}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercises for Chapter~1}{21}{section.1.10}%
+\contentsline {chapter}{\numberline {2}Duality and the Dual Principle}{25}{chapter.2}%
+\contentsline {section}{\numberline {2.1}The opposite category}{25}{section.2.1}%
+\contentsline {section}{\numberline {2.2}The duality principle}{26}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Functors and duality}{27}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Concrete dualities}{28}{section.2.4}%
+\contentsline {section}{\numberline {2.5}The hom-functor in both variables}{29}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Exercises for Chapter~2}{30}{section.2.6}%

@@ -1,0 +1,224 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{D\'efinition}[chapter]
+\newtheorem{exemple}[definition]{Exemple}
+\newtheorem{exercice}{Exercice}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theoreme}[definition]{Th\'eor\`eme}
+\newtheorem{lemme}[definition]{Lemme}
+\newtheorem{corollaire}[definition]{Corollaire}
+
+\theoremstyle{remark}
+\newtheorem{remarque}[definition]{Remarque}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{formules}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Formules cl\'es},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bonnepratique}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Bonne pratique},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Sortie},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithme},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+% --- French guillemets ---
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+\newcommand{\indep}{\perp\!\!\!\perp}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  % Pale blue-grey background with a top navy band for the title
+  \fill[SteelBlue!8!white] (current page.south west) rectangle (current page.north east);
+  \fill[NavyBlue!92!black] (current page.north west) rectangle ([yshift=-7cm]current page.north east);
+  \fill[DarkOrange!85!black] ([yshift=-7cm]current page.north west) rectangle ([yshift=-7.25cm]current page.north east);
+  % Title in the navy band
+  \node[anchor=north west, text=white, font=\Huge\bfseries]
+    at ([xshift=1.2cm,yshift=-1.8cm]current page.north west) {Bases de Donn\'ees};
+  \node[anchor=north west, text=DarkOrange!40!white, font=\Large\itshape]
+    at ([xshift=1.25cm,yshift=-3.3cm]current page.north west) {Notes de Cours};
+  \node[anchor=north west, text=white!80!DarkOrange, font=\large\itshape]
+    at ([xshift=1.25cm,yshift=-4.6cm]current page.north west) {Yaé Ulrich Gaba};
+  \node[anchor=north west, text=white!65!DarkOrange, font=\normalsize]
+    at ([xshift=1.25cm,yshift=-5.4cm]current page.north west) {Licence L2 --- 2025--2026};
+  % ER diagram: three entities with PK / FK rows and relationship arrows
+  \begin{scope}[shift={([yshift=-2cm]current page.center)},
+                every path/.style={NavyBlue!70!black, line width=0.6pt, >=Stealth}]
+    \tikzset{
+      entity/.style={draw=NavyBlue!85!black, fill=white, line width=0.8pt,
+                     rounded corners=1pt, inner sep=0pt, minimum width=3.8cm},
+      head/.style={fill=NavyBlue!85!black, text=white, font=\bfseries\small,
+                   minimum width=3.8cm, minimum height=0.55cm, inner sep=2pt},
+      row/.style={font=\scriptsize\ttfamily, text=NavyBlue!40!black,
+                  minimum width=3.8cm, minimum height=0.4cm, inner sep=2pt},
+    }
+    % Entity: Utilisateur
+    \node[entity] (u) at (-5.5,0) {\begin{tabular}{@{}l@{}}
+        \tikz\node[head]{Utilisateur};\\
+        \tikz\node[row,fill=DarkOrange!15]{\textbf{PK} id\_utilisateur};\\
+        \tikz\node[row]{~~~~nom};\\
+        \tikz\node[row]{~~~~courriel};\end{tabular}};
+    % Entity: Commande (center)
+    \node[entity] (c) at (0,-0.3) {\begin{tabular}{@{}l@{}}
+        \tikz\node[head]{Commande};\\
+        \tikz\node[row,fill=DarkOrange!15]{\textbf{PK} id\_commande};\\
+        \tikz\node[row,fill=SteelBlue!18]{\textbf{FK} id\_utilisateur};\\
+        \tikz\node[row,fill=SteelBlue!18]{\textbf{FK} id\_produit};\\
+        \tikz\node[row]{~~~~date};\end{tabular}};
+    % Entity: Produit
+    \node[entity] (p) at (5.5,0) {\begin{tabular}{@{}l@{}}
+        \tikz\node[head]{Produit};\\
+        \tikz\node[row,fill=DarkOrange!15]{\textbf{PK} id\_produit};\\
+        \tikz\node[row]{~~~~libell\'e};\\
+        \tikz\node[row]{~~~~prix};\end{tabular}};
+    \draw[->, line width=1pt, DarkOrange!70!black] (u.east) -- node[above,font=\scriptsize,text=NavyBlue!60!black] {1\,:\,N~~passe} (c.west);
+    \draw[<-, line width=1pt, DarkOrange!70!black] (c.east) -- node[above,font=\scriptsize,text=NavyBlue!60!black] {N\,:\,1~~contient} (p.west);
+  \end{scope}
+  % Footer
+  \node[anchor=south west, text=NavyBlue!60!black, font=\small\itshape,
+        text width=11cm, align=left]
+    at ([xshift=1.2cm,yshift=1.6cm]current page.south west)
+    {\og Future users of large data banks must be protected from having to know how the data is organized in the machine. \fg\\[0.15em]
+     \normalfont\footnotesize --- E.~F. Codd, \emph{A Relational Model of Data for Large Shared Data Banks}, CACM (1970)};
+  \node[anchor=south, text=gray!70!black, font=\small]
+    at ([yshift=0.7cm]current page.south) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+
+
+\mainmatter
+
+\input{chapitres/preface}
+\input{chapitres/ch01_introduction}
+\input{chapitres/ch02_entite_relation}
+\input{chapitres/ch03_algebre}
+\input{chapitres/ch04_sql_base}
+\input{chapitres/ch05_jointures}
+\input{chapitres/ch06_agregation}
+\input{chapitres/ch07_normalisation}
+\input{chapitres/ch08_transactions}
+\input{chapitres/ch09_indexation}
+\input{chapitres/ch10_etl}
+\input{chapitres/ch11_nosql}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{elmasri} Elmasri, R. and Navathe, S.B., \emph{Fundamentals of Database Systems}, 7th ed., Pearson, 2015.
+\bibitem{kleppmann} Kleppmann, M., \emph{Designing Data-Intensive Applications}, O'Reilly, 2017.
+\bibitem{codd1970} Codd, E.F., ``A Relational Model of Data for Large Shared Data Banks,'' \emph{Communications of the ACM}, 13(6):377--387, 1970.
+\bibitem{brewer2000} Brewer, E.A., ``Towards Robust Distributed Systems,'' keynote, \emph{PODC 2000}.
+\bibitem{ramakrishnan} Ramakrishnan, R. and Gehrke, J., \emph{Database Management Systems}, 3rd ed., McGraw-Hill, 2003.
+\bibitem{date} Date, C.J., \emph{An Introduction to Database Systems}, 8th ed., Pearson, 2004.
+\bibitem{silberschatz} Silberschatz, A., Korth, H.F. and Sudarshan, S., \emph{Database System Concepts}, 7th ed., McGraw-Hill, 2020.
+\end{thebibliography}
+\printindex
+\end{document}

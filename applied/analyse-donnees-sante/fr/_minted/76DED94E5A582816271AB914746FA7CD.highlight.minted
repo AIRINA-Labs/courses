@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Charger les donnees Gapminder}
+\PYG{n}{url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/datasets/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}gapminder/main/data/gapminder.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{gapminder} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{)}
+\PYG{n}{recent} \PYG{o}{=} \PYG{n}{gapminder}\PYG{p}{[}\PYG{n}{gapminder}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}year\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+m+mi}{2007}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Creer des categories d\PYGZsq{}esperance de vie}
+\PYG{n}{recent} \PYG{o}{=} \PYG{n}{recent}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}
+\PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}le\PYGZus{}cat\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{cut}\PYG{p}{(}\PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}lifeExp\PYGZdq{}}\PYG{p}{],}
+                          \PYG{n}{bins}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{55}\PYG{p}{,} \PYG{l+m+mi}{70}\PYG{p}{,} \PYG{l+m+mi}{85}\PYG{p}{],}
+                          \PYG{n}{labels}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Basse (\PYGZlt{}55)\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Moyenne (55\PYGZhy{}70)\PYGZdq{}}\PYG{p}{,}
+                                  \PYG{l+s+s2}{\PYGZdq{}Elevee (\PYGZgt{}70)\PYGZdq{}}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} Tableau de frequences}
+\PYG{n}{freq} \PYG{o}{=} \PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}le\PYGZus{}cat\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{value\PYGZus{}counts}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sort\PYGZus{}index}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{freq}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Avec proportions}
+\PYG{n}{freq\PYGZus{}table} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}n\PYGZdq{}}\PYG{p}{:} \PYG{n}{freq}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}pct\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{n}{freq} \PYG{o}{/} \PYG{n}{freq}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{*} \PYG{l+m+mi}{100}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}cum\PYGZus{}pct\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{n}{freq}\PYG{o}{.}\PYG{n}{cumsum}\PYG{p}{()} \PYG{o}{/} \PYG{n}{freq}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{*} \PYG{l+m+mi}{100}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{p}{\PYGZcb{})}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{freq\PYGZus{}table}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,33 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{sarsa}\PYG{p}{(}\PYG{n}{env}\PYG{p}{,} \PYG{n}{n\PYGZus{}episodes}\PYG{o}{=}\PYG{l+m+mi}{5000}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,}
+          \PYG{n}{epsilon}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}SARSA tabulaire avec politique epsilon\PYGZhy{}gloutonne.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{nS} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{observation\PYGZus{}space}\PYG{o}{.}\PYG{n}{n}
+    \PYG{n}{nA} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{n}
+    \PYG{n}{Q} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{nS}\PYG{p}{,} \PYG{n}{nA}\PYG{p}{))}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{epsilon\PYGZus{}greedy}\PYG{p}{(}\PYG{n}{s}\PYG{p}{):}
+        \PYG{k}{if} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{random}\PYG{p}{()} \PYG{o}{\PYGZlt{}} \PYG{n}{epsilon}\PYG{p}{:}
+            \PYG{k}{return} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{()}
+        \PYG{k}{return} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{n}{Q}\PYG{p}{[}\PYG{n}{s}\PYG{p}{])}
+
+    \PYG{n}{rewards\PYGZus{}per\PYGZus{}episode} \PYG{o}{=} \PYG{p}{[]}
+    \PYG{k}{for} \PYG{n}{ep} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}episodes}\PYG{p}{):}
+        \PYG{n}{s}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{reset}\PYG{p}{()}
+        \PYG{n}{a} \PYG{o}{=} \PYG{n}{epsilon\PYGZus{}greedy}\PYG{p}{(}\PYG{n}{s}\PYG{p}{)}
+        \PYG{n}{total\PYGZus{}reward} \PYG{o}{=} \PYG{l+m+mi}{0}
+        \PYG{n}{done} \PYG{o}{=} \PYG{k+kc}{False}
+        \PYG{k}{while} \PYG{o+ow}{not} \PYG{n}{done}\PYG{p}{:}
+            \PYG{n}{s\PYGZus{}next}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{terminated}\PYG{p}{,} \PYG{n}{truncated}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{step}\PYG{p}{(}\PYG{n}{a}\PYG{p}{)}
+            \PYG{n}{done} \PYG{o}{=} \PYG{n}{terminated} \PYG{o+ow}{or} \PYG{n}{truncated}
+            \PYG{n}{a\PYGZus{}next} \PYG{o}{=} \PYG{n}{epsilon\PYGZus{}greedy}\PYG{p}{(}\PYG{n}{s\PYGZus{}next}\PYG{p}{)} \PYG{k}{if} \PYG{o+ow}{not} \PYG{n}{done} \PYG{k}{else} \PYG{l+m+mi}{0}
+            \PYG{c+c1}{\PYGZsh{} Mise a jour SARSA}
+            \PYG{n}{target} \PYG{o}{=} \PYG{n}{r} \PYG{o}{+} \PYG{n}{gamma} \PYG{o}{*} \PYG{n}{Q}\PYG{p}{[}\PYG{n}{s\PYGZus{}next}\PYG{p}{,} \PYG{n}{a\PYGZus{}next}\PYG{p}{]} \PYG{o}{*} \PYG{p}{(}\PYG{o+ow}{not} \PYG{n}{terminated}\PYG{p}{)}
+            \PYG{n}{Q}\PYG{p}{[}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{]} \PYG{o}{+=} \PYG{n}{alpha} \PYG{o}{*} \PYG{p}{(}\PYG{n}{target} \PYG{o}{\PYGZhy{}} \PYG{n}{Q}\PYG{p}{[}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{])}
+            \PYG{n}{s}\PYG{p}{,} \PYG{n}{a} \PYG{o}{=} \PYG{n}{s\PYGZus{}next}\PYG{p}{,} \PYG{n}{a\PYGZus{}next}
+            \PYG{n}{total\PYGZus{}reward} \PYG{o}{+=} \PYG{n}{r}
+        \PYG{n}{rewards\PYGZus{}per\PYGZus{}episode}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{total\PYGZus{}reward}\PYG{p}{)}
+
+    \PYG{n}{pi} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{n}{Q}\PYG{p}{,} \PYG{n}{axis}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{Q}\PYG{p}{,} \PYG{n}{pi}\PYG{p}{,} \PYG{n}{rewards\PYGZus{}per\PYGZus{}episode}
+\end{MintedVerbatim}

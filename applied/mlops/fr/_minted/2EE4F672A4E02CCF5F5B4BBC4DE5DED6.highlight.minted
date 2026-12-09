@@ -1,0 +1,39 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{ColumnMapping}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.report}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Report}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.metric\PYGZus{}preset}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{DataDriftPreset}\PYG{p}{,}
+    \PYG{n}{DataQualityPreset}\PYG{p}{,}
+    \PYG{n}{TargetDriftPreset}\PYG{p}{,}
+\PYG{p}{)}
+
+
+\PYG{c+c1}{\PYGZsh{} Charger les donnees}
+\PYG{n}{reference\PYGZus{}data} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}data/reference.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{current\PYGZus{}data} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}data/production\PYGZus{}week42.csv\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Definir le mapping des colonnes}
+\PYG{n}{column\PYGZus{}mapping} \PYG{o}{=} \PYG{n}{ColumnMapping}\PYG{p}{(}
+    \PYG{n}{target}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}label\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{prediction}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}prediction\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{numerical\PYGZus{}features}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}income\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}credit\PYGZus{}score\PYGZdq{}}\PYG{p}{],}
+    \PYG{n}{categorical\PYGZus{}features}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}region\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}product\PYGZus{}type\PYGZdq{}}\PYG{p}{],}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Creer le rapport de drift}
+\PYG{n}{drift\PYGZus{}report} \PYG{o}{=} \PYG{n}{Report}\PYG{p}{(}\PYG{n}{metrics}\PYG{o}{=}\PYG{p}{[}
+    \PYG{n}{DataDriftPreset}\PYG{p}{(),}
+    \PYG{n}{DataQualityPreset}\PYG{p}{(),}
+    \PYG{n}{TargetDriftPreset}\PYG{p}{(),}
+\PYG{p}{])}
+
+\PYG{n}{drift\PYGZus{}report}\PYG{o}{.}\PYG{n}{run}\PYG{p}{(}
+    \PYG{n}{reference\PYGZus{}data}\PYG{o}{=}\PYG{n}{reference\PYGZus{}data}\PYG{p}{,}
+    \PYG{n}{current\PYGZus{}data}\PYG{o}{=}\PYG{n}{current\PYGZus{}data}\PYG{p}{,}
+    \PYG{n}{column\PYGZus{}mapping}\PYG{o}{=}\PYG{n}{column\PYGZus{}mapping}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Sauvegarder en HTML}
+\PYG{n}{drift\PYGZus{}report}\PYG{o}{.}\PYG{n}{save\PYGZus{}html}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}reports/drift\PYGZus{}report\PYGZus{}week42.html\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

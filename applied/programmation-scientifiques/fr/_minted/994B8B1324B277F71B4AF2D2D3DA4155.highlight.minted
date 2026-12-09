@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{masses} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mf}{12.5}\PYG{p}{,} \PYG{l+m+mf}{8.3}\PYG{p}{,} \PYG{l+m+mf}{15.7}\PYG{p}{,} \PYG{l+m+mf}{10.2}\PYG{p}{]}
+
+\PYG{n}{masses}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{l+m+mf}{9.8}\PYG{p}{)}       \PYG{c+c1}{\PYGZsh{} ajouter à la fin}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Après append : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{masses}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{dernier} \PYG{o}{=} \PYG{n}{masses}\PYG{o}{.}\PYG{n}{pop}\PYG{p}{()}   \PYG{c+c1}{\PYGZsh{} retirer le dernier}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Retiré : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{dernier}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, liste : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{masses}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{masses}\PYG{o}{.}\PYG{n}{sort}\PYG{p}{()}            \PYG{c+c1}{\PYGZsh{} trier en place}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Trié : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{masses}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{masses}\PYG{o}{.}\PYG{n}{reverse}\PYG{p}{()}         \PYG{c+c1}{\PYGZsh{} inverser en place}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Inversé : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{masses}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

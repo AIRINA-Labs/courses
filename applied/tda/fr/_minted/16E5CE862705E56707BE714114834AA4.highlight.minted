@@ -1,0 +1,30 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{ripser}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{ripser}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{persim}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{bottleneck}
+
+\PYG{c+c1}{\PYGZsh{} Cercle exact}
+\PYG{n}{theta} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{pi}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{n}{endpoint}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{column\PYGZus{}stack}\PYG{p}{([}\PYG{n}{np}\PYG{o}{.}\PYG{n}{cos}\PYG{p}{(}\PYG{n}{theta}\PYG{p}{),} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sin}\PYG{p}{(}\PYG{n}{theta}\PYG{p}{)])}
+
+\PYG{c+c1}{\PYGZsh{} Versions bruitées avec epsilon croissant}
+\PYG{n}{epsilons} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{]}
+\PYG{n}{dgm\PYGZus{}X} \PYG{o}{=} \PYG{n}{ripser}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{maxdim}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)[}\PYG{l+s+s1}{\PYGZsq{}dgms\PYGZsq{}}\PYG{p}{]}
+
+\PYG{k}{for} \PYG{n}{eps} \PYG{o+ow}{in} \PYG{n}{epsilons}\PYG{p}{:}
+    \PYG{n}{noise} \PYG{o}{=} \PYG{n}{eps} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{o}{*}\PYG{n}{X}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{)}
+    \PYG{n}{X\PYGZus{}noisy} \PYG{o}{=} \PYG{n}{X} \PYG{o}{+} \PYG{n}{noise}
+    \PYG{n}{dgm\PYGZus{}Y} \PYG{o}{=} \PYG{n}{ripser}\PYG{p}{(}\PYG{n}{X\PYGZus{}noisy}\PYG{p}{,} \PYG{n}{maxdim}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)[}\PYG{l+s+s1}{\PYGZsq{}dgms\PYGZsq{}}\PYG{p}{]}
+
+    \PYG{c+c1}{\PYGZsh{} Distance bottleneck en H\PYGZus{}1}
+    \PYG{n}{d\PYGZus{}bn} \PYG{o}{=} \PYG{n}{bottleneck}\PYG{p}{(}\PYG{n}{dgm\PYGZus{}X}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{dgm\PYGZus{}Y}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{])}
+
+    \PYG{c+c1}{\PYGZsh{} Distance de Hausdorff (approximation)}
+    \PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.spatial.distance}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{directed\PYGZus{}hausdorff}
+    \PYG{n}{d\PYGZus{}h} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{directed\PYGZus{}hausdorff}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{X\PYGZus{}noisy}\PYG{p}{)[}\PYG{l+m+mi}{0}\PYG{p}{],}
+              \PYG{n}{directed\PYGZus{}hausdorff}\PYG{p}{(}\PYG{n}{X\PYGZus{}noisy}\PYG{p}{,} \PYG{n}{X}\PYG{p}{)[}\PYG{l+m+mi}{0}\PYG{p}{])}
+
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}eps=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{eps}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: d\PYGZus{}B=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d\PYGZus{}bn}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}d\PYGZus{}H=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d\PYGZus{}h}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ratio=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d\PYGZus{}bn}\PYG{o}{/}\PYG{n}{d\PYGZus{}h}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Vocabulaire : [\PYGZsq{}chat\PYGZsq{} \PYGZsq{}chien\PYGZsq{} \PYGZsq{}et\PYGZsq{} \PYGZsq{}jouent\PYGZsq{} \PYGZsq{}la\PYGZsq{} \PYGZsq{}le\PYGZsq{} \PYGZsq{}mange\PYGZsq{} \PYGZsq{}poisson\PYGZsq{} \PYGZsq{}viande\PYGZsq{}]
+
+Matrice document\PYGZhy{}terme :
+[[1 0 0 0 0 2 1 1 0]
+ [0 1 0 0 1 1 1 0 1]
+ [1 1 1 1 0 2 0 0 0]]
+\end{MintedVerbatim}

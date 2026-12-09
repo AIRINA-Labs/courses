@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{transformers}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{pipeline}
+
+\PYG{n}{summarizer} \PYG{o}{=} \PYG{n}{pipeline}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}summarization\PYGZdq{}}\PYG{p}{,} \PYG{n}{model}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}t5\PYGZhy{}base\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{article} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{l+s+s2}{Natural language processing (NLP) is a subfield of linguistics,}
+\PYG{l+s+s2}{computer science, and artificial intelligence concerned with the}
+\PYG{l+s+s2}{interactions between computers and human language. The goal is to}
+\PYG{l+s+s2}{enable computers to understand, interpret, and generate human language.}
+\PYG{l+s+s2}{\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{n}{summary} \PYG{o}{=} \PYG{n}{summarizer}\PYG{p}{(}\PYG{n}{article}\PYG{p}{,} \PYG{n}{max\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{n}{min\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{summary}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{][}\PYG{l+s+s2}{\PYGZdq{}summary\PYGZus{}text\PYGZdq{}}\PYG{p}{])}
+\end{MintedVerbatim}

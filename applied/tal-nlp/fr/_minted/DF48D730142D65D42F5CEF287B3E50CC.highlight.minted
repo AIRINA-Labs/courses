@@ -1,0 +1,28 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sentence\PYGZus{}transformers}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{SentenceTransformer}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{SimpleRAG}\PYG{p}{:}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{docs}\PYG{p}{,} \PYG{n}{model\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}all\PYGZhy{}MiniLM\PYGZhy{}L6\PYGZhy{}v2\PYGZdq{}}\PYG{p}{):}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{encoder} \PYG{o}{=} \PYG{n}{SentenceTransformer}\PYG{p}{(}\PYG{n}{model\PYGZus{}name}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{docs} \PYG{o}{=} \PYG{n}{docs}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{embeddings} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{encoder}\PYG{o}{.}\PYG{n}{encode}\PYG{p}{(}\PYG{n}{docs}\PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{retrieve}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{query}\PYG{p}{,} \PYG{n}{k}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{):}
+        \PYG{n}{q\PYGZus{}emb} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{encoder}\PYG{o}{.}\PYG{n}{encode}\PYG{p}{([}\PYG{n}{query}\PYG{p}{])}
+        \PYG{n}{scores} \PYG{o}{=} \PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{embeddings} \PYG{o}{@} \PYG{n}{q\PYGZus{}emb}\PYG{o}{.}\PYG{n}{T}\PYG{p}{)}\PYG{o}{.}\PYG{n}{squeeze}\PYG{p}{()}
+        \PYG{n}{top\PYGZus{}k} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argsort}\PYG{p}{(}\PYG{n}{scores}\PYG{p}{)[}\PYG{o}{\PYGZhy{}}\PYG{n}{k}\PYG{p}{:][::}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}
+        \PYG{k}{return} \PYG{p}{[(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{docs}\PYG{p}{[}\PYG{n}{i}\PYG{p}{],} \PYG{n}{scores}\PYG{p}{[}\PYG{n}{i}\PYG{p}{])} \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n}{top\PYGZus{}k}\PYG{p}{]}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{generate\PYGZus{}prompt}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{query}\PYG{p}{,} \PYG{n}{k}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{):}
+        \PYG{n}{results} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{retrieve}\PYG{p}{(}\PYG{n}{query}\PYG{p}{,} \PYG{n}{k}\PYG{p}{)}
+        \PYG{n}{context} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n\PYGZbs{}n}\PYG{l+s+s2}{\PYGZdq{}}\PYG{o}{.}\PYG{n}{join}\PYG{p}{([}\PYG{n}{doc} \PYG{k}{for} \PYG{n}{doc}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n}{results}\PYG{p}{])}
+        \PYG{k}{return} \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Context:}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{context}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+se}{\PYGZbs{}n\PYGZbs{}n}\PYG{l+s+s2}{Question: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{query}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Answer:\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} Usage}
+\PYG{n}{docs} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Paris est la capitale de la France.\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}Berlin est la capitale de l\PYGZsq{}Allemagne.\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}La tour Eiffel mesure 330 metres.\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{rag} \PYG{o}{=} \PYG{n}{SimpleRAG}\PYG{p}{(}\PYG{n}{docs}\PYG{p}{)}
+\PYG{n}{prompt} \PYG{o}{=} \PYG{n}{rag}\PYG{o}{.}\PYG{n}{generate\PYGZus{}prompt}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Quelle est la capitale de la France?\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

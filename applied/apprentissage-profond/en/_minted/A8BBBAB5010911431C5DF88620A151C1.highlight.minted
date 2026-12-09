@@ -1,0 +1,28 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch.optim.lr\PYGZus{}scheduler}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{StepLR}\PYG{p}{,} \PYG{n}{CosineAnnealingLR}\PYG{p}{,} \PYG{n}{OneCycleLR}
+\PYG{p}{)}
+
+\PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{optim}\PYG{o}{.}\PYG{n}{AdamW}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{,} \PYG{n}{weight\PYGZus{}decay}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Step decay}
+\PYG{n}{scheduler\PYGZus{}step} \PYG{o}{=} \PYG{n}{StepLR}\PYG{p}{(}\PYG{n}{optimizer}\PYG{p}{,} \PYG{n}{step\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Cosine annealing}
+\PYG{n}{scheduler\PYGZus{}cos} \PYG{o}{=} \PYG{n}{CosineAnnealingLR}\PYG{p}{(}\PYG{n}{optimizer}\PYG{p}{,} \PYG{n}{T\PYGZus{}max}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{,} \PYG{n}{eta\PYGZus{}min}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}6}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} One\PYGZhy{}cycle (warmup + cosine decay)}
+\PYG{n}{scheduler\PYGZus{}1cycle} \PYG{o}{=} \PYG{n}{OneCycleLR}\PYG{p}{(}
+    \PYG{n}{optimizer}\PYG{p}{,} \PYG{n}{max\PYGZus{}lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{,} \PYG{n}{total\PYGZus{}steps}\PYG{o}{=}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{train\PYGZus{}loader}\PYG{p}{)} \PYG{o}{*} \PYG{n}{EPOCHS}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} In the training loop:}
+\PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{EPOCHS}\PYG{p}{):}
+    \PYG{k}{for} \PYG{n}{X}\PYG{p}{,} \PYG{n}{y} \PYG{o+ow}{in} \PYG{n}{train\PYGZus{}loader}\PYG{p}{:}
+        \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{loss} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{model}\PYG{p}{(}\PYG{n}{X}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{DEVICE}\PYG{p}{)),} \PYG{n}{y}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{DEVICE}\PYG{p}{))}
+        \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+        \PYG{n}{scheduler\PYGZus{}1cycle}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}  \PYG{c+c1}{\PYGZsh{} per iteration for OneCycle}
+    \PYG{n}{scheduler\PYGZus{}cos}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}         \PYG{c+c1}{\PYGZsh{} per epoch for CosineAnnealing}
+\end{MintedVerbatim}

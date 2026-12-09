@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}\PYG{n}{silhouette\PYGZus{}score}\PYG{p}{,}
+                              \PYG{n}{calinski\PYGZus{}harabasz\PYGZus{}score}\PYG{p}{)}
+
+\PYG{k}{for} \PYG{n}{name}\PYG{p}{,} \PYG{n}{lbl} \PYG{o+ow}{in} \PYG{p}{[(}\PYG{l+s+s2}{\PYGZdq{}k\PYGZhy{}Means\PYGZdq{}}\PYG{p}{,} \PYG{n}{labels}\PYG{p}{),}
+                   \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}GMM\PYGZdq{}}\PYG{p}{,} \PYG{n}{labels\PYGZus{}gmm}\PYG{p}{)]:}
+    \PYG{n}{sil} \PYG{o}{=} \PYG{n}{silhouette\PYGZus{}score}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{lbl}\PYG{p}{)}
+    \PYG{n}{ch}  \PYG{o}{=} \PYG{n}{calinski\PYGZus{}harabasz\PYGZus{}score}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{lbl}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{name}\PYG{l+s+si}{:}\PYG{l+s+s2}{10s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ | Silhouette: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sil}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ | CH: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ch}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

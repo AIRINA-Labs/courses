@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{independent\PYGZus{}q\PYGZus{}learning}\PYG{p}{(}\PYG{n}{env}\PYG{p}{,} \PYG{n}{n\PYGZus{}episodes}\PYG{o}{=}\PYG{l+m+mi}{5000}\PYG{p}{,}
+                           \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,}
+                           \PYG{n}{epsilon}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}IQL for a two\PYGZhy{}agent grid world.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{n\PYGZus{}agents} \PYG{o}{=} \PYG{l+m+mi}{2}
+    \PYG{n}{nS} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{observation\PYGZus{}space}\PYG{o}{.}\PYG{n}{n}
+    \PYG{n}{nA} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{n}
+    \PYG{n}{Q} \PYG{o}{=} \PYG{p}{[}\PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{nS}\PYG{p}{,} \PYG{n}{nA}\PYG{p}{))} \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}agents}\PYG{p}{)]}
+
+    \PYG{k}{for} \PYG{n}{ep} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}episodes}\PYG{p}{):}
+        \PYG{n}{obs} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{reset}\PYG{p}{()}  \PYG{c+c1}{\PYGZsh{} obs[i] for agent i}
+        \PYG{n}{done} \PYG{o}{=} \PYG{k+kc}{False}
+        \PYG{k}{while} \PYG{o+ow}{not} \PYG{n}{done}\PYG{p}{:}
+            \PYG{n}{actions} \PYG{o}{=} \PYG{p}{[]}
+            \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}agents}\PYG{p}{):}
+                \PYG{k}{if} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{random}\PYG{p}{()} \PYG{o}{\PYGZlt{}} \PYG{n}{epsilon}\PYG{p}{:}
+                    \PYG{n}{a} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randint}\PYG{p}{(}\PYG{n}{nA}\PYG{p}{)}
+                \PYG{k}{else}\PYG{p}{:}
+                    \PYG{n}{a} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{n}{Q}\PYG{p}{[}\PYG{n}{i}\PYG{p}{][}\PYG{n}{obs}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]])}
+                \PYG{n}{actions}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{a}\PYG{p}{)}
+            \PYG{n}{next\PYGZus{}obs}\PYG{p}{,} \PYG{n}{rewards}\PYG{p}{,} \PYG{n}{done}\PYG{p}{,} \PYG{n}{info} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{step}\PYG{p}{(}\PYG{n}{actions}\PYG{p}{)}
+            \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}agents}\PYG{p}{):}
+                \PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{s2} \PYG{o}{=} \PYG{n}{obs}\PYG{p}{[}\PYG{n}{i}\PYG{p}{],} \PYG{n}{actions}\PYG{p}{[}\PYG{n}{i}\PYG{p}{],} \PYG{n}{rewards}\PYG{p}{[}\PYG{n}{i}\PYG{p}{],} \PYG{n}{next\PYGZus{}obs}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]}
+                \PYG{n}{Q}\PYG{p}{[}\PYG{n}{i}\PYG{p}{][}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{]} \PYG{o}{+=} \PYG{n}{alpha} \PYG{o}{*} \PYG{p}{(}
+                    \PYG{n}{r} \PYG{o}{+} \PYG{n}{gamma} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(}\PYG{n}{Q}\PYG{p}{[}\PYG{n}{i}\PYG{p}{][}\PYG{n}{s2}\PYG{p}{])} \PYG{o}{\PYGZhy{}} \PYG{n}{Q}\PYG{p}{[}\PYG{n}{i}\PYG{p}{][}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{])}
+            \PYG{n}{obs} \PYG{o}{=} \PYG{n}{next\PYGZus{}obs}
+    \PYG{k}{return} \PYG{n}{Q}
+\end{MintedVerbatim}

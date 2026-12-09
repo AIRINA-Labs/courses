@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{temperature} \PYG{o}{=} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{5}  \PYG{c+c1}{\PYGZsh{} en degrés Celsius}
+
+\PYG{k}{if} \PYG{n}{temperature} \PYG{o}{\PYGZlt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+    \PYG{n}{etat} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}solide\PYGZdq{}}
+\PYG{k}{elif} \PYG{n}{temperature} \PYG{o}{\PYGZlt{}} \PYG{l+m+mi}{100}\PYG{p}{:}
+    \PYG{n}{etat} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}liquide\PYGZdq{}}
+\PYG{k}{else}\PYG{p}{:}
+    \PYG{n}{etat} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}gazeux\PYGZdq{}}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}À }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{temperature}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{°C, l\PYGZsq{}eau est }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{etat}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{.\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

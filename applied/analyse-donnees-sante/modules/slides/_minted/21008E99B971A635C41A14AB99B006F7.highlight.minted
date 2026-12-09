@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} The classic Gapminder bubble chart}
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{7}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{continent} \PYG{o+ow}{in} \PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{unique}\PYG{p}{():}
+    \PYG{n}{sub} \PYG{o}{=} \PYG{n}{recent}\PYG{p}{[}\PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{n}{continent}\PYG{p}{]}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{sub}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}gdpPercap\PYGZdq{}}\PYG{p}{],} \PYG{n}{sub}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}lifeExp\PYGZdq{}}\PYG{p}{],}
+               \PYG{n}{s}\PYG{o}{=}\PYG{n}{sub}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}pop\PYGZdq{}}\PYG{p}{]} \PYG{o}{/} \PYG{l+m+mf}{1e6}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.6}\PYG{p}{,}
+               \PYG{n}{label}\PYG{o}{=}\PYG{n}{continent}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xscale}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}log\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xlabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}GDP per capita (log scale, USD)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}ylabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Life expectancy (years)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Wealth vs Health, 2007\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\end{MintedVerbatim}

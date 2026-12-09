@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+
+\PYG{c+c1}{\PYGZsh{} Relations as DataFrames}
+\PYG{n}{students} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s1}{\PYGZsq{}student\PYGZus{}id\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}last\PYGZus{}name\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Brown\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Davis\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Miller\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Wilson\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Taylor\PYGZsq{}}\PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}major\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}CS\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}CS\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Math\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}CS\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Math\PYGZsq{}}\PYG{p}{]}
+\PYG{p}{\PYGZcb{})}
+\PYG{n}{enrollments} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s1}{\PYGZsq{}student\PYGZus{}id\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}course\PYGZus{}id\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{101}\PYG{p}{,} \PYG{l+m+mi}{102}\PYG{p}{,} \PYG{l+m+mi}{101}\PYG{p}{,} \PYG{l+m+mi}{103}\PYG{p}{,} \PYG{l+m+mi}{102}\PYG{p}{,} \PYG{l+m+mi}{104}\PYG{p}{,} \PYG{l+m+mi}{101}\PYG{p}{,} \PYG{l+m+mi}{104}\PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}grade\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mf}{88.5}\PYG{p}{,} \PYG{l+m+mf}{76.0}\PYG{p}{,} \PYG{l+m+mf}{72.0}\PYG{p}{,} \PYG{l+m+mf}{91.0}\PYG{p}{,} \PYG{l+m+mf}{95.5}\PYG{p}{,} \PYG{l+m+mf}{82.0}\PYG{p}{,} \PYG{l+m+mf}{55.0}\PYG{p}{,} \PYG{l+m+mf}{97.0}\PYG{p}{]}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Selection: sigma\PYGZus{}\PYGZob{}major=\PYGZsq{}CS\PYGZsq{}\PYGZcb{}(Students)}
+\PYG{n}{cs} \PYG{o}{=} \PYG{n}{students}\PYG{p}{[}\PYG{n}{students}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}major\PYGZsq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s1}{\PYGZsq{}CS\PYGZsq{}}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Selection:}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{,} \PYG{n}{cs}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Projection: pi\PYGZus{}\PYGZob{}last\PYGZus{}name\PYGZcb{}(Students)}
+\PYG{n}{names} \PYG{o}{=} \PYG{n}{students}\PYG{p}{[[}\PYG{l+s+s1}{\PYGZsq{}last\PYGZus{}name\PYGZsq{}}\PYG{p}{]]}\PYG{o}{.}\PYG{n}{drop\PYGZus{}duplicates}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Projection:}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{,} \PYG{n}{names}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Natural join}
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{merge}\PYG{p}{(}\PYG{n}{students}\PYG{p}{,} \PYG{n}{enrollments}\PYG{p}{,} \PYG{n}{on}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}student\PYGZus{}id\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Join:}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{,} \PYG{n}{result}\PYG{p}{[[}\PYG{l+s+s1}{\PYGZsq{}last\PYGZus{}name\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}course\PYGZus{}id\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}grade\PYGZsq{}}\PYG{p}{]])}
+\end{MintedVerbatim}

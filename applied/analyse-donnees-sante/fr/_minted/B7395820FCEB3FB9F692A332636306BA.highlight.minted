@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{statsmodels.api}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{sm}
+
+\PYG{c+c1}{\PYGZsh{} Donnees simulees etendues}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{300}
+\PYG{n}{age} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{uniform}\PYG{p}{(}\PYG{l+m+mi}{25}\PYG{p}{,} \PYG{l+m+mi}{80}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+\PYG{n}{bmi} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{27}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+\PYG{n}{smoking} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{binomial}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mf}{0.25}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} 25\PYGZpc{} fumeurs}
+\PYG{c+c1}{\PYGZsh{} Vrai modele : PAS = 70 + 0.6*age + 0.8*IMC + 5*tabac + bruit}
+\PYG{n}{sbp} \PYG{o}{=} \PYG{l+m+mi}{70} \PYG{o}{+} \PYG{l+m+mf}{0.6} \PYG{o}{*} \PYG{n}{age} \PYG{o}{+} \PYG{l+m+mf}{0.8} \PYG{o}{*} \PYG{n}{bmi} \PYG{o}{+} \PYG{l+m+mi}{5} \PYG{o}{*} \PYG{n}{smoking} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{:} \PYG{n}{age}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}bmi\PYGZdq{}}\PYG{p}{:} \PYG{n}{bmi}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}smoking\PYGZdq{}}\PYG{p}{:} \PYG{n}{smoking}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{n}{sbp}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Ajuster la regression multiple avec statsmodels}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{add\PYGZus{}constant}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}bmi\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}smoking\PYGZdq{}}\PYG{p}{]])}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{OLS}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{],} \PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+\end{MintedVerbatim}

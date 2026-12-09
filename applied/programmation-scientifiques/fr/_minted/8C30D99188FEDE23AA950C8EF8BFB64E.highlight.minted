@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Constantes physiques en notation scientifique}
+\PYG{n}{c} \PYG{o}{=} \PYG{l+m+mf}{2.998e8}        \PYG{c+c1}{\PYGZsh{} vitesse de la lumière (m/s)}
+\PYG{n}{h} \PYG{o}{=} \PYG{l+m+mf}{6.626e\PYGZhy{}34}      \PYG{c+c1}{\PYGZsh{} constante de Planck (J·s)}
+\PYG{n}{Na} \PYG{o}{=} \PYG{l+m+mf}{6.022e23}      \PYG{c+c1}{\PYGZsh{} nombre d\PYGZsq{}Avogadro (mol⁻¹)}
+\PYG{n}{G} \PYG{o}{=} \PYG{l+m+mf}{6.674e\PYGZhy{}11}      \PYG{c+c1}{\PYGZsh{} constante gravitationnelle}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}c  = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{c}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}h  = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{h}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Na = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{Na}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}G  = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{G}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} Creer un jeu de donnees clinique avec des valeurs manquantes}
+\PYG{n}{data} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}patient\PYGZus{}id\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}P001\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P002\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P003\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P004\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P005\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P006\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{45}\PYG{p}{,} \PYG{l+m+mi}{67}\PYG{p}{,} \PYG{l+m+mi}{34}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+m+mi}{71}\PYG{p}{,} \PYG{l+m+mi}{52}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}M\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}M\PYGZdq{}}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+m+mi}{158}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+m+mi}{145}\PYG{p}{,} \PYG{l+m+mi}{162}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}hba1c\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mf}{5.4}\PYG{p}{,} \PYG{l+m+mf}{7.8}\PYG{p}{,} \PYG{l+m+mf}{5.1}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+m+mf}{8.2}\PYG{p}{,} \PYG{l+m+mf}{6.3}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}smoking\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Never\PYGZdq{}}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Current\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Former\PYGZdq{}}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Never\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{\PYGZcb{}}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Compter les valeurs manquantes par colonne}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{df}\PYG{o}{.}\PYG{n}{isnull}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} Pourcentage de valeurs manquantes par colonne}
+\PYG{n+nb}{print}\PYG{p}{((}\PYG{n}{df}\PYG{o}{.}\PYG{n}{isnull}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{/} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{100}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}
+
+\PYG{c+c1}{\PYGZsh{} Lignes avec au moins une valeur manquante}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Lignes avec donnees manquantes : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{df}\PYG{o}{.}\PYG{n}{isnull}\PYG{p}{()}\PYG{o}{.}\PYG{n}{any}\PYG{p}{(}\PYG{n}{axis}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ / }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

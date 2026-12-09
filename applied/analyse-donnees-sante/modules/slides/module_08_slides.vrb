@@ -1,0 +1,14 @@
+\frametitle{Overfitting: the central danger}
+\begin{minted}{python}
+# Unlimited depth -> memorizes training data
+dt_overfit = DecisionTreeClassifier()  # no max_depth
+dt_overfit.fit(X_train, y_train)
+
+print(f"Train acc (overfit): {dt_overfit.score(X_train, y_train):.3f}")
+print(f"Test acc (overfit):  {dt_overfit.score(X_test, y_test):.3f}")
+# 1.000 vs 0.72 -> overfitting!
+\end{minted}
+
+\vspace{4pt}
+\textbf{Signs:} training $\gg$ test accuracy, wild CV fold variation, more features hurt.\\
+\textbf{Cure:} more data, simpler models, regularization, cross-validation.

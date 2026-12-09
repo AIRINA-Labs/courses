@@ -1,0 +1,68 @@
+\begin{theindex}
+
+  \item analyse de formes, \hyperpage{65}
+  \item auto-encodeur topologique, \hyperpage{71}
+
+  \indexspace
+
+  \item De Silva--Ghrist, \hyperpage{68}
+  \item diagramme de persistance, \hyperpage{53}
+  \item diff\'erentiabilit\'e de la persistance, \hyperpage{69}
+  \item distance bottleneck, \hyperpage{53, 54}
+  \item distance d'entrelacement, \hyperpage{56}
+  \item distance de Wasserstein, \hyperpage{53}
+
+  \indexspace
+
+  \item entrelacement, \hyperpage{55}
+  \item expressivit\'e, \hyperpage{72}
+
+  \indexspace
+
+  \item filtration apprise, \hyperpage{72}
+  \item filtration de sous-niveau, \hyperpage{67}
+
+  \indexspace
+
+  \item image de persistance, \hyperpage{60}
+
+  \indexspace
+
+  \item mat\'eriaux poreux, \hyperpage{68}
+  \item module de persistance, \hyperpage{55}
+
+  \indexspace
+
+  \item noyau de Fisher, \hyperpage{61}
+  \item noyau de persistance, \hyperpage{60}
+
+  \indexspace
+
+  \item paysage de persistance, \hyperpage{59}
+  \item persistance diff\'erentiable, \hyperpage{69}
+  \item PersLay, \hyperpage{70}
+  \item plongement de Takens, \hyperpage{67}
+  \item prot\'eine, \hyperpage{66}
+
+  \indexspace
+
+  \item r\'egularisation topologique, \hyperpage{70}
+  \item r\'eseau de capteurs, \hyperpage{68}
+
+  \indexspace
+
+  \item scikit-TDA, \hyperpage{62}
+  \item silhouette de persistance, \hyperpage{60}
+  \item stabilit\'e alg\'ebrique, \hyperpage{56}
+
+  \indexspace
+
+  \item Takens, \hyperpage{67}
+  \item th\'eor\`eme d'isom\'etrie, \hyperpage{56}
+  \item th\'eor\`eme de stabilit\'e, \hyperpage{55}
+
+  \indexspace
+
+  \item vectorisation, \hyperpage{59}
+
+\end{theindex}

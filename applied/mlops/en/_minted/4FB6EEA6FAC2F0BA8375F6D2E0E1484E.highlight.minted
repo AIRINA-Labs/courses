@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Run locally}
+python\PYG{+w}{ }pipeline.py
+
+\PYG{c+c1}{\PYGZsh{} Start the Prefect server}
+prefect\PYG{+w}{ }server\PYG{+w}{ }start
+
+\PYG{c+c1}{\PYGZsh{} Deploy with a schedule}
+prefect\PYG{+w}{ }deployment\PYG{+w}{ }build\PYG{+w}{ }pipeline.py:training\PYGZus{}pipeline\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYGZhy{}\PYGZhy{}name\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}daily\PYGZhy{}training\PYGZdq{}}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYGZhy{}\PYGZhy{}cron\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}0 6 * * *\PYGZdq{}}
+prefect\PYG{+w}{ }deployment\PYG{+w}{ }apply\PYG{+w}{ }training\PYGZus{}pipeline\PYGZhy{}deployment.yaml
+
+\PYG{c+c1}{\PYGZsh{} Start a worker to execute scheduled runs}
+prefect\PYG{+w}{ }worker\PYG{+w}{ }start\PYG{+w}{ }\PYGZhy{}p\PYG{+w}{ }default\PYGZhy{}agent\PYGZhy{}pool
+\end{MintedVerbatim}

@@ -1,0 +1,73 @@
+\indexentry{control problem|hyperpage}{31}
+\indexentry{SARSA|hyperpage}{32}
+\indexentry{Q-Learning|hyperpage}{32}
+\indexentry{cliff walking|hyperpage}{33}
+\indexentry{Expected SARSA|hyperpage}{33}
+\indexentry{epsilon-greedy|hyperpage}{34}
+\indexentry{Boltzmann exploration|hyperpage}{34}
+\indexentry{UCB|hyperpage}{34}
+\indexentry{maximization bias|hyperpage}{35}
+\indexentry{Double Q-Learning|hyperpage}{35}
+\indexentry{deadly triad|hyperpage}{39}
+\indexentry{DQN|hyperpage}{40}
+\indexentry{experience replay|hyperpage}{40}
+\indexentry{target network|hyperpage}{40}
+\indexentry{Atari|hyperpage}{41}
+\indexentry{Double DQN|hyperpage}{41}
+\indexentry{Dueling DQN|hyperpage}{41}
+\indexentry{prioritized experience replay|hyperpage}{41}
+\indexentry{Rainbow|hyperpage}{42}
+\indexentry{Polyak averaging|hyperpage}{42}
+\indexentry{policy gradient!objective|hyperpage}{46}
+\indexentry{policy gradient theorem|hyperpage}{46}
+\indexentry{REINFORCE|hyperpage}{46}
+\indexentry{baseline|hyperpage}{47}
+\indexentry{GAE|hyperpage}{48}
+\indexentry{Fisher information|hyperpage}{48}
+\indexentry{natural policy gradient|hyperpage}{48}
+\indexentry{TRPO|hyperpage}{48}
+\indexentry{actor-critic|hyperpage}{51}
+\indexentry{A2C|hyperpage}{52}
+\indexentry{A3C|hyperpage}{52}
+\indexentry{PPO|hyperpage}{52}
+\indexentry{DDPG|hyperpage}{53}
+\indexentry{deterministic policy gradient|hyperpage}{53}
+\indexentry{TD3|hyperpage}{53}
+\indexentry{maximum entropy RL|hyperpage}{54}
+\indexentry{SAC|hyperpage}{54}
+\indexentry{entropy regularization|hyperpage}{54}
+\indexentry{model-based RL|hyperpage}{57}
+\indexentry{Dyna|hyperpage}{58}
+\indexentry{Dreamer|hyperpage}{58}
+\indexentry{MuZero|hyperpage}{58}
+\indexentry{distributional RL|hyperpage}{59}
+\indexentry{C51|hyperpage}{59}
+\indexentry{QR-DQN|hyperpage}{59}
+\indexentry{offline RL|hyperpage}{60}
+\indexentry{CQL|hyperpage}{60}
+\indexentry{decision transformer|hyperpage}{60}
+\indexentry{stochastic game|hyperpage}{63}
+\indexentry{Nash equilibrium|hyperpage}{64}
+\indexentry{cooperative MARL|hyperpage}{64}
+\indexentry{zero-sum game|hyperpage}{64}
+\indexentry{independent Q-learning|hyperpage}{64}
+\indexentry{CTDE|hyperpage}{64}
+\indexentry{QMIX|hyperpage}{65}
+\indexentry{MAPPO|hyperpage}{65}
+\indexentry{learned communication|hyperpage}{66}
+\indexentry{emergent behavior|hyperpage}{66}
+\indexentry{constrained MDP|hyperpage}{69}
+\indexentry{Lagrangian method|hyperpage}{70}
+\indexentry{safe exploration|hyperpage}{70}
+\indexentry{reward shaping|hyperpage}{71}
+\indexentry{RLHF|hyperpage}{71}
+\indexentry{reward hacking|hyperpage}{72}
+\indexentry{DPO|hyperpage}{72}
+\indexentry{AlphaGo|hyperpage}{75}
+\indexentry{AlphaZero|hyperpage}{75}
+\indexentry{AlphaStar|hyperpage}{76}
+\indexentry{sim-to-real|hyperpage}{76}
+\indexentry{autonomous driving|hyperpage}{77}
+\indexentry{recommendation systems|hyperpage}{77}
+\indexentry{LLM alignment|hyperpage}{78}
+\indexentry{DPO|hyperpage}{78}

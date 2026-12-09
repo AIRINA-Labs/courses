@@ -1,0 +1,48 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Use NVIDIA CUDA base image for GPU support}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{l+s}{nvidia/cuda:12.1.0\PYGZhy{}cudnn8\PYGZhy{}runtime\PYGZhy{}ubuntu22.04}
+
+\PYG{c}{\PYGZsh{} Prevent interactive prompts during build}
+\PYG{k}{ENV}\PYG{+w}{ }\PYG{n+nv}{DEBIAN\PYGZus{}FRONTEND}\PYG{o}{=}noninteractive
+\PYG{k}{ENV}\PYG{+w}{ }\PYG{n+nv}{PYTHONUNBUFFERED}\PYG{o}{=}\PYG{l+m}{1}
+\PYG{k}{ENV}\PYG{+w}{ }\PYG{n+nv}{PYTHONDONTWRITEBYTECODE}\PYG{o}{=}\PYG{l+m}{1}
+
+\PYG{c}{\PYGZsh{} Install system dependencies}
+\PYG{k}{RUN}\PYG{+w}{ }apt\PYGZhy{}get\PYG{+w}{ }update\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }apt\PYGZhy{}get\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}y\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}install\PYGZhy{}recommends\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }python3.11\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }python3.11\PYGZhy{}venv\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }python3\PYGZhy{}pip\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }git\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }curl\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }rm\PYG{+w}{ }\PYGZhy{}rf\PYG{+w}{ }/var/lib/apt/lists/*
+
+\PYG{c}{\PYGZsh{} Set Python 3.11 as default}
+\PYG{k}{RUN}\PYG{+w}{ }ln\PYG{+w}{ }\PYGZhy{}sf\PYG{+w}{ }/usr/bin/python3.11\PYG{+w}{ }/usr/bin/python
+
+\PYG{c}{\PYGZsh{} Create non\PYGZhy{}root user}
+\PYG{k}{RUN}\PYG{+w}{ }useradd\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYGZhy{}s\PYG{+w}{ }/bin/bash\PYG{+w}{ }mluser
+\PYG{k}{WORKDIR}\PYG{+w}{ }\PYG{l+s}{/app}
+
+\PYG{c}{\PYGZsh{} Copy and install dependencies first (layer caching)}
+\PYG{k}{COPY}\PYG{+w}{ }requirements.txt\PYG{+w}{ }.
+\PYG{k}{RUN}\PYG{+w}{ }pip\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}cache\PYGZhy{}dir\PYG{+w}{ }\PYGZhy{}r\PYG{+w}{ }requirements.txt
+
+\PYG{c}{\PYGZsh{} Copy application code}
+\PYG{k}{COPY}\PYG{+w}{ }src/\PYG{+w}{ }./src/
+\PYG{k}{COPY}\PYG{+w}{ }models/\PYG{+w}{ }./models/
+\PYG{k}{COPY}\PYG{+w}{ }configs/\PYG{+w}{ }./configs/
+
+\PYG{c}{\PYGZsh{} Switch to non\PYGZhy{}root user}
+\PYG{k}{USER}\PYG{+w}{ }\PYG{l+s}{mluser}
+
+\PYG{c}{\PYGZsh{} Expose API port}
+\PYG{k}{EXPOSE}\PYG{+w}{ }\PYG{l+s}{8000}
+
+\PYG{c}{\PYGZsh{} Health check}
+\PYG{k}{HEALTHCHECK}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}interval\PYG{o}{=}30s\PYG{+w}{ }\PYGZhy{}\PYGZhy{}timeout\PYG{o}{=}10s\PYG{+w}{ }\PYGZhy{}\PYGZhy{}retries\PYG{o}{=}\PYG{l+m}{3}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{k}{CMD}\PYG{+w}{ }curl\PYG{+w}{ }\PYGZhy{}f\PYG{+w}{ }http://localhost:8000/health\PYG{+w}{ }\PYG{o}{||}\PYG{+w}{ }\PYG{n+nb}{exit}\PYG{+w}{ }\PYG{l+m}{1}
+
+\PYG{c}{\PYGZsh{} Default command}
+\PYG{k}{CMD}\PYG{+w}{ }\PYG{o}{[}\PYG{l+s+s2}{\PYGZdq{}python\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}m\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}uvicorn\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}src.api:app\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{     }\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}host\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}0.0.0.0\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}port\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}8000\PYGZdq{}}\PYG{o}{]}
+\end{MintedVerbatim}

@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.decomposition}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KernelPCA}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.manifold}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TSNE}
+\PYG{c+c1}{\PYGZsh{} pip install umap\PYGZhy{}learn}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{umap}
+
+\PYG{c+c1}{\PYGZsh{} Kernel PCA (RBF)}
+\PYG{n}{kpca} \PYG{o}{=} \PYG{n}{KernelPCA}\PYG{p}{(}\PYG{n}{n\PYGZus{}components}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{kernel}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}rbf\PYGZsq{}}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{)}
+\PYG{n}{Z\PYGZus{}kpca} \PYG{o}{=} \PYG{n}{kpca}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} t\PYGZhy{}SNE}
+\PYG{n}{tsne} \PYG{o}{=} \PYG{n}{TSNE}\PYG{p}{(}\PYG{n}{n\PYGZus{}components}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{perplexity}\PYG{o}{=}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{,}
+            \PYG{n}{n\PYGZus{}iter}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{,} \PYG{n}{learning\PYGZus{}rate}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}auto\PYGZsq{}}\PYG{p}{,} \PYG{n}{init}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}pca\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{Z\PYGZus{}tsne} \PYG{o}{=} \PYG{n}{tsne}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} UMAP}
+\PYG{n}{reducer} \PYG{o}{=} \PYG{n}{umap}\PYG{o}{.}\PYG{n}{UMAP}\PYG{p}{(}\PYG{n}{n\PYGZus{}neighbors}\PYG{o}{=}\PYG{l+m+mi}{15}\PYG{p}{,} \PYG{n}{min\PYGZus{}dist}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{,}
+                     \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{Z\PYGZus{}umap} \PYG{o}{=} \PYG{n}{reducer}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{15}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{ax}\PYG{p}{,} \PYG{n}{Z\PYGZus{}proj}\PYG{p}{,} \PYG{n}{title} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}
+    \PYG{n}{axes}\PYG{p}{,}
+    \PYG{p}{[}\PYG{n}{Z\PYGZus{}kpca}\PYG{p}{,} \PYG{n}{Z\PYGZus{}tsne}\PYG{p}{,} \PYG{n}{Z\PYGZus{}umap}\PYG{p}{],}
+    \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Kernel PCA (RBF)\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}t\PYGZhy{}SNE\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}UMAP\PYGZsq{}}\PYG{p}{]}
+\PYG{p}{):}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{Z\PYGZus{}proj}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{Z\PYGZus{}proj}\PYG{p}{[:,} \PYG{l+m+mi}{1}\PYG{p}{],}
+               \PYG{n}{c}\PYG{o}{=}\PYG{n}{y}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}viridis\PYGZsq{}}\PYG{p}{,} \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{20}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{n}{title}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}reduction\PYGZus{}comparison.pdf\PYGZsq{}}\PYG{p}{)}
+\end{MintedVerbatim}

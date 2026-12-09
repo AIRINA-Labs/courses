@@ -1,0 +1,3 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}survived\PYGZsq{}}\PYG{p}{)[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+\end{MintedVerbatim}

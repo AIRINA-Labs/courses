@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.feature\PYGZus{}extraction.text}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TfidfVectorizer}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.naive\PYGZus{}bayes}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{MultinomialNB}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.pipeline}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Pipeline}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{fetch\PYGZus{}20newsgroups}
+
+\PYG{n}{data} \PYG{o}{=} \PYG{n}{fetch\PYGZus{}20newsgroups}\PYG{p}{(}
+    \PYG{n}{subset}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}train\PYGZsq{}}\PYG{p}{,}
+    \PYG{n}{categories}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}sci.space\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}rec.sport.baseball\PYGZsq{}}\PYG{p}{]}
+\PYG{p}{)}
+\PYG{n}{pipeline} \PYG{o}{=} \PYG{n}{Pipeline}\PYG{p}{([}
+    \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}tfidf\PYGZsq{}}\PYG{p}{,} \PYG{n}{TfidfVectorizer}\PYG{p}{(}\PYG{n}{max\PYGZus{}features}\PYG{o}{=}\PYG{l+m+mi}{10000}\PYG{p}{)),}
+    \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}clf\PYGZsq{}}\PYG{p}{,} \PYG{n}{MultinomialNB}\PYG{p}{(}\PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{))}
+\PYG{p}{])}
+\PYG{n}{pipeline}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{data}\PYG{o}{.}\PYG{n}{data}\PYG{p}{,} \PYG{n}{data}\PYG{o}{.}\PYG{n}{target}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Accuracy (train): }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{pipeline}\PYG{o}{.}\PYG{n}{score}\PYG{p}{(}\PYG{n}{data}\PYG{o}{.}\PYG{n}{data}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{data}\PYG{o}{.}\PYG{n}{target}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

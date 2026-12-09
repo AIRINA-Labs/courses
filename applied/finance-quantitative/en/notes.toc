@@ -1,0 +1,126 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Financial Markets --- Modelling}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction to Financial Markets}{7}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Asset Classes}{7}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Fundamental Derivatives}{8}{subsection.1.1.2}%
+\contentsline {section}{\numberline {1.2}Discrete-Time Modelling}{8}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}One-Period Model}{8}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Risk-Neutral Probability}{9}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Multi-Period Binomial Model (CRR)}{9}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}CRR Parameter Calibration}{10}{subsection.1.3.1}%
+\contentsline {section}{\numberline {1.4}Fundamental Theorems of Asset Pricing}{10}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Replication and Hedging}{10}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Python Implementation}{10}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Put-Call Parity}{11}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Market Hypotheses}{12}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Stylised Facts of Financial Returns}{12}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercises}{13}{section.1.10}%
+\contentsline {chapter}{\numberline {2}The Black--Scholes Model}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Geometric Brownian Motion}{16}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Black--Scholes Model Assumptions}{16}{section.2.3}%
+\contentsline {section}{\numberline {2.4}The Black--Scholes Equation}{16}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Black--Scholes Formulae}{17}{section.2.5}%
+\contentsline {section}{\numberline {2.6}The Greeks}{18}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Implied Volatility}{18}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Python Implementation}{18}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Model Extensions}{20}{section.2.9}%
+\contentsline {subsection}{\numberline {2.9.1}Continuous Dividends}{20}{subsection.2.9.1}%
+\contentsline {subsection}{\numberline {2.9.2}Options on Futures (Black's Formula)}{20}{subsection.2.9.2}%
+\contentsline {section}{\numberline {2.10}Model Limitations}{20}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercises}{20}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Option Pricing}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{23}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Binomial Trees}{23}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}CRR Algorithm}{23}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Trinomial Tree}{24}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Monte Carlo Methods}{24}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}General Principle}{24}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}GBM Simulation}{25}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Variance Reduction}{26}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}Finite Differences}{26}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Transformation and Discretisation}{27}{subsection.3.4.1}%
+\contentsline {section}{\numberline {3.5}Method Comparison}{28}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Longstaff--Schwartz Method (American Options)}{28}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Exercises}{29}{section.3.7}%
+\contentsline {chapter}{\numberline {4}Delta Hedging and Risk Management}{31}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction}{31}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Delta Hedging}{31}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Principle}{31}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Discrete-Time Hedging Error}{32}{subsection.4.2.2}%
+\contentsline {section}{\numberline {4.3}Gamma Hedging}{33}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Vega Hedging}{34}{section.4.4}%
+\contentsline {section}{\numberline {4.5}P\&L Decomposition}{34}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Transaction Costs and Optimal Hedging}{34}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Hedging in Incomplete Markets}{35}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Exercises}{36}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Stochastic Calculus in Finance}{37}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Brownian Motion}{37}{section.5.1}%
+\contentsline {section}{\numberline {5.2}The It\^o Integral}{38}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Construction}{38}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Calculus Rules}{39}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}It\^o's Formula}{39}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Girsanov's Theorem}{40}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Martingale Representation Theorem}{40}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Stochastic Differential Equations}{40}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Stochastic Exponential}{41}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Implementation: Discretisation Schemes}{41}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercises}{42}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Stochastic Volatility Models}{43}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation: The Volatility Smile}{43}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Local Volatility (Dupire)}{43}{section.6.2}%
+\contentsline {section}{\numberline {6.3}The Heston Model}{44}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Pricing via Characteristic Function}{44}{subsection.6.3.1}%
+\contentsline {section}{\numberline {6.4}The SABR Model}{45}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Calibration}{46}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Local vs Stochastic Volatility}{47}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Stochastic Local Volatility (SLV) Models}{47}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Exercises}{48}{section.6.8}%
+\contentsline {chapter}{\numberline {7}Interest Rate Models}{49}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Term Structure of Interest Rates}{49}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Short-Rate Models}{50}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Vasicek Model (1977)}{50}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Cox--Ingersoll--Ross Model (CIR, 1985)}{50}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}Hull--White Model (1990)}{50}{subsection.7.2.3}%
+\contentsline {section}{\numberline {7.3}Heath--Jarrow--Morton (HJM) Framework}{51}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Interest Rate Product Pricing}{52}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}Caps and Floors}{52}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}Swaptions}{52}{subsection.7.4.2}%
+\contentsline {section}{\numberline {7.5}LIBOR Market Model (BGM/LMM)}{53}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Exercises}{53}{section.7.6}%
+\contentsline {chapter}{\numberline {8}Portfolio Optimisation}{55}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Markowitz Theory}{55}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Mean-Variance Framework}{55}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Optimisation Problem}{55}{subsection.8.1.2}%
+\contentsline {section}{\numberline {8.2}The CAPM}{57}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Black--Litterman Model}{58}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Practical Constraints}{58}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Robust Optimisation}{59}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Parameter Estimation}{59}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercises}{59}{section.8.7}%
+\contentsline {chapter}{\numberline {9}Risk Measures}{61}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Introduction}{61}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Value at Risk (VaR)}{62}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Expected Shortfall (CVaR)}{62}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Coherent Risk Measures}{63}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Stress Testing}{63}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Copulas and Dependence Modelling}{64}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercises}{65}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Exotic Derivatives}{67}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Introduction}{67}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Barrier Options}{67}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Asian Options}{68}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Lookback Options}{69}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Binary (Digital) Options}{69}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Monte Carlo Pricing}{69}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Tree Methods for Exotics}{70}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Exercises}{70}{section.10.8}%
+\contentsline {chapter}{\numberline {11}Machine Learning in Finance}{73}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Introduction}{73}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Algorithmic Trading}{73}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Neural Networks for Option Pricing}{74}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Reinforcement Learning for Portfolio Management}{75}{section.11.4}%
+\contentsline {section}{\numberline {11.5}NLP and Sentiment Analysis}{75}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Risks and Regulation}{76}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Exercises}{77}{section.11.7}%

@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Example in Python with psycopg2}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{psycopg2}
+
+\PYG{n}{conn} \PYG{o}{=} \PYG{n}{psycopg2}\PYG{o}{.}\PYG{n}{connect}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}dbname=bank\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{cur} \PYG{o}{=} \PYG{n}{conn}\PYG{o}{.}\PYG{n}{cursor}\PYG{p}{()}
+\PYG{k}{try}\PYG{p}{:}
+    \PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}UPDATE accounts SET balance = balance \PYGZhy{} 100 WHERE id = 1\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}UPDATE accounts SET balance = balance + 100 WHERE id = 2\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{conn}\PYG{o}{.}\PYG{n}{commit}\PYG{p}{()}   \PYG{c+c1}{\PYGZsh{} Both operations are committed together}
+\PYG{k}{except} \PYG{n+ne}{Exception}\PYG{p}{:}
+    \PYG{n}{conn}\PYG{o}{.}\PYG{n}{rollback}\PYG{p}{()}  \PYG{c+c1}{\PYGZsh{} No modification is applied}
+\PYG{k}{finally}\PYG{p}{:}
+    \PYG{n}{cur}\PYG{o}{.}\PYG{n}{close}\PYG{p}{()}
+    \PYG{n}{conn}\PYG{o}{.}\PYG{n}{close}\PYG{p}{()}
+\end{MintedVerbatim}

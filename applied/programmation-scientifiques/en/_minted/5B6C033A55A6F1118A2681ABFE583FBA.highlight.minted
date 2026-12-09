@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Recommended structure for a scientific project}
+\PYG{c+c1}{\PYGZsh{}}
+\PYG{c+c1}{\PYGZsh{} my\PYGZus{}project/}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} README.md              \PYGZsh{} Project description}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} requirements.txt       \PYGZsh{} Dependencies}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} .gitignore             \PYGZsh{} Files to ignore}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} src/}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} \PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}.py}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} analysis.py        \PYGZsh{} Analysis functions}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} visualization.py   \PYGZsh{} Plotting functions}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} tests/}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} test\PYGZus{}analysis.py   \PYGZsh{} Unit tests}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} data/}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} measurements.csv   \PYGZsh{} Raw data}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} notebooks/}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} exploration.ipynb  \PYGZsh{} Jupyter notebooks}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} results/}
+\PYG{c+c1}{\PYGZsh{}     |\PYGZhy{}\PYGZhy{} figures/            \PYGZsh{} Generated plots}
+\end{MintedVerbatim}

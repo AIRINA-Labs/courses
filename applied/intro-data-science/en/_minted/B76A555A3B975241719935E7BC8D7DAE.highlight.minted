@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Vocabulary:
+[\PYGZsq{}cat\PYGZsq{} \PYGZsq{}cats\PYGZsq{} \PYGZsq{}dog\PYGZsq{} \PYGZsq{}dogs\PYGZsq{} \PYGZsq{}friends\PYGZsq{} \PYGZsq{}log\PYGZsq{} \PYGZsq{}mat\PYGZsq{} \PYGZsq{}sat\PYGZsq{}]
+
+Document\PYGZhy{}term matrix:
+[[1 0 0 0 0 0 1 1]
+ [0 0 1 0 0 1 0 1]
+ [0 1 0 1 1 0 0 0]]
+\end{MintedVerbatim}

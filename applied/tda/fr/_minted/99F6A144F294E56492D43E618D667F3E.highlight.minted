@@ -1,0 +1,49 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gudhi}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} GUDHI offre une implémentation de Mapper via}
+\PYG{c+c1}{\PYGZsh{} la classe MapperComplex (versions récentes)}
+
+\PYG{c+c1}{\PYGZsh{} Exemple conceptuel: construction manuelle}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.cluster}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DBSCAN}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.neighbors}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KernelDensity}
+
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{200}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Filtre: densité}
+\PYG{n}{kde} \PYG{o}{=} \PYG{n}{KernelDensity}\PYG{p}{(}\PYG{n}{bandwidth}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{)}
+\PYG{n}{kde}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\PYG{n}{f\PYGZus{}values} \PYG{o}{=} \PYG{n}{kde}\PYG{o}{.}\PYG{n}{score\PYGZus{}samples}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Recouvrement}
+\PYG{n}{n\PYGZus{}intervals} \PYG{o}{=} \PYG{l+m+mi}{10}
+\PYG{n}{overlap} \PYG{o}{=} \PYG{l+m+mf}{0.3}
+\PYG{n}{f\PYGZus{}min}\PYG{p}{,} \PYG{n}{f\PYGZus{}max} \PYG{o}{=} \PYG{n}{f\PYGZus{}values}\PYG{o}{.}\PYG{n}{min}\PYG{p}{(),} \PYG{n}{f\PYGZus{}values}\PYG{o}{.}\PYG{n}{max}\PYG{p}{()}
+\PYG{n}{width} \PYG{o}{=} \PYG{p}{(}\PYG{n}{f\PYGZus{}max} \PYG{o}{\PYGZhy{}} \PYG{n}{f\PYGZus{}min}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{n\PYGZus{}intervals} \PYG{o}{\PYGZhy{}} \PYG{p}{(}\PYG{n}{n\PYGZus{}intervals} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{*} \PYG{n}{overlap}\PYG{p}{)}
+
+\PYG{n}{clusters\PYGZus{}all} \PYG{o}{=} \PYG{p}{[]}
+\PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}intervals}\PYG{p}{):}
+    \PYG{n}{start} \PYG{o}{=} \PYG{n}{f\PYGZus{}min} \PYG{o}{+} \PYG{n}{k} \PYG{o}{*} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{overlap}\PYG{p}{)} \PYG{o}{*} \PYG{n}{width}
+    \PYG{n}{end} \PYG{o}{=} \PYG{n}{start} \PYG{o}{+} \PYG{n}{width}
+    \PYG{n}{mask} \PYG{o}{=} \PYG{p}{(}\PYG{n}{f\PYGZus{}values} \PYG{o}{\PYGZgt{}=} \PYG{n}{start}\PYG{p}{)} \PYG{o}{\PYGZam{}} \PYG{p}{(}\PYG{n}{f\PYGZus{}values} \PYG{o}{\PYGZlt{}=} \PYG{n}{end}\PYG{p}{)}
+    \PYG{k}{if} \PYG{n}{mask}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{\PYGZlt{}} \PYG{l+m+mi}{2}\PYG{p}{:}
+        \PYG{k}{continue}
+    \PYG{n}{X\PYGZus{}local} \PYG{o}{=} \PYG{n}{X}\PYG{p}{[}\PYG{n}{mask}\PYG{p}{]}
+    \PYG{n}{db} \PYG{o}{=} \PYG{n}{DBSCAN}\PYG{p}{(}\PYG{n}{eps}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{n}{min\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{)}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X\PYGZus{}local}\PYG{p}{)}
+    \PYG{n}{labels} \PYG{o}{=} \PYG{n}{db}\PYG{o}{.}\PYG{n}{labels\PYGZus{}}
+    \PYG{k}{for} \PYG{n}{l} \PYG{o+ow}{in} \PYG{n+nb}{set}\PYG{p}{(}\PYG{n}{labels}\PYG{p}{):}
+        \PYG{k}{if} \PYG{n}{l} \PYG{o}{==} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{:}
+            \PYG{k}{continue}
+        \PYG{n}{idx} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{where}\PYG{p}{(}\PYG{n}{mask}\PYG{p}{)[}\PYG{l+m+mi}{0}\PYG{p}{][}\PYG{n}{labels} \PYG{o}{==} \PYG{n}{l}\PYG{p}{]}
+        \PYG{n}{clusters\PYGZus{}all}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n+nb}{set}\PYG{p}{(}\PYG{n}{idx}\PYG{o}{.}\PYG{n}{tolist}\PYG{p}{()))}
+
+\PYG{c+c1}{\PYGZsh{} Construire les arêtes (intersection non vide)}
+\PYG{n}{edges} \PYG{o}{=} \PYG{p}{[]}
+\PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{clusters\PYGZus{}all}\PYG{p}{)):}
+    \PYG{k}{for} \PYG{n}{j} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{i}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{clusters\PYGZus{}all}\PYG{p}{)):}
+        \PYG{k}{if} \PYG{n}{clusters\PYGZus{}all}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{\PYGZam{}} \PYG{n}{clusters\PYGZus{}all}\PYG{p}{[}\PYG{n}{j}\PYG{p}{]:}
+            \PYG{n}{edges}\PYG{o}{.}\PYG{n}{append}\PYG{p}{((}\PYG{n}{i}\PYG{p}{,} \PYG{n}{j}\PYG{p}{))}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Noeuds: }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{clusters\PYGZus{}all}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Arêtes: }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{edges}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

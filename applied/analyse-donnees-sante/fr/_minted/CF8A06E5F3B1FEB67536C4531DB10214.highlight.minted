@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.impute}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KNNImputer}
+
+\PYG{c+c1}{\PYGZsh{} Selectionner les colonnes numeriques pour l\PYGZsq{}imputation KNN}
+\PYG{n}{numeric\PYGZus{}cols} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}hba1c\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{imputer} \PYG{o}{=} \PYG{n}{KNNImputer}\PYG{p}{(}\PYG{n}{n\PYGZus{}neighbors}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{df}\PYG{p}{[}\PYG{n}{numeric\PYGZus{}cols}\PYG{p}{]} \PYG{o}{=} \PYG{n}{imputer}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{n}{numeric\PYGZus{}cols}\PYG{p}{])}
+\end{MintedVerbatim}

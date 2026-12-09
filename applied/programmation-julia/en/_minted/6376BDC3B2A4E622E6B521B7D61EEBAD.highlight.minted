@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{gr}\PYG{p}{()}\PYG{+w}{           }\PYG{c}{\PYGZsh{} GR (default) — fast, good for interactive use}
+\PYG{n}{plot}\PYG{p}{(}\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{))}\PYG{+w}{ }\PYG{c}{\PYGZsh{} renders immediately}
+
+\PYG{n}{plotly}\PYG{p}{()}\PYG{+w}{       }\PYG{c}{\PYGZsh{} Plotly — interactive HTML plots (hover, zoom)}
+\PYG{n}{plot}\PYG{p}{(}\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{))}\PYG{+w}{ }\PYG{c}{\PYGZsh{} hoverable, zoomable in browser}
+
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{PGFPlotsX}
+\PYG{n}{pgfplotsx}\PYG{p}{()}\PYG{+w}{    }\PYG{c}{\PYGZsh{} PGFPlotsX — generates TikZ/PGFPlots code for LaTeX}
+\PYG{n}{plot}\PYG{p}{(}\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{))}\PYG{+w}{ }\PYG{c}{\PYGZsh{} publication\PYGZhy{}quality vector output}
+
+\PYG{n}{gr}\PYG{p}{()}\PYG{+w}{           }\PYG{c}{\PYGZsh{} switch back to default}
+\end{MintedVerbatim}

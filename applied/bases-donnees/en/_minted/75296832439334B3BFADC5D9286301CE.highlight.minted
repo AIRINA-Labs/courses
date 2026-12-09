@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Average per student, then filter}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{sub}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{sub}\PYG{p}{.}\PYG{n}{avg\PYGZus{}grade}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{e}\PYG{p}{.}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{avg\PYGZus{}grade}
+\PYG{+w}{    }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s}
+\PYG{+w}{    }\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{n}{e}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}
+\PYG{+w}{    }\PYG{k}{GROUP}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}
+\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{sub}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{sub}\PYG{p}{.}\PYG{n}{avg\PYGZus{}grade}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{80}\PYG{p}{;}
+\end{MintedVerbatim}

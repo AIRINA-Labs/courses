@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} 1. Le tarif diffère\PYGZhy{}t\PYGZhy{}il selon la classe ? (ANOVA)}
+\PYG{n}{groupes\PYGZus{}fare} \PYG{o}{=} \PYG{p}{[}\PYG{n}{titanic}\PYG{p}{[}\PYG{n}{titanic}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}pclass\PYGZsq{}}\PYG{p}{]} \PYG{o}{==} \PYG{n}{c}\PYG{p}{][}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{]}
+                \PYG{k}{for} \PYG{n}{c} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{]]}
+\PYG{n}{f}\PYG{p}{,} \PYG{n}{p} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{f\PYGZus{}oneway}\PYG{p}{(}\PYG{o}{*}\PYG{n}{groupes\PYGZus{}fare}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ANOVA tarif \PYGZti{} classe : F=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} 2. Survie vs classe ? (Chi²)}
+\PYG{n}{ct2} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{crosstab}\PYG{p}{(}\PYG{n}{titanic}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}pclass\PYGZsq{}}\PYG{p}{],} \PYG{n}{titanic}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}survived\PYGZsq{}}\PYG{p}{])}
+\PYG{n}{chi2}\PYG{p}{,} \PYG{n}{p2}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{chi2\PYGZus{}contingency}\PYG{p}{(}\PYG{n}{ct2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Chi² survie \PYGZti{} classe : χ²=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{chi2}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p2}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} 3. Corrélation âge\PYGZhy{}tarif}
+\PYG{n}{age\PYGZus{}clean} \PYG{o}{=} \PYG{n}{titanic}\PYG{o}{.}\PYG{n}{dropna}\PYG{p}{(}\PYG{n}{subset}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{])}
+\PYG{n}{r}\PYG{p}{,} \PYG{n}{p3} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{pearsonr}\PYG{p}{(}\PYG{n}{age\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{],} \PYG{n}{age\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{])}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Pearson âge \PYGZti{} tarif : r=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{r}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p3}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

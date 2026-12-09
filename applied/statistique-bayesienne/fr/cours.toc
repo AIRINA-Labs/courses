@@ -1,0 +1,131 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Paradigme Bay\'esien}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction et motivation}{7}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Fondements axiomatiques}{8}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Probabilit\'e subjective}{8}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Axiomes de Savage}{8}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Le th\'eor\`eme de Bayes}{8}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Choix de la loi a priori}{9}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Types de priors}{9}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Prior de r\'ef\'erence}{9}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Exemples fondamentaux}{10}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Propri\'et\'es asymptotiques}{10}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Principe de vraisemblance}{11}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Impl\'ementation Python}{11}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercices}{12}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Lois A Priori et A Posteriori --- Conjugaison}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Famille exponentielle}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Table des familles conjugu\'ees}{16}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Exemples d\'etaill\'es}{16}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Bernoulli--B\^eta}{16}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Poisson--Gamma}{17}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Normal--Normal (variance connue)}{17}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Normal--Inverse-Gamma (moyenne connue)}{17}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}Normale--Normale-Inverse-Gamma (cas g\'en\'eral)}{18}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.6}Multinomiale--Dirichlet}{18}{subsection.2.3.6}%
+\contentsline {section}{\numberline {2.4}Priors non conjugu\'es}{18}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Hyperpriors et priors hi\'erarchiques}{18}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Sensibilit\'e au prior}{19}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Impl\'ementation Python}{19}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Exercices}{20}{section.2.8}%
+\contentsline {chapter}{\numberline {3}Estimation Bay\'esienne et Fonctions de Perte}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Th\'eorie de la d\'ecision bay\'esienne}{23}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Fonctions de perte classiques}{24}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Perte quadratique}{24}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Perte valeur absolue}{25}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Maximum a posteriori (MAP)}{25}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Intervalles de cr\'edibilit\'e}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Comparaison bay\'esien--fr\'equentiste}{26}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Estimation ponctuelle~: exemples}{26}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Perte LINEX et estimation asym\'etrique}{27}{section.3.6}%
+\contentsline {section}{\numberline {3.7}R\'etr\'ecissement bay\'esien (\textit {shrinkage})}{27}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Impl\'ementation Python}{27}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Exercices}{30}{section.3.9}%
+\contentsline {chapter}{\numberline {4}Tests d'Hypoth\`eses Bay\'esiens}{31}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Formulation bay\'esienne du test}{31}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Interpr\'etation du facteur de Bayes}{32}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Test d'une hypoth\`ese ponctuelle}{32}{section.4.3}%
+\contentsline {section}{\numberline {4.4}R\`egle de d\'ecision bay\'esienne}{33}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Calcul du facteur de Bayes}{33}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Cas conjugu\'e}{33}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}M\'ethode de Savage--Dickey}{33}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Approximations num\'eriques}{34}{subsection.4.5.3}%
+\contentsline {section}{\numberline {4.6}Crit\`eres d'information bay\'esiens}{34}{section.4.6}%
+\contentsline {section}{\numberline {4.7}ROPE et \'equivalence pratique}{34}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Comparaison avec les $p$-valeurs}{35}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Impl\'ementation Python}{35}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercices}{37}{section.4.10}%
+\contentsline {chapter}{\numberline {5}Pr\'ediction Bay\'esienne}{39}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Distribution pr\'edictive a priori}{39}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Distribution pr\'edictive a posteriori}{40}{section.5.2}%
+\contentsline {section}{\numberline {5.3}V\'erification pr\'edictive a posteriori}{41}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Intervalles pr\'edictifs}{41}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Pr\'ediction bay\'esienne vs. plug-in}{41}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Impl\'ementation Python}{42}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Exercices}{44}{section.5.7}%
+\contentsline {chapter}{\numberline {6}Mod\`eles Hi\'erarchiques}{45}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation et structure}{45}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Mod\`ele normal hi\'erarchique}{46}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Exemple fondamental~: les huit \'ecoles}{46}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Inf\'erence dans les mod\`eles hi\'erarchiques}{46}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Posterior conditionnel}{46}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Estimation de la variance inter-groupes}{46}{subsection.6.4.2}%
+\contentsline {section}{\numberline {6.5}Mod\`ele hi\'erarchique pour donn\'ees binomiales}{47}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Param\'etrisation et convergence MCMC}{47}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Mod\`eles multiniveaux g\'en\'eraux}{47}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Impl\'ementation Python}{47}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercices}{49}{section.6.9}%
+\contentsline {chapter}{\numberline {7}M\'ethodes MCMC --- Metropolis-Hastings}{51}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Cha\^ines de Markov~: rappels}{51}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Algorithme de Metropolis--Hastings}{52}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Cas particuliers}{53}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Algorithme de Metropolis (sym\'etrique)}{53}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Algorithme d'ind\'ependance}{53}{subsection.7.3.2}%
+\contentsline {section}{\numberline {7.4}Calibration et adaptation}{53}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Diagnostic de convergence}{54}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Impl\'ementation Python}{54}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Exercices}{57}{section.7.7}%
+\contentsline {chapter}{\numberline {8}Algorithme de Gibbs}{59}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Lois conditionnelles compl\`etes}{59}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Algorithme de Gibbs}{60}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Exemples fondamentaux}{60}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Mod\`ele normal bivari\'e}{60}{subsection.8.3.1}%
+\contentsline {subsection}{\numberline {8.3.2}Mod\`ele normal avec moyenne et variance inconnues}{61}{subsection.8.3.2}%
+\contentsline {subsection}{\numberline {8.3.3}Mod\`ele de m\'elange}{61}{subsection.8.3.3}%
+\contentsline {section}{\numberline {8.4}Variantes de Gibbs}{61}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Augmentation de donn\'ees}{62}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Impl\'ementation Python}{62}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercices}{65}{section.8.7}%
+\contentsline {chapter}{\numberline {9}Inf\'erence Variationnelle}{67}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Motivation et position du probl\`eme}{67}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Divergence de Kullback--Leibler et ELBO}{68}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Approximation en champ moyen}{68}{section.9.3}%
+\contentsline {section}{\numberline {9.4}CAVI --- Coordinate Ascent Variational Inference}{69}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Inf\'erence variationnelle stochastique (SVI)}{69}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Inf\'erence variationnelle par r\'eparametrisation}{70}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Comparaison avec MCMC}{70}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Extensions}{70}{section.9.8}%
+\contentsline {subsection}{\numberline {9.8.1}Normalizing flows}{70}{subsection.9.8.1}%
+\contentsline {subsection}{\numberline {9.8.2}Inf\'erence variationnelle amortie}{70}{subsection.9.8.2}%
+\contentsline {section}{\numberline {9.9}Formules cl\'es}{70}{section.9.9}%
+\contentsline {section}{\numberline {9.10}Exercices}{71}{section.9.10}%
+\contentsline {chapter}{\numberline {10}Mod\`eles Bay\'esiens Non-Param\'etriques}{73}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Motivation}{73}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Le processus de Dirichlet}{73}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Construction par brisure de b\^aton}{74}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Le processus du restaurant chinois}{75}{section.10.4}%
+\contentsline {section}{\numberline {10.5}M\'elange par processus de Dirichlet (DP-GMM)}{75}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Processus gaussiens comme priors sur les fonctions}{76}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Autres processus non param\'etriques}{76}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Formules cl\'es}{76}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Exercices}{77}{section.10.9}%
+\contentsline {chapter}{\numberline {11}Applications}{79}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Essais cliniques bay\'esiens}{79}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Tests A/B bay\'esiens}{80}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Optimisation bay\'esienne}{80}{section.11.3}%
+\contentsline {section}{\numberline {11.4}R\'eseaux de neurones bay\'esiens}{81}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Applications en astronomie}{82}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Applications en \'ecologie}{82}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Formules cl\'es}{82}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Exercices}{83}{section.11.8}%

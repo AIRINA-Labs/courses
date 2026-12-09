@@ -1,0 +1,91 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} .github/workflows/ml\PYGZhy{}pipeline.yml}
+\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{ML Pipeline CI/CD}
+
+\PYG{n+nt}{on}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{push}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{branches}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{[}\PYG{n+nv}{main}\PYG{p+pIndicator}{,}\PYG{+w}{ }\PYG{n+nv}{develop}\PYG{p+pIndicator}{]}
+\PYG{+w}{  }\PYG{n+nt}{pull\PYGZus{}request}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{branches}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{[}\PYG{n+nv}{main}\PYG{p+pIndicator}{]}
+
+\PYG{n+nt}{env}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{PYTHON\PYGZus{}VERSION}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}3.11\PYGZdq{}}
+\PYG{+w}{  }\PYG{n+nt}{DVC\PYGZus{}REMOTE}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{s3://my\PYGZhy{}bucket/dvc\PYGZhy{}store}
+
+\PYG{n+nt}{jobs}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{lint\PYGZhy{}and\PYGZhy{}format}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{runs\PYGZhy{}on}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{ubuntu\PYGZhy{}latest}
+\PYG{+w}{    }\PYG{n+nt}{steps}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{actions/checkout@v4}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{actions/setup\PYGZhy{}python@v5}
+\PYG{+w}{        }\PYG{n+nt}{with}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{python\PYGZhy{}version}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{\PYGZdl{}\PYGZob{}\PYGZob{} env.PYTHON\PYGZus{}VERSION \PYGZcb{}\PYGZcb{}}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Install linting tools}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{pip install ruff black mypy}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Check formatting (Black)}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{black \PYGZhy{}\PYGZhy{}check src/ tests/}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Lint (Ruff)}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{ruff check src/ tests/}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Type checking (mypy)}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{mypy src/ \PYGZhy{}\PYGZhy{}ignore\PYGZhy{}missing\PYGZhy{}imports}
+
+\PYG{+w}{  }\PYG{n+nt}{test}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{runs\PYGZhy{}on}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{ubuntu\PYGZhy{}latest}
+\PYG{+w}{    }\PYG{n+nt}{needs}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{lint\PYGZhy{}and\PYGZhy{}format}
+\PYG{+w}{    }\PYG{n+nt}{steps}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{actions/checkout@v4}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{actions/setup\PYGZhy{}python@v5}
+\PYG{+w}{        }\PYG{n+nt}{with}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{python\PYGZhy{}version}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{\PYGZdl{}\PYGZob{}\PYGZob{} env.PYTHON\PYGZus{}VERSION \PYGZcb{}\PYGZcb{}}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Install dependencies}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{|}
+\PYG{+w}{          }\PYG{n+no}{pip install \PYGZhy{}r requirements.txt}
+\PYG{+w}{          }\PYG{n+no}{pip install pytest pytest\PYGZhy{}cov}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Run unit tests}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{pytest tests/unit/ \PYGZhy{}v \PYGZhy{}\PYGZhy{}cov=src/ \PYGZhy{}\PYGZhy{}cov\PYGZhy{}report=xml}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Run integration tests}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{pytest tests/integration/ \PYGZhy{}v}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Upload coverage}
+\PYG{+w}{        }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{codecov/codecov\PYGZhy{}action@v3}
+
+\PYG{+w}{  }\PYG{n+nt}{train\PYGZhy{}and\PYGZhy{}validate}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{runs\PYGZhy{}on}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{ubuntu\PYGZhy{}latest}
+\PYG{+w}{    }\PYG{n+nt}{needs}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{test}
+\PYG{+w}{    }\PYG{n+nt}{steps}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{actions/checkout@v4}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{actions/setup\PYGZhy{}python@v5}
+\PYG{+w}{        }\PYG{n+nt}{with}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{python\PYGZhy{}version}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{\PYGZdl{}\PYGZob{}\PYGZob{} env.PYTHON\PYGZus{}VERSION \PYGZcb{}\PYGZcb{}}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Install DVC}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{pip install dvc[s3]}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Pull data with DVC}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{dvc pull}
+\PYG{+w}{        }\PYG{n+nt}{env}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{AWS\PYGZus{}ACCESS\PYGZus{}KEY\PYGZus{}ID}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{\PYGZdl{}\PYGZob{}\PYGZob{} secrets.AWS\PYGZus{}ACCESS\PYGZus{}KEY\PYGZus{}ID \PYGZcb{}\PYGZcb{}}
+\PYG{+w}{          }\PYG{n+nt}{AWS\PYGZus{}SECRET\PYGZus{}ACCESS\PYGZus{}KEY}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{\PYGZdl{}\PYGZob{}\PYGZob{} secrets.AWS\PYGZus{}SECRET\PYGZus{}KEY \PYGZcb{}\PYGZcb{}}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Reproduce pipeline}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{dvc repro}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Validate model performance}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{python scripts/validate\PYGZus{}model.py}
+\PYG{+w}{          }\PYG{l+lScalar+lScalarPlain}{\PYGZhy{}\PYGZhy{}min\PYGZhy{}accuracy 0.85}
+\PYG{+w}{          }\PYG{l+lScalar+lScalarPlain}{\PYGZhy{}\PYGZhy{}max\PYGZhy{}latency\PYGZhy{}ms 100}
+\PYG{+w}{          }\PYG{l+lScalar+lScalarPlain}{\PYGZhy{}\PYGZhy{}check\PYGZhy{}drift}
+
+\PYG{+w}{  }\PYG{n+nt}{deploy}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{runs\PYGZhy{}on}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{ubuntu\PYGZhy{}latest}
+\PYG{+w}{    }\PYG{n+nt}{needs}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{train\PYGZhy{}and\PYGZhy{}validate}
+\PYG{+w}{    }\PYG{n+nt}{if}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{github.ref == \PYGZsq{}refs/heads/main\PYGZsq{}}
+\PYG{+w}{    }\PYG{n+nt}{steps}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{actions/checkout@v4}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Build Docker image}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{docker build \PYGZhy{}t ml\PYGZhy{}model:\PYGZdl{}\PYGZob{}\PYGZob{} github.sha \PYGZcb{}\PYGZcb{} .}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Push to registry}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{|}
+\PYG{+w}{          }\PYG{n+no}{docker tag ml\PYGZhy{}model:\PYGZdl{}\PYGZob{}\PYGZob{} github.sha \PYGZcb{}\PYGZcb{} \PYGZbs{}}
+\PYG{+w}{            }\PYG{n+no}{ghcr.io/\PYGZdl{}\PYGZob{}\PYGZob{} github.repository \PYGZcb{}\PYGZcb{}/model:latest}
+\PYG{+w}{          }\PYG{n+no}{docker push ghcr.io/\PYGZdl{}\PYGZob{}\PYGZob{} github.repository \PYGZcb{}\PYGZcb{}/model:latest}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Deploy to staging}
+\PYG{+w}{        }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{|}
+\PYG{+w}{          }\PYG{n+no}{kubectl set image deployment/ml\PYGZhy{}model \PYGZbs{}}
+\PYG{+w}{            }\PYG{n+no}{model=ghcr.io/\PYGZdl{}\PYGZob{}\PYGZob{} github.repository \PYGZcb{}\PYGZcb{}/model:latest}
+\end{MintedVerbatim}

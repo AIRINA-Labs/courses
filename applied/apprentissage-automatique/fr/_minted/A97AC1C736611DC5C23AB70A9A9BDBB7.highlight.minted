@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYGZhy{}\PYGZhy{}\PYGZhy{} Logistique \PYGZhy{}\PYGZhy{}\PYGZhy{}
+Accuracy test : 0.893
+CV accuracy   : 0.886 (+/\PYGZhy{} 0.025)
+[[68  7]
+ [ 9 66]]
+
+\PYGZhy{}\PYGZhy{}\PYGZhy{} k\PYGZhy{}NN (k=5) \PYGZhy{}\PYGZhy{}\PYGZhy{}
+Accuracy test : 0.880
+CV accuracy   : 0.871 (+/\PYGZhy{} 0.031)
+[[65 10]
+ [ 8 67]]
+
+\PYGZhy{}\PYGZhy{}\PYGZhy{} Naive Bayes \PYGZhy{}\PYGZhy{}\PYGZhy{}
+Accuracy test : 0.887
+CV accuracy   : 0.877 (+/\PYGZhy{} 0.028)
+[[67  8]
+ [ 9 66]]
+\end{MintedVerbatim}

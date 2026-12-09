@@ -1,0 +1,36 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} for loops with ranges}
+\PYG{k}{for}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{5}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Iteration }\PYG{l+s+si}{\PYGZdl{}i}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Iterating over collections}
+\PYG{n}{fruits}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s}{\PYGZdq{}apple\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}banana\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}cherry\PYGZdq{}}\PYG{p}{]}
+\PYG{k}{for}\PYG{+w}{ }\PYG{n}{fruit}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{n}{fruits}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{n}{fruit}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Enumerate (index + value)}
+\PYG{k}{for}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{i}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{fruit}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{n}{enumerate}\PYG{p}{(}\PYG{n}{fruits}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}}\PYG{l+s+si}{\PYGZdl{}i}\PYG{l+s}{: }\PYG{l+s+si}{\PYGZdl{}fruit}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Nested loops with a single for}
+\PYG{k}{for}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{j}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{3}
+\PYG{+w}{    }\PYG{n}{i}\PYG{+w}{ }\PYG{o}{==}\PYG{+w}{ }\PYG{n}{j}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}(}\PYG{l+s+si}{\PYGZdl{}i}\PYG{l+s}{, }\PYG{l+s+si}{\PYGZdl{}j}\PYG{l+s}{) is on the diagonal\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} while loop}
+\PYG{n}{n}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{1}
+\PYG{k}{while}\PYG{+w}{ }\PYG{n}{n}\PYG{+w}{ }\PYG{o}{\PYGZlt{}=}\PYG{+w}{ }\PYG{l+m+mi}{1000}
+\PYG{+w}{    }\PYG{n}{n}\PYG{+w}{ }\PYG{o}{*=}\PYG{+w}{ }\PYG{l+m+mi}{2}
+\PYG{k}{end}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}First power of 2 above 1000: }\PYG{l+s+si}{\PYGZdl{}n}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}\PYG{+w}{  }\PYG{c}{\PYGZsh{} 1024}
+
+\PYG{c}{\PYGZsh{} break and continue}
+\PYG{k}{for}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{100}
+\PYG{+w}{    }\PYG{n}{i}\PYG{+w}{ }\PYG{o}{\PYGZpc{}}\PYG{+w}{ }\PYG{l+m+mi}{7}\PYG{+w}{ }\PYG{o}{!=}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{k}{continue}\PYG{+w}{   }\PYG{c}{\PYGZsh{} skip non\PYGZhy{}multiples of 7}
+\PYG{+w}{    }\PYG{n}{i}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{50}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{k}{break}\PYG{+w}{           }\PYG{c}{\PYGZsh{} stop after 50}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{n}{i}\PYG{p}{)}
+\PYG{k}{end}
+\end{MintedVerbatim}

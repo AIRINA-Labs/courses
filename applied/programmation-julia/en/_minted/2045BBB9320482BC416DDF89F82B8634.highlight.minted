@@ -1,0 +1,30 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{CSV}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrames}
+
+\PYG{c}{\PYGZsh{} Read CSV files}
+\PYG{n}{df}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{CSV}\PYG{o}{.}\PYG{n}{read}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}data.csv\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Read with options}
+\PYG{n}{df}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{CSV}\PYG{o}{.}\PYG{n}{read}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}data.csv\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{;}
+\PYG{+w}{    }\PYG{n}{delim}\PYG{o}{=}\PYG{l+s+sc}{\PYGZsq{},\PYGZsq{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{header}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{missingstring}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}NA\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{types}\PYG{o}{=}\PYG{k+kt}{Dict}\PYG{p}{(}\PYG{l+s+ss}{:age}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{k+kt}{Int}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:salary}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{k+kt}{Float64}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{select}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+ss}{:name}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:age}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:salary}\PYG{p}{]}\PYG{+w}{   }\PYG{c}{\PYGZsh{} read only these columns}
+\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Read directly from a URL}
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{Downloads}
+\PYG{n}{url}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}https://raw.githubusercontent.com/owid/covid\PYGZhy{}19\PYGZhy{}data/\PYGZdq{}}\PYG{+w}{ }\PYG{o}{*}
+\PYG{+w}{      }\PYG{l+s}{\PYGZdq{}master/public/data/owid\PYGZhy{}covid\PYGZhy{}data.csv\PYGZdq{}}
+\PYG{n}{Downloads}\PYG{o}{.}\PYG{n}{download}\PYG{p}{(}\PYG{n}{url}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}covid.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{covid}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{CSV}\PYG{o}{.}\PYG{n}{read}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}covid.csv\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Write to CSV}
+\PYG{n}{CSV}\PYG{o}{.}\PYG{n}{write}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}output.csv\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{df}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Read from RDatasets (built\PYGZhy{}in classic datasets)}
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{RDatasets}
+\PYG{n}{iris}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dataset}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}datasets\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}iris\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{mtcars}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dataset}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}datasets\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}mtcars\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

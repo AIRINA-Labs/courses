@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Initial dimensions: (891, 15)
+\PYGZlt{}class \PYGZsq{}pandas.core.frame.DataFrame\PYGZsq{}\PYGZgt{}
+RangeIndex: 891 entries, 0 to 890
+Data columns (total 15 columns):
+ \PYGZsh{}   Column       Non\PYGZhy{}Null Count  Dtype
+ 0   survived     891 non\PYGZhy{}null    int64
+ 1   pclass       891 non\PYGZhy{}null    int64
+ 2   sex          891 non\PYGZhy{}null    object
+ 3   age          714 non\PYGZhy{}null    float64
+ ...
+ 7   embarked     889 non\PYGZhy{}null    object
+ 11  deck         203 non\PYGZhy{}null    category
+\end{MintedVerbatim}

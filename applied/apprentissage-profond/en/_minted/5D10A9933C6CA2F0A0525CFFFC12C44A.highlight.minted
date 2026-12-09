@@ -1,0 +1,51 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{build\PYGZus{}cnn}\PYG{p}{(}\PYG{n}{kernel\PYGZus{}size}\PYG{p}{,} \PYG{n}{num\PYGZus{}filters}\PYG{p}{,} \PYG{n}{num\PYGZus{}blocks}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Build a parameterizable CNN for ablation.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{layers} \PYG{o}{=} \PYG{p}{[]}
+    \PYG{n}{in\PYGZus{}channels} \PYG{o}{=} \PYG{l+m+mi}{3}
+    \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{num\PYGZus{}blocks}\PYG{p}{):}
+        \PYG{n}{out\PYGZus{}channels} \PYG{o}{=} \PYG{n}{num\PYGZus{}filters} \PYG{o}{*} \PYG{p}{(}\PYG{l+m+mi}{2} \PYG{o}{**} \PYG{n+nb}{min}\PYG{p}{(}\PYG{n}{i}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{))}
+        \PYG{n}{pad} \PYG{o}{=} \PYG{n}{kernel\PYGZus{}size} \PYG{o}{//} \PYG{l+m+mi}{2}
+        \PYG{n}{layers}\PYG{o}{.}\PYG{n}{extend}\PYG{p}{([}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{n}{in\PYGZus{}channels}\PYG{p}{,} \PYG{n}{out\PYGZus{}channels}\PYG{p}{,} \PYG{n}{kernel\PYGZus{}size}\PYG{p}{,} \PYG{n}{padding}\PYG{o}{=}\PYG{n}{pad}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{BatchNorm2d}\PYG{p}{(}\PYG{n}{out\PYGZus{}channels}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(}\PYG{n}{inplace}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{MaxPool2d}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{),}
+        \PYG{p}{])}
+        \PYG{n}{in\PYGZus{}channels} \PYG{o}{=} \PYG{n}{out\PYGZus{}channels}
+    \PYG{n}{layers}\PYG{o}{.}\PYG{n}{extend}\PYG{p}{([}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{AdaptiveAvgPool2d}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Flatten}\PYG{p}{(),}
+                   \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{in\PYGZus{}channels}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{)])}
+    \PYG{k}{return} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}\PYG{o}{*}\PYG{n}{layers}\PYG{p}{)}
+
+\PYG{n}{configs} \PYG{o}{=} \PYG{p}{[}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}kernel\PYGZus{}size\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}filters\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}blocks\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{3}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}kernel\PYGZus{}size\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{5}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}filters\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}blocks\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{3}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}kernel\PYGZus{}size\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}filters\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}blocks\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{3}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}kernel\PYGZus{}size\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}filters\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}blocks\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{5}\PYG{p}{\PYGZcb{},}
+\PYG{p}{]}
+
+\PYG{n}{results} \PYG{o}{=} \PYG{p}{[]}
+\PYG{k}{for} \PYG{n}{cfg} \PYG{o+ow}{in} \PYG{n}{configs}\PYG{p}{:}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{build\PYGZus{}cnn}\PYG{p}{(}\PYG{o}{**}\PYG{n}{cfg}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+    \PYG{n}{n\PYGZus{}params} \PYG{o}{=} \PYG{n+nb}{sum}\PYG{p}{(}\PYG{n}{p}\PYG{o}{.}\PYG{n}{numel}\PYG{p}{()} \PYG{k}{for} \PYG{n}{p} \PYG{o+ow}{in} \PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{())}
+    \PYG{c+c1}{\PYGZsh{} Train for 30 epochs (simplified)}
+    \PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{optim}\PYG{o}{.}\PYG{n}{AdamW}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{)}
+    \PYG{n}{best\PYGZus{}acc} \PYG{o}{=} \PYG{l+m+mf}{0.0}
+    \PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{30}\PYG{p}{):}
+        \PYG{n}{model}\PYG{o}{.}\PYG{n}{train}\PYG{p}{()}
+        \PYG{k}{for} \PYG{n}{x}\PYG{p}{,} \PYG{n}{y} \PYG{o+ow}{in} \PYG{n}{train\PYGZus{}loader}\PYG{p}{:}
+            \PYG{n}{x}\PYG{p}{,} \PYG{n}{y} \PYG{o}{=} \PYG{n}{x}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{),} \PYG{n}{y}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+            \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+            \PYG{n}{loss} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{model}\PYG{p}{(}\PYG{n}{x}\PYG{p}{),} \PYG{n}{y}\PYG{p}{)}
+            \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+            \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+        \PYG{n}{model}\PYG{o}{.}\PYG{n}{eval}\PYG{p}{()}
+        \PYG{n}{correct} \PYG{o}{=} \PYG{n+nb}{sum}\PYG{p}{((}\PYG{n}{model}\PYG{p}{(}\PYG{n}{x}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{))}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{==} \PYG{n}{y}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{))}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+                      \PYG{k}{for} \PYG{n}{x}\PYG{p}{,} \PYG{n}{y} \PYG{o+ow}{in} \PYG{n}{test\PYGZus{}loader}\PYG{p}{)}
+        \PYG{n}{best\PYGZus{}acc} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{best\PYGZus{}acc}\PYG{p}{,} \PYG{n}{correct} \PYG{o}{/} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{test\PYGZus{}set}\PYG{p}{))}
+    \PYG{n}{results}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(\PYGZob{}}\PYG{o}{**}\PYG{n}{cfg}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}params\PYGZsq{}}\PYG{p}{:} \PYG{n}{n\PYGZus{}params}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}accuracy\PYGZsq{}}\PYG{p}{:} \PYG{n}{best\PYGZus{}acc}\PYG{p}{\PYGZcb{})}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{results}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to\PYGZus{}string}\PYG{p}{(}\PYG{n}{index}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{))}
+\end{MintedVerbatim}

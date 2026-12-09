@@ -1,0 +1,55 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow.sklearn}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{load\PYGZus{}wine}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{train\PYGZus{}test\PYGZus{}split}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.ensemble}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{RandomForestClassifier}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{,} \PYG{n}{f1\PYGZus{}score}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{ConfusionMatrixDisplay}
+
+\PYG{c+c1}{\PYGZsh{} Charger les donn\PYGZbs{}\PYGZsq{}ees}
+\PYG{n}{X}\PYG{p}{,} \PYG{n}{y} \PYG{o}{=} \PYG{n}{load\PYGZus{}wine}\PYG{p}{(}\PYG{n}{return\PYGZus{}X\PYGZus{}y}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{X\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}test} \PYG{o}{=} \PYG{n}{train\PYGZus{}test\PYGZus{}split}\PYG{p}{(}
+    \PYG{n}{X}\PYG{p}{,} \PYG{n}{y}\PYG{p}{,} \PYG{n}{test\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Configuration}
+\PYG{n}{params} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}estimators\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{200}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}max\PYGZus{}depth\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{15}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}min\PYGZus{}samples\PYGZus{}split\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{5}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}random\PYGZus{}state\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{42}\PYG{p}{,}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{set\PYGZus{}experiment}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}wine\PYGZhy{}classification\PYGZdq{}}\PYG{p}{)}
+
+\PYG{k}{with} \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{start\PYGZus{}run}\PYG{p}{(}\PYG{n}{run\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}rf\PYGZhy{}optimized\PYGZdq{}}\PYG{p}{):}
+    \PYG{c+c1}{\PYGZsh{} Enregistrer les param\PYGZbs{}`etres}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}params}\PYG{p}{(}\PYG{n}{params}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Entra\PYGZbs{}\PYGZca{}iner le mod\PYGZbs{}`ele}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{RandomForestClassifier}\PYG{p}{(}\PYG{o}{**}\PYG{n}{params}\PYG{p}{)}
+    \PYG{n}{model}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Pr\PYGZbs{}\PYGZsq{}edire et \PYGZbs{}\PYGZsq{}evaluer}
+    \PYG{n}{y\PYGZus{}pred} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{)}
+    \PYG{n}{acc} \PYG{o}{=} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{)}
+    \PYG{n}{f1} \PYG{o}{=} \PYG{n}{f1\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{,} \PYG{n}{average}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}weighted\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}metric}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{,} \PYG{n}{acc}\PYG{p}{)}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}metric}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}f1\PYGZus{}weighted\PYGZdq{}}\PYG{p}{,} \PYG{n}{f1}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Matrice de confusion}
+    \PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{()}
+    \PYG{n}{ConfusionMatrixDisplay}\PYG{o}{.}\PYG{n}{from\PYGZus{}predictions}\PYG{p}{(}
+        \PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}
+    \PYG{p}{)}
+    \PYG{n}{fig}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}confusion\PYGZus{}matrix.png\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}artifact}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}confusion\PYGZus{}matrix.png\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Enregistrer le mod\PYGZbs{}`ele}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{sklearn}\PYG{o}{.}\PYG{n}{log\PYGZus{}model}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}random\PYGZhy{}forest\PYGZhy{}model\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{acc}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, F1: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f1}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

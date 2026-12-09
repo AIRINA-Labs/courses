@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{N0} \PYG{o}{=} \PYG{l+m+mi}{1\PYGZus{}000\PYGZus{}000}       \PYG{c+c1}{\PYGZsh{} initial number of atoms}
+\PYG{n}{demi\PYGZus{}vie} \PYG{o}{=} \PYG{l+m+mi}{5730}      \PYG{c+c1}{\PYGZsh{} half\PYGZhy{}life of C\PYGZhy{}14 in years}
+\PYG{n}{seuil} \PYG{o}{=} \PYG{n}{N0} \PYG{o}{*} \PYG{l+m+mf}{0.01}    \PYG{c+c1}{\PYGZsh{} stop when less than 1\PYGZpc{} remains}
+
+\PYG{n}{t} \PYG{o}{=} \PYG{l+m+mi}{0}
+\PYG{n}{N} \PYG{o}{=} \PYG{n}{N0}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Time (yrs)\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}12}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}N remaining\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}12}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}}\PYG{l+s+si}{\PYGZpc{} r}\PYG{l+s+s1}{emaining\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}10}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZdq{}} \PYG{o}{*} \PYG{l+m+mi}{36}\PYG{p}{)}
+
+\PYG{k}{while} \PYG{n}{N} \PYG{o}{\PYGZgt{}} \PYG{n}{seuil}\PYG{p}{:}
+    \PYG{n}{pourcentage} \PYG{o}{=} \PYG{n}{N} \PYG{o}{/} \PYG{n}{N0} \PYG{o}{*} \PYG{l+m+mi}{100}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{t}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}12}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{N}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}12.0f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{pourcentage}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}9.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{}\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{t} \PYG{o}{+=} \PYG{l+m+mi}{1000}
+    \PYG{n}{N} \PYG{o}{=} \PYG{n}{N0} \PYG{o}{*} \PYG{l+m+mf}{0.5} \PYG{o}{**} \PYG{p}{(}\PYG{n}{t} \PYG{o}{/} \PYG{n}{demi\PYGZus{}vie}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{After }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{t}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ years, less than 1\PYGZpc{} of the atoms remain.\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Logistic Regression:
+  CV scores: [0.7821 0.7989 0.7697 0.7921 0.7809]
+  Mean: 0.7847 (+/\PYGZhy{} 0.0098)
+
+Random Forest:
+  CV scores: [0.8101 0.8212 0.7978 0.8258 0.8090]
+  Mean: 0.8128 (+/\PYGZhy{} 0.0098)
+
+Random Forest \PYGZhy{} Classification Report:
+              precision    recall  f1\PYGZhy{}score   support
+
+    Deceased       0.84      0.86      0.85       110
+    Survived       0.79      0.76      0.77        69
+
+    accuracy                           0.82       179
+   macro avg       0.81      0.81      0.81       179
+weighted avg       0.82      0.82      0.82       179
+\end{MintedVerbatim}

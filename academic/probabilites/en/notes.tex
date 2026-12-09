@@ -1,0 +1,210 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+\usepackage{enumitem}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}[definition]{Example}
+\newtheorem{exercise}{Exercise}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{corollary}[definition]{Corollary}
+
+\theoremstyle{remark}
+\newtheorem{remark}[definition]{Remark}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{keyformulas}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Key Formulas},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{warning}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Warning},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bestpractice}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Best Practice},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Output},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithm},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newcommand{\indep}{\perp\!\!\!\perp}
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  \definecolor{probink}{HTML}{3B1F5B}
+  \definecolor{probgold}{HTML}{D4A843}
+  \definecolor{probnavy}{HTML}{1B2A4A}
+  \fill[probink!5] (current page.south west) rectangle (current page.north east);
+  \begin{scope}[shift={(current page.center)}]
+    \foreach \r in {0,1,...,6}{
+      \pgfmathsetmacro{\rowy}{6.5 - \r*0.7}
+      \foreach \c in {0,...,\r}{
+        \pgfmathsetmacro{\pegx}{(\c - \r/2)*0.9}
+        \fill[probgold] (\pegx,\rowy) circle (0.09);
+      }
+    }
+    \draw[probink, line width=0.9pt, opacity=0.75]
+      (0,7.2) -- (0.45,6.5) -- (0,5.8) -- (0.45,5.1) -- (0.9,4.4)
+      -- (0.45,3.7) -- (0.9,3.0) -- (1.35,2.3);
+    \foreach \k/\h in {-3/0.3, -2/0.9, -1/1.8, 0/2.4, 1/1.8, 2/0.9, 3/0.3}{
+      \pgfmathsetmacro{\barx}{\k*0.9 - 0.38}
+      \fill[probink!70, opacity=0.85]
+        (\barx, 1.7) rectangle ++(0.76, -\h);
+    }
+    \draw[probgold, line width=1.4pt]
+      plot[domain=-3.5:3.5, samples=60, smooth]
+        ({\x*0.9},{1.7 - 2.6*exp(-\x*\x/2)});
+  \end{scope}
+  % Title band
+  \fill[probink] ([yshift=-3.0cm]current page.west) rectangle ([yshift=-1.0cm]current page.east);
+  \node[text=white, font=\Huge\bfseries] at ([yshift=-1.75cm]current page.center) {Probability Theory};
+  \node[text=probgold, font=\large\scshape] at ([yshift=-2.55cm]current page.center) {Lecture Notes};
+  % Author + cohort
+  \node[text=probink, font=\Large\itshape] at ([yshift=-4.3cm]current page.center) {Yaé Ulrich Gaba};
+  \node[text=probink!70, font=\large] at ([yshift=-5.1cm]current page.center) {Licence L2 --- 2025--2026};
+  % Quote (Laplace, verifiable)
+  \node[text=probink!60, font=\small\itshape, align=center, text width=12cm]
+    at ([yshift=-6.5cm]current page.center)
+    {``The theory of probabilities is nothing but common sense reduced to calculation.''\\ --- Pierre-Simon de Laplace};
+  % Footer gold rule + date
+  \fill[probgold] ([yshift=2.2cm]current page.south west) rectangle ([yshift=2.25cm]current page.south east);
+  \node[text=gray, font=\small] at ([yshift=1.3cm]current page.south) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+\mainmatter
+
+\input{chapters/preface}
+\input{chapters/ch01_spaces}
+\input{chapters/ch02_conditional}
+\input{chapters/ch03_discrete}
+\input{chapters/ch04_continuous}
+\input{chapters/ch05_expectation}
+\input{chapters/ch06_distributions}
+\input{chapters/ch07_functions_rv}
+\input{chapters/ch08_joint}
+\input{chapters/ch09_lln}
+\input{chapters/ch10_clt}
+\input{chapters/ch11_characteristic}
+\input{chapters/ch12_markov}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{billingsley} Billingsley, P., \emph{Probability and Measure}, 3rd ed., Wiley, 1995.
+\bibitem{feller1} Feller, W., \emph{An Introduction to Probability Theory and Its Applications, Vol.~I}, 3rd ed., Wiley, 1968.
+\bibitem{feller2} Feller, W., \emph{An Introduction to Probability Theory and Its Applications, Vol.~II}, 2nd ed., Wiley, 1971.
+\bibitem{durrett} Durrett, R., \emph{Probability: Theory and Examples}, 5th ed., Cambridge, 2019.
+\bibitem{dacunha} Dacunha-Castelle, D. and Duflo, M., \emph{Probabilit\'es et Statistiques}, 2 vols., Masson, 1982--1983.
+\bibitem{grimmett} Grimmett, G. and Stirzaker, D., \emph{Probability and Random Processes}, 3rd ed., Oxford University Press, 2001.
+\bibitem{jacod-protter} Jacod, J. and Protter, P., \emph{Probability Essentials}, 2nd ed., Springer, 2004.
+\bibitem{rosenthal} Rosenthal, J., \emph{A First Look at Rigorous Probability Theory}, 2nd ed., World Scientific, 2006.
+\end{thebibliography}
+\printindex
+\end{document}

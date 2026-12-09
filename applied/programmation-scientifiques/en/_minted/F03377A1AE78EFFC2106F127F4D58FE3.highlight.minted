@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Bills greater than 40}
+\PYG{n}{large\PYGZus{}meals} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[}\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}bill\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{40}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{large\PYGZus{}meals}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}bill\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}tip\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}size\PYGZdq{}}\PYG{p}{]])}
+\end{MintedVerbatim}

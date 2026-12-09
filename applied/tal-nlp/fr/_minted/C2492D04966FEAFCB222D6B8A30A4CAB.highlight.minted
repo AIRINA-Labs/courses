@@ -1,0 +1,25 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{transformers}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{AutoTokenizer}\PYG{p}{,} \PYG{n}{AutoModelForCausalLM}
+
+\PYG{n}{model\PYGZus{}name} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}gpt2\PYGZhy{}medium\PYGZdq{}}
+\PYG{n}{tokenizer} \PYG{o}{=} \PYG{n}{AutoTokenizer}\PYG{o}{.}\PYG{n}{from\PYGZus{}pretrained}\PYG{p}{(}\PYG{n}{model\PYGZus{}name}\PYG{p}{)}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{AutoModelForCausalLM}\PYG{o}{.}\PYG{n}{from\PYGZus{}pretrained}\PYG{p}{(}\PYG{n}{model\PYGZus{}name}\PYG{p}{)}
+
+\PYG{n}{prompt} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}The future of artificial intelligence\PYGZdq{}}
+\PYG{n}{input\PYGZus{}ids} \PYG{o}{=} \PYG{n}{tokenizer}\PYG{o}{.}\PYG{n}{encode}\PYG{p}{(}\PYG{n}{prompt}\PYG{p}{,} \PYG{n}{return\PYGZus{}tensors}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}pt\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Greedy decoding}
+\PYG{n}{greedy} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{generate}\PYG{p}{(}\PYG{n}{input\PYGZus{}ids}\PYG{p}{,} \PYG{n}{max\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Beam search}
+\PYG{n}{beam} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{generate}\PYG{p}{(}\PYG{n}{input\PYGZus{}ids}\PYG{p}{,} \PYG{n}{max\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{n}{num\PYGZus{}beams}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{,}
+                      \PYG{n}{length\PYGZus{}penalty}\PYG{o}{=}\PYG{l+m+mf}{0.8}\PYG{p}{,} \PYG{n}{no\PYGZus{}repeat\PYGZus{}ngram\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Top\PYGZhy{}k + Top\PYGZhy{}p sampling}
+\PYG{n}{sampled} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{generate}\PYG{p}{(}\PYG{n}{input\PYGZus{}ids}\PYG{p}{,} \PYG{n}{max\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{n}{do\PYGZus{}sample}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,}
+                         \PYG{n}{temperature}\PYG{o}{=}\PYG{l+m+mf}{0.7}\PYG{p}{,} \PYG{n}{top\PYGZus{}k}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{n}{top\PYGZus{}p}\PYG{o}{=}\PYG{l+m+mf}{0.9}\PYG{p}{,}
+                         \PYG{n}{repetition\PYGZus{}penalty}\PYG{o}{=}\PYG{l+m+mf}{1.2}\PYG{p}{)}
+
+\PYG{k}{for} \PYG{n}{name}\PYG{p}{,} \PYG{n}{ids} \PYG{o+ow}{in} \PYG{p}{[(}\PYG{l+s+s2}{\PYGZdq{}Greedy\PYGZdq{}}\PYG{p}{,} \PYG{n}{greedy}\PYG{p}{),} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Beam\PYGZdq{}}\PYG{p}{,} \PYG{n}{beam}\PYG{p}{),} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Sampled\PYGZdq{}}\PYG{p}{,} \PYG{n}{sampled}\PYG{p}{)]:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{name}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tokenizer}\PYG{o}{.}\PYG{n}{decode}\PYG{p}{(}\PYG{n}{ids}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{skip\PYGZus{}special\PYGZus{}tokens}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

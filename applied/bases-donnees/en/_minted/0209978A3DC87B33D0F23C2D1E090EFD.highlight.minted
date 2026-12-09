@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Union (eliminates duplicates)}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{last\PYGZus{}name}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{major}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}CS\PYGZsq{}}
+\PYG{k}{UNION}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{last\PYGZus{}name}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{major}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}Math\PYGZsq{}}\PYG{p}{;}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Intersection}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{course\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{101}
+\PYG{k}{INTERSECT}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{course\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{102}\PYG{p}{;}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Difference}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{course\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{101}
+\PYG{k}{EXCEPT}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{course\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{103}\PYG{p}{;}
+\end{MintedVerbatim}

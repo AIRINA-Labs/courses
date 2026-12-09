@@ -1,0 +1,19 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {algocf}{\numberline {1}{\ignorespaces Bisection}}{5}{algocf.1}%
+\contentsline {algocf}{\numberline {2}{\ignorespaces Newton's method}}{6}{algocf.2}%
+\addvspace {10\p@ }
+\contentsline {algocf}{\numberline {3}{\ignorespaces LU factorisation (without pivoting)}}{12}{algocf.3}%
+\contentsline {algocf}{\numberline {4}{\ignorespaces Cholesky factorisation}}{13}{algocf.4}%
+\addvspace {10\p@ }
+\contentsline {algocf}{\numberline {5}{\ignorespaces Conjugate gradient}}{17}{algocf.5}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {algocf}{\numberline {6}{\ignorespaces Explicit Euler method}}{52}{algocf.6}%
+\addvspace {10\p@ }
+\contentsline {algocf}{\numberline {7}{\ignorespaces Power iteration}}{63}{algocf.7}%
+\contentsline {algocf}{\numberline {8}{\ignorespaces Inverse iteration with shift}}{64}{algocf.8}%
+\addvspace {10\p@ }

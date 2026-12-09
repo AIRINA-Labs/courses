@@ -1,0 +1,125 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Introduction and Motivations}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}What is a fixed point?}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Historical context}{5}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Origins: Picard and Banach}{6}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Brouwer's theorem}{6}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Infinite-dimensional extensions}{6}{subsection.1.2.3}%
+\contentsline {subsection}{\numberline {1.2.4}Order-theoretic approach}{6}{subsection.1.2.4}%
+\contentsline {section}{\numberline {1.3}Elementary examples}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Formulation as a functional equation}{7}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Integral equations}{7}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Differential equations}{7}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Partial differential equations}{7}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}Nash equilibria}{8}{subsection.1.4.4}%
+\contentsline {section}{\numberline {1.5}Three families of theorems}{8}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Preliminaries and background}{8}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Metric spaces}{8}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Banach spaces}{9}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}Convexity}{9}{subsection.1.6.3}%
+\contentsline {section}{\numberline {1.7}Picard iteration}{9}{section.1.7}%
+\contentsline {section}{\numberline {1.8}The one-dimensional fixed point theorem}{9}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Topological degree: a preview}{10}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Course outline}{10}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Exercises}{11}{section.1.11}%
+\contentsline {chapter}{\numberline {2}Banach Contraction Principle and Generalizations}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}The fundamental theorem}{13}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Necessity of hypotheses}{15}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Rate of convergence}{15}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Classical applications}{15}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Picard--Lindel\"of theorem}{15}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Fredholm integral equations}{16}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Local inversion theorem}{16}{subsection.2.4.3}%
+\contentsline {section}{\numberline {2.5}Direct generalizations}{16}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Contractions on closed subsets}{16}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Contractive iterates}{17}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Banach principle with parameter}{17}{subsection.2.5.3}%
+\contentsline {section}{\numberline {2.6}Generalized Banach--Caccioppoli theorem}{17}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Nonexpansive mappings}{18}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Boyd--Wong generalized contractions}{18}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Meir--Keeler contractions}{19}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Matkowski's fixed point theorem}{19}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercises}{19}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Metric Extensions}{21}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{21}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Edelstein's theorem}{21}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Kannan contractions}{22}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Chatterjea contractions}{23}{section.3.4}%
+\contentsline {section}{\numberline {3.5}\'Ciri\'c's contraction}{24}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Caristi's theorem}{24}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Equivalence of Caristi and Ekeland's variational principle}{25}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Zamfirescu contractions}{26}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Subrahmanyam's characterization}{26}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Exercises}{26}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Generalized Metric Spaces}{29}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction}{29}{section.4.1}%
+\contentsline {section}{\numberline {4.2}$b$-Metric spaces}{29}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Contraction principle in $b$-metric spaces}{30}{subsection.4.2.1}%
+\contentsline {section}{\numberline {4.3}Partial metric spaces}{31}{section.4.3}%
+\contentsline {section}{\numberline {4.4}$G$-Metric spaces}{31}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Rectangular metric spaces}{32}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Modular metric spaces}{33}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Comparison of generalizations}{33}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Exercises}{33}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Brouwer Fixed Point Theorem}{35}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Introduction and statement}{35}{section.5.1}%
+\contentsline {section}{\numberline {5.2}The no-retraction lemma}{36}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Proof via Sperner's lemma}{36}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Sperner's lemma}{36}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Proof of Brouwer's theorem via Sperner}{37}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Analytical proof}{37}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Consequences of Brouwer's theorem}{38}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Fixed point theorem for simplices}{38}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Borsuk--Ulam theorem (dimension 1)}{38}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Ham Sandwich theorem}{38}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}Counter-examples: necessity of hypotheses}{38}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Brouwer's topological degree}{39}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Lefschetz fixed point theorem}{39}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercises}{39}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Schauder Fixed Point Theorem and Variants}{41}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation}{41}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Compact operators}{41}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Schauder's theorem}{42}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Schauder--Tychonoff version}{43}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Leray--Schauder theorem}{43}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Measure of noncompactness and Darbo's theorem}{43}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Sadovskii's theorem}{44}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Krasnoselskii's theorem}{44}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Applications}{45}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercises}{45}{section.6.10}%
+\contentsline {chapter}{\numberline {7}Kakutani's Theorem and Correspondences}{47}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Correspondences and Semicontinuity}{47}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Kakutani's Theorem}{48}{section.7.2}%
+\contentsline {section}{\numberline {7.3}The Glicksberg--Fan Extension}{49}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Application: Nash Equilibrium}{49}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Minimax Theorems}{50}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Exercises}{50}{section.7.6}%
+\contentsline {chapter}{\numberline {8}Fixed Points in Ordered Spaces}{53}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Background on Ordered Sets}{53}{section.8.1}%
+\contentsline {section}{\numberline {8.2}The Knaster--Tarski Theorem}{54}{section.8.2}%
+\contentsline {section}{\numberline {8.3}The Bourbaki--Witt Theorem}{54}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Application to Formal Concept Analysis}{55}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Fixed Points and Closure Operators}{55}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Exercises}{56}{section.8.6}%
+\contentsline {chapter}{\numberline {9}Applications}{57}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Ordinary Differential Equations: Picard--Lindel\"of}{57}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Fredholm Integral Equations}{58}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Volterra Integral Equations}{59}{section.9.3}%
+\contentsline {section}{\numberline {9.4}The Implicit Function Theorem}{59}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Complements: Newton's Method and Fixed Points}{60}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Exercises}{60}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Markov-Kakutani Theorem}{63}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Statement and Proof of the Theorem}{63}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Amenable Groups}{64}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Examples of Non-Amenable Groups}{65}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Variants and Generalizations}{65}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Exercises}{65}{section.10.5}%
+\contentsline {chapter}{\numberline {11}Random Fixed Points}{67}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Random Operators}{67}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Measurable Selection Theorems}{68}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Random Banach Fixed Point Theorem}{68}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Random Schauder Fixed Point Theorem}{69}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Applications in Stochastic Analysis}{69}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Itoh's Theorem}{70}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Exercises}{70}{section.11.7}%

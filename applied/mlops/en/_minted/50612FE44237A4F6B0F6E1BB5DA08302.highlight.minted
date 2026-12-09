@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYGZsh{} Temporary files
+*.tmp
+*.log
+
+\PYGZsh{} OS files
+.DS\PYGZus{}Store
+Thumbs.db
+
+\PYGZsh{} Intermediate artefacts
+data/raw/scratch/
+\end{MintedVerbatim}

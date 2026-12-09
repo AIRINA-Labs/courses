@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} CSV from a URL (Gapminder life expectancy data)}
+\PYG{n}{url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/datasets/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}gapminder/main/data/gapminder.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{gapminder} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Shape: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{gapminder}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} (rows, columns)}
+
+\PYG{c+c1}{\PYGZsh{} Excel file}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}excel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}patient\PYGZus{}records.xlsx\PYGZdq{}}\PYG{p}{,}
+                    \PYG{n}{sheet\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Lab Results\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} WHO Global Health Observatory API}
+\PYG{n}{url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://apps.who.int/gho/athena/api/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}GHO/MDG\PYGZus{}0000000026?format=csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{mmr} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{)}
+\end{MintedVerbatim}

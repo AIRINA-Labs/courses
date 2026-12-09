@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Install DVC}
+pip\PYG{+w}{ }install\PYG{+w}{ }dvc\PYG{+w}{ }dvc\PYGZhy{}s3\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} add dvc\PYGZhy{}gdrive, dvc\PYGZhy{}azure, etc.}
+
+\PYG{c+c1}{\PYGZsh{} Initialise DVC in an existing Git repo}
+\PYG{n+nb}{cd}\PYG{+w}{ }my\PYGZhy{}ml\PYGZhy{}project
+dvc\PYG{+w}{ }init
+
+\PYG{c+c1}{\PYGZsh{} Track a dataset}
+dvc\PYG{+w}{ }add\PYG{+w}{ }data/train.csv
+\PYG{c+c1}{\PYGZsh{} Creates: data/train.csv.dvc  (metadata, tracked by Git)}
+\PYG{c+c1}{\PYGZsh{}          data/.gitignore      (so Git ignores train.csv)}
+
+git\PYG{+w}{ }add\PYG{+w}{ }data/train.csv.dvc\PYG{+w}{ }data/.gitignore
+git\PYG{+w}{ }commit\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Track training data with DVC\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} Configure remote storage}
+dvc\PYG{+w}{ }remote\PYG{+w}{ }add\PYG{+w}{ }\PYGZhy{}d\PYG{+w}{ }myremote\PYG{+w}{ }s3://my\PYGZhy{}bucket/dvc\PYGZhy{}store
+
+\PYG{c+c1}{\PYGZsh{} Push data to remote}
+dvc\PYG{+w}{ }push
+
+\PYG{c+c1}{\PYGZsh{} Pull data on another machine}
+git\PYG{+w}{ }clone\PYG{+w}{ }\PYGZlt{}repo\PYGZhy{}url\PYGZgt{}
+dvc\PYG{+w}{ }pull
+\end{MintedVerbatim}

@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Mean        : 19.79
+Median      : 17.80
+Mode        : 13.42
+Variance    : 79.25
+Std dev     : 8.90
+Q1, Q3      : 13.35, 24.13
+Skewness    : 1.13
+Kurtosis    : 1.22
+\end{MintedVerbatim}

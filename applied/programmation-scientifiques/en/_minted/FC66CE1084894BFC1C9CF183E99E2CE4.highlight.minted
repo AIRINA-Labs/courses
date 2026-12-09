@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{f}\PYG{p}{(}\PYG{n}{L}\PYG{p}{):}
+    \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{0}
+    \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n}{L}\PYG{p}{:}
+        \PYG{k}{if} \PYG{n}{i}\PYG{o}{\PYGZgt{}}\PYG{l+m+mi}{0}\PYG{p}{:} \PYG{n}{s}\PYG{o}{+=}\PYG{n}{i}
+    \PYG{k}{return} \PYG{n}{s}
+\end{MintedVerbatim}

@@ -1,0 +1,36 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Compare crude vs age\PYGZhy{}standardized mortality between two regions}
+\PYG{c+c1}{\PYGZsh{} Region A (young population), Region B (old population)}
+
+\PYG{n}{data\PYGZus{}a} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZus{}group\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}0\PYGZhy{}14\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}15\PYGZhy{}44\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}45\PYGZhy{}64\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}65+\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}population\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{50000}\PYG{p}{,} \PYG{l+m+mi}{80000}\PYG{p}{,} \PYG{l+m+mi}{40000}\PYG{p}{,} \PYG{l+m+mi}{10000}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}deaths\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{80}\PYG{p}{,} \PYG{l+m+mi}{200}\PYG{p}{,} \PYG{l+m+mi}{300}\PYG{p}{]}
+\PYG{p}{\PYGZcb{})}
+\PYG{n}{data\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}rate\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{data\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}deaths\PYGZdq{}}\PYG{p}{]} \PYG{o}{/} \PYG{n}{data\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}population\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{100000}
+
+\PYG{n}{data\PYGZus{}b} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZus{}group\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}0\PYGZhy{}14\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}15\PYGZhy{}44\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}45\PYGZhy{}64\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}65+\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}population\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{15000}\PYG{p}{,} \PYG{l+m+mi}{40000}\PYG{p}{,} \PYG{l+m+mi}{50000}\PYG{p}{,} \PYG{l+m+mi}{45000}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}deaths\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{20}\PYG{p}{,} \PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{280}\PYG{p}{,} \PYG{l+m+mi}{1500}\PYG{p}{]}
+\PYG{p}{\PYGZcb{})}
+\PYG{n}{data\PYGZus{}b}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}rate\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{data\PYGZus{}b}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}deaths\PYGZdq{}}\PYG{p}{]} \PYG{o}{/} \PYG{n}{data\PYGZus{}b}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}population\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{100000}
+
+\PYG{c+c1}{\PYGZsh{} Standard population (e.g., WHO World Standard)}
+\PYG{n}{standard\PYGZus{}pop} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZus{}group\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}0\PYGZhy{}14\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}15\PYGZhy{}44\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}45\PYGZhy{}64\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}65+\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}std\PYGZus{}weight\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mf}{0.26}\PYG{p}{,} \PYG{l+m+mf}{0.42}\PYG{p}{,} \PYG{l+m+mf}{0.22}\PYG{p}{,} \PYG{l+m+mf}{0.10}\PYG{p}{]}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Crude rates}
+\PYG{n}{crude\PYGZus{}a} \PYG{o}{=} \PYG{n}{data\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}deaths\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{/} \PYG{n}{data\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}population\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{*} \PYG{l+m+mi}{100000}
+\PYG{n}{crude\PYGZus{}b} \PYG{o}{=} \PYG{n}{data\PYGZus{}b}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}deaths\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{/} \PYG{n}{data\PYGZus{}b}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}population\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{*} \PYG{l+m+mi}{100000}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Crude rate Region A: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{crude\PYGZus{}a}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ per 100,000\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Crude rate Region B: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{crude\PYGZus{}b}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ per 100,000\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Age\PYGZhy{}standardized rates}
+\PYG{n}{asr\PYGZus{}a} \PYG{o}{=} \PYG{p}{(}\PYG{n}{data\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}rate\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{n}{standard\PYGZus{}pop}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}std\PYGZus{}weight\PYGZdq{}}\PYG{p}{])}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\PYG{n}{asr\PYGZus{}b} \PYG{o}{=} \PYG{p}{(}\PYG{n}{data\PYGZus{}b}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}rate\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{n}{standard\PYGZus{}pop}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}std\PYGZus{}weight\PYGZdq{}}\PYG{p}{])}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Age\PYGZhy{}standardized rate Region A: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{asr\PYGZus{}a}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ per 100,000\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Age\PYGZhy{}standardized rate Region B: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{asr\PYGZus{}b}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ per 100,000\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

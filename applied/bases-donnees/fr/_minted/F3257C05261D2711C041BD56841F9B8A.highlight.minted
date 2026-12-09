@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{PostgreSQL} \PYG{p}{:} \PYG{n}{index} \PYG{n}{GIN} \PYG{n}{pour} \PYG{n}{la} \PYG{n}{recherche} \PYG{n}{plein} \PYG{n}{texte}
+\PYG{n}{CREATE} \PYG{n}{INDEX} \PYG{n}{idx\PYGZus{}fts} \PYG{n}{ON} \PYG{n}{articles} \PYG{n}{USING} \PYG{n}{GIN} \PYG{p}{(}\PYG{n}{to\PYGZus{}tsvector}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}french\PYGZsq{}}\PYG{p}{,} \PYG{n}{contenu}\PYG{p}{));}
+
+\PYG{n}{SELECT} \PYG{n}{titre}
+\PYG{n}{FROM} \PYG{n}{articles}
+\PYG{n}{WHERE} \PYG{n}{to\PYGZus{}tsvector}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}french\PYGZsq{}}\PYG{p}{,} \PYG{n}{contenu}\PYG{p}{)} \PYG{o}{@@} \PYG{n}{to\PYGZus{}tsquery}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}french\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}bayesien \PYGZam{} statistique\PYGZsq{}}\PYG{p}{);}
+\end{MintedVerbatim}

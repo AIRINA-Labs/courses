@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Co\PYGZhy{}occurrence de pathologies chroniques}
+\PYG{n}{conditions} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Hypertension\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Diabete\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}BPCO\PYGZdq{}}\PYG{p}{,}
+              \PYG{l+s+s2}{\PYGZdq{}Insuffisance cardiaque\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}IRC\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Obesite\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{cooccurrence} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randint}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{l+m+mi}{60}\PYG{p}{,} \PYG{p}{(}\PYG{l+m+mi}{6}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{))}
+\PYG{n}{cooccurrence} \PYG{o}{=} \PYG{p}{(}\PYG{n}{cooccurrence} \PYG{o}{+} \PYG{n}{cooccurrence}\PYG{o}{.}\PYG{n}{T}\PYG{p}{)} \PYG{o}{//} \PYG{l+m+mi}{2}  \PYG{c+c1}{\PYGZsh{} rendre symetrique}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{fill\PYGZus{}diagonal}\PYG{p}{(}\PYG{n}{cooccurrence}\PYG{p}{,} \PYG{p}{[}\PYG{l+m+mi}{320}\PYG{p}{,} \PYG{l+m+mi}{180}\PYG{p}{,} \PYG{l+m+mi}{95}\PYG{p}{,} \PYG{l+m+mi}{75}\PYG{p}{,} \PYG{l+m+mi}{110}\PYG{p}{,} \PYG{l+m+mi}{210}\PYG{p}{])}
+
+\PYG{n}{co\PYGZus{}df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{cooccurrence}\PYG{p}{,}
+                     \PYG{n}{index}\PYG{o}{=}\PYG{n}{conditions}\PYG{p}{,} \PYG{n}{columns}\PYG{o}{=}\PYG{n}{conditions}\PYG{p}{)}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{9}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{))}
+\PYG{n}{sns}\PYG{o}{.}\PYG{n}{heatmap}\PYG{p}{(}\PYG{n}{co\PYGZus{}df}\PYG{p}{,} \PYG{n}{annot}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{fmt}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}d\PYGZdq{}}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}YlOrRd\PYGZdq{}}\PYG{p}{,}
+            \PYG{n}{square}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Matrice de co\PYGZhy{}occurrence des maladies}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{\PYGZdq{}}
+             \PYG{l+s+s2}{\PYGZdq{}(diagonale = total des cas, hors diagonale = co\PYGZhy{}occurrence)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

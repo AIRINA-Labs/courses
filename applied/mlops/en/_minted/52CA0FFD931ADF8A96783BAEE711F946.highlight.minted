@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Start the tracking server}
+mlflow\PYG{+w}{ }server\PYG{+w}{ }\PYGZhy{}\PYGZhy{}host\PYG{+w}{ }\PYG{l+m}{0}.0.0.0\PYG{+w}{ }\PYGZhy{}\PYGZhy{}port\PYG{+w}{ }\PYG{l+m}{5000}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYGZhy{}\PYGZhy{}backend\PYGZhy{}store\PYGZhy{}uri\PYG{+w}{ }sqlite:///mlflow.db\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYGZhy{}\PYGZhy{}default\PYGZhy{}artifact\PYGZhy{}root\PYG{+w}{ }./mlartifacts
+
+\PYG{c+c1}{\PYGZsh{} Open in browser: http://localhost:5000}
+\end{MintedVerbatim}

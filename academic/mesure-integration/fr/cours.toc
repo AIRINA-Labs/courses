@@ -1,0 +1,112 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}$\sigma $-Alg\`ebres et Espaces Mesurables}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}D\'efinitions fondamentales}{5}{section.1.2}%
+\contentsline {section}{\numberline {1.3}$\sigma $-Alg\`ebre engendr\'ee}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}La tribu bor\'elienne}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Tribu bor\'elienne de $\mathbb {R}^n$}{8}{section.1.5}%
+\contentsline {section}{\numberline {1.6}$\sigma $-Alg\`ebre produit}{8}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Sous-$\sigma $-alg\`ebre et trace}{9}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Applications mesurables}{9}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Syst\`emes de Dynkin et lemme $\pi $-$\lambda $}{10}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Th\'eor\`eme d'unicit\'e des mesures}{11}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Exercices}{11}{section.1.11}%
+\contentsline {chapter}{\numberline {2}Mesures}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}D\'efinition et premi\`eres propri\'et\'es}{13}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Continuit\'e de la mesure}{14}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Exemples fondamentaux}{15}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Pr\'e-mesures et extension}{15}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Th\'eor\`eme d'extension}{16}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Compl\'etion d'une mesure}{16}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Mesure image}{16}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Exercices}{17}{section.2.8}%
+\contentsline {chapter}{\numberline {3}Th\'eor\`eme de Carath\'eodory}{19}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{19}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Mesures ext\'erieures}{20}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Ensembles Carath\'eodory-mesurables}{20}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Le th\'eor\`eme principal}{20}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Application aux pr\'e-mesures}{21}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Unicit\'e de l'extension}{22}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Crit\`ere de Carath\'eodory pour les mesures m\'etriques}{23}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Application~: mesure de Hausdorff}{23}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Exercices}{23}{section.3.9}%
+\contentsline {chapter}{\numberline {4}Mesure de Lebesgue sur $\mathbb {R}^n$}{25}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Construction}{25}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Propri\'et\'es fondamentales}{26}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Ensembles de mesure nulle}{27}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Ensembles non mesurables}{27}{section.4.4}%
+\contentsline {section}{\numberline {4.5}L'ensemble de Cantor}{28}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Caract\'erisation des ensembles Lebesgue-mesurables}{28}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Exercices}{28}{section.4.7}%
+\contentsline {chapter}{\numberline {5}Fonctions Mesurables}{29}{chapter.5}%
+\contentsline {section}{\numberline {5.1}D\'efinitions et crit\`eres de mesurabilit\'e}{29}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Op\'erations sur les fonctions mesurables}{30}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Limites de fonctions mesurables}{30}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Fonctions simples (\'etag\'ees)}{31}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Fonctions mesurables et fonctions bor\'eliennes}{32}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Convergence presque partout et en mesure}{32}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Th\'eor\`eme de Lusin}{33}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Exercices}{33}{section.5.8}%
+\contentsline {chapter}{\numberline {6}Int\'egrale de Lebesgue}{35}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Int\'egrale des fonctions simples}{35}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Int\'egrale des fonctions mesurables positives}{36}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Additivit\'e de l'int\'egrale (fonctions positives)}{36}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Int\'egrale des fonctions int\'egrables}{37}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Comparaison avec l'int\'egrale de Riemann}{37}{section.6.5}%
+\contentsline {section}{\numberline {6.6}La mesure $\nu _f$ associ\'ee \`a une fonction int\'egrable}{38}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Exercices}{38}{section.6.7}%
+\contentsline {chapter}{\numberline {7}Th\'eor\`emes de Convergence}{41}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Introduction}{41}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Th\'eor\`eme de convergence monotone (Beppo Levi)}{42}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Lemme de Fatou}{43}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Th\'eor\`eme de convergence domin\'ee (Lebesgue)}{43}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Applications}{44}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Convergence dans $L^1$}{45}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Exercices}{45}{section.7.7}%
+\contentsline {chapter}{\numberline {8}Espaces $L^p$}{47}{chapter.8}%
+\contentsline {section}{\numberline {8.1}D\'efinitions}{47}{section.8.1}%
+\contentsline {section}{\numberline {8.2}In\'egalit\'e de H\"older}{48}{section.8.2}%
+\contentsline {section}{\numberline {8.3}In\'egalit\'e de Minkowski}{48}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Compl\'etude : $L^p$ est un espace de Banach}{49}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Relations d'inclusion entre espaces $L^p$}{49}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Densit\'e et s\'eparabilit\'e}{50}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Dualit\'e des espaces $L^p$}{50}{section.8.7}%
+\contentsline {section}{\numberline {8.8}L'espace $L^2$ comme espace de Hilbert}{50}{section.8.8}%
+\contentsline {section}{\numberline {8.9}In\'egalit\'es compl\'ementaires}{51}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Exercices}{51}{section.8.10}%
+\contentsline {chapter}{\numberline {9}Mesures Sign\'ees et D\'ecomposition de Hahn-Jordan}{53}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Introduction}{53}{section.9.1}%
+\contentsline {section}{\numberline {9.2}D\'efinitions et premiers exemples}{54}{section.9.2}%
+\contentsline {section}{\numberline {9.3}D\'ecomposition de Hahn}{54}{section.9.3}%
+\contentsline {section}{\numberline {9.4}D\'ecomposition de Jordan et variation totale}{55}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Singularit\'e mutuelle}{57}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Espace des mesures sign\'ees finies}{57}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercices}{57}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Th\'eor\`eme de Radon-Nikodym}{59}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Introduction}{59}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Continuit\'e absolue}{60}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Th\'eor\`eme de Radon-Nikodym}{60}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Th\'eor\`eme de d\'ecomposition de Lebesgue}{61}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Applications en probabilit\'es}{62}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Exercices}{62}{section.10.6}%
+\contentsline {chapter}{\numberline {11}Mesures Produits et Th\'eor\`eme de Fubini-Tonelli}{65}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Introduction}{65}{section.11.1}%
+\contentsline {section}{\numberline {11.2}$\sigma $-alg\`ebre produit}{66}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Mesure produit}{66}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Th\'eor\`eme de Tonelli}{67}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Th\'eor\`eme de Fubini}{67}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Applications}{68}{section.11.6}%
+\contentsline {subsection}{\numberline {11.6.1}Convolution}{68}{subsection.11.6.1}%
+\contentsline {subsection}{\numberline {11.6.2}Formule de changement de variable}{68}{subsection.11.6.2}%
+\contentsline {section}{\numberline {11.7}Compl\'ements~: produits infinis}{68}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Exercices}{69}{section.11.8}%
+\contentsline {chapter}{\numberline {12}Mesures de Radon et Th\'eor\`eme de Riesz}{71}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Introduction}{71}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Rappels sur les espaces localement compacts}{72}{section.12.2}%
+\contentsline {section}{\numberline {12.3}Mesures de Radon}{72}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Fonctionnelles lin\'eaires positives}{73}{section.12.4}%
+\contentsline {section}{\numberline {12.5}Th\'eor\`eme de repr\'esentation de Riesz}{73}{section.12.5}%
+\contentsline {section}{\numberline {12.6}Support d'une mesure}{74}{section.12.6}%
+\contentsline {section}{\numberline {12.7}Th\'eor\`eme de Riesz pour les mesures sign\'ees}{74}{section.12.7}%
+\contentsline {section}{\numberline {12.8}Exercices}{75}{section.12.8}%

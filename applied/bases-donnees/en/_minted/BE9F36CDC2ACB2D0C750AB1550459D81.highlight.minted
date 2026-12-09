@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{student\PYGZus{}id}\PYG{+w}{   }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{last\PYGZus{}name}\PYG{+w}{    }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{first\PYGZus{}name}\PYG{+w}{   }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{birth\PYGZus{}date}\PYG{+w}{   }\PYG{n+nb}{DATE}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{major}\PYG{+w}{        }\PYG{n+nb}{TEXT}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Courses}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{course\PYGZus{}id}\PYG{+w}{    }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{title}\PYG{+w}{        }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{credits}\PYG{+w}{      }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{DEFAULT}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{prof\PYGZus{}id}\PYG{+w}{      }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Professors}\PYG{p}{(}\PYG{n}{prof\PYGZus{}id}\PYG{p}{)}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Professors}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{prof\PYGZus{}id}\PYG{+w}{      }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{last\PYGZus{}name}\PYG{+w}{    }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{first\PYGZus{}name}\PYG{+w}{   }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{department}\PYG{+w}{   }\PYG{n+nb}{TEXT}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{student\PYGZus{}id}\PYG{+w}{   }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Students}\PYG{p}{(}\PYG{n}{student\PYGZus{}id}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{course\PYGZus{}id}\PYG{+w}{    }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Courses}\PYG{p}{(}\PYG{n}{course\PYGZus{}id}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{grade}\PYG{+w}{        }\PYG{n+nb}{REAL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{k}{year}\PYG{+w}{         }\PYG{n+nb}{INTEGER}\PYG{p}{,}
+\PYG{+w}{    }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{student\PYGZus{}id}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{course\PYGZus{}id}\PYG{p}{)}
+\PYG{p}{);}
+\end{MintedVerbatim}

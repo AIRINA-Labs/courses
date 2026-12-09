@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.feature\PYGZus{}extraction.text}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{CountVectorizer}
+
+\PYG{n}{documents} \PYG{o}{=} \PYG{p}{[}
+    \PYG{l+s+s2}{\PYGZdq{}I love machine learning\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Machine learning is great\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}I love deep learning too\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Deep learning is a subset of machine learning\PYGZdq{}}
+\PYG{p}{]}
+
+\PYG{n}{vectorizer} \PYG{o}{=} \PYG{n}{CountVectorizer}\PYG{p}{()}
+\PYG{n}{X\PYGZus{}bow} \PYG{o}{=} \PYG{n}{vectorizer}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{documents}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Display as DataFrame}
+\PYG{n}{df\PYGZus{}bow} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}
+    \PYG{n}{X\PYGZus{}bow}\PYG{o}{.}\PYG{n}{toarray}\PYG{p}{(),}
+    \PYG{n}{columns}\PYG{o}{=}\PYG{n}{vectorizer}\PYG{o}{.}\PYG{n}{get\PYGZus{}feature\PYGZus{}names\PYGZus{}out}\PYG{p}{(),}
+    \PYG{n}{index}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Doc }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{i}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}} \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{documents}\PYG{p}{))]}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{df\PYGZus{}bow}\PYG{p}{)}
+\end{MintedVerbatim}

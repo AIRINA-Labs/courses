@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Correlations with median house value:
+  MedInc       +0.688 \PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}
+  AveRooms     +0.152 \PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}
+  HouseAge     +0.106 \PYGZsh{}\PYGZsh{}\PYGZsh{}
+  AveBedrms    \PYGZhy{}0.047 \PYGZsh{}
+  Population   \PYGZhy{}0.025
+  AveOccup     \PYGZhy{}0.024
+  Longitude    \PYGZhy{}0.046 \PYGZsh{}
+  Latitude     \PYGZhy{}0.145 \PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}
+\end{MintedVerbatim}

@@ -1,0 +1,38 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{feast}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{FeatureStore}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+
+\PYG{n}{store} \PYG{o}{=} \PYG{n}{FeatureStore}\PYG{p}{(}\PYG{n}{repo\PYGZus{}path}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}repo/\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Offline: get historical features for training \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{entity\PYGZus{}df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}id\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{1001}\PYG{p}{,} \PYG{l+m+mi}{1002}\PYG{p}{,} \PYG{l+m+mi}{1003}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}event\PYGZus{}timestamp\PYGZdq{}}\PYG{p}{:} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{([}\PYG{l+s+s2}{\PYGZdq{}2025\PYGZhy{}01\PYGZhy{}15\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{3}\PYG{p}{),}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{n}{training\PYGZus{}df} \PYG{o}{=} \PYG{n}{store}\PYG{o}{.}\PYG{n}{get\PYGZus{}historical\PYGZus{}features}\PYG{p}{(}
+    \PYG{n}{entity\PYGZus{}df}\PYG{o}{=}\PYG{n}{entity\PYGZus{}df}\PYG{p}{,}
+    \PYG{n}{features}\PYG{o}{=}\PYG{p}{[}
+        \PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}features:total\PYGZus{}purchases\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}features:avg\PYGZus{}order\PYGZus{}value\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}features:days\PYGZus{}since\PYGZus{}last\PYGZus{}order\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}features:purchase\PYGZus{}frequency\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{],}
+\PYG{p}{)}\PYG{o}{.}\PYG{n}{to\PYGZus{}df}\PYG{p}{()}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{training\PYGZus{}df}\PYG{o}{.}\PYG{n}{head}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Online: get features for real\PYGZhy{}time inference \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{c+c1}{\PYGZsh{} First, materialise features to the online store}
+\PYG{c+c1}{\PYGZsh{} feast materialize 2024\PYGZhy{}01\PYGZhy{}01T00:00:00 2025\PYGZhy{}06\PYGZhy{}01T00:00:00}
+
+\PYG{n}{online\PYGZus{}features} \PYG{o}{=} \PYG{n}{store}\PYG{o}{.}\PYG{n}{get\PYGZus{}online\PYGZus{}features}\PYG{p}{(}
+    \PYG{n}{features}\PYG{o}{=}\PYG{p}{[}
+        \PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}features:total\PYGZus{}purchases\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}features:avg\PYGZus{}order\PYGZus{}value\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{],}
+    \PYG{n}{entity\PYGZus{}rows}\PYG{o}{=}\PYG{p}{[\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}id\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{1001}\PYG{p}{\PYGZcb{}],}
+\PYG{p}{)}\PYG{o}{.}\PYG{n}{to\PYGZus{}dict}\PYG{p}{()}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{online\PYGZus{}features}\PYG{p}{)}
+\end{MintedVerbatim}

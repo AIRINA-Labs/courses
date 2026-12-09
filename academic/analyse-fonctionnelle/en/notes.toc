@@ -1,0 +1,150 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{\numberline {1}Banach Spaces --- Foundations}{9}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Normed vector spaces}{10}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Fundamental examples}{10}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}H\"older's and Minkowski's inequalities}{12}{subsection.1.1.2}%
+\contentsline {section}{\numberline {1.2}Convergence and series in normed spaces}{13}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Banach spaces: definition and completeness}{14}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Finite-dimensional normed spaces}{15}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Continuous linear maps and the operator norm}{17}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Absolutely convergent series and completeness}{19}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Quotient spaces}{19}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Completion of a normed space}{20}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercises for Chapter 1}{21}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Hilbert Spaces}{25}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Inner products and the Cauchy--Schwarz inequality}{26}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Hilbert spaces: definition and examples}{28}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Projection onto closed convex sets}{29}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Projection onto a closed subspace}{30}{subsection.2.3.1}%
+\contentsline {section}{\numberline {2.4}The Riesz representation theorem}{31}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Orthonormal systems and Hilbert bases}{33}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Separable spaces and countable bases}{35}{section.2.6}%
+\contentsline {section}{\numberline {2.7}The Fischer--Riesz theorem}{36}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Hilbert direct sum}{36}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Operators on Hilbert spaces: the adjoint}{37}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Exercises for Chapter 2}{39}{section.2.10}%
+\contentsline {chapter}{\numberline {3}Bounded Linear Operators}{43}{chapter.3}%
+\contentsline {section}{\numberline {3.1}The space $\mathcal {L}(E,F)$ revisited}{44}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Finite-rank and compact operators}{45}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Spectrum and resolvent}{47}{section.3.3}%
+\contentsline {section}{\numberline {3.4}The Neumann series}{48}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Spectral radius}{49}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Perturbation of invertible operators}{51}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Operators on Hilbert spaces: the adjoint}{52}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Normal, self-adjoint, and unitary operators}{54}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Exercises}{57}{section.3.9}%
+\contentsline {chapter}{\numberline {4}The Hahn--Banach Theorem and Consequences}{61}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Analytic form: real case}{62}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Analytic form: complex case}{63}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Consequences: extension of functionals, separation of points}{64}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Geometric forms: separation of convex sets}{65}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Applications to dual spaces}{68}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Bidual and canonical embedding}{69}{section.4.6}%
+\contentsline {section}{\numberline {4.7}The subdifferential}{70}{section.4.7}%
+\contentsline {section}{\numberline {4.8}The Banach--Alaoglu theorem}{71}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Exercises}{72}{section.4.9}%
+\contentsline {chapter}{\numberline {5}The Uniform Boundedness Principle}{77}{chapter.5}%
+\contentsline {section}{\numberline {5.1}The Baire category theorem}{78}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Meagre and residual sets}{78}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Statement and proof of the Baire category theorem}{79}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}The uniform boundedness principle}{81}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Applications to sequences of functionals}{83}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Strong convergence versus uniform convergence}{84}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Application: divergent Fourier series}{85}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}The Dirichlet kernel and partial sums}{85}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}The du Bois-Reymond theorem}{86}{subsection.5.5.2}%
+\contentsline {section}{\numberline {5.6}The Gibbs phenomenon}{87}{section.5.6}%
+\contentsline {section}{\numberline {5.7}The Banach--Steinhaus condensation theorem}{88}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Uniform boundedness for families of operators}{89}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercises for Chapter~\ref {ch:ubp}}{90}{section.5.9}%
+\contentsline {chapter}{\numberline {6}The Open Mapping Theorem and Closed Graph Theorem}{93}{chapter.6}%
+\contentsline {section}{\numberline {6.1}The open mapping theorem}{94}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Preliminary: the open mapping lemma}{94}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}The main theorem}{95}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}The Banach isomorphism theorem}{96}{section.6.2}%
+\contentsline {section}{\numberline {6.3}The closed graph theorem}{97}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}The graph of a linear operator}{97}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Statement and proof of the closed graph theorem}{98}{subsection.6.3.2}%
+\contentsline {section}{\numberline {6.4}Applications of the closed graph theorem}{100}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Unbounded operators and their domains}{100}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Application: automatic continuity of homomorphisms}{101}{subsection.6.4.2}%
+\contentsline {section}{\numberline {6.5}The closed range theorem}{101}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Characterization of operators with closed range}{103}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Factorization principles}{104}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Fr\'echet spaces and the generalized closed graph theorem}{105}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercises for Chapter~\ref {ch:omt-cgt}}{106}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Dual Spaces and Reflexivity}{113}{chapter.7}%
+\contentsline {section}{\numberline {7.1}The Topological Dual}{113}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Duals of Classical Sequence Spaces}{115}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}The dual of $\ell ^p$ for $1\le p<\infty $}{115}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}The dual of $c_0$}{116}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}The dual of $L^p$}{117}{subsection.7.2.3}%
+\contentsline {section}{\numberline {7.3}The Canonical Injection and Bidual}{118}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Reflexive Spaces}{118}{section.7.4}%
+\contentsline {section}{\numberline {7.5}James' Characterization of Reflexivity}{120}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Subspaces and Quotients of Reflexive Spaces}{121}{section.7.6}%
+\contentsline {section}{\numberline {7.7}The Eberlein--\v {S}mulian Theorem}{123}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Uniformly Convex Spaces and the Milman--Pettis Theorem}{123}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Exercises}{126}{section.7.9}%
+\contentsline {chapter}{\numberline {8}Weak Topologies}{129}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Initial Topologies: Review}{129}{section.8.1}%
+\contentsline {section}{\numberline {8.2}The Weak Topology $\sigma (E,E')$}{130}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Weak Convergence}{132}{section.8.3}%
+\contentsline {section}{\numberline {8.4}The Weak-$*$ Topology $\sigma (E',E)$}{134}{section.8.4}%
+\contentsline {section}{\numberline {8.5}The Banach--Alaoglu Theorem}{134}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Goldstine's Theorem}{137}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Kakutani's Theorem}{138}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Mazur's Theorem}{139}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Application: Existence of Minimizers}{140}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Additional Results}{141}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Exercises}{142}{section.8.11}%
+\contentsline {chapter}{\numberline {9}Spectral Theory of Compact Operators}{147}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Compact Operators: Review and Examples}{147}{section.9.1}%
+\contentsline {section}{\numberline {9.2}The Space of Compact Operators}{149}{section.9.2}%
+\contentsline {section}{\numberline {9.3}The Fredholm Alternative}{150}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Riesz--Schauder Theory}{152}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Spectral Theorem for Compact Self-Adjoint Operators}{153}{section.9.5}%
+\contentsline {section}{\numberline {9.6}The Hilbert--Schmidt Theorem}{154}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Application: Fredholm Integral Equations}{155}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercises}{156}{section.9.8}%
+\contentsline {chapter}{\numberline {10}The Spectral Theorem for Self-Adjoint Operators}{159}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Continuous Functional Calculus}{159}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Spectral Measures and Resolution of the Identity}{161}{section.10.2}%
+\contentsline {section}{\numberline {10.3}The Spectral Theorem (Spectral Measure Version)}{162}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Borel Functional Calculus}{163}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Positive Operators and Square Root}{164}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Polar Decomposition}{165}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Unbounded Operators}{165}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Spectral Theorem for Unbounded Self-Adjoint Operators}{168}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Application: Quantum Mechanics}{168}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Exercises}{169}{section.10.10}%
+\contentsline {chapter}{\numberline {11}$L^p$ Spaces and Duality}{171}{chapter.11}%
+\contentsline {section}{\numberline {11.1}H\"older and Minkowski Inequalities}{171}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Completeness of $L^p$: The Riesz--Fischer Theorem}{173}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Density of $C_c^\infty $ in $L^p$}{174}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Convolution and Approximation}{174}{section.11.4}%
+\contentsline {section}{\numberline {11.5}The Dual of $L^p$}{175}{section.11.5}%
+\contentsline {section}{\numberline {11.6}$L^2$ as a Hilbert Space}{177}{section.11.6}%
+\contentsline {section}{\numberline {11.7}The Radon--Nikodym Theorem}{177}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Interpolation: The Riesz--Thorin Theorem}{178}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Application: Fourier Transform on $L^1$ and $L^2$}{179}{section.11.9}%
+\contentsline {section}{\numberline {11.10}Exercises}{179}{section.11.10}%
+\contentsline {chapter}{\numberline {12}Banach Algebras and $C^*$-Algebras --- Introduction}{181}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Banach Algebras}{182}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Spectrum and Spectral Radius}{182}{section.12.2}%
+\contentsline {section}{\numberline {12.3}Ideals, Quotients, and Morphisms}{184}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Commutative Banach Algebras: Characters and Gelfand Space}{184}{section.12.4}%
+\contentsline {section}{\numberline {12.5}The Gelfand Transform}{185}{section.12.5}%
+\contentsline {section}{\numberline {12.6}$C^*$-Algebras}{186}{section.12.6}%
+\contentsline {section}{\numberline {12.7}The Commutative Gelfand--Naimark Theorem}{187}{section.12.7}%
+\contentsline {section}{\numberline {12.8}Continuous Functional Calculus in $C^*$-Algebras}{188}{section.12.8}%
+\contentsline {section}{\numberline {12.9}States and Positive Forms}{188}{section.12.9}%
+\contentsline {section}{\numberline {12.10}The GNS Construction}{189}{section.12.10}%
+\contentsline {section}{\numberline {12.11}Application: Representation Theory and Quantum Mechanics}{190}{section.12.11}%
+\contentsline {section}{\numberline {12.12}Exercises}{191}{section.12.12}%
+\contentsline {chapter}{\numberline {A}Review of Analysis and Topology}{193}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Baire's Category Theorem}{193}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Zorn's Lemma}{194}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Tychonoff's Theorem}{194}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Lebesgue Measure and Integration}{195}{section.A.4}%
+\contentsline {section}{\numberline {A.5}Additional Useful Results}{196}{section.A.5}%

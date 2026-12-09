@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{bert\PYGZus{}score}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{score} \PYG{k}{as} \PYG{n}{bert\PYGZus{}score}
+
+\PYG{n}{refs} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Le chat est sur le tapis.\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{hyps} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Le chat est assis sur le tapis.\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{P}\PYG{p}{,} \PYG{n}{R}\PYG{p}{,} \PYG{n}{F1} \PYG{o}{=} \PYG{n}{bert\PYGZus{}score}\PYG{p}{(}\PYG{n}{hyps}\PYG{p}{,} \PYG{n}{refs}\PYG{p}{,} \PYG{n}{lang}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}fr\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}BERTScore F1: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{F1}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

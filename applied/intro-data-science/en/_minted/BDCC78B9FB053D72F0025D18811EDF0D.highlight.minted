@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Before: [\PYGZsq{}  Alice \PYGZsq{}, \PYGZsq{}BOB\PYGZsq{}, \PYGZsq{}charlie\PYGZsq{}, \PYGZsq{} Dave  \PYGZsq{}]
+After: [\PYGZsq{}Alice\PYGZsq{}, \PYGZsq{}Bob\PYGZsq{}, \PYGZsq{}Charlie\PYGZsq{}, \PYGZsq{}Dave\PYGZsq{}]
+Normalized cities: [\PYGZsq{}newyork\PYGZsq{}, \PYGZsq{}new york\PYGZsq{}, \PYGZsq{}new york\PYGZsq{}, \PYGZsq{}ny\PYGZsq{}]
+\end{MintedVerbatim}

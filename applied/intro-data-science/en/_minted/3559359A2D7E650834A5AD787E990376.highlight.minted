@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} IQR method for fare}
+\PYG{n}{Q1} \PYG{o}{=} \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{quantile}\PYG{p}{(}\PYG{l+m+mf}{0.25}\PYG{p}{)}
+\PYG{n}{Q3} \PYG{o}{=} \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{quantile}\PYG{p}{(}\PYG{l+m+mf}{0.75}\PYG{p}{)}
+\PYG{n}{IQR} \PYG{o}{=} \PYG{n}{Q3} \PYG{o}{\PYGZhy{}} \PYG{n}{Q1}
+
+\PYG{n}{lower\PYGZus{}bound} \PYG{o}{=} \PYG{n}{Q1} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{1.5} \PYG{o}{*} \PYG{n}{IQR}
+\PYG{n}{upper\PYGZus{}bound} \PYG{o}{=} \PYG{n}{Q3} \PYG{o}{+} \PYG{l+m+mf}{1.5} \PYG{o}{*} \PYG{n}{IQR}
+
+\PYG{c+c1}{\PYGZsh{} Option 1: capping/winsorizing}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZus{}capped\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{clip}\PYG{p}{(}
+    \PYG{n}{lower}\PYG{o}{=}\PYG{n}{lower\PYGZus{}bound}\PYG{p}{,} \PYG{n}{upper}\PYG{o}{=}\PYG{n}{upper\PYGZus{}bound}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Before: max = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{max}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}After capping: max = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZus{}capped\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{max}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Upper bound: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{upper\PYGZus{}bound}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

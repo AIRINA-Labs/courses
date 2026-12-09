@@ -1,0 +1,43 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn.functional}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{F}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.nn}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{GCNConv}\PYG{p}{,} \PYG{n}{global\PYGZus{}mean\PYGZus{}pool}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TUDataset}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.loader}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DataLoader}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{SimpleGNN}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{num\PYGZus{}features}\PYG{p}{,} \PYG{n}{num\PYGZus{}classes}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv1} \PYG{o}{=} \PYG{n}{GCNConv}\PYG{p}{(}\PYG{n}{num\PYGZus{}features}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv2} \PYG{o}{=} \PYG{n}{GCNConv}\PYG{p}{(}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lin} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{n}{num\PYGZus{}classes}\PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{data}\PYG{p}{):}
+        \PYG{n}{x}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{,} \PYG{n}{batch} \PYG{o}{=} \PYG{n}{data}\PYG{o}{.}\PYG{n}{x}\PYG{p}{,} \PYG{n}{data}\PYG{o}{.}\PYG{n}{edge\PYGZus{}index}\PYG{p}{,} \PYG{n}{data}\PYG{o}{.}\PYG{n}{batch}
+        \PYG{c+c1}{\PYGZsh{} Permutation\PYGZhy{}equivariant layers}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{relu}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv1}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{))}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{relu}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv2}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{))}
+        \PYG{c+c1}{\PYGZsh{} Permutation\PYGZhy{}invariant readout}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{global\PYGZus{}mean\PYGZus{}pool}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{batch}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lin}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Load a graph classification dataset}
+\PYG{n}{dataset} \PYG{o}{=} \PYG{n}{TUDataset}\PYG{p}{(}\PYG{n}{root}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}/tmp/MUTAG\PYGZsq{}}\PYG{p}{,} \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}MUTAG\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{loader} \PYG{o}{=} \PYG{n}{DataLoader}\PYG{p}{(}\PYG{n}{dataset}\PYG{p}{,} \PYG{n}{batch\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{32}\PYG{p}{,} \PYG{n}{shuffle}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{SimpleGNN}\PYG{p}{(}\PYG{n}{dataset}\PYG{o}{.}\PYG{n}{num\PYGZus{}features}\PYG{p}{,} \PYG{n}{dataset}\PYG{o}{.}\PYG{n}{num\PYGZus{}classes}\PYG{p}{)}
+\PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Training loop}
+\PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{50}\PYG{p}{):}
+    \PYG{n}{total\PYGZus{}loss} \PYG{o}{=} \PYG{l+m+mi}{0}
+    \PYG{k}{for} \PYG{n}{data} \PYG{o+ow}{in} \PYG{n}{loader}\PYG{p}{:}
+        \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{out} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+        \PYG{n}{loss} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{cross\PYGZus{}entropy}\PYG{p}{(}\PYG{n}{out}\PYG{p}{,} \PYG{n}{data}\PYG{o}{.}\PYG{n}{y}\PYG{p}{)}
+        \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+        \PYG{n}{total\PYGZus{}loss} \PYG{o}{+=} \PYG{n}{loss}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+    \PYG{k}{if} \PYG{p}{(}\PYG{n}{epoch} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{\PYGZpc{}} \PYG{l+m+mi}{10} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Epoch }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{epoch}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Loss: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{total\PYGZus{}loss}\PYG{o}{/}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{loader}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

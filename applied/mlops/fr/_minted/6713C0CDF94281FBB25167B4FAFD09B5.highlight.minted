@@ -1,0 +1,33 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow.sklearn}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.ensemble}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{RandomForestClassifier}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{,} \PYG{n}{f1\PYGZus{}score}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{json}
+
+\PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{set\PYGZus{}experiment}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}projet\PYGZhy{}fil\PYGZhy{}rouge\PYGZdq{}}\PYG{p}{)}
+
+\PYG{k}{with} \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{start\PYGZus{}run}\PYG{p}{(}\PYG{n}{run\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}baseline\PYGZhy{}rf\PYGZdq{}}\PYG{p}{):}
+    \PYG{n}{params} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}estimators\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{100}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}max\PYGZus{}depth\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{10}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}random\PYGZus{}state\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{42}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{}}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}params}\PYG{p}{(}\PYG{n}{params}\PYG{p}{)}
+
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{RandomForestClassifier}\PYG{p}{(}\PYG{o}{**}\PYG{n}{params}\PYG{p}{)}
+    \PYG{n}{model}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{)}
+
+    \PYG{n}{y\PYGZus{}pred} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{)}
+    \PYG{n}{metrics} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{:} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{),}
+        \PYG{l+s+s2}{\PYGZdq{}f1\PYGZdq{}}\PYG{p}{:} \PYG{n}{f1\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{,} \PYG{n}{average}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}weighted\PYGZdq{}}\PYG{p}{),}
+    \PYG{p}{\PYGZcb{}}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}metrics}\PYG{p}{(}\PYG{n}{metrics}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Sauvegarder les m\PYGZbs{}\PYGZsq{}etriques pour DVC}
+    \PYG{k}{with} \PYG{n+nb}{open}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}metrics/scores.json\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}w\PYGZdq{}}\PYG{p}{)} \PYG{k}{as} \PYG{n}{f}\PYG{p}{:}
+        \PYG{n}{json}\PYG{o}{.}\PYG{n}{dump}\PYG{p}{(}\PYG{n}{metrics}\PYG{p}{,} \PYG{n}{f}\PYG{p}{,} \PYG{n}{indent}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{sklearn}\PYG{o}{.}\PYG{n}{log\PYGZus{}model}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}model\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

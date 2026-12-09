@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+.git
+.gitignore
+\PYGZus{}\PYGZus{}pycache\PYGZus{}\PYGZus{}
+*.pyc
+.venv/
+data/raw/
+notebooks/
+*.ipynb
+.env
+.dockerignore
+Dockerfile
+docker\PYGZhy{}compose.yml
+README.md
+\end{MintedVerbatim}

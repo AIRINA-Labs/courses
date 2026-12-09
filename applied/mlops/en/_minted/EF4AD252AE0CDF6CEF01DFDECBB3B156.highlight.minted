@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Start all services}
+docker\PYG{+w}{ }compose\PYG{+w}{ }up\PYG{+w}{ }\PYGZhy{}d
+
+\PYG{c+c1}{\PYGZsh{} View logs}
+docker\PYG{+w}{ }compose\PYG{+w}{ }logs\PYG{+w}{ }\PYGZhy{}f\PYG{+w}{ }ml\PYGZhy{}api
+
+\PYG{c+c1}{\PYGZsh{} Rebuild after code change}
+docker\PYG{+w}{ }compose\PYG{+w}{ }up\PYG{+w}{ }\PYGZhy{}d\PYG{+w}{ }\PYGZhy{}\PYGZhy{}build\PYG{+w}{ }ml\PYGZhy{}api
+
+\PYG{c+c1}{\PYGZsh{} Stop all services}
+docker\PYG{+w}{ }compose\PYG{+w}{ }down
+
+\PYG{c+c1}{\PYGZsh{} Stop and remove volumes (destructive)}
+docker\PYG{+w}{ }compose\PYG{+w}{ }down\PYG{+w}{ }\PYGZhy{}v
+\end{MintedVerbatim}

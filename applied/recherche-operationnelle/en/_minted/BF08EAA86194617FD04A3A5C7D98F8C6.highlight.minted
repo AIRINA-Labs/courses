@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{networkx}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nx}
+
+\PYG{c+c1}{\PYGZsh{} Create directed graph}
+\PYG{n}{G} \PYG{o}{=} \PYG{n}{nx}\PYG{o}{.}\PYG{n}{DiGraph}\PYG{p}{()}
+\PYG{n}{edges} \PYG{o}{=} \PYG{p}{[(}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{l+m+mi}{4}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{4}\PYG{p}{,}\PYG{l+m+mi}{2}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{l+m+mi}{3}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{l+m+mi}{4}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{),}
+         \PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{l+m+mi}{5}\PYG{p}{,}\PYG{l+m+mi}{2}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{,}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{l+m+mi}{5}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{,}\PYG{l+m+mi}{5}\PYG{p}{,}\PYG{l+m+mi}{7}\PYG{p}{)]}
+\PYG{n}{G}\PYG{o}{.}\PYG{n}{add\PYGZus{}weighted\PYGZus{}edges\PYGZus{}from}\PYG{p}{(}\PYG{n}{edges}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Dijkstra}
+\PYG{n}{dist}\PYG{p}{,} \PYG{n}{path} \PYG{o}{=} \PYG{n}{nx}\PYG{o}{.}\PYG{n}{single\PYGZus{}source\PYGZus{}dijkstra}\PYG{p}{(}\PYG{n}{G}\PYG{p}{,} \PYG{n}{source}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Distances from 1:\PYGZdq{}}\PYG{p}{,} \PYG{n}{dist}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Path 1\PYGZhy{}\PYGZgt{}5:\PYGZdq{}}\PYG{p}{,} \PYG{n}{path}\PYG{p}{[}\PYG{l+m+mi}{5}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} Bellman\PYGZhy{}Ford}
+\PYG{n}{dist\PYGZus{}bf} \PYG{o}{=} \PYG{n}{nx}\PYG{o}{.}\PYG{n}{single\PYGZus{}source\PYGZus{}bellman\PYGZus{}ford\PYGZus{}path\PYGZus{}length}\PYG{p}{(}\PYG{n}{G}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Bellman\PYGZhy{}Ford:\PYGZdq{}}\PYG{p}{,} \PYG{n+nb}{dict}\PYG{p}{(}\PYG{n}{dist\PYGZus{}bf}\PYG{p}{))}
+
+\PYG{c+c1}{\PYGZsh{} Undirected graph for MST}
+\PYG{n}{H} \PYG{o}{=} \PYG{n}{nx}\PYG{o}{.}\PYG{n}{Graph}\PYG{p}{()}
+\PYG{n}{H}\PYG{o}{.}\PYG{n}{add\PYGZus{}weighted\PYGZus{}edges\PYGZus{}from}\PYG{p}{([}
+    \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}A\PYGZsq{}}\PYG{p}{,}\PYG{l+s+s1}{\PYGZsq{}B\PYGZsq{}}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{),} \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}A\PYGZsq{}}\PYG{p}{,}\PYG{l+s+s1}{\PYGZsq{}D\PYGZsq{}}\PYG{p}{,}\PYG{l+m+mi}{4}\PYG{p}{),} \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}B\PYGZsq{}}\PYG{p}{,}\PYG{l+s+s1}{\PYGZsq{}C\PYGZsq{}}\PYG{p}{,}\PYG{l+m+mi}{3}\PYG{p}{),}
+    \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}B\PYGZsq{}}\PYG{p}{,}\PYG{l+s+s1}{\PYGZsq{}D\PYGZsq{}}\PYG{p}{,}\PYG{l+m+mi}{2}\PYG{p}{),} \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}C\PYGZsq{}}\PYG{p}{,}\PYG{l+s+s1}{\PYGZsq{}D\PYGZsq{}}\PYG{p}{,}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{p}{])}
+
+\PYG{n}{mst} \PYG{o}{=} \PYG{n}{nx}\PYG{o}{.}\PYG{n}{minimum\PYGZus{}spanning\PYGZus{}tree}\PYG{p}{(}\PYG{n}{H}\PYG{p}{,} \PYG{n}{algorithm}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}kruskal\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{MST (Kruskal):\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{u}\PYG{p}{,} \PYG{n}{v}\PYG{p}{,} \PYG{n}{d} \PYG{o+ow}{in} \PYG{n}{mst}\PYG{o}{.}\PYG{n}{edges}\PYG{p}{(}\PYG{n}{data}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{):}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{u}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZhy{}\PYGZhy{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{v}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}weight\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Total weight: }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{sum}\PYG{p}{(}\PYG{n}{d}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}weight\PYGZsq{}}\PYG{p}{]}
+\PYG{+w}{       }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{\PYGZus{}}\PYG{p}{,}\PYG{n}{\PYGZus{}}\PYG{p}{,}\PYG{n}{d}\PYG{+w}{ }\PYG{o+ow}{in}\PYG{+w}{ }\PYG{n}{mst}\PYG{o}{.}\PYG{n}{edges}\PYG{p}{(}\PYG{n}{data}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{))}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

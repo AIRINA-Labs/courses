@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+my\PYGZus{}ml\PYGZus{}project/
+  src/
+    \PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}.py
+    data.py          \PYGZsh{} Loading and preprocessing
+    model.py         \PYGZsh{} Model definition
+    train.py         \PYGZsh{} Training loop
+    evaluate.py      \PYGZsh{} Evaluation metrics
+  tests/
+    test\PYGZus{}data.py
+    test\PYGZus{}model.py
+  configs/
+    config.yaml      \PYGZsh{} Hyperparameters
+  requirements.txt
+  Makefile
+  README.md
+\end{MintedVerbatim}

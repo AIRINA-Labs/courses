@@ -1,0 +1,155 @@
+\indexentry{category|(hyperpage}{9}
+\indexentry{category!definition|hyperpage}{9}
+\indexentry{object|hyperpage}{9}
+\indexentry{morphism|hyperpage}{9}
+\indexentry{composition|hyperpage}{9}
+\indexentry{identity morphism|hyperpage}{9}
+\indexentry{associativity|hyperpage}{10}
+\indexentry{hom-set|hyperpage}{10}
+\indexentry{hom-set!notation|hyperpage}{10}
+\indexentry{category!Set@$\Set$|hyperpage}{10}
+\indexentry{category!Grp@$\Grp$|hyperpage}{10}
+\indexentry{category!Ab@$\Ab$|hyperpage}{10}
+\indexentry{category!Ring@$\Ring$|hyperpage}{10}
+\indexentry{category!Mod@$\Mod_R$|hyperpage}{10}
+\indexentry{category!Vect@$\Vect_\K$|hyperpage}{10}
+\indexentry{category!Top@$\Top$|hyperpage}{11}
+\indexentry{category!poset|hyperpage}{11}
+\indexentry{poset!as category|hyperpage}{11}
+\indexentry{preorder!as category|hyperpage}{11}
+\indexentry{monoid!as category|hyperpage}{11}
+\indexentry{category!one-object|hyperpage}{11}
+\indexentry{category!Cat@$\Cat$|hyperpage}{11}
+\indexentry{small category|hyperpage}{12}
+\indexentry{locally small category|hyperpage}{12}
+\indexentry{large category|hyperpage}{12}
+\indexentry{monomorphism|hyperpage}{12}
+\indexentry{monic|hyperxindexformat{\see{monomorphism}}}{12}
+\indexentry{epimorphism|hyperpage}{12}
+\indexentry{epic|hyperxindexformat{\see{epimorphism}}}{12}
+\indexentry{isomorphism|hyperpage}{12}
+\indexentry{inverse morphism|hyperpage}{12}
+\indexentry{isomorphic objects|hyperpage}{13}
+\indexentry{isomorphism!versus monomorphism and epimorphism|hyperpage}{13}
+\indexentry{epimorphism!not surjective|hyperpage}{13}
+\indexentry{monomorphism!in Set@in $\Set$|hyperpage}{13}
+\indexentry{epimorphism!in Set@in $\Set$|hyperpage}{13}
+\indexentry{monomorphism!composition|hyperpage}{13}
+\indexentry{epimorphism!composition|hyperpage}{13}
+\indexentry{initial object|hyperpage}{14}
+\indexentry{object!initial|hyperpage}{14}
+\indexentry{terminal object|hyperpage}{14}
+\indexentry{object!terminal|hyperpage}{14}
+\indexentry{zero object|hyperpage}{14}
+\indexentry{initial object!uniqueness|hyperpage}{14}
+\indexentry{terminal object!uniqueness|hyperpage}{14}
+\indexentry{empty set!as initial object|hyperpage}{14}
+\indexentry{zero morphism|hyperpage}{14}
+\indexentry{functor|(hyperpage}{15}
+\indexentry{functor!covariant|hyperpage}{15}
+\indexentry{covariant functor|hyperxindexformat{\see{functor}}}{15}
+\indexentry{functor!contravariant|hyperpage}{15}
+\indexentry{contravariant functor|hyperpage}{15}
+\indexentry{functor!forgetful|hyperpage}{15}
+\indexentry{forgetful functor|hyperpage}{15}
+\indexentry{functor!free|hyperpage}{15}
+\indexentry{free functor|hyperpage}{15}
+\indexentry{functor!power-set|hyperpage}{16}
+\indexentry{power-set functor|hyperpage}{16}
+\indexentry{functor!hom|hyperpage}{16}
+\indexentry{hom-functor|hyperpage}{16}
+\indexentry{functor!fundamental group|hyperpage}{16}
+\indexentry{fundamental group!functor|hyperpage}{16}
+\indexentry{functor!faithful|hyperpage}{16}
+\indexentry{functor!full|hyperpage}{16}
+\indexentry{functor!fully faithful|hyperpage}{16}
+\indexentry{faithful functor|hyperpage}{16}
+\indexentry{full functor|hyperpage}{16}
+\indexentry{functor!essentially surjective|hyperpage}{17}
+\indexentry{essentially surjective|hyperpage}{17}
+\indexentry{functor!fully faithful!reflects isomorphisms|hyperpage}{17}
+\indexentry{natural transformation|(hyperpage}{17}
+\indexentry{natural transformation!definition|hyperpage}{17}
+\indexentry{component!of a natural transformation|hyperpage}{17}
+\indexentry{natural isomorphism|hyperpage}{18}
+\indexentry{natural transformation!isomorphism|hyperpage}{18}
+\indexentry{natural transformation!double dual|hyperpage}{18}
+\indexentry{double dual|hyperpage}{18}
+\indexentry{natural transformation!determinant|hyperpage}{18}
+\indexentry{determinant!as natural transformation|hyperpage}{18}
+\indexentry{natural transformation!vertical composition|hyperpage}{18}
+\indexentry{vertical composition|hyperpage}{18}
+\indexentry{natural transformation!horizontal composition|hyperpage}{19}
+\indexentry{horizontal composition|hyperpage}{19}
+\indexentry{Godement product|hyperxindexformat{\see{horizontal composition}}}{19}
+\indexentry{functor category|hyperpage}{19}
+\indexentry{category!functor|hyperpage}{19}
+\indexentry{functor category!size|hyperpage}{20}
+\indexentry{presheaf|hyperpage}{20}
+\indexentry{presheaf category|hyperpage}{20}
+\indexentry{natural isomorphism!pointwise criterion|hyperpage}{20}
+\indexentry{equivalence of categories|hyperpage}{20}
+\indexentry{category!equivalence|hyperpage}{20}
+\indexentry{equivalence of categories!characterisation|hyperpage}{20}
+\indexentry{category!of relations|hyperpage}{21}
+\indexentry{groupoid|hyperpage}{21}
+\indexentry{slice category|hyperpage}{21}
+\indexentry{category!slice|hyperpage}{21}
+\indexentry{comma category|hyperpage}{22}
+\indexentry{endomorphism!monoid|hyperpage}{22}
+\indexentry{functor!composition|hyperpage}{22}
+\indexentry{natural transformation!from identity functor|hyperpage}{22}
+\indexentry{interchange law|hyperpage}{23}
+\indexentry{natural transformation!interchange law|hyperpage}{23}
+\indexentry{skeleton of a category|hyperpage}{23}
+\indexentry{functor|)hyperpage}{23}
+\indexentry{natural transformation|)hyperpage}{23}
+\indexentry{category|)hyperpage}{23}
+\indexentry{duality|(hyperpage}{25}
+\indexentry{opposite category|hyperpage}{25}
+\indexentry{category!opposite|hyperpage}{25}
+\indexentry{dual category|hyperxindexformat{\see{opposite category}}}{25}
+\indexentry{opposite category!involution|hyperpage}{25}
+\indexentry{poset!opposite|hyperpage}{26}
+\indexentry{group!opposite|hyperpage}{26}
+\indexentry{category!Set op@$\Set^{\op}$|hyperpage}{26}
+\indexentry{dual statement|hyperpage}{26}
+\indexentry{duality principle|hyperpage}{26}
+\indexentry{duality principle!statement|hyperpage}{26}
+\indexentry{duality principle!examples|hyperpage}{27}
+\indexentry{monomorphism!dual of epimorphism|hyperpage}{27}
+\indexentry{epimorphism!dual of monomorphism|hyperpage}{27}
+\indexentry{functor!contravariant!via opposite category|hyperpage}{27}
+\indexentry{opposite functor|hyperpage}{27}
+\indexentry{duality!concrete|(hyperpage}{28}
+\indexentry{Stone duality|hyperpage}{28}
+\indexentry{Boolean algebra|hyperpage}{28}
+\indexentry{Stone space|hyperpage}{28}
+\indexentry{Pontryagin duality|hyperpage}{28}
+\indexentry{locally compact abelian group|hyperpage}{28}
+\indexentry{Gelfand duality|hyperpage}{28}
+\indexentry{C*-algebra@$C^*$-algebra|hyperpage}{28}
+\indexentry{duality!finite-dimensional vector spaces|hyperpage}{28}
+\indexentry{vector space!duality|hyperpage}{28}
+\indexentry{duality!concrete|)hyperpage}{28}
+\indexentry{bifunctor|hyperpage}{29}
+\indexentry{functor!of two variables|hyperpage}{29}
+\indexentry{hom-functor!bifunctor|hyperpage}{29}
+\indexentry{hom-bifunctor|hyperpage}{29}
+\indexentry{hom-functor!covariant|hyperpage}{29}
+\indexentry{hom-functor!contravariant|hyperpage}{29}
+\indexentry{hom-functor!preserves limits|hyperpage}{30}
+\indexentry{representable functor!preview|hyperpage}{30}
+\indexentry{functor!representable|hyperpage}{30}
+\indexentry{initial object!dual of terminal|hyperpage}{30}
+\indexentry{functor category!opposite|hyperpage}{30}
+\indexentry{self-dual category|hyperpage}{31}
+\indexentry{product category|hyperpage}{31}
+\indexentry{hom-bifunctor!detailed verification|hyperpage}{31}
+\indexentry{natural transformation!between contravariant functors|hyperpage}{31}
+\indexentry{equivalence of categories!and opposite|hyperpage}{31}
+\indexentry{duality!in lattices|hyperpage}{31}
+\indexentry{slice category!opposite|hyperpage}{31}
+\indexentry{coslice category|hyperpage}{31}
+\indexentry{representable functor!and duality|hyperpage}{32}
+\indexentry{duality|)hyperpage}{32}

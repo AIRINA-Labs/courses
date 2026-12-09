@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{ir} \PYG{o}{=} \PYG{l+m+mi}{18} \PYG{o}{/} \PYG{l+m+mi}{850}  \PYG{c+c1}{\PYGZsh{} per person\PYGZhy{}year}
+\PYG{c+c1}{\PYGZsh{} = 21.2 per 1,000 PY}
+\end{MintedVerbatim}

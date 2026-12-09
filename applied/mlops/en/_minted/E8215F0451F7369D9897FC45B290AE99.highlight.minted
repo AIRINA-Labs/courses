@@ -1,0 +1,79 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{wandb}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch.utils.data}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DataLoader}\PYG{p}{,} \PYG{n}{TensorDataset}
+
+\PYG{c+c1}{\PYGZsh{} Initialise a W\PYGZam{}B run}
+\PYG{n}{wandb}\PYG{o}{.}\PYG{n}{init}\PYG{p}{(}
+    \PYG{n}{project}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}mnist\PYGZhy{}classification\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}cnn\PYGZhy{}baseline\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{config}\PYG{o}{=}\PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}learning\PYGZus{}rate\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}batch\PYGZus{}size\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{64}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}epochs\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{20}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}architecture\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}SimpleCNN\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}optimizer\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Adam\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{},}
+\PYG{p}{)}
+\PYG{n}{config} \PYG{o}{=} \PYG{n}{wandb}\PYG{o}{.}\PYG{n}{config}
+
+\PYG{c+c1}{\PYGZsh{} Define model}
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{SimpleCNN}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv1} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{padding}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv2} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{padding}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{pool} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{MaxPool2d}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{fc} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{l+m+mi}{64} \PYG{o}{*} \PYG{l+m+mi}{7} \PYG{o}{*} \PYG{l+m+mi}{7}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{relu} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{()}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{):}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{pool}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{relu}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv1}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)))}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{pool}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{relu}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv2}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)))}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{x}\PYG{o}{.}\PYG{n}{view}\PYG{p}{(}\PYG{n}{x}\PYG{o}{.}\PYG{n}{size}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{),} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{fc}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{SimpleCNN}\PYG{p}{()}
+\PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}
+    \PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{config}\PYG{o}{.}\PYG{n}{learning\PYGZus{}rate}
+\PYG{p}{)}
+\PYG{n}{criterion} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{CrossEntropyLoss}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Watch model (log gradients and parameters)}
+\PYG{n}{wandb}\PYG{o}{.}\PYG{n}{watch}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{n}{log}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}all\PYGZdq{}}\PYG{p}{,} \PYG{n}{log\PYGZus{}freq}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Training loop}
+\PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{config}\PYG{o}{.}\PYG{n}{epochs}\PYG{p}{):}
+    \PYG{n}{model}\PYG{o}{.}\PYG{n}{train}\PYG{p}{()}
+    \PYG{n}{total\PYGZus{}loss} \PYG{o}{=} \PYG{l+m+mi}{0}
+    \PYG{n}{correct} \PYG{o}{=} \PYG{l+m+mi}{0}
+    \PYG{n}{total} \PYG{o}{=} \PYG{l+m+mi}{0}
+
+    \PYG{k}{for} \PYG{n}{X\PYGZus{}batch}\PYG{p}{,} \PYG{n}{y\PYGZus{}batch} \PYG{o+ow}{in} \PYG{n}{train\PYGZus{}loader}\PYG{p}{:}
+        \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{outputs} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{n}{X\PYGZus{}batch}\PYG{p}{)}
+        \PYG{n}{loss} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{outputs}\PYG{p}{,} \PYG{n}{y\PYGZus{}batch}\PYG{p}{)}
+        \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+        \PYG{n}{total\PYGZus{}loss} \PYG{o}{+=} \PYG{n}{loss}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+        \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{predicted} \PYG{o}{=} \PYG{n}{outputs}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{n}{correct} \PYG{o}{+=} \PYG{n}{predicted}\PYG{o}{.}\PYG{n}{eq}\PYG{p}{(}\PYG{n}{y\PYGZus{}batch}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+        \PYG{n}{total} \PYG{o}{+=} \PYG{n}{y\PYGZus{}batch}\PYG{o}{.}\PYG{n}{size}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Log metrics per epoch}
+    \PYG{n}{wandb}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}epoch\PYGZdq{}}\PYG{p}{:} \PYG{n}{epoch}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}train/loss\PYGZdq{}}\PYG{p}{:} \PYG{n}{total\PYGZus{}loss} \PYG{o}{/} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{train\PYGZus{}loader}\PYG{p}{),}
+        \PYG{l+s+s2}{\PYGZdq{}train/accuracy\PYGZdq{}}\PYG{p}{:} \PYG{n}{correct} \PYG{o}{/} \PYG{n}{total}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Log final model as artefact}
+\PYG{n}{artifact} \PYG{o}{=} \PYG{n}{wandb}\PYG{o}{.}\PYG{n}{Artifact}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}cnn\PYGZhy{}model\PYGZdq{}}\PYG{p}{,} \PYG{n+nb}{type}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}model\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{torch}\PYG{o}{.}\PYG{n}{save}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{state\PYGZus{}dict}\PYG{p}{(),} \PYG{l+s+s2}{\PYGZdq{}model.pt\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{artifact}\PYG{o}{.}\PYG{n}{add\PYGZus{}file}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.pt\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{wandb}\PYG{o}{.}\PYG{n}{log\PYGZus{}artifact}\PYG{p}{(}\PYG{n}{artifact}\PYG{p}{)}
+
+\PYG{n}{wandb}\PYG{o}{.}\PYG{n}{finish}\PYG{p}{()}
+\end{MintedVerbatim}

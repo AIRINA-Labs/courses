@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Creating} \PYG{n}{a} \PYG{n}{materialized} \PYG{n}{view}
+\PYG{n}{CREATE} \PYG{n}{MATERIALIZED} \PYG{n}{VIEW} \PYG{n}{mv\PYGZus{}monthly\PYGZus{}sales} \PYG{n}{AS}
+\PYG{n}{SELECT} \PYG{n}{d}\PYG{o}{.}\PYG{n}{year}\PYG{p}{,} \PYG{n}{d}\PYG{o}{.}\PYG{n}{month}\PYG{p}{,} \PYG{n}{p}\PYG{o}{.}\PYG{n}{category}\PYG{p}{,}
+       \PYG{n}{SUM}\PYG{p}{(}\PYG{n}{f}\PYG{o}{.}\PYG{n}{amount}\PYG{p}{)} \PYG{n}{AS} \PYG{n}{total}\PYG{p}{,} \PYG{n}{COUNT}\PYG{p}{(}\PYG{o}{*}\PYG{p}{)} \PYG{n}{AS} \PYG{n}{num\PYGZus{}sales}
+\PYG{n}{FROM} \PYG{n}{fact\PYGZus{}sales} \PYG{n}{f}
+\PYG{n}{JOIN} \PYG{n}{dim\PYGZus{}date} \PYG{n}{d} \PYG{n}{ON} \PYG{n}{f}\PYG{o}{.}\PYG{n}{date\PYGZus{}id} \PYG{o}{=} \PYG{n}{d}\PYG{o}{.}\PYG{n}{id}
+\PYG{n}{JOIN} \PYG{n}{dim\PYGZus{}product} \PYG{n}{p} \PYG{n}{ON} \PYG{n}{f}\PYG{o}{.}\PYG{n}{product\PYGZus{}id} \PYG{o}{=} \PYG{n}{p}\PYG{o}{.}\PYG{n}{id}
+\PYG{n}{GROUP} \PYG{n}{BY} \PYG{n}{d}\PYG{o}{.}\PYG{n}{year}\PYG{p}{,} \PYG{n}{d}\PYG{o}{.}\PYG{n}{month}\PYG{p}{,} \PYG{n}{p}\PYG{o}{.}\PYG{n}{category}\PYG{p}{;}
+
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Refreshing}
+\PYG{n}{REFRESH} \PYG{n}{MATERIALIZED} \PYG{n}{VIEW} \PYG{n}{CONCURRENTLY} \PYG{n}{mv\PYGZus{}monthly\PYGZus{}sales}\PYG{p}{;}
+\end{MintedVerbatim}

@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Define clinically plausible ranges}
+\PYG{n}{ranges} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{120}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{60}\PYG{p}{,} \PYG{l+m+mi}{300}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}diastolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{l+m+mi}{200}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}heart\PYGZus{}rate\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{20}\PYG{p}{,} \PYG{l+m+mi}{300}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}hba1c\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mf}{2.0}\PYG{p}{,} \PYG{l+m+mf}{20.0}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}glucose\PYGZus{}mgdl\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{1500}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}bmi\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{80}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}temperature\PYGZus{}c\PYGZdq{}}\PYG{p}{:} \PYG{p}{(}\PYG{l+m+mi}{25}\PYG{p}{,} \PYG{l+m+mi}{45}\PYG{p}{),}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{validate\PYGZus{}range}\PYG{p}{(}\PYG{n}{df}\PYG{p}{,} \PYG{n}{column}\PYG{p}{,} \PYG{n}{low}\PYG{p}{,} \PYG{n}{high}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Flag values outside the plausible range.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{out\PYGZus{}of\PYGZus{}range} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[(}\PYG{n}{df}\PYG{p}{[}\PYG{n}{column}\PYG{p}{]} \PYG{o}{\PYGZlt{}} \PYG{n}{low}\PYG{p}{)} \PYG{o}{|} \PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{n}{column}\PYG{p}{]} \PYG{o}{\PYGZgt{}} \PYG{n}{high}\PYG{p}{)]}
+    \PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{out\PYGZus{}of\PYGZus{}range}\PYG{p}{)} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}WARNING: }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{out\PYGZus{}of\PYGZus{}range}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ values in \PYGZsq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{column}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZsq{} \PYGZdq{}}
+              \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}outside [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{low}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{high}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{out\PYGZus{}of\PYGZus{}range}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}patient\PYGZus{}id\PYGZdq{}}\PYG{p}{,} \PYG{n}{column}\PYG{p}{]])}
+    \PYG{k}{return} \PYG{n}{out\PYGZus{}of\PYGZus{}range}
+
+\PYG{c+c1}{\PYGZsh{} Apply range checks}
+\PYG{k}{for} \PYG{n}{col}\PYG{p}{,} \PYG{p}{(}\PYG{n}{low}\PYG{p}{,} \PYG{n}{high}\PYG{p}{)} \PYG{o+ow}{in} \PYG{n}{ranges}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{k}{if} \PYG{n}{col} \PYG{o+ow}{in} \PYG{n}{df}\PYG{o}{.}\PYG{n}{columns}\PYG{p}{:}
+        \PYG{n}{validate\PYGZus{}range}\PYG{p}{(}\PYG{n}{df}\PYG{p}{,} \PYG{n}{col}\PYG{p}{,} \PYG{n}{low}\PYG{p}{,} \PYG{n}{high}\PYG{p}{)}
+\end{MintedVerbatim}

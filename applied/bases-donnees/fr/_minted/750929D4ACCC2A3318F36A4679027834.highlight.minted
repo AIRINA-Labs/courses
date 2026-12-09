@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Creation} \PYG{n}{d}\PYG{l+s+s1}{\PYGZsq{}un index B+ (implicite) en SQL}
+\PYG{n}{CREATE} \PYG{n}{INDEX} \PYG{n}{idx\PYGZus{}nom} \PYG{n}{ON} \PYG{n}{etudiants} \PYG{p}{(}\PYG{n}{nom}\PYG{p}{);}
+
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Index} \PYG{n}{sur} \PYG{n}{plusieurs} \PYG{n}{colonnes} \PYG{p}{(}\PYG{n}{index} \PYG{n}{composite}\PYG{p}{)}
+\PYG{n}{CREATE} \PYG{n}{INDEX} \PYG{n}{idx\PYGZus{}nom\PYGZus{}prenom} \PYG{n}{ON} \PYG{n}{etudiants} \PYG{p}{(}\PYG{n}{nom}\PYG{p}{,} \PYG{n}{prenom}\PYG{p}{);}
+
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Verifier} \PYG{n}{l}\PYG{l+s+s1}{\PYGZsq{}utilisation de l\PYGZsq{}}\PYG{n}{index}
+\PYG{n}{EXPLAIN} \PYG{n}{ANALYZE} \PYG{n}{SELECT} \PYG{o}{*} \PYG{n}{FROM} \PYG{n}{etudiants} \PYG{n}{WHERE} \PYG{n}{nom} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}Dupont\PYGZsq{}}\PYG{p}{;}
+\end{MintedVerbatim}

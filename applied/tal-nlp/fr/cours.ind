@@ -1,0 +1,81 @@
+\begin{theindex}
+
+  \item \'evaluation RAG, \hyperpage{64}
+  \item \'evaluation extrins\`eque, \hyperpage{67}
+  \item \'evaluation humaine, \hyperpage{69}
+  \item \'evaluation intrins\`eque, \hyperpage{67}
+
+  \indexspace
+
+  \item accord inter-annotateurs, \hyperpage{70}
+
+  \indexspace
+
+  \item base de donn\'ees vectorielle, \hyperpage{63}
+  \item BERTScore, \hyperpage{69}
+  \item biais
+    \subitem embeddings, \hyperpage{73}
+    \subitem LLM, \hyperpage{73}
+  \item BLEU, \hyperpage{68}
+
+  \indexspace
+
+  \item chunking, \hyperpage{63}
+  \item ColBERT, \hyperpage{62}
+
+  \indexspace
+
+  \item d\'ebiaisage, \hyperpage{74}
+    \subitem LLM, \hyperpage{75}
+  \item d\'etection de toxicit\'e, \hyperpage{75}
+  \item datasheets, \hyperpage{76}
+  \item DPR, \hyperpage{62}
+
+  \indexspace
+
+  \item equalized odds, \hyperpage{74}
+
+  \indexspace
+
+  \item GLUE, \hyperpage{70}
+
+  \indexspace
+
+  \item impact environnemental, \hyperpage{75}
+
+  \indexspace
+
+  \item LLM-as-a-Judge, \hyperpage{70}
+
+  \indexspace
+
+  \item model cards, \hyperpage{76}
+
+  \indexspace
+
+  \item parit\'e d\'emographique, \hyperpage{74}
+  \item perplexit\'e, \hyperpage{68}
+
+  \indexspace
+
+  \item r\'ecup\'eration dense, \hyperpage{62}
+  \item RAG, \hyperpage{61}
+  \item RAG-Sequence, \hyperpage{63}
+  \item RAG-Token, \hyperpage{63}
+  \item RAPTOR, \hyperpage{64}
+  \item ROUGE, \hyperpage{69}
+
+  \indexspace
+
+  \item Self-RAG, \hyperpage{64}
+  \item SuperGLUE, \hyperpage{70}
+
+  \indexspace
+
+  \item toxicit\'e, \hyperpage{74}
+
+  \indexspace
+
+  \item WEAT, \hyperpage{73}
+
+\end{theindex}

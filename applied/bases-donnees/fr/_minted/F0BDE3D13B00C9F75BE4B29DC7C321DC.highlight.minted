@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Mise a jour}
+\PYG{k}{UPDATE}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{k}{SET}\PYG{+w}{ }\PYG{n}{note}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{11}\PYG{p}{.}\PYG{l+m+mi}{0}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{+w}{ }\PYG{k}{AND}\PYG{+w}{ }\PYG{n}{id\PYGZus{}cours}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{101}\PYG{p}{;}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Suppression conditionnelle}
+\PYG{k}{DELETE}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{note}\PYG{+w}{ }\PYG{o}{\PYGZlt{}}\PYG{+w}{ }\PYG{l+m+mi}{8}\PYG{p}{;}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Suppression de toutes les lignes}
+\PYG{k}{DELETE}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Archive\PYGZus{}Etudiants}\PYG{p}{;}
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} ou TRUNCATE TABLE Archive\PYGZus{}Etudiants;  (PostgreSQL)}
+\end{MintedVerbatim}

@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Tableau croise : categorie d\PYGZsq{}esperance de vie par continent}
+\PYG{n}{ct} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{crosstab}\PYG{p}{(}\PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{],} \PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}le\PYGZus{}cat\PYGZdq{}}\PYG{p}{],} \PYG{n}{margins}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{ct}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Avec pourcentages en ligne (pourcentage au sein de chaque continent)}
+\PYG{n}{ct\PYGZus{}pct} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{crosstab}\PYG{p}{(}\PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{],} \PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}le\PYGZus{}cat\PYGZdq{}}\PYG{p}{],}
+                     \PYG{n}{normalize}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}index\PYGZdq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{100}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{ct\PYGZus{}pct}\PYG{p}{)}
+\end{MintedVerbatim}

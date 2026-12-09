@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Exploration de base}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{gapminder}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{)}          \PYG{c+c1}{\PYGZsh{} dimensions}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{gapminder}\PYG{o}{.}\PYG{n}{columns}\PYG{o}{.}\PYG{n}{tolist}\PYG{p}{())}  \PYG{c+c1}{\PYGZsh{} noms des colonnes}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{gapminder}\PYG{o}{.}\PYG{n}{dtypes}\PYG{p}{)}         \PYG{c+c1}{\PYGZsh{} types de donnees}
+\PYG{n}{gapminder}\PYG{o}{.}\PYG{n}{describe}\PYG{p}{()}            \PYG{c+c1}{\PYGZsh{} statistiques descriptives}
+\PYG{n}{gapminder}\PYG{o}{.}\PYG{n}{info}\PYG{p}{()}                \PYG{c+c1}{\PYGZsh{} comptage des non\PYGZhy{}nuls et memoire}
+\end{MintedVerbatim}

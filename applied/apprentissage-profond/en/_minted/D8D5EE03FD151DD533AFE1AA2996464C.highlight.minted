@@ -1,0 +1,44 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{time}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{benchmark\PYGZus{}attention}\PYG{p}{(}\PYG{n}{d\PYGZus{}model}\PYG{p}{,} \PYG{n}{num\PYGZus{}heads}\PYG{p}{,} \PYG{n}{seq\PYGZus{}len}\PYG{o}{=}\PYG{l+m+mi}{128}\PYG{p}{,}
+                        \PYG{n}{batch\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{32}\PYG{p}{,} \PYG{n}{num\PYGZus{}runs}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Measures the quality and time of a configuration.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{mha} \PYG{o}{=} \PYG{n}{MultiHeadAttention}\PYG{p}{(}\PYG{n}{d\PYGZus{}model}\PYG{p}{,} \PYG{n}{num\PYGZus{}heads}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+    \PYG{n}{x} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{batch\PYGZus{}size}\PYG{p}{,} \PYG{n}{seq\PYGZus{}len}\PYG{p}{,} \PYG{n}{d\PYGZus{}model}\PYG{p}{,} \PYG{n}{device}\PYG{o}{=}\PYG{n}{device}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Warmup}
+    \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{):}
+        \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{mha}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{x}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Time measurement}
+    \PYG{k}{if} \PYG{n}{device}\PYG{o}{.}\PYG{n}{type} \PYG{o}{==} \PYG{l+s+s1}{\PYGZsq{}cuda\PYGZsq{}}\PYG{p}{:}
+        \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cuda}\PYG{o}{.}\PYG{n}{synchronize}\PYG{p}{()}
+    \PYG{n}{start} \PYG{o}{=} \PYG{n}{time}\PYG{o}{.}\PYG{n}{time}\PYG{p}{()}
+    \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{num\PYGZus{}runs}\PYG{p}{):}
+        \PYG{n}{out} \PYG{o}{=} \PYG{n}{mha}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{x}\PYG{p}{)}
+    \PYG{k}{if} \PYG{n}{device}\PYG{o}{.}\PYG{n}{type} \PYG{o}{==} \PYG{l+s+s1}{\PYGZsq{}cuda\PYGZsq{}}\PYG{p}{:}
+        \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cuda}\PYG{o}{.}\PYG{n}{synchronize}\PYG{p}{()}
+    \PYG{n}{elapsed} \PYG{o}{=} \PYG{p}{(}\PYG{n}{time}\PYG{o}{.}\PYG{n}{time}\PYG{p}{()} \PYG{o}{\PYGZhy{}} \PYG{n}{start}\PYG{p}{)} \PYG{o}{/} \PYG{n}{num\PYGZus{}runs} \PYG{o}{*} \PYG{l+m+mi}{1000}  \PYG{c+c1}{\PYGZsh{} ms}
+
+    \PYG{n}{n\PYGZus{}params} \PYG{o}{=} \PYG{n+nb}{sum}\PYG{p}{(}\PYG{n}{p}\PYG{o}{.}\PYG{n}{numel}\PYG{p}{()} \PYG{k}{for} \PYG{n}{p} \PYG{o+ow}{in} \PYG{n}{mha}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{())}
+    \PYG{n}{d\PYGZus{}k} \PYG{o}{=} \PYG{n}{d\PYGZus{}model} \PYG{o}{//} \PYG{n}{num\PYGZus{}heads}
+
+    \PYG{k}{return} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s1}{\PYGZsq{}d\PYGZus{}model\PYGZsq{}}\PYG{p}{:} \PYG{n}{d\PYGZus{}model}\PYG{p}{,}
+        \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}heads\PYGZsq{}}\PYG{p}{:} \PYG{n}{num\PYGZus{}heads}\PYG{p}{,}
+        \PYG{l+s+s1}{\PYGZsq{}d\PYGZus{}k\PYGZsq{}}\PYG{p}{:} \PYG{n}{d\PYGZus{}k}\PYG{p}{,}
+        \PYG{l+s+s1}{\PYGZsq{}params\PYGZsq{}}\PYG{p}{:} \PYG{n}{n\PYGZus{}params}\PYG{p}{,}
+        \PYG{l+s+s1}{\PYGZsq{}time\PYGZus{}ms\PYGZsq{}}\PYG{p}{:} \PYG{n}{elapsed}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{}}
+
+\PYG{n}{configs} \PYG{o}{=} \PYG{p}{[}
+    \PYG{p}{(}\PYG{l+m+mi}{512}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{512}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{512}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{),}
+    \PYG{p}{(}\PYG{l+m+mi}{512}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{512}\PYG{p}{,} \PYG{l+m+mi}{16}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{512}\PYG{p}{,} \PYG{l+m+mi}{32}\PYG{p}{),}
+    \PYG{p}{(}\PYG{l+m+mi}{256}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{768}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{1024}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{),}
+\PYG{p}{]}
+
+\PYG{n}{results} \PYG{o}{=} \PYG{p}{[}\PYG{n}{benchmark\PYGZus{}attention}\PYG{p}{(}\PYG{n}{dm}\PYG{p}{,} \PYG{n}{nh}\PYG{p}{)} \PYG{k}{for} \PYG{n}{dm}\PYG{p}{,} \PYG{n}{nh} \PYG{o+ow}{in} \PYG{n}{configs}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{results}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to\PYGZus{}string}\PYG{p}{(}\PYG{n}{index}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{))}
+\end{MintedVerbatim}

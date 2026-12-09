@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Tuberculosis cohort: 200 patients followed for varying durations}
+\PYG{n}{new\PYGZus{}tb\PYGZus{}cases} \PYG{o}{=} \PYG{l+m+mi}{18}
+\PYG{n}{total\PYGZus{}person\PYGZus{}years} \PYG{o}{=} \PYG{l+m+mi}{850}  \PYG{c+c1}{\PYGZsh{} sum of follow\PYGZhy{}up time for all patients}
+
+\PYG{n}{incidence\PYGZus{}rate} \PYG{o}{=} \PYG{n}{new\PYGZus{}tb\PYGZus{}cases} \PYG{o}{/} \PYG{n}{total\PYGZus{}person\PYGZus{}years}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}TB incidence rate: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{incidence\PYGZus{}rate}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ per person\PYGZhy{}year\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}                 = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{incidence\PYGZus{}rate}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{l+m+mi}{1000}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ per 1,000 person\PYGZhy{}years\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} 95\PYGZpc{} CI for incidence rate (Poisson approximation)}
+\PYG{n}{ir\PYGZus{}se} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{new\PYGZus{}tb\PYGZus{}cases}\PYG{p}{)} \PYG{o}{/} \PYG{n}{total\PYGZus{}person\PYGZus{}years}
+\PYG{n}{ci\PYGZus{}low} \PYG{o}{=} \PYG{p}{(}\PYG{n}{incidence\PYGZus{}rate} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{ir\PYGZus{}se}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{1000}
+\PYG{n}{ci\PYGZus{}high} \PYG{o}{=} \PYG{p}{(}\PYG{n}{incidence\PYGZus{}rate} \PYG{o}{+} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{ir\PYGZus{}se}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{1000}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}95\PYGZpc{} CI: [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}low}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}high}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{] per 1,000 person\PYGZhy{}years\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

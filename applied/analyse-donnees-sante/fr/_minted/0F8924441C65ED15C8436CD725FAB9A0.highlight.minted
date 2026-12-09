@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{))}
+\PYG{n}{africa\PYGZus{}malaria}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{column}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}incidence\PYGZus{}per\PYGZus{}1000\PYGZdq{}}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}YlOrRd\PYGZdq{}}\PYG{p}{,}
+                     \PYG{n}{legend}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{missing\PYGZus{}kwds}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}color\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}lightgrey\PYGZdq{}}\PYG{p}{\PYGZcb{},}
+                     \PYG{n}{legend\PYGZus{}kwds}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}label\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Incidence pour 1 000\PYGZdq{}}\PYG{p}{,}
+                                  \PYG{l+s+s2}{\PYGZdq{}shrink\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{0.6}\PYG{p}{\PYGZcb{},}
+                     \PYG{n}{edgecolor}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}black\PYGZdq{}}\PYG{p}{,} \PYG{n}{linewidth}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Incidence du paludisme en Afrique (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{latest\PYGZus{}year}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}axis\PYGZus{}off}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

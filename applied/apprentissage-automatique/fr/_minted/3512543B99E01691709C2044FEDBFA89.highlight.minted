@@ -1,0 +1,48 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.optimize}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{minimize}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{svm\PYGZus{}hard\PYGZus{}margin}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{y}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}SVM a marge dure via resolution du dual (scipy).\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{n} \PYG{o}{=} \PYG{n}{X}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{c+c1}{\PYGZsh{} Matrice de Gram : Q\PYGZus{}ij = y\PYGZus{}i y\PYGZus{}j x\PYGZus{}i\PYGZca{}T x\PYGZus{}j}
+    \PYG{n}{Q} \PYG{o}{=} \PYG{p}{(}\PYG{n}{y}\PYG{p}{[:,} \PYG{k+kc}{None}\PYG{p}{]} \PYG{o}{*} \PYG{n}{X}\PYG{p}{)} \PYG{o}{@} \PYG{p}{(}\PYG{n}{y}\PYG{p}{[:,} \PYG{k+kc}{None}\PYG{p}{]} \PYG{o}{*} \PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{T}
+
+    \PYG{c+c1}{\PYGZsh{} Fonction objectif duale (a minimiser, donc \PYGZhy{}dual)}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{objective}\PYG{p}{(}\PYG{n}{alpha}\PYG{p}{):}
+        \PYG{k}{return} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{alpha} \PYG{o}{@} \PYG{n}{Q} \PYG{o}{@} \PYG{n}{alpha} \PYG{o}{\PYGZhy{}} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{alpha}\PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{grad}\PYG{p}{(}\PYG{n}{alpha}\PYG{p}{):}
+        \PYG{k}{return} \PYG{n}{Q} \PYG{o}{@} \PYG{n}{alpha} \PYG{o}{\PYGZhy{}} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Contraintes}
+    \PYG{n}{constraints} \PYG{o}{=} \PYG{p}{[}
+        \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}type\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}eq\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}fun\PYGZdq{}}\PYG{p}{:} \PYG{k}{lambda} \PYG{n}{a}\PYG{p}{:} \PYG{n}{a} \PYG{o}{@} \PYG{n}{y}\PYG{p}{\PYGZcb{},}  \PYG{c+c1}{\PYGZsh{} sum alpha\PYGZus{}i y\PYGZus{}i = 0}
+    \PYG{p}{]}
+    \PYG{n}{bounds} \PYG{o}{=} \PYG{p}{[(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{k+kc}{None}\PYG{p}{)} \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)]}  \PYG{c+c1}{\PYGZsh{} alpha\PYGZus{}i \PYGZgt{}= 0}
+    \PYG{n}{alpha0} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+
+    \PYG{n}{result} \PYG{o}{=} \PYG{n}{minimize}\PYG{p}{(}\PYG{n}{objective}\PYG{p}{,} \PYG{n}{alpha0}\PYG{p}{,} \PYG{n}{jac}\PYG{o}{=}\PYG{n}{grad}\PYG{p}{,} \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}SLSQP\PYGZdq{}}\PYG{p}{,}
+                      \PYG{n}{bounds}\PYG{o}{=}\PYG{n}{bounds}\PYG{p}{,} \PYG{n}{constraints}\PYG{o}{=}\PYG{n}{constraints}\PYG{p}{)}
+    \PYG{n}{alpha} \PYG{o}{=} \PYG{n}{result}\PYG{o}{.}\PYG{n}{x}
+
+    \PYG{c+c1}{\PYGZsh{} Vecteurs de support : alpha\PYGZus{}i \PYGZgt{} seuil}
+    \PYG{n}{sv} \PYG{o}{=} \PYG{n}{alpha} \PYG{o}{\PYGZgt{}} \PYG{l+m+mf}{1e\PYGZhy{}5}
+    \PYG{n}{w} \PYG{o}{=} \PYG{p}{(}\PYG{n}{alpha}\PYG{p}{[}\PYG{n}{sv}\PYG{p}{]} \PYG{o}{*} \PYG{n}{y}\PYG{p}{[}\PYG{n}{sv}\PYG{p}{])} \PYG{o}{@} \PYG{n}{X}\PYG{p}{[}\PYG{n}{sv}\PYG{p}{]}
+
+    \PYG{c+c1}{\PYGZsh{} Calcul de b a partir des vecteurs de support}
+    \PYG{n}{b} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{y}\PYG{p}{[}\PYG{n}{sv}\PYG{p}{]} \PYG{o}{\PYGZhy{}} \PYG{n}{X}\PYG{p}{[}\PYG{n}{sv}\PYG{p}{]} \PYG{o}{@} \PYG{n}{w}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{w}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{alpha}
+
+\PYG{c+c1}{\PYGZsh{} Demonstration sur donnees lineairement separables}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}pos} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{)} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{])}
+\PYG{n}{X\PYGZus{}neg} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{)} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{2}\PYG{p}{])}
+\PYG{n}{X\PYGZus{}demo} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{vstack}\PYG{p}{([}\PYG{n}{X\PYGZus{}pos}\PYG{p}{,} \PYG{n}{X\PYGZus{}neg}\PYG{p}{])}
+\PYG{n}{y\PYGZus{}demo} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{30} \PYG{o}{+} \PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n+nb}{float}\PYG{p}{)}
+
+\PYG{n}{w}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{alpha} \PYG{o}{=} \PYG{n}{svm\PYGZus{}hard\PYGZus{}margin}\PYG{p}{(}\PYG{n}{X\PYGZus{}demo}\PYG{p}{,} \PYG{n}{y\PYGZus{}demo}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}w = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{w}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}b = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{b}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Nb vecteurs de support : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{alpha}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mf}{1e\PYGZhy{}5}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{student\PYGZus{}name}\PYG{p}{,}
+\PYG{+w}{       }\PYG{n}{s}\PYG{p}{.}\PYG{n}{first\PYGZus{}name}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{student\PYGZus{}first}\PYG{p}{,}
+\PYG{+w}{       }\PYG{n}{s}\PYG{p}{.}\PYG{n}{major}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{department}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{;}
+\end{MintedVerbatim}

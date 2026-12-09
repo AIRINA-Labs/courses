@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pymc}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pm}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{arviz}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{az}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} Données des huit écoles}
+\PYG{n}{y} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mi}{28}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{7}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{18}\PYG{p}{,} \PYG{l+m+mi}{12}\PYG{p}{])}
+\PYG{n}{sigma} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mi}{15}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{16}\PYG{p}{,} \PYG{l+m+mi}{11}\PYG{p}{,} \PYG{l+m+mi}{9}\PYG{p}{,} \PYG{l+m+mi}{11}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{18}\PYG{p}{])}
+\PYG{n}{J} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{y}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Paramétisation non centrée}
+\PYG{k}{with} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Model}\PYG{p}{()} \PYG{k}{as} \PYG{n}{eight\PYGZus{}schools\PYGZus{}ncp}\PYG{p}{:}
+    \PYG{n}{mu} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}mu\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}
+    \PYG{n}{tau} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{HalfCauchy}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}tau\PYGZdq{}}\PYG{p}{,} \PYG{n}{beta}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+    \PYG{n}{eta} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}eta\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{shape}\PYG{o}{=}\PYG{n}{J}\PYG{p}{)}
+    \PYG{n}{theta} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Deterministic}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}theta\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu} \PYG{o}{+} \PYG{n}{tau} \PYG{o}{*} \PYG{n}{eta}\PYG{p}{)}
+    \PYG{n}{obs} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}obs\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu}\PYG{o}{=}\PYG{n}{theta}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{n}{sigma}\PYG{p}{,}
+                    \PYG{n}{observed}\PYG{o}{=}\PYG{n}{y}\PYG{p}{)}
+    \PYG{n}{trace} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{l+m+mi}{4000}\PYG{p}{,} \PYG{n}{tune}\PYG{o}{=}\PYG{l+m+mi}{2000}\PYG{p}{,}
+                      \PYG{n}{target\PYGZus{}accept}\PYG{o}{=}\PYG{l+m+mf}{0.95}\PYG{p}{,}
+                      \PYG{n}{random\PYGZus{}seed}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Diagnostic}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{az}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{(}\PYG{n}{trace}\PYG{p}{,} \PYG{n}{var\PYGZus{}names}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}mu\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}tau\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}theta\PYGZdq{}}\PYG{p}{]))}
+
+\PYG{c+c1}{\PYGZsh{} R\PYGZhy{}hat et ESS}
+\PYG{n}{rhat} \PYG{o}{=} \PYG{n}{az}\PYG{o}{.}\PYG{n}{rhat}\PYG{p}{(}\PYG{n}{trace}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}R\PYGZhy{}hat max:\PYGZdq{}}\PYG{p}{,} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{rhat}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}theta\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{values}\PYG{p}{))}
+\end{MintedVerbatim}

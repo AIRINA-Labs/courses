@@ -1,0 +1,3 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n+nf}{lm}\PYG{p}{(}\PYG{n}{y}\PYG{+w}{ }\PYGZbs{}\PYG{o}{\PYGZti{}}\PYG{p}{\PYGZob{}\PYGZcb{}}\PYG{+w}{ }\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{data}\PYG{o}{=}\PYG{n}{df}\PYG{p}{)}
+\end{MintedVerbatim}

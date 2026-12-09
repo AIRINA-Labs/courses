@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} CSV (most common)}
+\PYG{c+c1}{\PYGZsh{} df = pd.read\PYGZus{}csv(\PYGZsq{}data.csv\PYGZsq{})}
+\PYG{c+c1}{\PYGZsh{} df = pd.read\PYGZus{}csv(\PYGZsq{}data.csv\PYGZsq{}, sep=\PYGZsq{};\PYGZsq{}, encoding=\PYGZsq{}utf\PYGZhy{}8\PYGZsq{})}
+
+\PYG{c+c1}{\PYGZsh{} From Seaborn (built\PYGZhy{}in datasets)}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{seaborn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{sns}
+\PYG{n}{tips} \PYG{o}{=} \PYG{n}{sns}\PYG{o}{.}\PYG{n}{load\PYGZus{}dataset}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}tips\PYGZsq{}}\PYG{p}{)}   \PYG{c+c1}{\PYGZsh{} restaurant tips}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Shape: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tips}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tips}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{))}
+\end{MintedVerbatim}

@@ -1,0 +1,237 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{D\'efinition}[chapter]
+\newtheorem{exemple}[definition]{Exemple}
+\newtheorem{exercice}{Exercice}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theoreme}[definition]{Th\'eor\`eme}
+\newtheorem{lemme}[definition]{Lemme}
+\newtheorem{corollaire}[definition]{Corollaire}
+
+\theoremstyle{remark}
+\newtheorem{remarque}[definition]{Remarque}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{formules}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Formules cl\'es},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bonnepratique}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Bonne pratique},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Sortie},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithme},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+% --- French guillemets ---
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+\newcommand{\indep}{\perp\!\!\!\perp}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  % Blue-grey background
+  \definecolor{bgslate}{RGB}{232,236,243}
+  \definecolor{nodeblue}{RGB}{60,90,140}
+  \fill[bgslate] (current page.south west) rectangle (current page.north east);
+  % Left narrow navy band (title column)
+  \fill[NavyBlue] (current page.north west) rectangle ([xshift=7.2cm]current page.south west);
+  % Graph on the right — a focal node with neighborhood aggregation
+  \begin{scope}[shift={([xshift=4cm,yshift=0cm]current page.center)}]
+    % Peripheral nodes
+    \coordinate (n1) at (-2.8,2.4);
+    \coordinate (n2) at (0.2,3.1);
+    \coordinate (n3) at (3.0,2.2);
+    \coordinate (n4) at (3.6,-0.4);
+    \coordinate (n5) at (2.4,-2.8);
+    \coordinate (n6) at (-0.4,-3.0);
+    \coordinate (n7) at (-3.0,-1.5);
+    \coordinate (n8) at (-3.6,0.8);
+    \coordinate (fc) at (0,0);
+    % Secondary-hop nodes
+    \coordinate (m1) at (-4.8,3.2);
+    \coordinate (m2) at (2.8,3.8);
+    \coordinate (m3) at (4.8,-2.4);
+    \coordinate (m4) at (-2.0,-3.8);
+    % Background edges (grey)
+    \draw[gray!55, line width=0.6pt] (n1)--(m1) (n2)--(m2) (n5)--(m3) (n6)--(m4);
+    \draw[gray!55, line width=0.6pt] (n1)--(n2) (n2)--(n3) (n3)--(n4) (n4)--(n5) (n5)--(n6) (n6)--(n7) (n7)--(n8) (n8)--(n1);
+    % Message-passing arrows: neighbors -> focal
+    \foreach \nb in {n1,n2,n3,n4,n5,n6,n7,n8}{
+      \draw[-{Latex[length=5pt]}, Goldenrod!90!orange, line width=1.2pt] (\nb) -- (fc);
+    }
+    % Peripheral node style
+    \foreach \n in {n1,n2,n3,n4,n5,n6,n7,n8}{
+      \fill[nodeblue] (\n) circle (6pt);
+      \draw[white, line width=0.6pt] (\n) circle (6pt);
+    }
+    \foreach \n in {m1,m2,m3,m4}{
+      \fill[nodeblue!60] (\n) circle (4.5pt);
+    }
+    % Focal node
+    \fill[Goldenrod] (fc) circle (11pt);
+    \draw[NavyBlue, line width=1pt] (fc) circle (11pt);
+    \node[font=\footnotesize\bfseries, text=NavyBlue] at (fc) {$v$};
+    % Aggregation label
+    \node[font=\scriptsize\itshape, text=NavyBlue, anchor=west]
+      at (1.5,-1.5) {$h_v^{(k+1)} = \sigma\!\left(W\, \mathrm{agg}\{h_u^{(k)}\}\right)$};
+  \end{scope}
+  % Title (left navy band)
+  \node[anchor=north west, text=white, font=\Huge\bfseries, text width=6cm, align=left]
+    at ([xshift=0.8cm,yshift=-2cm]current page.north west)
+    {Apprentissage\\[3pt]G\'eom\'etrique};
+  \node[anchor=north west, text=Goldenrod, font=\large\itshape]
+    at ([xshift=0.8cm,yshift=-6cm]current page.north west) {Notes de Cours};
+  \node[anchor=west, text=white, font=\large\itshape]
+    at ([xshift=0.8cm,yshift=-1cm]current page.west) {Yaé Ulrich Gaba};
+  \node[anchor=west, text=Goldenrod!90, font=\small]
+    at ([xshift=0.8cm,yshift=-1.9cm]current page.west) {Master M2 --- 2025--2026};
+  \draw[Goldenrod, line width=1.6pt]
+    ([xshift=0.8cm,yshift=-2.6cm]current page.west) -- ([xshift=5.8cm,yshift=-2.6cm]current page.west);
+  \node[anchor=south west, text width=6cm, align=left, text=white!85!black, font=\small\itshape]
+    at ([xshift=0.8cm,yshift=2cm]current page.south west)
+    {<<\,La g\'eom\'etrie est l'art de raisonner juste sur des figures fausses.\,>>\\[2pt]--- Henri Poincar\'e};
+  \node[anchor=south west, text=white!60, font=\small]
+    at ([xshift=0.8cm,yshift=0.8cm]current page.south west) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+
+
+\mainmatter
+
+\input{chapitres/preface}
+\input{chapitres/ch01_motivations}
+\input{chapitres/ch02_groupes}
+\input{chapitres/ch03_gnn}
+\input{chapitres/ch04_variantes}
+\input{chapitres/ch05_spectral}
+\input{chapitres/ch06_varietes}
+\input{chapitres/ch07_equivariants}
+\input{chapitres/ch08_point_clouds}
+\input{chapitres/ch09_applications}
+\input{chapitres/ch10_tda}
+\input{chapitres/ch11_recherche}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{bronstein2021} Bronstein, M.M., Bruna, J., Cohen, T., Veli\v{c}kovi\'c, P., \emph{Geometric Deep Learning: Grids, Groups, Graphs, Geodesics, and Gauges}, arXiv:2104.13478, 2021.
+\bibitem{bronstein2017} Bronstein, M.M., Bruna, J., LeCun, Y., Szlam, A., Vandergheynst, P., Geometric deep learning: going beyond Euclidean data, \emph{IEEE Signal Processing Magazine} 34(4):18--42, 2017.
+\bibitem{hamilton} Hamilton, W.L., \emph{Graph Representation Learning}, Morgan \& Claypool, 2020.
+\bibitem{kipf} Kipf, T.N. and Welling, M., Semi-Supervised Classification with Graph Convolutional Networks, \emph{ICLR}, 2017.
+\bibitem{velickovic} Veli\v{c}kovi\'c, P. et al., Graph Attention Networks, \emph{ICLR}, 2018.
+\bibitem{gilmer2017} Gilmer, J., Schoenholz, S.S., Riley, P.F., Vinyals, O., Dahl, G.E., Neural Message Passing for Quantum Chemistry, \emph{ICML}, 2017.
+\bibitem{xu2019gin} Xu, K., Hu, W., Leskovec, J., Jegelka, S., How Powerful are Graph Neural Networks?, \emph{ICLR}, 2019.
+\bibitem{qi2017pointnet} Qi, C.R., Su, H., Mo, K., Guibas, L.J., PointNet: Deep Learning on Point Sets for 3D Classification and Segmentation, \emph{CVPR}, 2017.
+\bibitem{satorras2021egnn} Satorras, V.G., Hoogeboom, E., Welling, M., E(n) Equivariant Graph Neural Networks, \emph{ICML}, 2021.
+\bibitem{thomas2018tfn} Thomas, N. et al., Tensor Field Networks: Rotation- and Translation-Equivariant Neural Networks for 3D Point Clouds, arXiv:1802.08219, 2018.
+\bibitem{battaglia2018} Battaglia, P.W. et al., Relational Inductive Biases, Deep Learning, and Graph Networks, arXiv:1806.01261, 2018.
+\end{thebibliography}
+\printindex
+\end{document}

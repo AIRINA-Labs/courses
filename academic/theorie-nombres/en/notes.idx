@@ -1,0 +1,430 @@
+\indexentry{notation|hyperpage}{ii}
+\indexentry{divisibility|hyperpage}{1}
+\indexentry{Euclid|hyperpage}{1}
+\indexentry{Elements@\textit{Elements}|hyperpage}{1}
+\indexentry{divisibility!definition|hyperpage}{1}
+\indexentry{divides|hyperpage}{1}
+\indexentry{divisor|hyperpage}{1}
+\indexentry{multiple|hyperpage}{1}
+\indexentry{divisibility!properties|hyperpage}{2}
+\indexentry{division algorithm|hyperpage}{2}
+\indexentry{quotient|hyperpage}{2}
+\indexentry{remainder|hyperpage}{2}
+\indexentry{division algorithm!existence|hyperpage}{3}
+\indexentry{well-ordering principle|hyperpage}{3}
+\indexentry{division algorithm!uniqueness|hyperpage}{3}
+\indexentry{modular reduction|hyperpage}{3}
+\indexentry{greatest common divisor|hyperpage}{3}
+\indexentry{gcd|hyperpage}{3}
+\indexentry{Euclidean algorithm!key reduction|hyperpage}{4}
+\indexentry{Euclidean algorithm|hyperpage}{4}
+\indexentry{Euclidean algorithm!complexity|hyperpage}{4}
+\indexentry{Fibonacci numbers|hyperpage}{4}
+\indexentry{Bezout's identity@B\'{e}zout's identity|hyperpage}{5}
+\indexentry{Bezout's identity@B\'{e}zout's identity!proof|hyperpage}{5}
+\indexentry{Euclidean algorithm!extended|hyperpage}{5}
+\indexentry{coprime|hyperpage}{6}
+\indexentry{Gauss's lemma|hyperpage}{6}
+\indexentry{Euclid's lemma|hyperpage}{6}
+\indexentry{least common multiple|hyperpage}{7}
+\indexentry{lcm|hyperpage}{7}
+\indexentry{divisibility lattice|hyperpage}{7}
+\indexentry{Hasse diagram|hyperpage}{7}
+\indexentry{cryptography|hyperpage}{8}
+\indexentry{RSA|hyperpage}{8}
+\indexentry{RSA|hyperpage}{8}
+\indexentry{Fibonacci numbers!gcd identity|hyperpage}{8}
+\indexentry{Lam\'e's theorem|hyperpage}{8}
+\indexentry{Chicken McNugget theorem|hyperpage}{8}
+\indexentry{Frobenius number|hyperpage}{8}
+\indexentry{prime numbers|hyperpage}{10}
+\indexentry{prime number!definition|hyperpage}{10}
+\indexentry{prime|hyperpage}{10}
+\indexentry{composite number|hyperpage}{10}
+\indexentry{trial division|hyperpage}{10}
+\indexentry{prime numbers!infinitude|hyperpage}{11}
+\indexentry{Euclid's theorem|hyperpage}{11}
+\indexentry{Euler product|hyperpage}{11}
+\indexentry{Euler product|hyperpage}{11}
+\indexentry{Meissel--Mertens constant|hyperpage}{11}
+\indexentry{Fermat numbers|hyperpage}{12}
+\indexentry{Fundamental Theorem of Arithmetic|hyperpage}{12}
+\indexentry{Fundamental Theorem of Arithmetic!existence|hyperpage}{12}
+\indexentry{Fundamental Theorem of Arithmetic!uniqueness|hyperpage}{12}
+\indexentry{canonical factorisation|hyperpage}{13}
+\indexentry{p-adic valuation@$p$-adic valuation|hyperpage}{13}
+\indexentry{Sieve of Eratosthenes|hyperpage}{13}
+\indexentry{Eratosthenes|hyperpage}{13}
+\indexentry{prime counting function|hyperpage}{14}
+\indexentry{pi(x)@$\pi(x)$|hyperpage}{14}
+\indexentry{Chebyshev bounds|hyperpage}{14}
+\indexentry{Prime Number Theorem|hyperpage}{15}
+\indexentry{logarithmic integral|hyperpage}{15}
+\indexentry{Mersenne primes|hyperpage}{15}
+\indexentry{Fermat primes|hyperpage}{16}
+\indexentry{twin primes|hyperpage}{16}
+\indexentry{Goldbach conjecture|hyperpage}{16}
+\indexentry{Twin Prime Conjecture|hyperpage}{16}
+\indexentry{Zhang, Yitang|hyperpage}{16}
+\indexentry{Polymath project|hyperpage}{16}
+\indexentry{Goldbach conjecture|hyperpage}{16}
+\indexentry{Ulam spiral|hyperpage}{16}
+\indexentry{Sacks spiral|hyperpage}{16}
+\indexentry{Ulam, Stanislaw|hyperpage}{16}
+\indexentry{RSA|hyperpage}{17}
+\indexentry{cryptography!RSA|hyperpage}{17}
+\indexentry{integer factorisation problem|hyperpage}{17}
+\indexentry{primality testing|hyperpage}{17}
+\indexentry{AKS algorithm|hyperpage}{17}
+\indexentry{primes in arithmetic progressions|hyperpage}{17}
+\indexentry{Legendre's formula|hyperpage}{18}
+\indexentry{Bertrand's postulate|hyperpage}{18}
+\indexentry{Euler product|hyperpage}{18}
+\indexentry{prime gaps|hyperpage}{18}
+\indexentry{Gauss, Carl Friedrich|hyperpage}{19}
+\indexentry{Disquisitiones Arithmeticae@\textit{Disquisitiones Arithmeticae}|hyperpage}{19}
+\indexentry{Disquisitiones Arithmeticae@\textit{Disquisitiones Arithmeticae}|hyperpage}{19}
+\indexentry{congruence!definition|hyperpage}{19}
+\indexentry{modulus|hyperpage}{19}
+\indexentry{congruence!equivalence relation|hyperpage}{20}
+\indexentry{residue class|hyperpage}{20}
+\indexentry{congruence!arithmetic properties|hyperpage}{20}
+\indexentry{congruence!cancellation|hyperpage}{21}
+\indexentry{congruence!cancellation law|hyperpage}{21}
+\indexentry{Z/nZ@$\Z/n\Z$|hyperpage}{21}
+\indexentry{ring!commutative|hyperpage}{21}
+\indexentry{unit|hyperpage}{21}
+\indexentry{zero divisor|hyperpage}{21}
+\indexentry{Z/nZ@$\Z/n\Z$!units|hyperpage}{21}
+\indexentry{Z/pZ@$\Z/p\Z$!field|hyperpage}{22}
+\indexentry{field|hyperpage}{22}
+\indexentry{Z/nZ@$(\Z/n\Z)^\times$|hyperpage}{22}
+\indexentry{clock arithmetic|hyperpage}{22}
+\indexentry{multiplication table|hyperpage}{22}
+\indexentry{linear congruence|hyperpage}{23}
+\indexentry{linear congruence!solution theory|hyperpage}{23}
+\indexentry{divisibility criteria|hyperpage}{24}
+\indexentry{divisibility criteria!by 3 and 9|hyperpage}{24}
+\indexentry{divisibility criteria!by 11|hyperpage}{24}
+\indexentry{divisibility criteria!by 7, 11, 13|hyperpage}{24}
+\indexentry{modular exponentiation|hyperpage}{24}
+\indexentry{exponentiation!fast modular|hyperpage}{24}
+\indexentry{binary exponentiation|hyperpage}{24}
+\indexentry{cryptography!modular arithmetic in|hyperpage}{25}
+\indexentry{one-way function|hyperpage}{25}
+\indexentry{discrete logarithm problem|hyperpage}{25}
+\indexentry{divisibility criteria!by 37|hyperpage}{25}
+\indexentry{Fermat, Pierre de|hyperpage}{27}
+\indexentry{Frénicle de Bessy|hyperpage}{27}
+\indexentry{Euler, Leonhard|hyperpage}{27}
+\indexentry{Wilson, John|hyperpage}{27}
+\indexentry{Lagrange, Joseph-Louis|hyperpage}{27}
+\indexentry{Euler's totient function|hyperpage}{27}
+\indexentry{totient function|hyperxindexformat{\see{Euler's totient function}}}{27}
+\indexentry{phi@$\varphi(n)$|hyperxindexformat{\see{Euler's totient function}}}{27}
+\indexentry{phi@$\varphi(n)$|hyperpage}{27}
+\indexentry{Euler's totient function!of a prime|hyperpage}{28}
+\indexentry{Euler's totient function!of a prime power|hyperpage}{28}
+\indexentry{Euler's totient function!multiplicativity|hyperpage}{28}
+\indexentry{multiplicative function|hyperpage}{28}
+\indexentry{Chinese Remainder Theorem|hyperpage}{28}
+\indexentry{Euler's totient function!product formula|hyperpage}{28}
+\indexentry{Euler's totient function!divisor sum|hyperpage}{28}
+\indexentry{Euler's theorem|hyperpage}{29}
+\indexentry{bijection!on units|hyperpage}{29}
+\indexentry{Lagrange's theorem|hyperpage}{29}
+\indexentry{Fermat's little theorem|hyperpage}{29}
+\indexentry{pseudoprime!Fermat|hyperpage}{30}
+\indexentry{Fermat pseudoprime|hyperpage}{30}
+\indexentry{Carmichael number|hyperpage}{30}
+\indexentry{Wilson's theorem|hyperpage}{30}
+\indexentry{Wilson's theorem!quadratic variant|hyperpage}{31}
+\indexentry{primitive root|hyperpage}{31}
+\indexentry{order!of an element modulo $n$|hyperpage}{31}
+\indexentry{ord@$\ord_n(a)$|hyperpage}{31}
+\indexentry{order!properties|hyperpage}{31}
+\indexentry{primitive root!definition|hyperpage}{31}
+\indexentry{primitive root!existence for primes|hyperpage}{32}
+\indexentry{cyclic group|hyperpage}{32}
+\indexentry{primitive root!modulo 7|hyperpage}{32}
+\indexentry{primitive root!existence characterisation|hyperpage}{32}
+\indexentry{cyclic group!visualization|hyperpage}{33}
+\indexentry{primitive root!count|hyperpage}{33}
+\indexentry{power table|hyperpage}{33}
+\indexentry{RSA cryptosystem|hyperpage}{33}
+\indexentry{cryptography!RSA|hyperpage}{33}
+\indexentry{Rivest, Ron|hyperpage}{33}
+\indexentry{Shamir, Adi|hyperpage}{33}
+\indexentry{Adleman, Leonard|hyperpage}{33}
+\indexentry{RSA cryptosystem!key generation|hyperpage}{34}
+\indexentry{public key|hyperpage}{34}
+\indexentry{private key|hyperpage}{34}
+\indexentry{RSA cryptosystem!encryption|hyperpage}{34}
+\indexentry{RSA cryptosystem!decryption|hyperpage}{34}
+\indexentry{RSA cryptosystem!correctness proof|hyperpage}{34}
+\indexentry{RSA cryptosystem!example|hyperpage}{34}
+\indexentry{RSA cryptosystem!security|hyperpage}{35}
+\indexentry{Diffie--Hellman key exchange|hyperpage}{35}
+\indexentry{cryptography!Diffie--Hellman|hyperpage}{35}
+\indexentry{Diffie, Whitfield|hyperpage}{35}
+\indexentry{Hellman, Martin|hyperpage}{35}
+\indexentry{Alice|hyperpage}{35}
+\indexentry{Bob|hyperpage}{35}
+\indexentry{Diffie--Hellman problem|hyperpage}{35}
+\indexentry{Diffie--Hellman key exchange!example|hyperpage}{35}
+\indexentry{primitive root!modulo 11|hyperpage}{36}
+\indexentry{RSA cryptosystem!exercise|hyperpage}{36}
+\indexentry{Diffie--Hellman key exchange!exercise|hyperpage}{36}
+\indexentry{Carmichael number|hyperpage}{36}
+\indexentry{Möbius inversion|hyperpage}{37}
+\indexentry{primitive root!product of all|hyperpage}{37}
+\indexentry{order!of a product|hyperpage}{37}
+\indexentry{Chinese Remainder Theorem!history|hyperpage}{38}
+\indexentry{Sun Tzu|hyperpage}{38}
+\indexentry{Qin Jiushao|hyperpage}{38}
+\indexentry{Euler, Leonhard|hyperpage}{38}
+\indexentry{Gauss, Carl Friedrich|hyperpage}{38}
+\indexentry{Sun Tzu!problem|hyperpage}{39}
+\indexentry{congruence!system of two|hyperpage}{39}
+\indexentry{Chinese Remainder Theorem|hyperpage}{39}
+\indexentry{Chinese Remainder Theorem!proof|hyperpage}{39}
+\indexentry{Chinese Remainder Theorem!algebraic form|hyperpage}{40}
+\indexentry{ring isomorphism!CRT|hyperpage}{40}
+\indexentry{Euler's totient function!multiplicativity|hyperpage}{41}
+\indexentry{Chinese Remainder Theorem!calendar application|hyperpage}{42}
+\indexentry{sexagenary cycle|hyperpage}{42}
+\indexentry{Chinese Remainder Theorem!error detection|hyperpage}{42}
+\indexentry{secret sharing|hyperpage}{42}
+\indexentry{residue number system|hyperpage}{42}
+\indexentry{Shamir secret sharing|hyperpage}{42}
+\indexentry{Asmuth--Bloom scheme|hyperpage}{42}
+\indexentry{RSA!CRT optimisation|hyperpage}{43}
+\indexentry{Chinese Remainder Theorem!RSA|hyperpage}{43}
+\indexentry{RSA|hyperpage}{43}
+\indexentry{Garner's formula|hyperpage}{43}
+\indexentry{congruence!non-coprime moduli|hyperpage}{43}
+\indexentry{idempotent|hyperpage}{43}
+\indexentry{quadratic reciprocity!history|hyperpage}{45}
+\indexentry{Euler, Leonhard|hyperpage}{45}
+\indexentry{Legendre, Adrien-Marie|hyperpage}{45}
+\indexentry{Gauss, Carl Friedrich|hyperpage}{45}
+\indexentry{theorema aureum|hyperpage}{45}
+\indexentry{quadratic residue|hyperpage}{45}
+\indexentry{quadratic non-residue|hyperpage}{45}
+\indexentry{quadratic residue!counting|hyperpage}{45}
+\indexentry{Euler's criterion|hyperpage}{46}
+\indexentry{Euler's criterion!proof|hyperpage}{46}
+\indexentry{Legendre symbol|hyperpage}{46}
+\indexentry{Legendre symbol!properties|hyperpage}{47}
+\indexentry{Gauss's lemma|hyperpage}{47}
+\indexentry{Gauss's lemma!proof|hyperpage}{48}
+\indexentry{quadratic reciprocity!first supplement|hyperpage}{48}
+\indexentry{quadratic reciprocity!second supplement|hyperpage}{49}
+\indexentry{quadratic reciprocity!second supplement!proof|hyperpage}{49}
+\indexentry{quadratic reciprocity!law of|hyperpage}{49}
+\indexentry{theorema aureum|hyperxindexformat{\see{quadratic reciprocity}}}{49}
+\indexentry{Eisenstein, Gotthold|hyperpage}{50}
+\indexentry{quadratic reciprocity!Eisenstein's proof|hyperpage}{50}
+\indexentry{Gauss's lemma!Eisenstein's reformulation|hyperpage}{51}
+\indexentry{quadratic reciprocity!example|hyperpage}{51}
+\indexentry{Jacobi symbol|hyperpage}{52}
+\indexentry{Jacobi symbol!warning|hyperpage}{53}
+\indexentry{Jacobi symbol!properties|hyperpage}{53}
+\indexentry{Jacobi symbol!reciprocity|hyperpage}{53}
+\indexentry{quadratic reciprocity!Jacobi symbol|hyperpage}{53}
+\indexentry{Jacobi symbol!computation|hyperpage}{53}
+\indexentry{Jacobi symbol!algorithm|hyperpage}{54}
+\indexentry{Solovay--Strassen test|hyperpage}{54}
+\indexentry{quadratic residue!product|hyperpage}{54}
+\indexentry{quadratic residue!consecutive|hyperpage}{55}
+\indexentry{representation by quadratic forms|hyperpage}{55}
+\indexentry{quadratic form|hyperpage}{56}
+\indexentry{binary quadratic form|hyperpage}{56}
+\indexentry{binary quadratic form|hyperpage}{56}
+\indexentry{positive definite form|hyperpage}{56}
+\indexentry{discriminant!of a quadratic form|hyperpage}{56}
+\indexentry{representation!by a quadratic form|hyperpage}{57}
+\indexentry{proper representation|hyperpage}{57}
+\indexentry{equivalence!of quadratic forms|hyperpage}{57}
+\indexentry{sums of two squares|hyperpage}{57}
+\indexentry{Brahmagupta--Fibonacci identity|hyperpage}{57}
+\indexentry{Gaussian integers|hyperpage}{57}
+\indexentry{Wilson's theorem|hyperpage}{57}
+\indexentry{Fermat's two-square theorem|hyperpage}{58}
+\indexentry{Fermat's two-square theorem!necessity|hyperpage}{58}
+\indexentry{Fermat's two-square theorem!sufficiency|hyperpage}{58}
+\indexentry{uniqueness of two-square representation|hyperpage}{59}
+\indexentry{Gaussian integers|hyperpage}{59}
+\indexentry{$\Z[i]$|hyperpage}{59}
+\indexentry{norm!Gaussian|hyperpage}{59}
+\indexentry{Gaussian prime|hyperpage}{59}
+\indexentry{Gaussian integers!primes in|hyperpage}{59}
+\indexentry{lattice points!on circles|hyperpage}{59}
+\indexentry{sums of two squares!characterisation|hyperpage}{59}
+\indexentry{$r_2(n)$|hyperpage}{60}
+\indexentry{Lagrange's four-square theorem|hyperpage}{60}
+\indexentry{Euler's four-square identity|hyperpage}{61}
+\indexentry{quaternions|hyperpage}{61}
+\indexentry{Legendre's three-square theorem|hyperpage}{61}
+\indexentry{Waring's problem|hyperpage}{61}
+\indexentry{Hilbert--Waring theorem|hyperpage}{61}
+\indexentry{ternary quadratic form|hyperpage}{61}
+\indexentry{universal quadratic form|hyperpage}{61}
+\indexentry{15-theorem|hyperpage}{61}
+\indexentry{sums of two squares!of $n^2$|hyperpage}{62}
+\indexentry{$x^2+2y^2$|hyperpage}{62}
+\indexentry{$r_2(n)$!computation|hyperpage}{62}
+\indexentry{arithmetic function|hyperpage}{63}
+\indexentry{arithmetic function!definition|hyperpage}{63}
+\indexentry{multiplicative function|hyperpage}{63}
+\indexentry{completely multiplicative function|hyperpage}{63}
+\indexentry{Euler's totient function|hyperpage}{63}
+\indexentry{$\varphi(n)$|hyperpage}{63}
+\indexentry{Chinese Remainder Theorem|hyperpage}{64}
+\indexentry{divisor function|hyperpage}{64}
+\indexentry{$\tau (n)$|hyperpage}{64}
+\indexentry{$\sigma (n)$|hyperpage}{64}
+\indexentry{$\sigma_s(n)$|hyperpage}{64}
+\indexentry{M\"obius function|hyperpage}{64}
+\indexentry{$\mu(n)$|hyperpage}{65}
+\indexentry{M\"obius function!sum over divisors|hyperpage}{65}
+\indexentry{von Mangoldt function|hyperpage}{65}
+\indexentry{$\Lambda(n)$|hyperpage}{65}
+\indexentry{prime number theorem|hyperpage}{66}
+\indexentry{Euler's totient function!divisor sum identity|hyperpage}{66}
+\indexentry{Dirichlet convolution|hyperpage}{66}
+\indexentry{Dirichlet convolution!ring structure|hyperpage}{67}
+\indexentry{Dirichlet identity|hyperpage}{67}
+\indexentry{multiplicative function!convolution|hyperpage}{67}
+\indexentry{Dirichlet inverse|hyperpage}{68}
+\indexentry{Dirichlet convolution!visualisation|hyperpage}{68}
+\indexentry{M\"obius inversion|hyperpage}{68}
+\indexentry{Euler's totient function!M\"obius inversion|hyperpage}{69}
+\indexentry{roots of unity!primitive|hyperpage}{69}
+\indexentry{squarefree integer|hyperpage}{69}
+\indexentry{Dirichlet series|hyperpage}{69}
+\indexentry{Euler product|hyperpage}{70}
+\indexentry{Riemann zeta function|hyperpage}{70}
+\indexentry{perfect number|hyperpage}{70}
+\indexentry{perfect number!definition|hyperpage}{70}
+\indexentry{Euler--Euclid theorem|hyperpage}{70}
+\indexentry{Mersenne prime|hyperpage}{70}
+\indexentry{perfect number!odd|hyperpage}{71}
+\indexentry{divisor lattice|hyperpage}{71}
+\indexentry{$\tau(n)$!computation|hyperpage}{71}
+\indexentry{highly composite number|hyperpage}{71}
+\indexentry{M\"obius inversion!application|hyperpage}{72}
+\indexentry{M\"obius function!squared|hyperpage}{72}
+\indexentry{von Mangoldt function!M\"obius inversion|hyperpage}{72}
+\indexentry{$\sigma(n)$!bound|hyperpage}{72}
+\indexentry{multiplicative function!determination|hyperpage}{72}
+\indexentry{p-adic numbers@$p$-adic numbers|(hyperpage}{73}
+\indexentry{Hensel, Kurt|hyperpage}{73}
+\indexentry{Hensel, Kurt|hyperpage}{73}
+\indexentry{Hasse, Helmut|hyperpage}{73}
+\indexentry{p-adic valuation@$p$-adic valuation|hyperpage}{73}
+\indexentry{valuation!p-adic@$p$-adic|hyperpage}{74}
+\indexentry{p-adic valuation@$p$-adic valuation!properties|hyperpage}{74}
+\indexentry{p-adic absolute value@$p$-adic absolute value|hyperpage}{74}
+\indexentry{ultrametric inequality|hyperpage}{74}
+\indexentry{ultrametric inequality!proof|hyperpage}{74}
+\indexentry{ultrametric inequality!consequences|hyperpage}{75}
+\indexentry{p-adic integers@$p$-adic integers $\Z_p$|hyperpage}{75}
+\indexentry{p-adic numbers@$p$-adic numbers $\Q_p$|hyperpage}{75}
+\indexentry{p-adic expansion@$p$-adic expansion|hyperpage}{75}
+\indexentry{p-adic integers@$p$-adic integers $\Z_p$!structure|hyperpage}{75}
+\indexentry{local ring|hyperpage}{75}
+\indexentry{Hensel's lemma|(hyperpage}{76}
+\indexentry{Hensel's lemma|)hyperpage}{77}
+\indexentry{p-adic numbers@$p$-adic numbers!square root of $-1$|hyperpage}{77}
+\indexentry{local-global principle|hyperpage}{77}
+\indexentry{Hasse--Minkowski theorem|hyperpage}{77}
+\indexentry{Hasse--Minkowski theorem|hyperpage}{77}
+\indexentry{Selmer|hyperpage}{77}
+\indexentry{Brauer--Manin obstruction|hyperpage}{77}
+\indexentry{Ostrowski's theorem|hyperpage}{78}
+\indexentry{equivalent absolute values|hyperpage}{78}
+\indexentry{product formula|hyperpage}{78}
+\indexentry{Legendre's formula|hyperpage}{78}
+\indexentry{Hensel's lemma!application|hyperpage}{79}
+\indexentry{p-adic numbers@$p$-adic numbers|)hyperpage}{80}
+\indexentry{analytic number theory|(hyperpage}{81}
+\indexentry{analytic number theory|hyperpage}{81}
+\indexentry{Riemann zeta function|(hyperpage}{81}
+\indexentry{zeta function|hyperxindexformat{\see{Riemann zeta function}}}{81}
+\indexentry{Riemann zeta function!definition|hyperpage}{81}
+\indexentry{Riemann zeta function!convergence|hyperpage}{81}
+\indexentry{Euler product|(hyperpage}{81}
+\indexentry{Euler product!proof|hyperpage}{82}
+\indexentry{Riemann zeta function!nonvanishing|hyperpage}{82}
+\indexentry{primes!infinitude!analytic proof|hyperpage}{82}
+\indexentry{Euler product|)hyperpage}{82}
+\indexentry{Riemann zeta function!special values|hyperpage}{82}
+\indexentry{Basel problem|hyperpage}{82}
+\indexentry{Basel problem|hyperpage}{82}
+\indexentry{Fourier series|hyperpage}{83}
+\indexentry{Dirichlet L-function@Dirichlet $L$-function|(hyperpage}{83}
+\indexentry{Dirichlet character|hyperpage}{83}
+\indexentry{Dirichlet character|hyperpage}{83}
+\indexentry{Dirichlet character!principal|hyperpage}{83}
+\indexentry{Dirichlet L-function@Dirichlet $L$-function|)hyperpage}{83}
+\indexentry{Dirichlet's theorem on primes in arithmetic progressions|hyperpage}{84}
+\indexentry{Prime Number Theorem|(hyperpage}{84}
+\indexentry{prime-counting function|hyperpage}{84}
+\indexentry{Prime Number Theorem!statement|hyperpage}{84}
+\indexentry{Hadamard, Jacques|hyperpage}{84}
+\indexentry{de la Vall\'ee-Poussin, Charles|hyperpage}{84}
+\indexentry{logarithmic integral|hyperpage}{85}
+\indexentry{Littlewood, J.\,E.|hyperpage}{85}
+\indexentry{Prime Number Theorem!history|hyperpage}{85}
+\indexentry{Erdos, Paul@Erd\H{o}s, Paul|hyperpage}{85}
+\indexentry{Selberg, Atle|hyperpage}{85}
+\indexentry{Chebyshev functions|(hyperpage}{85}
+\indexentry{Chebyshev, Pafnuty|hyperpage}{85}
+\indexentry{von Mangoldt function|hyperpage}{85}
+\indexentry{Chebyshev functions|)hyperpage}{86}
+\indexentry{Riemann Hypothesis|(hyperpage}{86}
+\indexentry{analytic continuation|hyperpage}{86}
+\indexentry{Riemann zeta function!functional equation|hyperpage}{86}
+\indexentry{Riemann zeta function!trivial zeros|hyperpage}{86}
+\indexentry{critical strip|hyperpage}{86}
+\indexentry{Riemann Hypothesis!statement|hyperpage}{86}
+\indexentry{critical line|hyperpage}{86}
+\indexentry{Riemann Hypothesis!consequences|hyperpage}{86}
+\indexentry{Lindelöf hypothesis|hyperpage}{86}
+\indexentry{random matrix theory|hyperpage}{86}
+\indexentry{Riemann Hypothesis!Millennium Prize|hyperpage}{86}
+\indexentry{Millennium Prize Problems|hyperpage}{86}
+\indexentry{Riemann Hypothesis!numerical evidence|hyperpage}{86}
+\indexentry{open problems|hyperpage}{87}
+\indexentry{Goldbach's conjecture|hyperpage}{87}
+\indexentry{Helfgott, Harald|hyperpage}{87}
+\indexentry{Goldbach's conjecture!weak|hyperpage}{87}
+\indexentry{twin prime conjecture|hyperpage}{87}
+\indexentry{Zhang, Yitang|hyperpage}{87}
+\indexentry{Polymath project|hyperpage}{87}
+\indexentry{Riemann Hypothesis|hyperpage}{87}
+\indexentry{Birch and Swinnerton-Dyer conjecture|hyperpage}{88}
+\indexentry{Legendre's conjecture|hyperpage}{88}
+\indexentry{Mersenne primes|hyperpage}{88}
+\indexentry{Collatz conjecture|hyperpage}{88}
+\indexentry{Riemann zeta function!even values|hyperpage}{88}
+\indexentry{Mertens' theorem|hyperpage}{89}
+\indexentry{Chebyshev functions!bounds|hyperpage}{89}
+\indexentry{von Mangoldt function|hyperpage}{89}
+\indexentry{Riemann zeta function!nonvanishing on $\operatorname{Re}(s)=1$|hyperpage}{89}
+\indexentry{Goldbach's conjecture|hyperpage}{89}
+\indexentry{class number formula|hyperpage}{89}
+\indexentry{analytic number theory|)hyperpage}{89}
+\indexentry{Apostol, Tom M.|hyperpage}{90}
+\indexentry{Davenport, Harold|hyperpage}{90}
+\indexentry{Hardy, G. H.|hyperpage}{90}
+\indexentry{Wright, E. M.|hyperpage}{90}
+\indexentry{Ireland, Kenneth|hyperpage}{90}
+\indexentry{Rosen, Michael|hyperpage}{90}
+\indexentry{Koblitz, Neal|hyperpage}{90}
+\indexentry{Nathanson, Melvyn B.|hyperpage}{90}
+\indexentry{Niven, Ivan|hyperpage}{90}
+\indexentry{Zuckerman, Herbert S.|hyperpage}{90}
+\indexentry{Montgomery, Hugh L.|hyperpage}{90}
+\indexentry{Serre, Jean-Pierre|hyperpage}{90}

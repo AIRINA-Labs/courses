@@ -1,0 +1,41 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{make\PYGZus{}blobs}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.cluster}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KMeans}\PYG{p}{,} \PYG{n}{DBSCAN}\PYG{p}{,} \PYG{n}{AgglomerativeClustering}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.mixture}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{GaussianMixture}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{silhouette\PYGZus{}score}\PYG{p}{,} \PYG{n}{adjusted\PYGZus{}rand\PYGZus{}score}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.preprocessing}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{StandardScaler}
+
+\PYG{c+c1}{\PYGZsh{} Generate synthetic data}
+\PYG{n}{X}\PYG{p}{,} \PYG{n}{y\PYGZus{}true} \PYG{o}{=} \PYG{n}{make\PYGZus{}blobs}\PYG{p}{(}
+    \PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{500}\PYG{p}{,} \PYG{n}{centers}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{,}
+    \PYG{n}{cluster\PYGZus{}std}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mf}{1.5}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mf}{1.2}\PYG{p}{],} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}
+\PYG{p}{)}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{StandardScaler}\PYG{p}{()}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} k\PYGZhy{}Means \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{km} \PYG{o}{=} \PYG{n}{KMeans}\PYG{p}{(}\PYG{n}{n\PYGZus{}clusters}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{,} \PYG{n}{init}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}k\PYGZhy{}means++\PYGZdq{}}\PYG{p}{,} \PYG{n}{n\PYGZus{}init}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}km} \PYG{o}{=} \PYG{n}{km}\PYG{o}{.}\PYG{n}{fit\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}k\PYGZhy{}Means:        silhouette = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{silhouette\PYGZus{}score}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}km}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+      \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ARI = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{adjusted\PYGZus{}rand\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}true}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}km}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} GMM \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{gmm} \PYG{o}{=} \PYG{n}{GaussianMixture}\PYG{p}{(}\PYG{n}{n\PYGZus{}components}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{,} \PYG{n}{covariance\PYGZus{}type}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}full\PYGZdq{}}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}gmm} \PYG{o}{=} \PYG{n}{gmm}\PYG{o}{.}\PYG{n}{fit\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}GMM:            silhouette = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{silhouette\PYGZus{}score}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}gmm}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+      \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ARI = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{adjusted\PYGZus{}rand\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}true}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}gmm}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} DBSCAN \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{db} \PYG{o}{=} \PYG{n}{DBSCAN}\PYG{p}{(}\PYG{n}{eps}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{n}{min\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}db} \PYG{o}{=} \PYG{n}{db}\PYG{o}{.}\PYG{n}{fit\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\PYG{n}{n\PYGZus{}clusters\PYGZus{}db} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n+nb}{set}\PYG{p}{(}\PYG{n}{y\PYGZus{}db}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{p}{\PYGZob{}}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{\PYGZcb{})}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}DBSCAN:         }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n\PYGZus{}clusters\PYGZus{}db}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ clusters found, \PYGZdq{}}
+      \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}noise points = }\PYG{l+s+si}{\PYGZob{}}\PYG{p}{(}\PYG{n}{y\PYGZus{}db}\PYG{+w}{ }\PYG{o}{==}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Hierarchical (Ward) \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{hc} \PYG{o}{=} \PYG{n}{AgglomerativeClustering}\PYG{p}{(}\PYG{n}{n\PYGZus{}clusters}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{,} \PYG{n}{linkage}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}ward\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}hc} \PYG{o}{=} \PYG{n}{hc}\PYG{o}{.}\PYG{n}{fit\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Hierarchical:   silhouette = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{silhouette\PYGZus{}score}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}hc}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+      \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ARI = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{adjusted\PYGZus{}rand\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}true}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}hc}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

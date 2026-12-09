@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Centered parameterization (for comparison)}
+\PYG{k}{with} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Model}\PYG{p}{()} \PYG{k}{as} \PYG{n}{eight\PYGZus{}schools\PYGZus{}cp}\PYG{p}{:}
+    \PYG{n}{mu} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}mu\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}
+    \PYG{n}{tau} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{HalfCauchy}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}tau\PYGZdq{}}\PYG{p}{,} \PYG{n}{beta}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+    \PYG{n}{theta} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}theta\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu}\PYG{o}{=}\PYG{n}{mu}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{n}{tau}\PYG{p}{,} \PYG{n}{shape}\PYG{o}{=}\PYG{n}{J}\PYG{p}{)}
+    \PYG{n}{obs} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}obs\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu}\PYG{o}{=}\PYG{n}{theta}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{n}{sigma}\PYG{p}{,}
+                    \PYG{n}{observed}\PYG{o}{=}\PYG{n}{y}\PYG{p}{)}
+    \PYG{n}{trace\PYGZus{}cp} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{l+m+mi}{4000}\PYG{p}{,} \PYG{n}{tune}\PYG{o}{=}\PYG{l+m+mi}{2000}\PYG{p}{,}
+                         \PYG{n}{target\PYGZus{}accept}\PYG{o}{=}\PYG{l+m+mf}{0.95}\PYG{p}{,}
+                         \PYG{n}{random\PYGZus{}seed}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Compare ESS}
+\PYG{n}{ess\PYGZus{}ncp} \PYG{o}{=} \PYG{n}{az}\PYG{o}{.}\PYG{n}{ess}\PYG{p}{(}\PYG{n}{trace}\PYG{p}{,} \PYG{n}{var\PYGZus{}names}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}theta\PYGZdq{}}\PYG{p}{])}
+\PYG{n}{ess\PYGZus{}cp} \PYG{o}{=} \PYG{n}{az}\PYG{o}{.}\PYG{n}{ess}\PYG{p}{(}\PYG{n}{trace\PYGZus{}cp}\PYG{p}{,} \PYG{n}{var\PYGZus{}names}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}theta\PYGZdq{}}\PYG{p}{])}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ESS (non\PYGZhy{}centered):\PYGZdq{}}\PYG{p}{,} \PYG{n}{ess\PYGZus{}ncp}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}theta\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{values}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{())}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ESS (centered):\PYGZdq{}}\PYG{p}{,} \PYG{n}{ess\PYGZus{}cp}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}theta\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{values}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} Divergences}
+\PYG{n}{div\PYGZus{}ncp} \PYG{o}{=} \PYG{n}{trace}\PYG{o}{.}\PYG{n}{sample\PYGZus{}stats}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}diverging\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+\PYG{n}{div\PYGZus{}cp} \PYG{o}{=} \PYG{n}{trace\PYGZus{}cp}\PYG{o}{.}\PYG{n}{sample\PYGZus{}stats}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}diverging\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Divergences NCP: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{div\PYGZus{}ncp}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, CP: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{div\PYGZus{}cp}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

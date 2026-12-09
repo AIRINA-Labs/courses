@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{WITH}\PYG{+w}{ }\PYG{n}{Averages}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{student\PYGZus{}id}\PYG{p}{,}\PYG{+w}{ }\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{avg\PYGZus{}grade}
+\PYG{+w}{    }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}
+\PYG{+w}{    }\PYG{k}{GROUP}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{student\PYGZus{}id}
+\PYG{p}{)}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{a}\PYG{p}{.}\PYG{n}{avg\PYGZus{}grade}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Averages}\PYG{+w}{ }\PYG{n}{a}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{a}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{a}\PYG{p}{.}\PYG{n}{avg\PYGZus{}grade}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{80}
+\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{a}\PYG{p}{.}\PYG{n}{avg\PYGZus{}grade}\PYG{+w}{ }\PYG{k}{DESC}\PYG{p}{;}
+\end{MintedVerbatim}

@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYGZbs{}\PYGZsq{}Echantillon de pr\PYGZbs{}\PYGZsq{}edictions vs valeurs r\PYGZbs{}\PYGZsq{}eelles :
+ R\PYGZbs{}\PYGZsq{}eel  Pr\PYGZbs{}\PYGZsq{}edit  Erreur
+ 0.477   0.643   0.166
+ 0.458   0.709   0.251
+ 5.000   4.852   0.148
+ 2.186   2.373   0.187
+ 2.780   2.515   0.265
+ 1.587   1.783   0.196
+ 1.982   1.694   0.288
+ 1.575   1.826   0.251
+ 1.057   1.200   0.143
+ 1.465   1.379   0.086
+\end{MintedVerbatim}

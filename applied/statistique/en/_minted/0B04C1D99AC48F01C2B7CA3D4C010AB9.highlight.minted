@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{statsmodels.api}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{sm}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.formula.api}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{ols}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+\PYG{c+c1}{\PYGZsh{} Multiple regression}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{50}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s1}{\PYGZsq{}area\PYGZsq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{uniform}\PYG{p}{(}\PYG{l+m+mi}{25}\PYG{p}{,} \PYG{l+m+mi}{120}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s1}{\PYGZsq{}rooms\PYGZsq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randint}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s1}{\PYGZsq{}floor\PYGZsq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randint}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+\PYG{p}{\PYGZcb{})}
+\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}price\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{l+m+mi}{30} \PYG{o}{+} \PYG{l+m+mf}{2.5}\PYG{o}{*}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}area\PYGZsq{}}\PYG{p}{]} \PYG{o}{+} \PYG{l+m+mi}{15}\PYG{o}{*}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}rooms\PYGZsq{}}\PYG{p}{]} \PYG{o}{+} \PYG{l+m+mi}{3}\PYG{o}{*}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}floor\PYGZsq{}}\PYG{p}{]} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{15}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{add\PYGZus{}constant}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[[}\PYG{l+s+s1}{\PYGZsq{}area\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}rooms\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}floor\PYGZsq{}}\PYG{p}{]])}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{OLS}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}price\PYGZsq{}}\PYG{p}{],} \PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} One\PYGZhy{}way ANOVA}
+\PYG{n}{A} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mf}{20.1}\PYG{p}{,} \PYG{l+m+mf}{21.5}\PYG{p}{,} \PYG{l+m+mf}{19.8}\PYG{p}{,} \PYG{l+m+mf}{22.0}\PYG{p}{,} \PYG{l+m+mf}{20.5}\PYG{p}{,} \PYG{l+m+mf}{21.2}\PYG{p}{]}
+\PYG{n}{B} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mf}{23.4}\PYG{p}{,} \PYG{l+m+mf}{24.1}\PYG{p}{,} \PYG{l+m+mf}{22.8}\PYG{p}{,} \PYG{l+m+mf}{23.9}\PYG{p}{,} \PYG{l+m+mf}{24.5}\PYG{p}{,} \PYG{l+m+mf}{23.2}\PYG{p}{]}
+\PYG{n}{C} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mf}{19.5}\PYG{p}{,} \PYG{l+m+mf}{20.2}\PYG{p}{,} \PYG{l+m+mf}{18.9}\PYG{p}{,} \PYG{l+m+mf}{20.8}\PYG{p}{,} \PYG{l+m+mf}{19.1}\PYG{p}{,} \PYG{l+m+mf}{20.5}\PYG{p}{]}
+\PYG{n}{f\PYGZus{}stat}\PYG{p}{,} \PYG{n}{p\PYGZus{}val} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{f\PYGZus{}oneway}\PYG{p}{(}\PYG{n}{A}\PYG{p}{,} \PYG{n}{B}\PYG{p}{,} \PYG{n}{C}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ANOVA: F=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f\PYGZus{}stat}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}val}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Tukey HSD}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.stats.multicomp}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{pairwise\PYGZus{}tukeyhsd}
+\PYG{n}{df\PYGZus{}a} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}y\PYGZsq{}}\PYG{p}{:} \PYG{n}{A}\PYG{o}{+}\PYG{n}{B}\PYG{o}{+}\PYG{n}{C}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}g\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}A\PYGZsq{}}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{6}\PYG{o}{+}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}B\PYGZsq{}}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{6}\PYG{o}{+}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}C\PYGZsq{}}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{6}\PYG{p}{\PYGZcb{})}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{pairwise\PYGZus{}tukeyhsd}\PYG{p}{(}\PYG{n}{df\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}y\PYGZsq{}}\PYG{p}{],} \PYG{n}{df\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}g\PYGZsq{}}\PYG{p}{],} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{))}
+\end{MintedVerbatim}

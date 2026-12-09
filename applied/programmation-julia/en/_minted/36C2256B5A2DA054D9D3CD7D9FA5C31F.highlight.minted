@@ -1,0 +1,35 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{BenchmarkTools}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{LinearAlgebra}
+
+\PYG{c}{\PYGZsh{} v1: naive — Vector\PYGZob{}Any\PYGZcb{}, type instability}
+\PYG{n}{data}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{Any}\PYG{p}{[}\PYG{n}{rand}\PYG{p}{()}\PYG{+w}{ }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{\PYGZus{}}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{100\PYGZus{}000}\PYG{p}{]}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{slow\PYGZus{}norm}\PYG{p}{(}\PYG{n}{v}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{s}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{  }\PYG{c}{\PYGZsh{} Int!}
+\PYG{+w}{    }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{n}{length}\PYG{p}{(}\PYG{n}{v}\PYG{p}{);}\PYG{+w}{ }\PYG{n}{s}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{s}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{v}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}\PYG{p}{;}\PYG{+w}{ }\PYG{k}{end}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{s}\PYG{p}{)}
+\PYG{k}{end}
+\PYG{n+nd}{@btime}\PYG{+w}{ }\PYG{n}{slow\PYGZus{}norm}\PYG{p}{(}\PYG{o}{\PYGZdl{}}\PYG{n}{data}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} \PYGZti{}2.5 ms}
+
+\PYG{c}{\PYGZsh{} v2: fix container type}
+\PYG{n}{data\PYGZus{}typed}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{100\PYGZus{}000}\PYG{p}{)}
+\PYG{n+nd}{@btime}\PYG{+w}{ }\PYG{n}{slow\PYGZus{}norm}\PYG{p}{(}\PYG{o}{\PYGZdl{}}\PYG{n}{data\PYGZus{}typed}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} \PYGZti{}1.2 ms (2x)}
+
+\PYG{c}{\PYGZsh{} v3: fix type instability}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{better\PYGZus{}norm}\PYG{p}{(}\PYG{n}{v}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{s}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.0}
+\PYG{+w}{    }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{n}{eachindex}\PYG{p}{(}\PYG{n}{v}\PYG{p}{);}\PYG{+w}{ }\PYG{n}{s}\PYG{+w}{ }\PYG{o}{+=}\PYG{+w}{ }\PYG{n}{v}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}\PYG{p}{;}\PYG{+w}{ }\PYG{k}{end}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{s}\PYG{p}{)}
+\PYG{k}{end}
+\PYG{n+nd}{@btime}\PYG{+w}{ }\PYG{n}{better\PYGZus{}norm}\PYG{p}{(}\PYG{o}{\PYGZdl{}}\PYG{n}{data\PYGZus{}typed}\PYG{p}{)}\PYG{+w}{  }\PYG{c}{\PYGZsh{} \PYGZti{}50 μs (50x)}
+
+\PYG{c}{\PYGZsh{} v4: @simd + @inbounds}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{fast\PYGZus{}norm}\PYG{p}{(}\PYG{n}{v}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{s}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.0}
+\PYG{+w}{    }\PYG{n+nd}{@inbounds}\PYG{+w}{ }\PYG{n+nd}{@simd}\PYG{+w}{ }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{n}{eachindex}\PYG{p}{(}\PYG{n}{v}\PYG{p}{);}\PYG{+w}{ }\PYG{n}{s}\PYG{+w}{ }\PYG{o}{+=}\PYG{+w}{ }\PYG{n}{v}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}\PYG{p}{;}\PYG{+w}{ }\PYG{k}{end}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{s}\PYG{p}{)}
+\PYG{k}{end}
+\PYG{n+nd}{@btime}\PYG{+w}{ }\PYG{n}{fast\PYGZus{}norm}\PYG{p}{(}\PYG{o}{\PYGZdl{}}\PYG{n}{data\PYGZus{}typed}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} \PYGZti{}15 μs (170x)}
+
+\PYG{c}{\PYGZsh{} v5: built\PYGZhy{}in BLAS}
+\PYG{n+nd}{@btime}\PYG{+w}{ }\PYG{n}{norm}\PYG{p}{(}\PYG{o}{\PYGZdl{}}\PYG{n}{data\PYGZus{}typed}\PYG{p}{)}\PYG{+w}{         }\PYG{c}{\PYGZsh{} \PYGZti{}12 μs (200x vs v1)}
+\end{MintedVerbatim}

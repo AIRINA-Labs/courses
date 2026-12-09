@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Convertir survived en booléen}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}survived\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}survived\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{astype}\PYG{p}{(}\PYG{n+nb}{bool}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Convertir pclass en catégoriel ordonné}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}pclass\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Categorical}\PYG{p}{(}
+    \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}pclass\PYGZsq{}}\PYG{p}{],} \PYG{n}{categories}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{],} \PYG{n}{ordered}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Exemple de conversion de date (sur données fictives)}
+\PYG{n}{dates\PYGZus{}str} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{([}\PYG{l+s+s1}{\PYGZsq{}2023\PYGZhy{}01\PYGZhy{}15\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}2023\PYGZhy{}02\PYGZhy{}20\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}2023\PYGZhy{}03\PYGZhy{}10\PYGZsq{}}\PYG{p}{])}
+\PYG{n}{dates} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{(}\PYG{n}{dates\PYGZus{}str}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{dates}\PYG{o}{.}\PYG{n}{dt}\PYG{o}{.}\PYG{n}{month}\PYG{p}{)}
+\end{MintedVerbatim}

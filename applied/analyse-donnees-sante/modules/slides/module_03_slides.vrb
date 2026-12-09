@@ -1,0 +1,19 @@
+\frametitle{Automated quality report}
+\begin{minted}{python}
+def data_quality_report(df):
+    report = []
+    for col in df.columns:
+        n_miss = df[col].isnull().sum()
+        row = {"column": col,
+               "dtype": str(df[col].dtype),
+               "n_missing": n_miss,
+               "pct_missing": round(n_miss/len(df)*100,1),
+               "n_unique": df[col].nunique()}
+        if df[col].dtype in ["float64", "int64"]:
+            row["min"] = df[col].min()
+            row["max"] = df[col].max()
+        report.append(row)
+    return pd.DataFrame(report)
+\end{minted}
+
+Run this \alert{before and after} cleaning. Document every decision.

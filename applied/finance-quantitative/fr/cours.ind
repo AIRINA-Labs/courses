@@ -1,0 +1,77 @@
+\begin{theindex}
+
+  \item \'equation de Bellman, \hyperpage{75}
+
+  \indexspace
+
+  \item analyse de sentiment, \hyperpage{75}
+  \item approximation universelle, \hyperpage{74}
+  \item arbre trinomial, \hyperpage{70}
+
+  \indexspace
+
+  \item borne de g\'en\'eralisation, \hyperpage{74}
+
+  \indexspace
+
+  \item copule, \hyperpage{64}
+    \subitem Clayton, \hyperpage{64}
+    \subitem gaussienne, \hyperpage{64}
+  \item CVaR, \hyperpage{62}
+
+  \indexspace
+
+  \item d\'ependance de queue, \hyperpage{64}
+
+  \indexspace
+
+  \item Expected Shortfall, \hyperpage{62}
+
+  \indexspace
+
+  \item formule de Merton, \hyperpage{68}
+  \item formule GSG, \hyperpage{69}
+
+  \indexspace
+
+  \item machine learning
+    \subitem finance, \hyperpage{73}
+  \item MDP, \hyperpage{75}
+  \item mesure de risque coh\'erente, \hyperpage{63}
+  \item Monte Carlo
+    \subitem valorisation, \hyperpage{70}
+
+  \indexspace
+
+  \item option \`a barri\`ere, \hyperpage{68}
+  \item option asiatique, \hyperpage{68}
+  \item option binaire, \hyperpage{69}
+  \item option lookback, \hyperpage{69}
+
+  \indexspace
+
+  \item politique
+    \subitem apprentissage par renforcement, \hyperpage{75}
+
+  \indexspace
+
+  \item r\'eseau de neurones, \hyperpage{74}
+  \item relation in-out, \hyperpage{68}
+  \item repr\'esentation duale, \hyperpage{62}
+  \item risque de mod\`ele, \hyperpage{76}
+
+  \indexspace
+
+  \item stress test, \hyperpage{63}
+
+  \indexspace
+
+  \item th\'eor\`eme de Sklar, \hyperpage{64}
+  \item trading algorithmique, \hyperpage{74}
+
+  \indexspace
+
+  \item Value at Risk, \hyperpage{62}
+  \item VaR, \hyperpage{62}
+
+\end{theindex}

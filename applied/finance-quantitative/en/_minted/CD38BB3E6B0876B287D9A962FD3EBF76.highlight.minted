@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{efficient\PYGZus{}frontier\PYGZus{}constrained}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{,} \PYG{n}{Sigma}\PYG{p}{,} \PYG{n}{rf}\PYG{p}{,} \PYG{n}{n\PYGZus{}points}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Efficient frontier with w \PYGZgt{}= 0 (no short selling).\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{n} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{)}
+    \PYG{n}{bounds} \PYG{o}{=} \PYG{p}{[(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)]}
+    \PYG{n}{mu\PYGZus{}range} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{n+nb}{min}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{),} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{),} \PYG{n}{n\PYGZus{}points}\PYG{p}{)}
+    \PYG{n}{results} \PYG{o}{=} \PYG{p}{[]}
+
+    \PYG{k}{for} \PYG{n}{mu\PYGZus{}target} \PYG{o+ow}{in} \PYG{n}{mu\PYGZus{}range}\PYG{p}{:}
+        \PYG{n}{constraints} \PYG{o}{=} \PYG{p}{[}
+            \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}eq\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}fun\PYGZsq{}}\PYG{p}{:} \PYG{k}{lambda} \PYG{n}{w}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{w}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{\PYGZcb{},}
+            \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}eq\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}fun\PYGZsq{}}\PYG{p}{:} \PYG{k}{lambda} \PYG{n}{w}\PYG{p}{,} \PYG{n}{m}\PYG{o}{=}\PYG{n}{mu\PYGZus{}target}\PYG{p}{:} \PYG{n}{w} \PYG{o}{@} \PYG{n}{mu} \PYG{o}{\PYGZhy{}} \PYG{n}{m}\PYG{p}{\PYGZcb{}}
+        \PYG{p}{]}
+        \PYG{n}{res} \PYG{o}{=} \PYG{n}{minimize}\PYG{p}{(}\PYG{k}{lambda} \PYG{n}{w}\PYG{p}{:} \PYG{n}{w} \PYG{o}{@} \PYG{n}{Sigma} \PYG{o}{@} \PYG{n}{w}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}\PYG{o}{/}\PYG{n}{n}\PYG{p}{,}
+                       \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}SLSQP\PYGZsq{}}\PYG{p}{,} \PYG{n}{bounds}\PYG{o}{=}\PYG{n}{bounds}\PYG{p}{,}
+                       \PYG{n}{constraints}\PYG{o}{=}\PYG{n}{constraints}\PYG{p}{)}
+        \PYG{k}{if} \PYG{n}{res}\PYG{o}{.}\PYG{n}{success}\PYG{p}{:}
+            \PYG{n}{results}\PYG{o}{.}\PYG{n}{append}\PYG{p}{((}\PYG{n}{mu\PYGZus{}target}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{res}\PYG{o}{.}\PYG{n}{fun}\PYG{p}{),} \PYG{n}{res}\PYG{o}{.}\PYG{n}{x}\PYG{p}{))}
+
+    \PYG{k}{return} \PYG{n}{results}
+\end{MintedVerbatim}

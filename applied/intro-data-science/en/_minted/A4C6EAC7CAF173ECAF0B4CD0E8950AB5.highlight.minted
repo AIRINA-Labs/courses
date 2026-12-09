@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Best parameters: \PYGZob{}\PYGZsq{}max\PYGZus{}depth\PYGZsq{}: 5, \PYGZsq{}min\PYGZus{}samples\PYGZus{}split\PYGZsq{}: 5, \PYGZsq{}n\PYGZus{}estimators\PYGZsq{}: 100\PYGZcb{}
+Best score (CV): 0.8006
+Test score:      0.7944
+\end{MintedVerbatim}

@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Confusion matrix:
+[[103  19]
+ [ 25  67]]
+
+Classification report:
+              precision    recall  f1\PYGZhy{}score   support
+
+    Deceased       0.80      0.84      0.82       122
+    Survived       0.78      0.73      0.75        92
+
+    accuracy                           0.79       214
+   macro avg       0.79      0.79      0.79       214
+weighted avg       0.79      0.79      0.79       214
+\end{MintedVerbatim}

@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Commandes Git essentielles (dans le terminal)}
+\PYG{c+c1}{\PYGZsh{} Ces commandes sont ex\PYGZbs{}\PYGZsq{}ecut\PYGZbs{}\PYGZsq{}ees dans un shell, pas en Python}
+
+\PYG{c+c1}{\PYGZsh{} 1. Initialiser un d\PYGZbs{}\PYGZsq{}ep\PYGZbs{}\PYGZca{}ot}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git init}
+
+\PYG{c+c1}{\PYGZsh{} 2. V\PYGZbs{}\PYGZsq{}erifier l\PYGZsq{}\PYGZbs{}\PYGZsq{}etat}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git status}
+
+\PYG{c+c1}{\PYGZsh{} 3. Ajouter des fichiers}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git add analyse.py}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git add .              \PYGZsh{} Tout ajouter}
+
+\PYG{c+c1}{\PYGZsh{} 4. Enregistrer (commit)}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git commit \PYGZhy{}m \PYGZdq{}Ajout de l\PYGZsq{}analyse initiale\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} 5. Consulter l\PYGZsq{}historique}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git log \PYGZhy{}\PYGZhy{}oneline}
+\end{MintedVerbatim}

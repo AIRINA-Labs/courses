@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Importance des variables :
+MedInc        0.5218
+AveOccup      0.1137
+Latitude      0.0893
+Longitude     0.0841
+HouseAge      0.0534
+AveRooms      0.0458
+Population    0.0294
+AveBedrms     0.0328
+HouseholdSize 0.0297
+dtype: float64
+\end{MintedVerbatim}

@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Monthly resampling}
+\PYG{n}{monthly} \PYG{o}{=} \PYG{n}{ts}\PYG{o}{.}\PYG{n}{resample}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}M\PYGZsq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Monthly averages (first 6 months):\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{monthly}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{6}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{))}
+\PYG{n+nb}{print}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Rolling mean (7\PYGZhy{}day window)}
+\PYG{n}{rolling\PYGZus{}mean} \PYG{o}{=} \PYG{n}{ts}\PYG{o}{.}\PYG{n}{rolling}\PYG{p}{(}\PYG{n}{window}\PYG{o}{=}\PYG{l+m+mi}{7}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Rolling 7\PYGZhy{}day mean (days 7\PYGZhy{}12):\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{rolling\PYGZus{}mean}\PYG{o}{.}\PYG{n}{iloc}\PYG{p}{[}\PYG{l+m+mi}{6}\PYG{p}{:}\PYG{l+m+mi}{12}\PYG{p}{]}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{))}
+\end{MintedVerbatim}

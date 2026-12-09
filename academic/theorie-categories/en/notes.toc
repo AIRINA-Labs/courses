@@ -1,0 +1,127 @@
+\babel@toc {english}{}\relax 
+\contentsline {chapter}{Preface}{9}{chapter*.2}%
+\contentsline {chapter}{Notation and Conventions}{11}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Categories, Functors, and Natural Transformations}{13}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Categories}{13}{section.1.1}%
+\contentsline {section}{\numberline {1.2}First examples of categories}{14}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Small and locally small categories}{16}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Monomorphisms, epimorphisms, and isomorphisms}{16}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Initial and terminal objects}{18}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Functors}{19}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Faithful, full, and essentially surjective functors}{20}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Natural transformations}{21}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Functor categories}{23}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercises for Chapter~1}{25}{section.1.10}%
+\contentsline {chapter}{\numberline {2}Duality and the Dual Principle}{29}{chapter.2}%
+\contentsline {section}{\numberline {2.1}The opposite category}{29}{section.2.1}%
+\contentsline {section}{\numberline {2.2}The duality principle}{30}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Functors and duality}{31}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Concrete dualities}{32}{section.2.4}%
+\contentsline {section}{\numberline {2.5}The hom-functor in both variables}{33}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Exercises for Chapter~2}{34}{section.2.6}%
+\contentsline {chapter}{\numberline {3}Limits and Colimits}{37}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Diagrams and index categories}{38}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Cones and cocones}{38}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Limits}{40}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Colimits}{41}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Products and coproducts}{41}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Equalisers and coequalisers}{43}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Kernels and cokernels}{44}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Pullbacks and pushouts}{45}{section.3.8}%
+\contentsline {section}{\numberline {3.9}General existence theorem}{47}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Limits and the Hom functor}{49}{section.3.10}%
+\contentsline {section}{\numberline {3.11}Functors and limits}{50}{section.3.11}%
+\contentsline {section}{\numberline {3.12}Filtered colimits}{50}{section.3.12}%
+\contentsline {section}{\numberline {3.13}Exercises}{52}{section.3.13}%
+\contentsline {chapter}{\numberline {4}Adjunctions}{55}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Definition via natural bijection}{56}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Unit and counit}{57}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Triangle identities}{58}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Equivalence of definitions}{59}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Fundamental examples}{60}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Free--forgetful adjunctions}{60}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Tensor--Hom adjunction}{61}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Product--Internal Hom (Cartesian closed categories)}{61}{subsection.4.5.3}%
+\contentsline {subsection}{\numberline {4.5.4}Direct and inverse image (sheaves)}{62}{subsection.4.5.4}%
+\contentsline {subsection}{\numberline {4.5.5}Suspension--loops adjunction}{62}{subsection.4.5.5}%
+\contentsline {section}{\numberline {4.6}Left adjoints preserve colimits}{63}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Right adjoints preserve limits}{63}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Uniqueness of adjoints}{65}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Freyd's Adjoint Functor Theorems}{65}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Composition of adjunctions}{67}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Adjunctions and equivalences}{68}{section.4.11}%
+\contentsline {section}{\numberline {4.12}Adjunctions via initial objects}{69}{section.4.12}%
+\contentsline {section}{\numberline {4.13}Exercises}{69}{section.4.13}%
+\contentsline {chapter}{\numberline {5}The Yoneda Lemma and Representability}{73}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Presheaves and the functor category}{74}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Representable functors}{75}{section.5.2}%
+\contentsline {section}{\numberline {5.3}The Yoneda embedding}{76}{section.5.3}%
+\contentsline {section}{\numberline {5.4}The Yoneda lemma}{77}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Corollaries of the Yoneda lemma}{80}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Every presheaf is a colimit of representables}{81}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Applications of the Yoneda lemma}{82}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Exercises}{83}{section.5.8}%
+\contentsline {chapter}{\numberline {6}Monads and Algebras}{85}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Monads}{86}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Monads from adjunctions}{87}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Examples of monads}{87}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Eilenberg--Moore algebras}{89}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Free algebras}{91}{section.6.5}%
+\contentsline {section}{\numberline {6.6}The Kleisli category}{91}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Beck's monadicity theorem}{93}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Applications of monadicity}{99}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercises}{100}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Abelian Categories and Exact Sequences}{103}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Preadditive and Additive Categories}{103}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Kernels, Cokernels, and Abelian Categories}{106}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Exact Sequences}{108}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Exact Functors}{110}{section.7.4}%
+\contentsline {section}{\numberline {7.5}The Snake Lemma}{110}{section.7.5}%
+\contentsline {section}{\numberline {7.6}The Five Lemma}{113}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Injective and Projective Objects}{114}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Resolutions}{115}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Exercises}{116}{section.7.9}%
+\contentsline {chapter}{\numberline {8}Derived Categories --- Introduction}{119}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Chain Complexes and Their Morphisms}{119}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Chain Homotopies and the Homotopy Category}{121}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Quasi-Isomorphisms and the Derived Category}{122}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Localization of categories}{123}{subsection.8.3.1}%
+\contentsline {subsection}{\numberline {8.3.2}The derived category}{124}{subsection.8.3.2}%
+\contentsline {section}{\numberline {8.4}Triangulated Structure}{125}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Derived Functors}{127}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Ext and Tor}{129}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Long Exact Sequences}{130}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Derived Category in Practice}{131}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Exercises}{133}{section.8.9}%
+\contentsline {chapter}{\numberline {9}Monoidal and Braided Categories}{137}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Monoidal categories}{138}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Mac Lane's coherence theorem}{139}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Braided and symmetric monoidal categories}{140}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Monoid objects}{142}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Enriched categories}{142}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Closed monoidal and cartesian closed categories}{144}{section.9.6}%
+\contentsline {section}{\numberline {9.7}The Curry--Howard--Lambek correspondence}{145}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercises}{146}{section.9.8}%
+\contentsline {chapter}{\numberline {10}Grothendieck Toposes---Introduction}{149}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Sites and Grothendieck topologies}{150}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Sheaves on a site}{151}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Elementary toposes}{152}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Internal logic}{154}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Geometric morphisms}{154}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Giraud's theorem}{155}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercises}{156}{section.10.7}%
+\contentsline {chapter}{\numberline {11}$\infty $-Categories---Overview}{159}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Motivation}{160}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Quasi-categories}{160}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Models for $(\infty ,1)$-categories}{162}{section.11.3}%
+\contentsline {section}{\numberline {11.4}The $\infty $-Yoneda lemma}{162}{section.11.4}%
+\contentsline {section}{\numberline {11.5}$\infty $-adjunctions and $\infty $-limits}{163}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Higher toposes}{164}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Exercises}{165}{section.11.7}%
+\contentsline {chapter}{\numberline {A}Review of Algebra and Topology}{167}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Groups, rings, and modules}{167}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Topological spaces}{168}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Simplicial sets}{169}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Basic homological algebra}{169}{section.A.4}%
+\contentsline {section}{\numberline {A.5}Posets and lattices}{170}{section.A.5}%
+\contentsline {chapter}{Index}{173}{section*.5}%

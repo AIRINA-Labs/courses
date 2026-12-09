@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gudhi}
+
+\PYG{c+c1}{\PYGZsh{} Build a simplicial complex}
+\PYG{n}{st} \PYG{o}{=} \PYG{n}{gudhi}\PYG{o}{.}\PYG{n}{SimplexTree}\PYG{p}{()}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{insert}\PYG{p}{([}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{])}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{insert}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{])}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{insert}\PYG{p}{([}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{])}
+\PYG{c+c1}{\PYGZsh{} Hollow triangle: no 2\PYGZhy{}simplex [0,1,2]}
+
+\PYG{c+c1}{\PYGZsh{} Betti numbers}
+\PYG{n}{betti} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{betti\PYGZus{}numbers}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Betti numbers: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{betti}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} Output: Betti numbers: \PYGZob{}0: 1, 1: 1\PYGZcb{}}
+
+\PYG{c+c1}{\PYGZsh{} Now fill the triangle}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{insert}\PYG{p}{([}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{])}
+\PYG{n}{betti} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{betti\PYGZus{}numbers}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Betti numbers: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{betti}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} Output: Betti numbers: \PYGZob{}0: 1\PYGZcb{}}
+\end{MintedVerbatim}

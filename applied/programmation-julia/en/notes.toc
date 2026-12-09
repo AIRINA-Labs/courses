@@ -1,0 +1,116 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{vii}{chapter*.2}%
+\contentsline {paragraph}{What this course is not.}{vii}{section*.3}%
+\contentsline {paragraph}{Prerequisites.}{vii}{section*.4}%
+\contentsline {paragraph}{Software.}{vii}{section*.5}%
+\contentsline {chapter}{\numberline {1}Getting started with Julia}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Why Julia?}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Installing Julia}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Using juliaup (recommended)}{2}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}VS Code integration}{2}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}The Julia REPL}{3}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Package management with Pkg}{3}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Your first Julia program}{4}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Pluto notebooks}{5}{section.1.6}%
+\contentsline {section}{\numberline {1.7}IJulia and Jupyter}{6}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Unicode in Julia}{6}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Chapter summary}{7}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Types, variables, and control flow}{9}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Primitive types}{9}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Variables and assignment}{10}{section.2.2}%
+\contentsline {section}{\numberline {2.3}The type hierarchy}{10}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Strings}{11}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Control flow: conditionals}{12}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Control flow: loops}{12}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Comprehensions}{13}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Tuples and named tuples}{14}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Nothing, Missing, and error handling}{14}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Chapter summary}{15}{section.2.10}%
+\contentsline {chapter}{\numberline {3}Functions and multiple dispatch}{17}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Defining functions}{17}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Arguments and return values}{18}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Type annotations}{19}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Multiple dispatch}{19}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Closures}{20}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Function composition and piping}{21}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Metaprogramming basics}{22}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Scope rules}{22}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Chapter summary}{24}{section.3.9}%
+\contentsline {chapter}{\numberline {4}Arrays and linear algebra}{25}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Creating arrays}{25}{section.4.1}%
+\contentsline {section}{\numberline {4.2}2D arrays (matrices)}{26}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Indexing and slicing}{26}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Broadcasting: the dot syntax}{27}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Common array operations}{28}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Linear algebra}{28}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Matrix factorizations}{29}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Sparse arrays}{30}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Chapter summary}{31}{section.4.9}%
+\contentsline {chapter}{\numberline {5}DataFrames and data wrangling}{33}{chapter.5}%
+\contentsline {section}{\numberline {5.1}The DataFrames.jl package}{33}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Reading and writing data}{34}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Selecting and filtering}{34}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Transforming data}{35}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Sorting}{36}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Grouping and split-apply-combine}{36}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Joins}{37}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Reshaping: stack and unstack}{38}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Chapter summary}{39}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Visualization}{41}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Plots.jl basics}{41}{section.6.1}%
+\contentsline {section}{\numberline {6.2}More plot types}{42}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Backends}{42}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Customization and layouts}{43}{section.6.4}%
+\contentsline {section}{\numberline {6.5}CairoMakie for publication-quality figures}{43}{section.6.5}%
+\contentsline {section}{\numberline {6.6}AlgebraOfGraphics.jl}{44}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Saving figures}{45}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Practical: Gapminder-style animated scatter plot}{45}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Chapter summary}{46}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Performance and optimization}{47}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Why Julia is fast}{47}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Measuring performance}{48}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Type stability}{48}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Inspecting compiled code}{49}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Common performance pitfalls}{50}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Pitfall 1: Global variables}{50}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Pitfall 2: Abstract containers and untyped structs}{50}{subsection.7.5.2}%
+\contentsline {subsection}{\numberline {7.5.3}Pitfall 3: Growing arrays in a loop}{50}{subsection.7.5.3}%
+\contentsline {section}{\numberline {7.6}Memory allocation and profiling}{51}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Practical: optimize a slow function step by step}{51}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Chapter summary}{52}{section.7.8}%
+\contentsline {chapter}{\numberline {8}Scientific computing}{55}{chapter.8}%
+\contentsline {section}{\numberline {8.1}The SciML ecosystem}{55}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Ordinary differential equations}{55}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}The Lorenz attractor}{55}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}The SIR epidemic model}{56}{subsection.8.2.2}%
+\contentsline {section}{\numberline {8.3}Problem types and solvers}{56}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Working with solutions}{57}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Optimization}{57}{section.8.5}%
+\contentsline {subsection}{\numberline {8.5.1}Minimizing the Rosenbrock function}{57}{subsection.8.5.1}%
+\contentsline {section}{\numberline {8.6}ModelingToolkit.jl}{58}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Linear algebra deep dive}{58}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Practical: SIR model with parameter fitting}{59}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Chapter summary}{60}{section.8.9}%
+\contentsline {chapter}{\numberline {9}Machine learning with Julia}{61}{chapter.9}%
+\contentsline {section}{\numberline {9.1}The MLJ.jl framework}{61}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Classification: decision trees and random forests}{62}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Regression}{62}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Cross-validation and hyperparameter tuning}{63}{section.9.4}%
+\contentsline {section}{\numberline {9.5}MLJ pipelines}{63}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Flux.jl: deep learning}{64}{section.9.6}%
+\contentsline {section}{\numberline {9.7}MNIST digit classifier with Flux}{64}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Practical: MLJ classical models vs Flux neural net}{65}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Chapter summary}{66}{section.9.9}%
+\contentsline {chapter}{\numberline {10}Capstone projects}{67}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Overview}{67}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Project 1: Lotka--Volterra predator-prey simulation}{68}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Project 2: Image classifier with Flux.jl}{68}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Project 3: African health data pipeline}{69}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Project 4: Stochastic SIR epidemic model}{70}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Project 5: Portfolio optimization}{71}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Report template}{71}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Grading rubric}{72}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Presentation guidelines}{72}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Chapter summary}{73}{section.10.10}%
+\contentsline {chapter}{Appendix A: Julia installation guide}{75}{chapter*.6}%
+\contentsline {chapter}{Appendix B: Key Julia resources}{77}{chapter*.11}%

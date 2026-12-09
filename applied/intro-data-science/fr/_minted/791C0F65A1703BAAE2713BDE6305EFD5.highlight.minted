@@ -1,0 +1,3 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{Pipeline}\PYG{p}{([(}\PYG{l+s+s1}{\PYGZsq{}tfidf\PYGZsq{}}\PYG{p}{,} \PYG{n}{TfidfVectorizer}\PYG{p}{()),} \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}clf\PYGZsq{}}\PYG{p}{,} \PYG{o}{...}\PYG{p}{)])}
+\end{MintedVerbatim}

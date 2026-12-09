@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Courses — AIRINA Labs</title>
+<meta name="description" content="AIRINA Labs course catalogue: 42 courses across two tracks — academic (pure mathematics) and applied (AI, data science, optimization) — taught by Prof. Y.U. Gaba.">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://airina-labs.github.io/courses/en/"/>
+<meta property="og:title" content="Courses — AIRINA Labs"/>
+<meta property="og:description" content="42 courses across two tracks — academic (pure mathematics) and applied (AI, data science, optimization)."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script>(function(){var t=localStorage.getItem('airina-theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="../styles.css"/>
+</head>
+<body>
+<nav class="site-nav">
+  <a class="brand" href="https://airina-labs.github.io/AIRINA-Labs/">
+    <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1 0-4h14"/></svg>
+    <span>AIRINA Labs <em>— Courses</em></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="./" class="active">Catalogue</a></li>
+    <li><a href="academic/">Academic</a></li>
+    <li><a href="applied/">Applied</a></li>
+  </ul>
+  <div class="nav-controls">
+    <a href="../" class="lang-link">FR</a><span class="lang-sep">/</span><a href="./" class="lang-link active">EN</a>
+    <button class="theme-btn" id="theme-toggle" title="Toggle theme" aria-label="Toggle theme">☾</button>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">AIRINA Labs — Catalogue</div>
+    <h1>Courses in mathematics,<br/>statistics, and <em>artificial intelligence</em>.</h1>
+    <p class="lede">A living catalogue in two registers. The <strong>academic</strong> track covers pure mathematics as taught in university — algebra, analysis, topology, measure theory, equations, dynamics. The <strong>applied</strong> track covers artificial intelligence, data science, statistics, optimization, and modeling.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="tracks">
+      <a class="track-card academic" href="academic/">
+        <div class="track-eyebrow">Track 01</div>
+        <h2>Academic</h2>
+        <div class="count">21 courses · Pure mathematics</div>
+        <p>Algebra, analysis, topology, geometry, measure and integration, differential equations, probability, fixed-point theory. The classical backbone of a mathematics education, taught at the standards of a university maths department.</p>
+        <span class="arrow">→ Browse track</span>
+      </a>
+      <a class="track-card applied" href="applied/">
+        <div class="track-eyebrow">Track 02</div>
+        <h2>Applied</h2>
+        <div class="count">21 courses · AI · Data · Optimization</div>
+        <p>Machine learning, deep learning, reinforcement learning, NLP, TDA, Bayesian statistics, convex optimization, MLOps, quantitative finance. Mathematics as it is lived by practitioners.</p>
+        <span class="arrow">→ Browse track</span>
+      </a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="stat-num">42</div><div class="stat-label">Courses</div></div>
+      <div class="stat"><div class="stat-num">2</div><div class="stat-label">Languages · FR + EN</div></div>
+      <div class="stat"><div class="stat-num">4</div><div class="stat-label">Thematic groups · track</div></div>
+      <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Open access</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="meta-line">Taught by <a href="https://gabayae.github.io/">Prof. Yaé Ulrich Gaba</a>. Hosted by <a href="https://airina-labs.github.io/AIRINA-Labs/">AIRINA Labs</a>.</div>
+    <div class="meta-line"><a href="../">Version française</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('theme-toggle');
+  function set(t){document.documentElement.setAttribute('data-theme',t);localStorage.setItem('airina-theme',t);btn.textContent=t==='dark'?'☀':'☾';}
+  btn.textContent=(document.documentElement.getAttribute('data-theme')==='dark')?'☀':'☾';
+  btn.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');});
+})();
+</script>
+</body>
+</html>

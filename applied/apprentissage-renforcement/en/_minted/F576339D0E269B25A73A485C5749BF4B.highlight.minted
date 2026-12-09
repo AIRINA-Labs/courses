@@ -1,0 +1,25 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{LagrangianPPO}\PYG{p}{:}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{n\PYGZus{}constraints}\PYG{p}{,} \PYG{n}{init\PYGZus{}lambda}\PYG{o}{=}\PYG{l+m+mf}{0.0}\PYG{p}{,}
+                 \PYG{n}{lr\PYGZus{}lambda}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{):}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lambdas} \PYG{o}{=} \PYG{p}{[}\PYG{n}{init\PYGZus{}lambda}\PYG{p}{]} \PYG{o}{*} \PYG{n}{n\PYGZus{}constraints}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lr} \PYG{o}{=} \PYG{n}{lr\PYGZus{}lambda}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{modified\PYGZus{}advantage}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{adv\PYGZus{}reward}\PYG{p}{,} \PYG{n}{adv\PYGZus{}costs}\PYG{p}{):}
+\PYG{+w}{        }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Compute Lagrangian advantage.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+        \PYG{n}{adv} \PYG{o}{=} \PYG{n}{adv\PYGZus{}reward}\PYG{o}{.}\PYG{n}{clone}\PYG{p}{()}
+        \PYG{k}{for} \PYG{n}{k}\PYG{p}{,} \PYG{n}{lam} \PYG{o+ow}{in} \PYG{n+nb}{enumerate}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lambdas}\PYG{p}{):}
+            \PYG{n}{adv} \PYG{o}{\PYGZhy{}=} \PYG{n}{lam} \PYG{o}{*} \PYG{n}{adv\PYGZus{}costs}\PYG{p}{[}\PYG{n}{k}\PYG{p}{]}
+        \PYG{k}{return} \PYG{n}{adv}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{update\PYGZus{}multipliers}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{cost\PYGZus{}values}\PYG{p}{,} \PYG{n}{thresholds}\PYG{p}{):}
+\PYG{+w}{        }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Dual ascent on Lagrange multipliers.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+        \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lambdas}\PYG{p}{)):}
+            \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lambdas}\PYG{p}{[}\PYG{n}{k}\PYG{p}{]} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}
+                \PYG{l+m+mf}{0.0}\PYG{p}{,}
+                \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lambdas}\PYG{p}{[}\PYG{n}{k}\PYG{p}{]}
+                \PYG{o}{+} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lr} \PYG{o}{*} \PYG{p}{(}\PYG{n}{cost\PYGZus{}values}\PYG{p}{[}\PYG{n}{k}\PYG{p}{]} \PYG{o}{\PYGZhy{}} \PYG{n}{thresholds}\PYG{p}{[}\PYG{n}{k}\PYG{p}{])}
+            \PYG{p}{)}
+\end{MintedVerbatim}

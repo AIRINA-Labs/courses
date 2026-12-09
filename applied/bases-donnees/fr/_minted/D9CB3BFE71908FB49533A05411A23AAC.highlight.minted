@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}\PYG{p}{)}\PYG{+w}{ }\PYG{n}{OVER}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{           }\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}
+\PYG{+w}{           }\PYG{k}{ROWS}\PYG{+w}{ }\PYG{k}{BETWEEN}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{n}{PRECEDING}\PYG{+w}{ }\PYG{k}{AND}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{n}{FOLLOWING}
+\PYG{+w}{       }\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{moyenne\PYGZus{}mobile}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{n}{e}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}
+\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}\PYG{p}{;}
+\end{MintedVerbatim}

@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYGZsh{} Data and models (managed by DVC)
+data/
+models/
+*.pkl
+*.joblib
+*.h5
+*.pt
+*.onnx
+
+\PYGZsh{} Environments
+.venv/
+\PYGZus{}\PYGZus{}pycache\PYGZus{}\PYGZus{}/
+*.pyc
+
+\PYGZsh{} Notebooks
+.ipynb\PYGZus{}checkpoints/
+
+\PYGZsh{} Experiment artefacts
+mlruns/
+wandb/
+outputs/
+
+\PYGZsh{} Secrets
+.env
+*.secret
+\end{MintedVerbatim}

@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} ERREUR : la liste est partagée}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{ajouter}\PYG{p}{(}\PYG{n}{element}\PYG{p}{,} \PYG{n}{liste}\PYG{o}{=}\PYG{p}{[]):}
+    \PYG{n}{liste}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{element}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{liste}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{ajouter}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}  \PYG{c+c1}{\PYGZsh{} [1]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{ajouter}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{))}  \PYG{c+c1}{\PYGZsh{} [1, 2] au lieu de [2] !}
+
+\PYG{c+c1}{\PYGZsh{} CORRECT : utiliser None}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{ajouter}\PYG{p}{(}\PYG{n}{element}\PYG{p}{,} \PYG{n}{liste}\PYG{o}{=}\PYG{k+kc}{None}\PYG{p}{):}
+    \PYG{k}{if} \PYG{n}{liste} \PYG{o+ow}{is} \PYG{k+kc}{None}\PYG{p}{:}
+        \PYG{n}{liste} \PYG{o}{=} \PYG{p}{[]}
+    \PYG{n}{liste}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{element}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{liste}
+\end{MintedVerbatim}

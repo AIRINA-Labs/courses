@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Global scope}
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{10}
+
+\PYG{c}{\PYGZsh{} Local scope (functions, for loops, let blocks)}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{demo}\PYG{p}{()}
+\PYG{+w}{    }\PYG{n}{y}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{20}\PYG{+w}{        }\PYG{c}{\PYGZsh{} local to demo}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} can read global x}
+\PYG{+w}{    }\PYG{c}{\PYGZsh{} x += 1      \PYGZsh{} ERROR in Julia 1.10 — use \PYGZsq{}global x\PYGZsq{} first}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{y}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} let blocks create a fresh scope}
+\PYG{k}{let}
+\PYG{+w}{    }\PYG{n}{temp}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{42}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{n}{temp}\PYG{p}{)}
+\PYG{k}{end}
+\PYG{c}{\PYGZsh{} temp is not defined here}
+
+\PYG{c}{\PYGZsh{} for loops have local scope}
+\PYG{k}{for}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{3}
+\PYG{+w}{    }\PYG{n}{local\PYGZus{}var}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{i}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}
+\PYG{k}{end}
+\PYG{c}{\PYGZsh{} local\PYGZus{}var is not defined here}
+
+\PYG{c}{\PYGZsh{} But in the REPL (soft scope), for loops CAN access globals:}
+\PYG{c}{\PYGZsh{} julia\PYGZgt{} total = 0}
+\PYG{c}{\PYGZsh{} julia\PYGZgt{} for i in 1:10; total += i; end  \PYGZsh{} works in REPL}
+\end{MintedVerbatim}

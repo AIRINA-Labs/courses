@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Before: max = 512.33
+After capping: max = 65.63
+Upper bound: 65.63
+\end{MintedVerbatim}

@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Les hommes donnent\PYGZhy{}ils des pourboires différents des femmes ?}
+\PYG{n}{tip\PYGZus{}male} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[}\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}sex\PYGZsq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s1}{\PYGZsq{}Male\PYGZsq{}}\PYG{p}{][}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{]}
+\PYG{n}{tip\PYGZus{}female} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[}\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}sex\PYGZsq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s1}{\PYGZsq{}Female\PYGZsq{}}\PYG{p}{][}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{]}
+
+\PYG{n}{t\PYGZus{}stat}\PYG{p}{,} \PYG{n}{p\PYGZus{}value} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{ttest\PYGZus{}ind}\PYG{p}{(}\PYG{n}{tip\PYGZus{}male}\PYG{p}{,} \PYG{n}{tip\PYGZus{}female}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Statistique t : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{t\PYGZus{}stat}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}p\PYGZhy{}valeur : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Moyenne hommes : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tip\PYGZus{}male}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Moyenne femmes : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tip\PYGZus{}female}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{k}{if} \PYG{n}{p\PYGZus{}value} \PYG{o}{\PYGZlt{}} \PYG{l+m+mf}{0.05}\PYG{p}{:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}=\PYGZgt{} Différence significative (rejet de H0)\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{else}\PYG{p}{:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}=\PYGZgt{} Pas de différence significative\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{transformers}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{pipeline}
+
+\PYG{n}{generator} \PYG{o}{=} \PYG{n}{pipeline}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}text\PYGZhy{}generation\PYGZdq{}}\PYG{p}{,} \PYG{n}{model}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}gpt2\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{text} \PYG{o}{=} \PYG{n}{generator}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}Natural language processing is\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{max\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,}
+    \PYG{n}{num\PYGZus{}return\PYGZus{}sequences}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,}
+    \PYG{n}{temperature}\PYG{o}{=}\PYG{l+m+mf}{0.7}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{text}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{][}\PYG{l+s+s2}{\PYGZdq{}generated\PYGZus{}text\PYGZdq{}}\PYG{p}{])}
+\end{MintedVerbatim}

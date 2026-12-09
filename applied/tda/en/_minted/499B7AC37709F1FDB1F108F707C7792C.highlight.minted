@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{TopologicalLoss}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Penalize spurious holes in segmentation.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{lam}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lam} \PYG{o}{=} \PYG{n}{lam}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{pred}\PYG{p}{,} \PYG{n}{target}\PYG{p}{,} \PYG{n}{dgm\PYGZus{}h1}\PYG{p}{):}
+        \PYG{n}{ce\PYGZus{}loss} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{functional}\PYG{o}{.}\PYG{n}{cross\PYGZus{}entropy}\PYG{p}{(}\PYG{n}{pred}\PYG{p}{,} \PYG{n}{target}\PYG{p}{)}
+        \PYG{c+c1}{\PYGZsh{} H1 persistences = d \PYGZhy{} b}
+        \PYG{n}{pers} \PYG{o}{=} \PYG{n}{dgm\PYGZus{}h1}\PYG{p}{[:,} \PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{\PYGZhy{}} \PYG{n}{dgm\PYGZus{}h1}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{]}
+        \PYG{n}{topo\PYGZus{}loss} \PYG{o}{=} \PYG{p}{(}\PYG{n}{pers} \PYG{o}{**} \PYG{l+m+mi}{2}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+        \PYG{k}{return} \PYG{n}{ce\PYGZus{}loss} \PYG{o}{+} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lam} \PYG{o}{*} \PYG{n}{topo\PYGZus{}loss}
+\end{MintedVerbatim}

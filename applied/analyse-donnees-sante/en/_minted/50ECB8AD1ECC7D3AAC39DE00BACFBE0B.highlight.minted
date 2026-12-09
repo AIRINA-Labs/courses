@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Check model performance by sex}
+\PYG{k}{for} \PYG{n}{sex\PYGZus{}val}\PYG{p}{,} \PYG{n}{sex\PYGZus{}label} \PYG{o+ow}{in} \PYG{p}{[(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Male\PYGZdq{}}\PYG{p}{),} \PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Female\PYGZdq{}}\PYG{p}{)]:}
+    \PYG{n}{mask} \PYG{o}{=} \PYG{n}{X\PYGZus{}test}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{n}{sex\PYGZus{}val}
+    \PYG{k}{if} \PYG{n}{mask}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()} \PYG{o}{\PYGZlt{}} \PYG{l+m+mi}{10}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sex\PYGZus{}label}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: too few samples (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mask}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{)\PYGZdq{}}\PYG{p}{)}
+        \PYG{k}{continue}
+
+    \PYG{n}{auc\PYGZus{}sub} \PYG{o}{=} \PYG{n}{roc\PYGZus{}auc\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{[}\PYG{n}{mask}\PYG{p}{],} \PYG{n}{y\PYGZus{}prob\PYGZus{}final}\PYG{p}{[}\PYG{n}{mask}\PYG{p}{])}
+    \PYG{n}{sens} \PYG{o}{=} \PYG{p}{(}\PYG{n}{y\PYGZus{}pred\PYGZus{}final}\PYG{p}{[}\PYG{n}{mask}\PYG{p}{]} \PYG{o}{==} \PYG{l+m+mi}{1}\PYG{p}{)[}\PYG{n}{y\PYGZus{}test}\PYG{p}{[}\PYG{n}{mask}\PYG{p}{]} \PYG{o}{==} \PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+    \PYG{n}{spec} \PYG{o}{=} \PYG{p}{(}\PYG{n}{y\PYGZus{}pred\PYGZus{}final}\PYG{p}{[}\PYG{n}{mask}\PYG{p}{]} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{)[}\PYG{n}{y\PYGZus{}test}\PYG{p}{[}\PYG{n}{mask}\PYG{p}{]} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sex\PYGZus{}label}\PYG{l+s+si}{:}\PYG{l+s+s2}{8s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: AUC = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{auc\PYGZus{}sub}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Sensitivity = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sens}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Specificity = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{spec}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}n = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mask}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

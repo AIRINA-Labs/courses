@@ -1,0 +1,47 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n+nt}{groups}\PYG{p}{:}
+\PYG{+w}{  }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{ml\PYGZhy{}model\PYGZhy{}alerts}
+\PYG{+w}{    }\PYG{n+nt}{rules}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{alert}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{HighPredictionLatency}
+\PYG{+w}{        }\PYG{n+nt}{expr}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{|}
+\PYG{+w}{          }\PYG{n+no}{histogram\PYGZus{}quantile(0.95,}
+\PYG{+w}{            }\PYG{n+no}{rate(model\PYGZus{}prediction\PYGZus{}latency\PYGZus{}seconds\PYGZus{}bucket[5m])}
+\PYG{+w}{          }\PYG{n+no}{) \PYGZgt{} 0.5}
+\PYG{+w}{        }\PYG{n+nt}{for}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{10m}
+\PYG{+w}{        }\PYG{n+nt}{labels}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{severity}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{warning}
+\PYG{+w}{        }\PYG{n+nt}{annotations}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{summary}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Latence}\PYG{n+nv}{ }\PYG{l+s}{p95}\PYG{n+nv}{ }\PYG{l+s}{\PYGZgt{}}\PYG{n+nv}{ }\PYG{l+s}{500ms}\PYG{n+nv}{ }\PYG{l+s}{depuis}\PYG{n+nv}{ }\PYG{l+s}{10min\PYGZdq{}}
+\PYG{+w}{          }\PYG{n+nt}{description}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{\PYGZgt{}}
+\PYG{+w}{            }\PYG{n+no}{La latence au 95e percentile est de}
+\PYG{+w}{            }\PYG{n+no}{\PYGZob{}\PYGZob{} \PYGZdl{}value | humanizeDuration \PYGZcb{}\PYGZcb{}.}
+
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{alert}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{DataDriftDetected}
+\PYG{+w}{        }\PYG{n+nt}{expr}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{model\PYGZus{}feature\PYGZus{}drift\PYGZus{}psi \PYGZgt{} 0.2}
+\PYG{+w}{        }\PYG{n+nt}{for}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{30m}
+\PYG{+w}{        }\PYG{n+nt}{labels}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{severity}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{critical}
+\PYG{+w}{        }\PYG{n+nt}{annotations}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{summary}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Drift}\PYG{n+nv}{ }\PYG{l+s}{detecte}\PYG{n+nv}{ }\PYG{l+s}{sur}\PYG{n+nv}{ }\PYG{l+s}{\PYGZob{}\PYGZob{}}\PYG{n+nv}{ }\PYG{l+s}{\PYGZdl{}labels.feature\PYGZus{}name}\PYG{n+nv}{ }\PYG{l+s}{\PYGZcb{}\PYGZcb{}\PYGZdq{}}
+\PYG{+w}{          }\PYG{n+nt}{description}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{\PYGZgt{}}
+\PYG{+w}{            }\PYG{n+no}{PSI = \PYGZob{}\PYGZob{} \PYGZdl{}value \PYGZcb{}\PYGZcb{} (seuil: 0.2).}
+\PYG{+w}{            }\PYG{n+no}{Re\PYGZhy{}entrainement recommande.}
+
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{alert}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{LowPredictionVolume}
+\PYG{+w}{        }\PYG{n+nt}{expr}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{|}
+\PYG{+w}{          }\PYG{n+no}{rate(model\PYGZus{}predictions\PYGZus{}total[1h]) \PYGZlt{} 10}
+\PYG{+w}{        }\PYG{n+nt}{for}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{30m}
+\PYG{+w}{        }\PYG{n+nt}{labels}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{severity}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{warning}
+\PYG{+w}{        }\PYG{n+nt}{annotations}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{summary}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Volume}\PYG{n+nv}{ }\PYG{l+s}{de}\PYG{n+nv}{ }\PYG{l+s}{predictions}\PYG{n+nv}{ }\PYG{l+s}{anormalement}\PYG{n+nv}{ }\PYG{l+s}{bas\PYGZdq{}}
+
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{alert}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{LowModelConfidence}
+\PYG{+w}{        }\PYG{n+nt}{expr}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{|}
+\PYG{+w}{          }\PYG{n+no}{model\PYGZus{}prediction\PYGZus{}confidence\PYGZob{}quantile=\PYGZdq{}0.5\PYGZdq{}\PYGZcb{} \PYGZlt{} 0.6}
+\PYG{+w}{        }\PYG{n+nt}{for}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{15m}
+\PYG{+w}{        }\PYG{n+nt}{labels}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{severity}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{warning}
+\PYG{+w}{        }\PYG{n+nt}{annotations}\PYG{p}{:}
+\PYG{+w}{          }\PYG{n+nt}{summary}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Confiance}\PYG{n+nv}{ }\PYG{l+s}{mediane}\PYG{n+nv}{ }\PYG{l+s}{\PYGZlt{}}\PYG{n+nv}{ }\PYG{l+s}{60\PYGZpc{}\PYGZdq{}}
+\end{MintedVerbatim}

@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Multi\PYGZhy{}panel figure}
+\PYG{n}{fig}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Figure}\PYG{p}{(}\PYG{n}{size}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{1000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{400}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{fontsize}\PYG{o}{=}\PYG{l+m+mi}{12}\PYG{p}{)}
+\PYG{n}{ax1}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Axis}\PYG{p}{(}\PYG{n}{fig}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{title}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}(a) Scatter\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{scatter!}\PYG{p}{(}\PYG{n}{ax1}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{100}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{100}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{markersize}\PYG{o}{=}\PYG{l+m+mi}{8}\PYG{p}{)}
+\PYG{n}{ax2}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Axis}\PYG{p}{(}\PYG{n}{fig}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{2}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{title}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}(b) Histogram\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{hist!}\PYG{p}{(}\PYG{n}{ax2}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{5000}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{bins}\PYG{o}{=}\PYG{l+m+mi}{40}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{color}\PYG{o}{=}\PYG{l+s+ss}{:orange}\PYG{p}{)}
+\PYG{n}{ax3}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Axis}\PYG{p}{(}\PYG{n}{fig}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{3}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{title}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}(c) Heatmap\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{heatmap!}\PYG{p}{(}\PYG{n}{ax3}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{30}\PYG{p}{,}\PYG{l+m+mi}{30}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{colormap}\PYG{o}{=}\PYG{l+s+ss}{:inferno}\PYG{p}{)}
+\PYG{n}{fig}
+\end{MintedVerbatim}

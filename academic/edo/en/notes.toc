@@ -1,0 +1,168 @@
+\contentsline {chapter}{Preface}{i}{chapter*.1}%
+\contentsline {chapter}{\numberline {1}Introduction and Modelling --- What Is an ODE?}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Why Differential Equations?}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Real-World Models}{1}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}The Simple Pendulum}{1}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Population Growth}{2}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Radioactive Decay}{2}{subsection.1.2.3}%
+\contentsline {subsection}{\numberline {1.2.4}RC Circuits}{2}{subsection.1.2.4}%
+\contentsline {section}{\numberline {1.3}Basic Definitions}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Solution Concepts}{4}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Initial Value Problems}{4}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Direction Fields and Integral Curves}{5}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Classification of ODEs}{6}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Historical Context}{6}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercises}{6}{section.1.9}%
+\contentsline {section}{Chapter Summary}{7}{section*.3}%
+\contentsline {chapter}{\numberline {2}First-Order Equations}{8}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Separable Equations}{8}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Linear First-Order Equations}{10}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Bernoulli Equations}{11}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Exact Equations}{12}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Integrating Factors for Non-Exact Equations}{13}{subsection.2.4.1}%
+\contentsline {section}{\numberline {2.5}Homogeneous Equations}{13}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Riccati Equations}{14}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Clairaut Equations}{15}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Lagrange Equations}{16}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Table of Standard Forms}{17}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Additional Worked Examples}{17}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercises}{19}{section.2.11}%
+\contentsline {section}{Chapter Summary}{21}{section*.11}%
+\contentsline {chapter}{\numberline {3}Existence and Uniqueness Theorems}{22}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Motivating Examples}{22}{section.3.1}%
+\contentsline {section}{\numberline {3.2}The Lipschitz Condition}{23}{section.3.2}%
+\contentsline {section}{\numberline {3.3}The Picard--Lindel\"of Theorem}{24}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Integral formulation}{24}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Picard iteration}{24}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Statement and proof}{26}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}Peano's Existence Theorem}{27}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Maximal Solutions and Blow-Up}{27}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Gr\"onwall's Lemma}{28}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Continuous Dependence on Initial Data}{29}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Further Counterexamples}{29}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Exercises}{30}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Chapter Summary}{30}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Second-Order Linear ODEs with Constant Coefficients}{32}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Physical Motivation}{32}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Spring-mass system}{32}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}RLC circuit}{32}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}The Homogeneous Equation}{33}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}The characteristic equation}{33}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Case 1: Two distinct real roots ($\Delta > 0$)}{33}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Case 2: Repeated real root ($\Delta = 0$)}{34}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Case 3: Complex conjugate roots ($\Delta < 0$)}{34}{subsection.4.2.4}%
+\contentsline {section}{\numberline {4.3}Fundamental Solutions and the Wronskian}{35}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Non-Homogeneous Equations: Undetermined Coefficients}{36}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Method of undetermined coefficients}{36}{subsection.4.4.1}%
+\contentsline {section}{\numberline {4.5}Resonance}{38}{section.4.5}%
+\contentsline {section}{\numberline {4.6}The Euler--Cauchy Equation}{39}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Reduction of Order}{40}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Worked Examples}{41}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Summary of Solution Methods}{41}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercises}{42}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Chapter Summary}{43}{section.4.11}%
+\contentsline {chapter}{\numberline {5}Linear Differential Systems}{45}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Motivation: Coupled Dynamical Models}{45}{section.5.1}%
+\contentsline {section}{\numberline {5.2}General Form and Basic Properties}{46}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Homogeneous Systems with Constant Coefficients}{46}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}The Matrix Exponential}{47}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Distinct Real Eigenvalues}{48}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}Complex Eigenvalues}{48}{subsection.5.3.3}%
+\contentsline {subsection}{\numberline {5.3.4}Repeated Eigenvalues and Jordan Form}{49}{subsection.5.3.4}%
+\contentsline {subsection}{\numberline {5.3.5}Complete Classification of $2\times 2$ Linear Systems}{49}{subsection.5.3.5}%
+\contentsline {section}{\numberline {5.4}Phase Portraits for 2D Linear Systems}{50}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Fundamental Matrix and Wronskian}{52}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Non-Homogeneous Systems: Variation of Parameters}{52}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Exercises}{53}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Chapter Summary}{54}{section.5.8}%
+\contentsline {chapter}{\numberline {6}Explicit Solution Methods}{55}{chapter.6}%
+\contentsline {section}{\numberline {6.1}The Wronskian: Definition, Properties, and Abel's Theorem}{55}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Variation of Parameters}{56}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}For $n$th-Order Linear ODEs}{56}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}For Systems}{58}{subsection.6.2.2}%
+\contentsline {section}{\numberline {6.3}Green's Function}{58}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Power Series Solutions}{59}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Ordinary Points}{59}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Regular Singular Points and the Frobenius Method}{61}{subsection.6.4.2}%
+\contentsline {section}{\numberline {6.5}Reduction of Order}{62}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Method Summary}{63}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Additional Worked Examples}{63}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Exercises}{65}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Chapter Summary}{66}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Laplace Transform and Applications}{67}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Motivating Example}{67}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Definition and Existence}{67}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Table of Fundamental Transforms}{68}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Properties of the Laplace Transform}{69}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Heaviside and Dirac Delta Functions}{70}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Inverse Laplace Transform and Partial Fractions}{71}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Solving ODEs with the Laplace Transform}{72}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Systems and Periodic Forcing}{73}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Complete Reference Table}{75}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Exercises}{75}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Chapter Summary}{76}{section.7.11}%
+\contentsline {chapter}{\numberline {8}Stability of Solutions and Equilibria}{77}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Motivating Example: The Pendulum}{77}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Autonomous Systems and Equilibrium Points}{77}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Lyapunov Stability}{78}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Lyapunov's Direct Method}{79}{section.8.4}%
+\contentsline {subsection}{\numberline {8.4.1}LaSalle's Invariance Principle}{80}{subsection.8.4.1}%
+\contentsline {section}{\numberline {8.5}Linearization and the Hartman--Grobman Theorem}{81}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Phase Plane Analysis}{82}{section.8.6}%
+\contentsline {subsection}{\numberline {8.6.1}Phase Portraits}{82}{subsection.8.6.1}%
+\contentsline {section}{\numberline {8.7}Examples: Nonlinear Systems}{84}{section.8.7}%
+\contentsline {subsection}{\numberline {8.7.1}Nonlinear Pendulum}{84}{subsection.8.7.1}%
+\contentsline {subsection}{\numberline {8.7.2}Lotka--Volterra Predator-Prey Model}{84}{subsection.8.7.2}%
+\contentsline {subsection}{\numberline {8.7.3}Van der Pol Oscillator}{85}{subsection.8.7.3}%
+\contentsline {section}{\numberline {8.8}Lyapunov Functions: Construction Techniques}{86}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Lyapunov Level Curves}{86}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Summary of Stability Criteria}{87}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Exercises}{87}{section.8.11}%
+\contentsline {section}{\numberline {8.12}Chapter Summary}{88}{section.8.12}%
+\contentsline {chapter}{\numberline {9}Introduction to Nonlinear Systems and Bifurcations}{90}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Motivation: Nonlinearity in Nature}{90}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Phase Plane Analysis}{91}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Nullclines and Direction Fields}{91}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}Equilibrium Classification in Nonlinear Systems}{91}{subsection.9.2.2}%
+\contentsline {section}{\numberline {9.3}The Poincar\'e--Bendixson Theorem}{92}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Limit Cycles}{92}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}The van der Pol Oscillator}{92}{subsection.9.4.1}%
+\contentsline {subsection}{\numberline {9.4.2}Dulac's Criterion}{93}{subsection.9.4.2}%
+\contentsline {section}{\numberline {9.5}Bifurcation Theory}{93}{section.9.5}%
+\contentsline {subsection}{\numberline {9.5.1}Saddle-Node Bifurcation}{94}{subsection.9.5.1}%
+\contentsline {subsection}{\numberline {9.5.2}Transcritical Bifurcation}{94}{subsection.9.5.2}%
+\contentsline {subsection}{\numberline {9.5.3}Pitchfork Bifurcation}{95}{subsection.9.5.3}%
+\contentsline {subsection}{\numberline {9.5.4}Hopf Bifurcation}{95}{subsection.9.5.4}%
+\contentsline {section}{\numberline {9.6}Index Theory}{96}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Worked Examples}{96}{section.9.7}%
+\contentsline {subsection}{\numberline {9.7.1}The Lotka--Volterra Predator--Prey Model}{96}{subsection.9.7.1}%
+\contentsline {subsection}{\numberline {9.7.2}The Van der Pol Oscillator Revisited}{97}{subsection.9.7.2}%
+\contentsline {subsection}{\numberline {9.7.3}The SIR Epidemic Model}{98}{subsection.9.7.3}%
+\contentsline {section}{\numberline {9.8}Exercises}{98}{section.9.8}%
+\contentsline {section}{Chapter Summary}{99}{section*.17}%
+\contentsline {chapter}{\numberline {10}Applications --- Mechanics, Circuits, Biology, Demography}{100}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Mechanical Oscillations}{100}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}The Simple Pendulum}{100}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}Coupled Oscillators}{101}{subsection.10.1.2}%
+\contentsline {subsection}{\numberline {10.1.3}Resonance}{101}{subsection.10.1.3}%
+\contentsline {section}{\numberline {10.2}Electrical Circuits}{102}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}RC Circuit}{102}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}RL Circuit}{102}{subsection.10.2.2}%
+\contentsline {subsection}{\numberline {10.2.3}RLC Circuit}{103}{subsection.10.2.3}%
+\contentsline {section}{\numberline {10.3}Population Dynamics}{104}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Malthusian Growth}{104}{subsection.10.3.1}%
+\contentsline {subsection}{\numberline {10.3.2}Logistic Growth}{104}{subsection.10.3.2}%
+\contentsline {subsection}{\numberline {10.3.3}Lotka--Volterra Predator--Prey}{104}{subsection.10.3.3}%
+\contentsline {subsection}{\numberline {10.3.4}The SIR Model}{105}{subsection.10.3.4}%
+\contentsline {section}{\numberline {10.4}Chemical Kinetics}{105}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}First-Order Reactions}{105}{subsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.4.2}Second-Order and Reversible Reactions}{105}{subsection.10.4.2}%
+\contentsline {subsection}{\numberline {10.4.3}Michaelis--Menten Kinetics}{105}{subsection.10.4.3}%
+\contentsline {section}{\numberline {10.5}Other Applications}{106}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Pursuit Curves}{106}{subsection.10.5.1}%
+\contentsline {subsection}{\numberline {10.5.2}The Catenary}{106}{subsection.10.5.2}%
+\contentsline {section}{\numberline {10.6}Modelling Methodology}{107}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Extended Worked Examples}{108}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Exercises}{108}{section.10.8}%
+\contentsline {section}{Chapter Summary}{110}{section*.18}%
+\contentsline {chapter}{Quick Reference Card}{111}{chapter*.19}%

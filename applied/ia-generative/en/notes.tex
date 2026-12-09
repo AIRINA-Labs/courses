@@ -1,0 +1,275 @@
+% ============================================================
+% GENERATIVE AI: FROM FOUNDATIONS TO PRODUCTION
+% Lecture Notes (30 hours) — English version
+% Compilation: xelatex -shell-escape notes.tex (2 passes)
+% ============================================================
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+
+% --- Page layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,chains}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{aiblue}{RGB}{59,130,246}
+\definecolor{ethicspurple}{RGB}{147,51,234}
+\definecolor{warnorange}{RGB}{255,140,0}
+\definecolor{deepgreen}{RGB}{22,163,74}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Custom environments ---
+\newtcolorbox{aitip}{
+  colback=aiblue!5,colframe=aiblue!70,
+  title={\faRobot\ AI tip},
+  fonttitle=\bfseries,breakable
+}
+\newtcolorbox{ethicsbox}{
+  colback=ethicspurple!5,colframe=ethicspurple!70,
+  title={\faBalanceScale\ Ethics \& Responsible AI},
+  fonttitle=\bfseries,breakable
+}
+\newtcolorbox{warningbox}{
+  colback=warnorange!5,colframe=warnorange!70,
+  title={\faExclamationTriangle\ Caution},
+  fonttitle=\bfseries,breakable
+}
+\newtcolorbox{exercise}{
+  colback=gray!5,colframe=gray!50,
+  title={Exercise},
+  fonttitle=\bfseries,breakable
+}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+% --- Icons ---
+\usepackage{fontawesome5}
+
+% --- Theorem environments ---
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}{Example}[chapter]
+
+% ============================================================
+\title{
+  \vspace{-2cm}
+  {\Huge\bfseries Generative AI}\\[6pt]
+  {\LARGE From Foundations to Production}\\[12pt]
+  {\large A 30-hour practical course}\\[24pt]
+  {\normalsize Yaé Ulrich Gaba}\\[4pt]
+  {\small AIRINA Labs}
+}
+\date{2026}
+\author{}
+
+% ============================================================
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+% --- Title page ---
+\frontmatter
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  \definecolor{nightnavy}{RGB}{14,20,42}
+  \definecolor{ecyan}{RGB}{0,210,230}
+  \fill[nightnavy] (current page.south west) rectangle (current page.north east);
+  \begin{scope}[shift={([yshift=-1.5cm]current page.center)}, line cap=round]
+    \foreach \t in {0,15,...,345}{
+      \pgfmathsetmacro{\rx}{6.5 + 0.6*sin(\t*2)}
+      \pgfmathsetmacro{\ry}{3.5 + 0.4*cos(\t*3)}
+      \draw[ecyan!60, opacity=0.35, line width=0.4pt]
+        (0,0) -- ({\rx*cos(\t)}, {\ry*sin(\t)});
+    }
+    \draw[ecyan, line width=0.8pt] (0,0) ellipse (6.5 and 3.5);
+    \draw[ecyan!70, line width=0.5pt] (0,0) ellipse (5 and 2.5);
+    \draw[ecyan!50, line width=0.4pt] (0,0) ellipse (3.2 and 1.6);
+    \draw[Goldenrod, line width=1.2pt, {Latex[length=4pt]}-]
+      plot [smooth] coordinates {(-5.5,-0.6) (-4.2,0.2) (-2.8,-0.4) (-1.3,0.3) (0,0) (1.4,-0.3) (2.9,0.4) (4.3,-0.2) (5.6,0.5)};
+    \foreach \x/\y in {-5.5/-0.6, -4.2/0.2, -2.8/-0.4, -1.3/0.3, 0/0, 1.4/-0.3, 2.9/0.4, 4.3/-0.2, 5.6/0.5}{
+      \fill[Goldenrod] (\x,\y) circle (2.2pt);
+    }
+    \foreach \x/\y in {5.3/1.9, 5.9/1.4, 6.0/-1.3, 5.5/-1.9, 6.3/0.4, 5.1/0.9, 6.2/-0.8}{
+      \fill[ecyan!80, opacity=0.65] (\x,\y) circle (1.4pt);
+    }
+    \foreach \x/\y in {-5.8/-0.2, -5.3/0.5, -5.9/0.9, -6.2/-0.7}{
+      \fill[white] (\x,\y) circle (1.8pt);
+    }
+    \node[font=\scriptsize\itshape, text=white!70] at (-5.6,-2.6) {$x_0 \sim p_{\text{data}}$};
+    \node[font=\scriptsize\itshape, text=white!70] at (5.6,-2.6) {$x_T \sim \mathcal{N}(0,I)$};
+    \node[font=\scriptsize, text=Goldenrod] at (-2.8,1.5) {reverse $p_\theta(x_{t-1}\mid x_t)$};
+    \node[font=\scriptsize, text=ecyan!80] at (3.0,-1.5) {forward $q(x_t\mid x_{t-1})$};
+  \end{scope}
+  \node[anchor=north west, text=white, font=\Huge\bfseries]
+    at ([xshift=1.5cm,yshift=-1.3cm]current page.north west) {Generative AI};
+  \node[anchor=north west, text=ecyan, font=\Large\itshape]
+    at ([xshift=1.5cm,yshift=-2.6cm]current page.north west) {From Foundations to Production};
+  \node[anchor=north west, text=Goldenrod, font=\large]
+    at ([xshift=1.5cm,yshift=-3.6cm]current page.north west) {Lecture Notes --- 30 hours};
+  \node[anchor=south west, text=white, font=\Large\itshape]
+    at ([xshift=1.5cm,yshift=2.5cm]current page.south west) {Yaé Ulrich Gaba};
+  \node[anchor=south west, text=ecyan!80, font=\normalsize]
+    at ([xshift=1.5cm,yshift=1.9cm]current page.south west) {AIRINA Labs --- 2026};
+  \draw[Goldenrod, line width=1.6pt]
+    ([xshift=1.5cm,yshift=1.5cm]current page.south west) -- ([xshift=7cm,yshift=1.5cm]current page.south west);
+  \node[anchor=south east, text=white!60, font=\small]
+    at ([xshift=-1.5cm,yshift=1cm]current page.south east) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+% --- Table of contents ---
+\tableofcontents
+\newpage
+
+% --- Preface ---
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+
+Generative AI has moved from research curiosity to a software layer that is increasingly present in practice --- in less than four years. Large language models write code, summarize research, and answer questions. Diffusion models generate images from text descriptions. Agents chain multiple AI calls to execute multi-step tasks. What these systems can do, what they cannot do, and at what cost --- that is the subject of this course.
+
+This course teaches you to \emph{build} with generative AI, not just use it. You will implement tokenizers, generate text with GPT-2, fine-tune small language models with LoRA, build RAG pipelines over your own documents, generate images with Stable Diffusion, and orchestrate multi-step agents. Every example runs on free resources: Google Colab with GPU, HuggingFace open-weight models, and free API tiers from Groq and Google.
+
+\paragraph{Who this is for.} Students and practitioners who know Python and basic machine learning but have not yet worked with large language models or diffusion models.
+
+\paragraph{What you will be able to do after this course.}
+\begin{itemize}
+  \item Explain how Transformers, GPT, and diffusion models work mathematically and intuitively.
+  \item Generate text with controlled decoding strategies (temperature, top-k, top-p, beam search).
+  \item Write effective prompts using zero-shot, few-shot, and chain-of-thought techniques.
+  \item Fine-tune a language model on custom data using LoRA/QLoRA on a single GPU.
+  \item Build a complete RAG application with vector search and LangChain.
+  \item Generate and edit images with Stable Diffusion and ControlNet.
+  \item Evaluate generative models and identify hallucinations, biases, and safety risks.
+  \item Build LLM-powered agents that use tools and reason over multiple steps.
+\end{itemize}
+
+\paragraph{Prerequisites.} Python 3.10+ (comfortable with functions, classes, pip). Basic machine learning (loss functions, gradient descent, train/test split). Linear algebra basics (vectors, matrices, dot products).
+
+\paragraph{Software.} All code runs on Google Colab (free tier with GPU). No local GPU required.
+
+\vfill
+\noindent Yaé Ulrich Gaba\\
+Cotonou, 2026
+
+% ============================================================
+\mainmatter
+
+\include{chapters/ch01_foundations}
+\include{chapters/ch02_transformers}
+\include{chapters/ch03_gpt_generation}
+\include{chapters/ch04_prompt_engineering}
+\include{chapters/ch05_finetuning}
+\include{chapters/ch06_rag}
+\include{chapters/ch07_diffusion}
+\include{chapters/ch08_evaluation_safety}
+\include{chapters/ch09_agents}
+\include{chapters/ch10_capstone}
+
+% ============================================================
+\backmatter
+
+\chapter*{Appendix A: Environment setup}
+\addcontentsline{toc}{chapter}{Appendix A: Environment setup}
+
+\section*{Option 1: Google Colab (recommended)}
+Go to \url{https://colab.research.google.com}. Select \textbf{Runtime > Change runtime type > T4 GPU}. All libraries can be installed with pip directly in notebook cells.
+
+\section*{Option 2: Local installation}
+Requires an NVIDIA GPU with 8+ GB VRAM and CUDA 12+.
+
+\section*{Core libraries}
+\begin{minted}{bash}
+pip install torch transformers datasets accelerate peft bitsandbytes
+pip install langchain langchain-community langchain-google-genai langgraph
+pip install chromadb faiss-cpu sentence-transformers
+pip install diffusers controlnet-aux
+pip install tiktoken rouge-score nltk groq
+\end{minted}
+
+\chapter*{Appendix B: Free API setup}
+\addcontentsline{toc}{chapter}{Appendix B: Free API setup}
+
+\begin{longtable}{p{3cm}p{5cm}p{5.5cm}}
+\toprule
+\textbf{Provider} & \textbf{Free tier} & \textbf{Setup} \\
+\midrule
+Groq & Free API, very fast inference (Llama 3, Mixtral) & \url{console.groq.com}, get API key \\
+Google Gemini & Free tier (Gemini 2.0 Flash) & \url{aistudio.google.com}, get API key \\
+HuggingFace & Free inference API, free model hosting & \url{huggingface.co/settings/tokens} \\
+\bottomrule
+\end{longtable}
+
+\chapter*{Appendix C: Key resources}
+\addcontentsline{toc}{chapter}{Appendix C: Key resources}
+
+\begin{itemize}
+  \item Vaswani et al., ``Attention Is All You Need'' (2017) --- the original Transformer paper.
+  \item Radford et al., ``Language Models are Unsupervised Multitask Learners'' (2019) --- GPT-2.
+  \item Ho et al., ``Denoising Diffusion Probabilistic Models'' (2020) --- DDPM.
+  \item Hu et al., ``LoRA: Low-Rank Adaptation of Large Language Models'' (2021).
+  \item Lewis et al., ``Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks'' (2020).
+  \item Yao et al., ``ReAct: Synergizing Reasoning and Acting in Language Models'' (2023).
+  \item HuggingFace NLP Course: \url{https://huggingface.co/learn/nlp-course}
+  \item Andrej Karpathy, ``Let's build GPT'': \url{https://www.youtube.com/watch?v=kCc8FmEb1nY}
+  \item Jay Alammar, ``The Illustrated Transformer'': \url{https://jalammar.github.io/illustrated-transformer/}
+\end{itemize}
+
+\begin{thebibliography}{99}
+\bibitem{vaswani2017} Vaswani, A. et al., Attention Is All You Need, \emph{NeurIPS}, 2017.
+\bibitem{radford2019gpt2} Radford, A. et al., Language Models are Unsupervised Multitask Learners (GPT-2), OpenAI technical report, 2019.
+\bibitem{brown2020gpt3} Brown, T.B. et al., Language Models are Few-Shot Learners (GPT-3), \emph{NeurIPS}, 2020.
+\bibitem{devlin2019bert} Devlin, J., Chang, M.-W., Lee, K., Toutanova, K., BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding, \emph{NAACL}, 2019.
+\bibitem{ho2020ddpm} Ho, J., Jain, A., Abbeel, P., Denoising Diffusion Probabilistic Models, \emph{NeurIPS}, 2020.
+\bibitem{song2021ddim} Song, J., Meng, C., Ermon, S., Denoising Diffusion Implicit Models, \emph{ICLR}, 2021.
+\bibitem{rombach2022ldm} Rombach, R., Blattmann, A., Lorenz, D., Esser, P., Ommer, B., High-Resolution Image Synthesis with Latent Diffusion Models, \emph{CVPR}, 2022.
+\bibitem{hu2022lora} Hu, E.J. et al., LoRA: Low-Rank Adaptation of Large Language Models, \emph{ICLR}, 2022.
+\bibitem{dettmers2023qlora} Dettmers, T., Pagnoni, A., Holtzman, A., Zettlemoyer, L., QLoRA: Efficient Finetuning of Quantized LLMs, \emph{NeurIPS}, 2023.
+\bibitem{lewis2020rag} Lewis, P. et al., Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks, \emph{NeurIPS}, 2020.
+\bibitem{yao2023react} Yao, S. et al., ReAct: Synergizing Reasoning and Acting in Language Models, \emph{ICLR}, 2023.
+\bibitem{touvron2023llama} Touvron, H. et al., LLaMA: Open and Efficient Foundation Language Models, arXiv:2302.13971, 2023.
+\bibitem{hoffmann2022chinchilla} Hoffmann, J. et al., Training Compute-Optimal Large Language Models (Chinchilla), \emph{NeurIPS}, 2022.
+\bibitem{rafailov2023dpo} Rafailov, R. et al., Direct Preference Optimization: your language model is secretly a reward model, \emph{NeurIPS}, 2023.
+\bibitem{ouyang2022instruct} Ouyang, L. et al., Training Language Models to Follow Instructions with Human Feedback (InstructGPT), \emph{NeurIPS}, 2022.
+\end{thebibliography}
+
+\printindex
+
+\end{document}

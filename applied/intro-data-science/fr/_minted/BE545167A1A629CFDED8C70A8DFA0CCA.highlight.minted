@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}date\PYGZsq{}}\PYG{p}{:} \PYG{n}{dates}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}passengers\PYGZsq{}}\PYG{p}{:} \PYG{n}{passengers}\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Extraction de composantes temporelles}
+\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}annee\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}date\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{dt}\PYG{o}{.}\PYG{n}{year}
+\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}mois\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}date\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{dt}\PYG{o}{.}\PYG{n}{month}
+\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}jour\PYGZus{}semaine\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}date\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{dt}\PYG{o}{.}\PYG{n}{day\PYGZus{}name}\PYG{p}{()}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[[}\PYG{l+s+s1}{\PYGZsq{}date\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}annee\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}mois\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}jour\PYGZus{}semaine\PYGZsq{}}\PYG{p}{]]}\PYG{o}{.}\PYG{n}{head}\PYG{p}{())}
+\end{MintedVerbatim}

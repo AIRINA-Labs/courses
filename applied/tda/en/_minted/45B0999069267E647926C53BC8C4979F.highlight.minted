@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gudhi}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} Create a simple image (ring)}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{50}\PYG{p}{)}
+\PYG{n}{y} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{50}\PYG{p}{)}
+\PYG{n}{XX}\PYG{p}{,} \PYG{n}{YY} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{meshgrid}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{y}\PYG{p}{)}
+\PYG{n}{image} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{XX}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{o}{+} \PYG{n}{YY}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} distance to origin}
+
+\PYG{c+c1}{\PYGZsh{} Cubical complex}
+\PYG{n}{cc} \PYG{o}{=} \PYG{n}{gudhi}\PYG{o}{.}\PYG{n}{CubicalComplex}\PYG{p}{(}
+    \PYG{n}{top\PYGZus{}dimensional\PYGZus{}cells}\PYG{o}{=}\PYG{n}{image}\PYG{o}{.}\PYG{n}{flatten}\PYG{p}{(),}
+    \PYG{n}{dimensions}\PYG{o}{=}\PYG{n}{image}\PYG{o}{.}\PYG{n}{shape}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Persistence}
+\PYG{n}{pers} \PYG{o}{=} \PYG{n}{cc}\PYG{o}{.}\PYG{n}{persistence}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Image persistence:\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{dim}\PYG{p}{,} \PYG{p}{(}\PYG{n}{b}\PYG{p}{,} \PYG{n}{d}\PYG{p}{)} \PYG{o+ow}{in} \PYG{n}{pers}\PYG{p}{:}
+    \PYG{k}{if} \PYG{n}{d} \PYG{o}{\PYGZhy{}} \PYG{n}{b} \PYG{o}{\PYGZgt{}} \PYG{l+m+mf}{0.5}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  H\PYGZus{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{dim}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{b}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{), \PYGZdq{}}
+              \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}pers=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d}\PYG{o}{\PYGZhy{}}\PYG{n}{b}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

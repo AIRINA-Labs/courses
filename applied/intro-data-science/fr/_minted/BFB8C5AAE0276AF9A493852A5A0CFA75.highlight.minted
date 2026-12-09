@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Dimensions : (891, 15)
+
+Colonnes : [\PYGZsq{}survived\PYGZsq{}, \PYGZsq{}pclass\PYGZsq{}, \PYGZsq{}sex\PYGZsq{}, \PYGZsq{}age\PYGZsq{}, \PYGZsq{}sibsp\PYGZsq{}, \PYGZsq{}parch\PYGZsq{},
+            \PYGZsq{}fare\PYGZsq{}, \PYGZsq{}embarked\PYGZsq{}, \PYGZsq{}class\PYGZsq{}, \PYGZsq{}who\PYGZsq{}, \PYGZsq{}adult\PYGZus{}male\PYGZsq{},
+            \PYGZsq{}deck\PYGZsq{}, \PYGZsq{}embark\PYGZus{}town\PYGZsq{}, \PYGZsq{}alive\PYGZsq{}, \PYGZsq{}alone\PYGZsq{}]
+
+Valeurs manquantes :
+age         177
+deck        688
+embarked      2
+embark\PYGZus{}town   2
+dtype: int64
+\end{MintedVerbatim}

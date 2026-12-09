@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Indexing (starts at 1!)}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{measurements}\PYG{p}{[}\PYG{l+m}{1}\PYG{p}{])}\PYG{+w}{    }\PYG{c+c1}{\PYGZsh{} First element}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{measurements}\PYG{p}{[}\PYG{l+m}{2}\PYG{o}{:}\PYG{l+m}{4}\PYG{p}{])}\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} Elements 2 to 4 (inclusive!)}
+
+\PYG{c+c1}{\PYGZsh{} Sequences and repetitions}
+\PYG{n}{indices}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{l+m}{1}\PYG{o}{:}\PYG{l+m}{10}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{indices}\PYG{p}{)}
+\PYG{n}{repetitions}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{rep}\PYG{p}{(}\PYG{l+m}{0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{5}\PYG{p}{)}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{repetitions}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{topologylayer.nn}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{RipsLayer}
+
+\PYG{c+c1}{\PYGZsh{} Nuage de points differentiable}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{requires\PYGZus{}grad}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Couche de persistance differentiable}
+\PYG{n}{rips\PYGZus{}layer} \PYG{o}{=} \PYG{n}{RipsLayer}\PYG{p}{(}\PYG{n}{maxdim}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{sublevel}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+\PYG{n}{dgm} \PYG{o}{=} \PYG{n}{rips\PYGZus{}layer}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Loss basee sur la persistance H1}
+\PYG{n}{loss} \PYG{o}{=} \PYG{o}{\PYGZhy{}}\PYG{n}{dgm}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{][:,} \PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}  \PYG{c+c1}{\PYGZsh{} maximiser les persistances H1}
+\PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Gradient shape: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{X}\PYG{o}{.}\PYG{n}{grad}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

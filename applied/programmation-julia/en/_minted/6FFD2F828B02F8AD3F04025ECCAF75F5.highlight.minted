@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{Flux}
+
+\PYG{n}{model}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Chain}\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{Dense}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{32}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{relu}\PYG{p}{),}\PYG{+w}{     }\PYG{c}{\PYGZsh{} 4 inputs → 32 hidden units}
+\PYG{+w}{    }\PYG{n}{Dense}\PYG{p}{(}\PYG{l+m+mi}{32}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{16}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{relu}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{Dense}\PYG{p}{(}\PYG{l+m+mi}{16}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{),}\PYG{+w}{           }\PYG{c}{\PYGZsh{} 3 outputs}
+\PYG{+w}{    }\PYG{n}{softmax}
+\PYG{p}{)}
+
+\PYG{n}{sum}\PYG{p}{(}\PYG{n}{length}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Flux}\PYG{o}{.}\PYG{n}{params}\PYG{p}{(}\PYG{n}{model}\PYG{p}{))}\PYG{+w}{   }\PYG{c}{\PYGZsh{} 723 parameters}
+\PYG{n}{model}\PYG{p}{(}\PYG{n}{rand}\PYG{p}{(}\PYG{k+kt}{Float32}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{))}\PYG{+w}{           }\PYG{c}{\PYGZsh{} forward pass → 3 probabilities}
+\end{MintedVerbatim}

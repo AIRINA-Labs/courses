@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Table avec redondances}
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Inscriptions\PYGZus{}Denorm}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{n+nb}{INTEGER}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nom\PYGZus{}etudiant}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{filiere}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{responsable\PYGZus{}filiere}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}cours}\PYG{+w}{ }\PYG{n+nb}{INTEGER}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{intitule\PYGZus{}cours}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}prof}\PYG{+w}{ }\PYG{n+nb}{INTEGER}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nom\PYGZus{}prof}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{note}\PYG{+w}{ }\PYG{n+nb}{REAL}
+\PYG{p}{);}
+\end{MintedVerbatim}

@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+pip\PYG{+w}{ }install\PYG{+w}{ }dvc\PYG{o}{[}s3\PYG{o}{]}\PYG{+w}{      }\PYG{c+c1}{\PYGZsh{} Avec support S3}
+pip\PYG{+w}{ }install\PYG{+w}{ }dvc\PYG{o}{[}gs\PYG{o}{]}\PYG{+w}{      }\PYG{c+c1}{\PYGZsh{} Avec support Google Cloud}
+pip\PYG{+w}{ }install\PYG{+w}{ }dvc\PYG{o}{[}all\PYG{o}{]}\PYG{+w}{     }\PYG{c+c1}{\PYGZsh{} Tous les backends}
+
+\PYG{c+c1}{\PYGZsh{} Initialiser DVC dans un d\PYGZbs{}\PYGZsq{}ep\PYGZbs{}\PYGZca{}ot Git existant}
+\PYG{n+nb}{cd}\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml
+dvc\PYG{+w}{ }init
+git\PYG{+w}{ }add\PYG{+w}{ }.dvc\PYG{+w}{ }.dvcignore
+git\PYG{+w}{ }commit\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Initialiser DVC\PYGZdq{}}
+\end{MintedVerbatim}

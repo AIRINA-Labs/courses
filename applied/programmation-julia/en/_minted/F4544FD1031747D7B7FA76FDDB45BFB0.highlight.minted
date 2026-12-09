@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{MLJ}
+
+\PYG{c}{\PYGZsh{} The MLJ workflow:}
+\PYG{c}{\PYGZsh{} 1. Load data → 2. Load model → 3. Wrap in machine → 4. Fit → 5. Predict → 6. Evaluate}
+\PYG{n}{models}\PYG{p}{()}\PYG{+w}{                 }\PYG{c}{\PYGZsh{} list all registered models}
+\PYG{n}{models}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}RandomForest\PYGZdq{}}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} search by name}
+\end{MintedVerbatim}

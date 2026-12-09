@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{transformers}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{AutoTokenizer}
+
+\PYG{n}{tokenizer} \PYG{o}{=} \PYG{n}{AutoTokenizer}\PYG{o}{.}\PYG{n}{from\PYGZus{}pretrained}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}bert\PYGZhy{}base\PYGZhy{}uncased\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{text} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}Natural language processing is fascinating.\PYGZdq{}}
+\PYG{n}{tokens} \PYG{o}{=} \PYG{n}{tokenizer}\PYG{o}{.}\PYG{n}{tokenize}\PYG{p}{(}\PYG{n}{text}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tokens}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} [\PYGZsq{}natural\PYGZsq{}, \PYGZsq{}language\PYGZsq{}, \PYGZsq{}processing\PYGZsq{}, \PYGZsq{}is\PYGZsq{}, \PYGZsq{}fascinating\PYGZsq{}, \PYGZsq{}.\PYGZsq{}]}
+
+\PYG{n}{ids} \PYG{o}{=} \PYG{n}{tokenizer}\PYG{o}{.}\PYG{n}{encode}\PYG{p}{(}\PYG{n}{text}\PYG{p}{,} \PYG{n}{return\PYGZus{}tensors}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}pt\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{ids}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} tensor([[ 101, 3019, 2653, 6364, 2003, 15281, 1012,  102]])}
+\end{MintedVerbatim}

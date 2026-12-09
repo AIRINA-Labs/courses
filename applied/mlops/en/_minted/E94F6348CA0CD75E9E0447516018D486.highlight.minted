@@ -1,0 +1,44 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Generate a model card as structured YAML.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{yaml}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{datetime}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{date}
+
+\PYG{n}{model\PYGZus{}card} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}details\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Fraud Detection Classifier v2.1\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}architecture\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}XGBoost\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}framework\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}xgboost==2.0.3\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}training\PYGZus{}date\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{(}\PYG{n}{date}\PYG{o}{.}\PYG{n}{today}\PYG{p}{()),}
+        \PYG{l+s+s2}{\PYGZdq{}license\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}MIT\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}intended\PYGZus{}use\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}primary\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Detect fraudulent credit card transactions\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}out\PYGZus{}of\PYGZus{}scope\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}
+            \PYG{l+s+s2}{\PYGZdq{}Non\PYGZhy{}financial fraud detection\PYGZdq{}}\PYG{p}{,}
+            \PYG{l+s+s2}{\PYGZdq{}Real\PYGZhy{}time streaming (latency \PYGZgt{} 100ms)\PYGZdq{}}\PYG{p}{,}
+        \PYG{p}{],}
+    \PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}training\PYGZus{}data\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}dataset\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Internal transactions 2022\PYGZhy{}2024\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}size\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}2.4M transactions\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}fraud\PYGZus{}rate\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}1.2\PYGZpc{}\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}preprocessing\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}SMOTE oversampling, standard scaling\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}metrics\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}overall\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{0.987}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}f1\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{0.912}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}auc\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{0.975}\PYG{p}{\PYGZcb{},}
+        \PYG{l+s+s2}{\PYGZdq{}by\PYGZus{}region\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}
+            \PYG{l+s+s2}{\PYGZdq{}north\PYGZus{}america\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}f1\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{0.923}\PYG{p}{\PYGZcb{},}
+            \PYG{l+s+s2}{\PYGZdq{}europe\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}f1\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{0.908}\PYG{p}{\PYGZcb{},}
+            \PYG{l+s+s2}{\PYGZdq{}asia\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}f1\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{0.891}\PYG{p}{\PYGZcb{},}
+        \PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}limitations\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}
+        \PYG{l+s+s2}{\PYGZdq{}Lower performance on transactions \PYGZgt{} \PYGZdl{}10,000\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}Not validated for cryptocurrency transactions\PYGZdq{}}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}Requires retraining quarterly due to drift\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{],}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{k}{with} \PYG{n+nb}{open}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}card.yaml\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}w\PYGZdq{}}\PYG{p}{)} \PYG{k}{as} \PYG{n}{f}\PYG{p}{:}
+    \PYG{n}{yaml}\PYG{o}{.}\PYG{n}{dump}\PYG{p}{(}\PYG{n}{model\PYGZus{}card}\PYG{p}{,} \PYG{n}{f}\PYG{p}{,} \PYG{n}{default\PYGZus{}flow\PYGZus{}style}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{,} \PYG{n}{sort\PYGZus{}keys}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+\end{MintedVerbatim}

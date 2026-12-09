@@ -1,0 +1,102 @@
+\indexentry{Pandas|hyperpage}{9}
+\indexentry{groupby|hyperpage}{12}
+\indexentry{grammar of graphics|hyperpage}{19}
+\indexentry{grammar of graphics|hyperpage}{19}
+\indexentry{Matplotlib|hyperpage}{20}
+\indexentry{Seaborn|hyperpage}{22}
+\indexentry{chart selection|hyperpage}{24}
+\indexentry{color palette|hyperpage}{24}
+\indexentry{visualization mistakes|hyperpage}{25}
+\indexentry{EDA|hyperpage}{27}
+\indexentry{exploratory analysis|hyperpage}{27}
+\indexentry{EDA|hyperpage}{27}
+\indexentry{Titanic|hyperpage}{28}
+\indexentry{univariate analysis|hyperpage}{30}
+\indexentry{bivariate analysis|hyperpage}{31}
+\indexentry{contingency table|hyperpage}{32}
+\indexentry{multivariate analysis|hyperpage}{32}
+\indexentry{outliers|hyperpage}{33}
+\indexentry{IQR|hyperpage}{33}
+\indexentry{interquartile range|hyperpage}{33}
+\indexentry{data cleaning|hyperpage}{35}
+\indexentry{missing values|hyperpage}{35}
+\indexentry{duplicates|hyperpage}{35}
+\indexentry{data types|hyperpage}{35}
+\indexentry{outliers|hyperpage}{35}
+\indexentry{Titanic|hyperpage}{36}
+\indexentry{missing values|hyperpage}{37}
+\indexentry{MCAR|hyperpage}{37}
+\indexentry{MAR|hyperpage}{37}
+\indexentry{MNAR|hyperpage}{37}
+\indexentry{duplicates|hyperpage}{38}
+\indexentry{type conversion|hyperpage}{39}
+\indexentry{outliers|hyperpage}{39}
+\indexentry{text cleaning|hyperpage}{40}
+\indexentry{feature engineering|hyperpage}{41}
+\indexentry{encoding|hyperpage}{41}
+\indexentry{one-hot encoding|hyperpage}{41}
+\indexentry{label encoding|hyperpage}{41}
+\indexentry{label encoding|hyperpage}{42}
+\indexentry{one-hot encoding|hyperpage}{42}
+\indexentry{standardization|hyperpage}{42}
+\indexentry{normalization|hyperpage}{42}
+\indexentry{StandardScaler|hyperpage}{42}
+\indexentry{MinMaxScaler|hyperpage}{42}
+\indexentry{data leakage|hyperpage}{43}
+\indexentry{descriptive statistics|hyperpage}{45}
+\indexentry{mean|hyperpage}{45}
+\indexentry{median|hyperpage}{45}
+\indexentry{mode|hyperpage}{45}
+\indexentry{variance|hyperpage}{45}
+\indexentry{standard deviation|hyperpage}{46}
+\indexentry{quantile|hyperpage}{46}
+\indexentry{probability distribution|hyperpage}{46}
+\indexentry{normal distribution|hyperpage}{46}
+\indexentry{binomial distribution|hyperpage}{47}
+\indexentry{Poisson distribution|hyperpage}{47}
+\indexentry{confidence interval|hyperpage}{48}
+\indexentry{hypothesis test|hyperpage}{49}
+\indexentry{p-value|hyperpage}{49}
+\indexentry{Student's t-test|hyperpage}{49}
+\indexentry{chi-squared test|hyperpage}{50}
+\indexentry{chi2\_contingency|hyperpage}{50}
+\indexentry{correlation|hyperpage}{50}
+\indexentry{Pearson|hyperpage}{50}
+\indexentry{Spearman|hyperpage}{50}
+\indexentry{Pearson|hyperpage}{50}
+\indexentry{Spearman|hyperpage}{50}
+\indexentry{ANOVA|hyperpage}{51}
+\indexentry{ANOVA|hyperpage}{51}
+\indexentry{machine learning|hyperpage}{55}
+\indexentry{supervised learning|hyperpage}{56}
+\indexentry{unsupervised learning|hyperpage}{56}
+\indexentry{reinforcement learning|hyperpage}{56}
+\indexentry{explanatory variables|hyperpage}{56}
+\indexentry{target|hyperpage}{56}
+\indexentry{classification|hyperpage}{56}
+\indexentry{regression|hyperpage}{56}
+\indexentry{train/test split|hyperpage}{56}
+\indexentry{training set|hyperpage}{56}
+\indexentry{test set|hyperpage}{56}
+\indexentry{scikit-learn|hyperpage}{57}
+\indexentry{fit|hyperpage}{57}
+\indexentry{predict|hyperpage}{57}
+\indexentry{score|hyperpage}{57}
+\indexentry{k-nearest neighbors|hyperpage}{57}
+\indexentry{KNN|hyperpage}{57}
+\indexentry{accuracy|hyperpage}{58}
+\indexentry{overfitting|hyperpage}{58}
+\indexentry{underfitting|hyperpage}{58}
+\indexentry{bias|hyperpage}{58}
+\indexentry{variance|hyperpage}{58}
+\indexentry{underfitting|hyperpage}{58}
+\indexentry{overfitting|hyperpage}{58}
+\indexentry{generalization error|hyperpage}{58}
+\indexentry{cross-validation|hyperpage}{59}
+\indexentry{k-fold|hyperpage}{59}
+\indexentry{linear regression|hyperpage}{63}
+\indexentry{ordinary least squares|hyperpage}{63}
+\indexentry{OLS|hyperpage}{63}
+\indexentry{coefficient of determination|hyperpage}{63}
+\indexentry{R squared@$R^2$|hyperpage}{63}
+\indexentry{logistic regr

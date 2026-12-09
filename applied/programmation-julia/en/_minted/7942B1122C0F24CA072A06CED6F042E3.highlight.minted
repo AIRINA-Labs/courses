@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} An expression is a Julia data structure}
+\PYG{n}{ex}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{o}{:}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{x}\PYG{p}{)}
+\PYG{n}{typeof}\PYG{p}{(}\PYG{n}{ex}\PYG{p}{)}\PYG{+w}{         }\PYG{c}{\PYGZsh{} Expr}
+\PYG{n}{dump}\PYG{p}{(}\PYG{n}{ex}\PYG{p}{)}\PYG{+w}{           }\PYG{c}{\PYGZsh{} shows the AST}
+
+\PYG{c}{\PYGZsh{} Evaluate an expression}
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{10}
+\PYG{n}{eval}\PYG{p}{(}\PYG{n}{ex}\PYG{p}{)}\PYG{+w}{           }\PYG{c}{\PYGZsh{} 32}
+
+\PYG{c}{\PYGZsh{} Macros transform code at parse time}
+\PYG{k}{macro}\PYG{+w}{ }\PYG{n}{sayhello}\PYG{p}{(}\PYG{n}{name}\PYG{p}{)}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{o}{:}\PYG{p}{(}\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Hello, \PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{o}{\PYGZdl{}}\PYG{n}{name}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}!\PYGZdq{}}\PYG{p}{))}
+\PYG{k}{end}
+
+\PYG{n+nd}{@sayhello}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Julia\PYGZdq{}}\PYG{+w}{  }\PYG{c}{\PYGZsh{} prints: Hello, Julia!}
+
+\PYG{c}{\PYGZsh{} Useful built\PYGZhy{}in macros}
+\PYG{n+nd}{@show}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{+w}{        }\PYG{c}{\PYGZsh{} prints: 2 + 3 = 5, returns 5}
+\PYG{n+nd}{@time}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{(}\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{7}\PYG{p}{))}\PYG{+w}{  }\PYG{c}{\PYGZsh{} prints elapsed time and allocations}
+\PYG{n+nd}{@assert}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{o}{==}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Math is broken!\PYGZdq{}}
+\end{MintedVerbatim}

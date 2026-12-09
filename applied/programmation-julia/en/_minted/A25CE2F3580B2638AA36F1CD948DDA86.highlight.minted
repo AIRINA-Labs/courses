@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{10}\PYG{+w}{        }\PYG{c}{\PYGZsh{} x refers to an Int64}
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}hello\PYGZdq{}}\PYG{+w}{   }\PYG{c}{\PYGZsh{} now x refers to a String — no error}
+
+\PYG{c}{\PYGZsh{} Multiple assignment}
+\PYG{n}{a}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{b}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{c}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}three\PYGZdq{}}
+
+\PYG{c}{\PYGZsh{} Swap without a temporary variable}
+\PYG{n}{a}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{b}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{b}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{a}
+
+\PYG{c}{\PYGZsh{} Constants — the compiler optimizes these}
+\PYG{k}{const}\PYG{+w}{ }\PYG{n}{SPEED\PYGZus{}OF\PYGZus{}LIGHT}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{299\PYGZus{}792\PYGZus{}458}\PYG{+w}{  }\PYG{c}{\PYGZsh{} underscores for readability}
+\PYG{k}{const}\PYG{+w}{ }\PYG{n}{π\PYGZus{}approx}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{355}\PYG{+w}{ }\PYG{o}{//}\PYG{+w}{ }\PYG{l+m+mi}{113}\PYG{+w}{        }\PYG{c}{\PYGZsh{} Rational\PYGZob{}Int64\PYGZcb{}}
+\end{MintedVerbatim}

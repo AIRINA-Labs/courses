@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{MLJ}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Flux}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{MLDatasets}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Statistics}
+
+\PYG{c}{\PYGZsh{} Prepare MNIST for MLJ (5000 samples for speed)}
+\PYG{n}{train\PYGZus{}x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{train\PYGZus{}y}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{MLDatasets}\PYG{o}{.}\PYG{n}{MNIST}\PYG{p}{(}\PYG{n}{split}\PYG{o}{=}\PYG{l+s+ss}{:train}\PYG{p}{)[}\PYG{o}{:}\PYG{p}{]}
+\PYG{n}{x\PYGZus{}flat}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{Float64}\PYG{o}{.}\PYG{p}{(}\PYG{n}{reshape}\PYG{p}{(}\PYG{n}{train\PYGZus{}x}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{784}\PYG{p}{,}\PYG{+w}{ }\PYG{o}{:}\PYG{p}{))}\PYG{o}{\PYGZsq{}}
+\PYG{n}{X\PYGZus{}mlj}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{MLJ}\PYG{o}{.}\PYG{n}{table}\PYG{p}{(}\PYG{n}{x\PYGZus{}flat}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}mlj}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{coerce}\PYG{p}{(}\PYG{n}{categorical}\PYG{p}{(}\PYG{n}{train\PYGZus{}y}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{Multiclass}\PYG{p}{)}
+\PYG{n}{idx}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{shuffle}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{60000}\PYG{p}{)[}\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{5000}\PYG{p}{]}
+\PYG{n}{X\PYGZus{}sub}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}sub}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{selectrows}\PYG{p}{(}\PYG{n}{X\PYGZus{}mlj}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{idx}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{y\PYGZus{}mlj}\PYG{p}{[}\PYG{n}{idx}\PYG{p}{]}
+
+\PYG{c}{\PYGZsh{} Random forest}
+\PYG{n}{RandomForestClassifier}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@load}\PYG{+w}{ }\PYG{n}{RandomForestClassifier}\PYG{+w}{ }\PYG{n}{pkg}\PYG{o}{=}\PYG{n}{DecisionTree}
+\PYG{n}{e\PYGZus{}rf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{evaluate}\PYG{p}{(}\PYG{n}{RandomForestClassifier}\PYG{p}{(}\PYG{n}{n\PYGZus{}trees}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{X\PYGZus{}sub}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}sub}\PYG{p}{;}
+\PYG{+w}{    }\PYG{n}{resampling}\PYG{o}{=}\PYG{n}{CV}\PYG{p}{(}\PYG{n}{nfolds}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{measures}\PYG{o}{=}\PYG{p}{[}\PYG{n}{accuracy}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{verbosity}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}RF accuracy: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{round}\PYG{p}{(}\PYG{n}{e\PYGZus{}rf}\PYG{o}{.}\PYG{n}{measurement}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{digits}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{))}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} KNN}
+\PYG{n}{KNN}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@load}\PYG{+w}{ }\PYG{n}{KNNClassifier}\PYG{+w}{ }\PYG{n}{pkg}\PYG{o}{=}\PYG{n}{NearestNeighborModels}
+\PYG{n}{e\PYGZus{}knn}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{evaluate}\PYG{p}{(}\PYG{n}{KNN}\PYG{p}{(}\PYG{n}{K}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{X\PYGZus{}sub}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}sub}\PYG{p}{;}
+\PYG{+w}{    }\PYG{n}{resampling}\PYG{o}{=}\PYG{n}{CV}\PYG{p}{(}\PYG{n}{nfolds}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{measures}\PYG{o}{=}\PYG{p}{[}\PYG{n}{accuracy}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{verbosity}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}KNN accuracy: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{round}\PYG{p}{(}\PYG{n}{e\PYGZus{}knn}\PYG{o}{.}\PYG{n}{measurement}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{digits}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{))}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Neural net test accuracy from training above}
+\PYG{c}{\PYGZsh{} Typical results: RF \PYGZti{}0.95, KNN \PYGZti{}0.96, NN \PYGZti{}0.97}
+\end{MintedVerbatim}

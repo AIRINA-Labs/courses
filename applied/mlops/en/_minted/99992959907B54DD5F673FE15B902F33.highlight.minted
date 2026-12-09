@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Set up DVC}
+\PYG{+w}{  }\PYG{n+nt}{uses}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{iterative/setup\PYGZhy{}dvc@v2}
+
+\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Configure DVC remote}
+\PYG{+w}{  }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{|}
+\PYG{+w}{    }\PYG{n+no}{dvc remote modify myremote access\PYGZus{}key\PYGZus{}id \PYGZbs{}}
+\PYG{+w}{      }\PYG{n+no}{\PYGZdl{}\PYGZob{}\PYGZob{} secrets.AWS\PYGZus{}ACCESS\PYGZus{}KEY\PYGZus{}ID \PYGZcb{}\PYGZcb{}}
+\PYG{+w}{    }\PYG{n+no}{dvc remote modify myremote secret\PYGZus{}access\PYGZus{}key \PYGZbs{}}
+\PYG{+w}{      }\PYG{n+no}{\PYGZdl{}\PYGZob{}\PYGZob{} secrets.AWS\PYGZus{}SECRET\PYGZus{}KEY \PYGZcb{}\PYGZcb{}}
+
+\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Pull data}
+\PYG{+w}{  }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{dvc pull}
+
+\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Reproduce pipeline}
+\PYG{+w}{  }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{dvc repro}
+
+\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{Compare metrics}
+\PYG{+w}{  }\PYG{n+nt}{run}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{|}
+\PYG{+w}{    }\PYG{n+no}{dvc metrics diff \PYGZhy{}\PYGZhy{}md \PYGZgt{}\PYGZgt{} \PYGZdl{}GITHUB\PYGZus{}STEP\PYGZus{}SUMMARY}
+\end{MintedVerbatim}

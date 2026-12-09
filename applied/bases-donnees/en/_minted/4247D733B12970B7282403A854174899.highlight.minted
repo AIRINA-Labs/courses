@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Roll}\PYG{o}{\PYGZhy{}}\PYG{n}{up}\PYG{p}{:} \PYG{n}{sales} \PYG{n}{by} \PYG{n}{month} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n}{sales} \PYG{n}{by} \PYG{n}{quarter}
+\PYG{n}{SELECT} \PYG{n}{d}\PYG{o}{.}\PYG{n}{quarter}\PYG{p}{,} \PYG{n}{d}\PYG{o}{.}\PYG{n}{year}\PYG{p}{,} \PYG{n}{SUM}\PYG{p}{(}\PYG{n}{f}\PYG{o}{.}\PYG{n}{amount}\PYG{p}{)} \PYG{n}{AS} \PYG{n}{total}
+\PYG{n}{FROM} \PYG{n}{fact\PYGZus{}sales} \PYG{n}{f}
+\PYG{n}{JOIN} \PYG{n}{dim\PYGZus{}date} \PYG{n}{d} \PYG{n}{ON} \PYG{n}{f}\PYG{o}{.}\PYG{n}{date\PYGZus{}id} \PYG{o}{=} \PYG{n}{d}\PYG{o}{.}\PYG{n}{id}
+\PYG{n}{GROUP} \PYG{n}{BY} \PYG{n}{d}\PYG{o}{.}\PYG{n}{quarter}\PYG{p}{,} \PYG{n}{d}\PYG{o}{.}\PYG{n}{year}
+\PYG{n}{ORDER} \PYG{n}{BY} \PYG{n}{d}\PYG{o}{.}\PYG{n}{year}\PYG{p}{,} \PYG{n}{d}\PYG{o}{.}\PYG{n}{quarter}\PYG{p}{;}
+
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Slice} \PYG{o}{+} \PYG{n}{Dice} \PYG{k}{with} \PYG{n}{CUBE}
+\PYG{n}{SELECT} \PYG{n}{d}\PYG{o}{.}\PYG{n}{year}\PYG{p}{,} \PYG{n}{p}\PYG{o}{.}\PYG{n}{category}\PYG{p}{,} \PYG{n}{s}\PYG{o}{.}\PYG{n}{region}\PYG{p}{,}
+       \PYG{n}{SUM}\PYG{p}{(}\PYG{n}{f}\PYG{o}{.}\PYG{n}{amount}\PYG{p}{)} \PYG{n}{AS} \PYG{n}{total}
+\PYG{n}{FROM} \PYG{n}{fact\PYGZus{}sales} \PYG{n}{f}
+\PYG{n}{JOIN} \PYG{n}{dim\PYGZus{}date} \PYG{n}{d} \PYG{n}{ON} \PYG{n}{f}\PYG{o}{.}\PYG{n}{date\PYGZus{}id} \PYG{o}{=} \PYG{n}{d}\PYG{o}{.}\PYG{n}{id}
+\PYG{n}{JOIN} \PYG{n}{dim\PYGZus{}product} \PYG{n}{p} \PYG{n}{ON} \PYG{n}{f}\PYG{o}{.}\PYG{n}{product\PYGZus{}id} \PYG{o}{=} \PYG{n}{p}\PYG{o}{.}\PYG{n}{id}
+\PYG{n}{JOIN} \PYG{n}{dim\PYGZus{}store} \PYG{n}{s} \PYG{n}{ON} \PYG{n}{f}\PYG{o}{.}\PYG{n}{store\PYGZus{}id} \PYG{o}{=} \PYG{n}{s}\PYG{o}{.}\PYG{n}{id}
+\PYG{n}{WHERE} \PYG{n}{d}\PYG{o}{.}\PYG{n}{year} \PYG{n}{IN} \PYG{p}{(}\PYG{l+m+mi}{2024}\PYG{p}{,} \PYG{l+m+mi}{2025}\PYG{p}{)}
+\PYG{n}{GROUP} \PYG{n}{BY} \PYG{n}{CUBE} \PYG{p}{(}\PYG{n}{d}\PYG{o}{.}\PYG{n}{year}\PYG{p}{,} \PYG{n}{p}\PYG{o}{.}\PYG{n}{category}\PYG{p}{,} \PYG{n}{s}\PYG{o}{.}\PYG{n}{region}\PYG{p}{);}
+\end{MintedVerbatim}

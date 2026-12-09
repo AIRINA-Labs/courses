@@ -1,0 +1,43 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{kl\PYGZus{}divergence}\PYG{p}{(}\PYG{n}{p}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ndarray}\PYG{p}{,} \PYG{n}{q}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ndarray}\PYG{p}{,}
+                  \PYG{n}{epsilon}\PYG{p}{:} \PYG{n+nb}{float} \PYG{o}{=} \PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{float}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Divergence KL entre deux distributions discretes.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{p} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{clip}\PYG{p}{(}\PYG{n}{p}\PYG{p}{,} \PYG{n}{epsilon}\PYG{p}{,} \PYG{k+kc}{None}\PYG{p}{)}
+    \PYG{n}{q} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{clip}\PYG{p}{(}\PYG{n}{q}\PYG{p}{,} \PYG{n}{epsilon}\PYG{p}{,} \PYG{k+kc}{None}\PYG{p}{)}
+    \PYG{n}{p} \PYG{o}{=} \PYG{n}{p} \PYG{o}{/} \PYG{n}{p}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+    \PYG{n}{q} \PYG{o}{=} \PYG{n}{q} \PYG{o}{/} \PYG{n}{q}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+    \PYG{k}{return} \PYG{n+nb}{float}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{p} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{p} \PYG{o}{/} \PYG{n}{q}\PYG{p}{)))}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{psi}\PYG{p}{(}\PYG{n}{reference}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ndarray}\PYG{p}{,} \PYG{n}{current}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ndarray}\PYG{p}{,}
+        \PYG{n}{n\PYGZus{}bins}\PYG{p}{:} \PYG{n+nb}{int} \PYG{o}{=} \PYG{l+m+mi}{10}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{float}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Population Stability Index.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{breakpoints} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}
+        \PYG{n+nb}{min}\PYG{p}{(}\PYG{n}{reference}\PYG{o}{.}\PYG{n}{min}\PYG{p}{(),} \PYG{n}{current}\PYG{o}{.}\PYG{n}{min}\PYG{p}{()),}
+        \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{reference}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(),} \PYG{n}{current}\PYG{o}{.}\PYG{n}{max}\PYG{p}{()),}
+        \PYG{n}{n\PYGZus{}bins} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{,}
+    \PYG{p}{)}
+    \PYG{n}{ref\PYGZus{}counts} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{histogram}\PYG{p}{(}\PYG{n}{reference}\PYG{p}{,} \PYG{n}{bins}\PYG{o}{=}\PYG{n}{breakpoints}\PYG{p}{)[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{n}{cur\PYGZus{}counts} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{histogram}\PYG{p}{(}\PYG{n}{current}\PYG{p}{,} \PYG{n}{bins}\PYG{o}{=}\PYG{n}{breakpoints}\PYG{p}{)[}\PYG{l+m+mi}{0}\PYG{p}{]}
+
+    \PYG{c+c1}{\PYGZsh{} Eviter les zeros}
+    \PYG{n}{ref\PYGZus{}pct} \PYG{o}{=} \PYG{p}{(}\PYG{n}{ref\PYGZus{}counts} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{reference}\PYG{p}{)} \PYG{o}{+} \PYG{n}{n\PYGZus{}bins}\PYG{p}{)}
+    \PYG{n}{cur\PYGZus{}pct} \PYG{o}{=} \PYG{p}{(}\PYG{n}{cur\PYGZus{}counts} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{current}\PYG{p}{)} \PYG{o}{+} \PYG{n}{n\PYGZus{}bins}\PYG{p}{)}
+
+    \PYG{k}{return} \PYG{n+nb}{float}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{((}\PYG{n}{cur\PYGZus{}pct} \PYG{o}{\PYGZhy{}} \PYG{n}{ref\PYGZus{}pct}\PYG{p}{)} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{cur\PYGZus{}pct} \PYG{o}{/} \PYG{n}{ref\PYGZus{}pct}\PYG{p}{)))}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{ks\PYGZus{}test}\PYG{p}{(}\PYG{n}{reference}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ndarray}\PYG{p}{,} \PYG{n}{current}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ndarray}\PYG{p}{,}
+            \PYG{n}{alpha}\PYG{p}{:} \PYG{n+nb}{float} \PYG{o}{=} \PYG{l+m+mf}{0.05}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{dict}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Test de Kolmogorov\PYGZhy{}Smirnov pour detecter le drift.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{statistic}\PYG{p}{,} \PYG{n}{p\PYGZus{}value} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{ks\PYGZus{}2samp}\PYG{p}{(}\PYG{n}{reference}\PYG{p}{,} \PYG{n}{current}\PYG{p}{)}
+    \PYG{k}{return} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}statistic\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{float}\PYG{p}{(}\PYG{n}{statistic}\PYG{p}{),}
+        \PYG{l+s+s2}{\PYGZdq{}p\PYGZus{}value\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{float}\PYG{p}{(}\PYG{n}{p\PYGZus{}value}\PYG{p}{),}
+        \PYG{l+s+s2}{\PYGZdq{}drift\PYGZus{}detected\PYGZdq{}}\PYG{p}{:} \PYG{n}{p\PYGZus{}value} \PYG{o}{\PYGZlt{}} \PYG{n}{alpha}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{}}
+\end{MintedVerbatim}

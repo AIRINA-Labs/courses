@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Detecting and fixing instability}
+\PYG{n}{unstable}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{o}{?}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{:}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{        }\PYG{c}{\PYGZsh{} returns Union\PYGZob{}Float64, Int64\PYGZcb{}}
+\PYG{n}{stable}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{+w}{   }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{o}{?}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{:}\PYG{+w}{ }\PYG{n}{zero}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{+w}{  }\PYG{c}{\PYGZsh{} always returns typeof(x)}
+
+\PYG{n+nd}{@code\PYGZus{}warntype}\PYG{+w}{ }\PYG{n}{unstable}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{)}\PYG{+w}{  }\PYG{c}{\PYGZsh{} Body::Union\PYGZob{}Float64, Int64\PYGZcb{} — RED}
+\PYG{n+nd}{@code\PYGZus{}warntype}\PYG{+w}{ }\PYG{n}{stable}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} Body::Float64 — BLUE}
+\end{MintedVerbatim}

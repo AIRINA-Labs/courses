@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Régression linéaire       | MAE=0.5332 | RMSE=0.7456 | R²=0.5758
+Forêt aléatoire           | MAE=0.3275 | RMSE=0.5012 | R²=0.8083
+\end{MintedVerbatim}

@@ -1,0 +1,137 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Pr\'eface}{9}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Espaces de Banach --- Fondements}{11}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Espaces vectoriels normés}{12}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Exemples fondamentaux}{12}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Inégalités fondamentales}{14}{subsection.1.1.2}%
+\contentsline {section}{\numberline {1.2}Convergence et séries dans les espaces normés}{15}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Espaces de Banach : définition et complétude}{17}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Espaces de dimension finie}{20}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Applications linéaires continues et norme d'opérateur}{22}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Séries absolument convergentes et complétude}{26}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Espaces quotients et complétion}{27}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exercices}{29}{section.1.8}%
+\contentsline {chapter}{\numberline {2}Espaces de Hilbert}{33}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Produit scalaire et espaces préhilbertiens}{34}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Espaces de Hilbert : définition et exemples}{37}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Projection sur un convexe fermé}{39}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Théorème de représentation de Riesz}{42}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Bases hilbertiennes}{44}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Critères de complétude d'un système orthonormal}{46}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Espaces séparables et bases dénombrables}{47}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Théorème de Fischer-Riesz}{48}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Somme directe hilbertienne}{50}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Opérateurs dans les espaces de Hilbert : introduction}{51}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercices}{54}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Opérateurs Linéaires Bornés}{59}{chapter.3}%
+\contentsline {section}{\numberline {3.1}L'espace $\mathcal {L}(E,F)$}{60}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Opérateurs compacts}{61}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Série de Neumann et inversibilité}{63}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Spectre et résolvante}{64}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Adjoint sur les espaces de Hilbert}{67}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Opérateurs normaux, auto-adjoints et unitaires}{68}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Exercices}{71}{section.3.7}%
+\contentsline {chapter}{\numberline {4}Théorème de Hahn-Banach}{75}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Forme analytique réelle}{76}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Forme analytique complexe}{77}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Formes géométriques : séparation de convexes}{79}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Dual des espaces $\ell ^p$ et bidual}{81}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Bidual et injection canonique}{82}{subsection.4.4.1}%
+\contentsline {section}{\numberline {4.5}Espaces réflexifs et théorème de Banach-Alaoglu}{83}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Exercices}{84}{section.4.6}%
+\contentsline {chapter}{\numberline {5}Théorème de Banach-Steinhaus et Applications}{89}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Le théorème de Baire}{89}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Le théorème de Banach-Steinhaus}{92}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Applications aux suites de fonctionnelles}{94}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Convergence forte versus convergence uniforme d'opérateurs}{95}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Application aux séries de Fourier : théorème de du Bois-Reymond}{96}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Noyau de Dirichlet et sommes partielles de Fourier}{96}{subsection.5.5.1}%
+\contentsline {section}{\numberline {5.6}Théorème de condensation de Banach-Steinhaus}{98}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Principe de borne uniforme pour les familles d'opérateurs}{100}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Le phénomène de Gibbs et le noyau de Dirichlet}{101}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercices}{103}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Théorème de l'Application Ouverte et du Graphe Fermé}{107}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Le théorème de l'application ouverte}{108}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Corollaire : isomorphisme de Banach}{110}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Le théorème du graphe fermé}{112}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Applications : opérateurs non bornés}{114}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Théorème de l'image fermée}{115}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Principe de factorisation}{117}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Espaces de Fréchet et théorème du graphe fermé généralisé}{117}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Exercices}{119}{section.6.8}%
+\contentsline {chapter}{\numberline {7}Espaces Duaux et Réflexivité}{123}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Le dual topologique}{123}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Rappels : le théorème de Hahn-Banach}{124}{subsection.7.1.1}%
+\contentsline {section}{\numberline {7.2}Dual de $\ell ^p$ pour $1 \le p < \infty $}{125}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Dual de $c_0$}{126}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Dual de $L^p$}{128}{section.7.4}%
+\contentsline {section}{\numberline {7.5}L'injection canonique et le bidual}{128}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Espaces réflexifs}{129}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Théorèmes fondamentaux de réflexivité}{131}{section.7.7}%
+\contentsline {subsection}{\numberline {7.7.1}Le théorème de James}{131}{subsection.7.7.1}%
+\contentsline {subsection}{\numberline {7.7.2}Le théorème d'Eberlein--\v {S}mulian}{132}{subsection.7.7.2}%
+\contentsline {subsection}{\numberline {7.7.3}Sous-espaces, quotients, et réflexivité}{132}{subsection.7.7.3}%
+\contentsline {subsection}{\numberline {7.7.4}Le théorème de Milman-Pettis}{134}{subsection.7.7.4}%
+\contentsline {section}{\numberline {7.8}Exercices}{135}{section.7.8}%
+\contentsline {chapter}{\numberline {8}Topologies Faibles}{137}{chapter.8}%
+\contentsline {section}{\numberline {8.1}La topologie faible $\sigma (E, E')$}{138}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Convergence faible}{139}{section.8.2}%
+\contentsline {section}{\numberline {8.3}La topologie faible-* $\sigma (E', E)$}{140}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Le théorème de Banach-Alaoglu}{141}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Le théorème de Goldstine}{143}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Le théorème de Kakutani}{144}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Le théorème de Mazur}{145}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Application : minimiseurs en calcul des variations}{146}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Compléments sur les topologies faibles}{148}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Exercices}{149}{section.8.10}%
+\contentsline {chapter}{\numberline {9}Théorie Spectrale des Opérateurs Compacts}{153}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Opérateurs compacts~: rappels et exemples}{153}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Fermeture de l'espace des opérateurs compacts}{155}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Alternative de Fredholm}{156}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Théorie de Riesz--Schauder}{158}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Opérateurs compacts auto-adjoints~: théorème spectral}{159}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Théorème de Hilbert--Schmidt}{162}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Application~: équations intégrales de Fredholm}{164}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercices}{165}{section.9.8}%
+\contentsline {chapter}{\numberline {10}Théorème Spectral pour les Opérateurs Auto-Adjoints}{167}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Calcul fonctionnel continu}{167}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Mesures spectrales et résolution de l'identité}{169}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Théorème spectral~: version mesure spectrale}{169}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Calcul fonctionnel borélien}{171}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Opérateurs positifs et racine carrée}{172}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Décomposition polaire}{173}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Opérateurs non bornés}{173}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Opérateurs auto-adjoints non bornés}{174}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Théorème spectral pour les opérateurs auto-adjoints non bornés}{176}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Application~: mécanique quantique}{176}{section.10.10}%
+\contentsline {section}{\numberline {10.11}Exercices}{177}{section.10.11}%
+\contentsline {chapter}{\numberline {11}Espaces $L^p$ et Dualité}{179}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Inégalités fondamentales}{179}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Complétude de $L^p$~: théorème de Riesz--Fischer}{181}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Densité de $C_c^\infty $ dans $L^p$}{182}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Convolution et approximation de l'identité}{183}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Dual de $L^p$}{184}{section.11.5}%
+\contentsline {section}{\numberline {11.6}$L^2$ comme espace de Hilbert}{185}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Théorème de Radon--Nikodym}{186}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Interpolation~: théorème de Riesz--Thorin}{187}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Application~: transformée de Fourier}{188}{section.11.9}%
+\contentsline {section}{\numberline {11.10}Exercices}{189}{section.11.10}%
+\contentsline {chapter}{\numberline {12}Algèbres de Banach et $C^*$-Algèbres~: Introduction}{191}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Algèbres de Banach~: définition et exemples}{191}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Spectre et rayon spectral}{192}{section.12.2}%
+\contentsline {section}{\numberline {12.3}Algèbres de Banach commutatives~: théorie de Gelfand}{193}{section.12.3}%
+\contentsline {section}{\numberline {12.4}$C^*$-algèbres}{195}{section.12.4}%
+\contentsline {section}{\numberline {12.5}Théorème de Gelfand--Naimark commutatif}{196}{section.12.5}%
+\contentsline {section}{\numberline {12.6}Calcul fonctionnel continu dans les $C^*$-algèbres}{197}{section.12.6}%
+\contentsline {section}{\numberline {12.7}États et formes positives}{197}{section.12.7}%
+\contentsline {section}{\numberline {12.8}Construction GNS}{198}{section.12.8}%
+\contentsline {section}{\numberline {12.9}Application~: mécanique quantique et théorie des représentations}{199}{section.12.9}%
+\contentsline {section}{\numberline {12.10}Exercices}{200}{section.12.10}%
+\contentsline {chapter}{\numberline {A}Rappels d'Analyse et de Topologie}{203}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Théorème de Baire}{204}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Lemme de Zorn}{204}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Théorème de Tychonoff}{204}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Mesure de Lebesgue~: rappels}{205}{section.A.4}%
+\contentsline {section}{\numberline {A.5}Convergence dominée}{205}{section.A.5}%
+\contentsline {section}{\numberline {A.6}Théorème de Fubini}{205}{section.A.6}%
+\contentsline {section}{\numberline {A.7}Autres rappels utiles}{206}{section.A.7}%

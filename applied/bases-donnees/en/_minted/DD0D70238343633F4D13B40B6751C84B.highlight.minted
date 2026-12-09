@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{sqlite3}
+
+\PYG{c+c1}{\PYGZsh{} Connect (creates the file if it does not exist)}
+\PYG{n}{conn} \PYG{o}{=} \PYG{n}{sqlite3}\PYG{o}{.}\PYG{n}{connect}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}university.db\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{cur} \PYG{o}{=} \PYG{n}{conn}\PYG{o}{.}\PYG{n}{cursor}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Create the table}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}
+\PYG{l+s+s1}{    CREATE TABLE IF NOT EXISTS Students (}
+\PYG{l+s+s1}{        student\PYGZus{}id   INTEGER PRIMARY KEY,}
+\PYG{l+s+s1}{        last\PYGZus{}name    TEXT NOT NULL,}
+\PYG{l+s+s1}{        first\PYGZus{}name   TEXT NOT NULL,}
+\PYG{l+s+s1}{        birth\PYGZus{}date   DATE,}
+\PYG{l+s+s1}{        major        TEXT}
+\PYG{l+s+s1}{    )}
+\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Insert data}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}INSERT INTO Students VALUES (1, \PYGZsq{}Brown\PYGZsq{}, \PYGZsq{}Alice\PYGZsq{}, \PYGZsq{}2004\PYGZhy{}03\PYGZhy{}15\PYGZsq{}, \PYGZsq{}CS\PYGZsq{})\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}INSERT INTO Students VALUES (2, \PYGZsq{}Davis\PYGZsq{}, \PYGZsq{}Bob\PYGZsq{}, \PYGZsq{}2003\PYGZhy{}11\PYGZhy{}22\PYGZsq{}, \PYGZsq{}CS\PYGZsq{})\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{conn}\PYG{o}{.}\PYG{n}{commit}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Query}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}SELECT * FROM Students\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{row} \PYG{o+ow}{in} \PYG{n}{cur}\PYG{o}{.}\PYG{n}{fetchall}\PYG{p}{():}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{row}\PYG{p}{)}
+
+\PYG{n}{conn}\PYG{o}{.}\PYG{n}{close}\PYG{p}{()}
+\end{MintedVerbatim}

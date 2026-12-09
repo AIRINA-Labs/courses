@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Extraire et afficher les coefficients}
+\PYG{n}{coef\PYGZus{}df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}Coefficient\PYGZdq{}}\PYG{p}{:} \PYG{n}{model}\PYG{o}{.}\PYG{n}{params}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}IC 95}\PYG{l+s+si}{\PYGZpc{} i}\PYG{l+s+s2}{nf\PYGZdq{}}\PYG{p}{:} \PYG{n}{model}\PYG{o}{.}\PYG{n}{conf\PYGZus{}int}\PYG{p}{()[}\PYG{l+m+mi}{0}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}IC 95}\PYG{l+s+si}{\PYGZpc{} s}\PYG{l+s+s2}{up\PYGZdq{}}\PYG{p}{:} \PYG{n}{model}\PYG{o}{.}\PYG{n}{conf\PYGZus{}int}\PYG{p}{()[}\PYG{l+m+mi}{1}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}Valeur p\PYGZdq{}}\PYG{p}{:} \PYG{n}{model}\PYG{o}{.}\PYG{n}{pvalues}
+\PYG{p}{\PYGZcb{})}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{coef\PYGZus{}df}\PYG{p}{)}
+\end{MintedVerbatim}

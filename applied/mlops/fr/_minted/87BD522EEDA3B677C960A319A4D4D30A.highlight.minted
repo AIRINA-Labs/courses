@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Model serialization examples.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{joblib}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{onnx}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{skl2onnx}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{convert\PYGZus{}sklearn}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{skl2onnx.common.data\PYGZus{}types}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{FloatTensorType}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} joblib (scikit\PYGZhy{}learn) \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{joblib}\PYG{o}{.}\PYG{n}{dump}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}model.joblib\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{joblib}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.joblib\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} ONNX (scikit\PYGZhy{}learn) \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{initial\PYGZus{}type} \PYG{o}{=} \PYG{p}{[(}\PYG{l+s+s2}{\PYGZdq{}features\PYGZdq{}}\PYG{p}{,} \PYG{n}{FloatTensorType}\PYG{p}{([}\PYG{k+kc}{None}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{]))]}
+\PYG{n}{onnx\PYGZus{}model} \PYG{o}{=} \PYG{n}{convert\PYGZus{}sklearn}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{n}{initial\PYGZus{}types}\PYG{o}{=}\PYG{n}{initial\PYGZus{}type}\PYG{p}{)}
+\PYG{n}{onnx}\PYG{o}{.}\PYG{n}{save}\PYG{p}{(}\PYG{n}{onnx\PYGZus{}model}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}model.onnx\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Inference ONNX}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{onnxruntime}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{ort}
+\PYG{n}{session} \PYG{o}{=} \PYG{n}{ort}\PYG{o}{.}\PYG{n}{InferenceSession}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.onnx\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{input\PYGZus{}name} \PYG{o}{=} \PYG{n}{session}\PYG{o}{.}\PYG{n}{get\PYGZus{}inputs}\PYG{p}{()[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{name}
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{session}\PYG{o}{.}\PYG{n}{run}\PYG{p}{(}\PYG{k+kc}{None}\PYG{p}{,} \PYG{p}{\PYGZob{}}\PYG{n}{input\PYGZus{}name}\PYG{p}{:} \PYG{n}{features}\PYG{o}{.}\PYG{n}{astype}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}float32\PYGZdq{}}\PYG{p}{)\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} TorchScript (PyTorch) \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{scripted\PYGZus{}model} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{jit}\PYG{o}{.}\PYG{n}{script}\PYG{p}{(}\PYG{n}{pytorch\PYGZus{}model}\PYG{p}{)}
+\PYG{n}{scripted\PYGZus{}model}\PYG{o}{.}\PYG{n}{save}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.pt\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{loaded} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{jit}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}model.pt\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{output} \PYG{o}{=} \PYG{n}{loaded}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{tensor}\PYG{p}{(}\PYG{n}{features}\PYG{p}{))}
+\end{MintedVerbatim}

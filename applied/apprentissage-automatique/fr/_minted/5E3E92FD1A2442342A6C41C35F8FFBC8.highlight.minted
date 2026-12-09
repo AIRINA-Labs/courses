@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.mixture}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{GaussianMixture}
+
+\PYG{n}{gmm} \PYG{o}{=} \PYG{n}{GaussianMixture}\PYG{p}{(}\PYG{n}{n\PYGZus{}components}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{,} \PYG{n}{covariance\PYGZus{}type}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}full\PYGZsq{}}\PYG{p}{,}
+                       \PYG{n}{n\PYGZus{}init}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{gmm}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\PYG{n}{labels\PYGZus{}gmm} \PYG{o}{=} \PYG{n}{gmm}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\PYG{n}{probs} \PYG{o}{=} \PYG{n}{gmm}\PYG{o}{.}\PYG{n}{predict\PYGZus{}proba}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} responsabilites gamma\PYGZus{}ik}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}BIC: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{gmm}\PYG{o}{.}\PYG{n}{bic}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}AIC: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{gmm}\PYG{o}{.}\PYG{n}{aic}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Poids: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{gmm}\PYG{o}{.}\PYG{n}{weights\PYGZus{}}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Selection du nombre de composantes par BIC}
+\PYG{n}{bics} \PYG{o}{=} \PYG{p}{[]}
+\PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{):}
+    \PYG{n}{g} \PYG{o}{=} \PYG{n}{GaussianMixture}\PYG{p}{(}\PYG{n}{n\PYGZus{}components}\PYG{o}{=}\PYG{n}{k}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+    \PYG{n}{g}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+    \PYG{n}{bics}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{g}\PYG{o}{.}\PYG{n}{bic}\PYG{p}{(}\PYG{n}{X}\PYG{p}{))}
+
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{figure}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{),} \PYG{n}{bics}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}go\PYGZhy{}\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{xlabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}K\PYGZsq{}}\PYG{p}{);} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{ylabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}BIC\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Selection par BIC\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}gmm\PYGZus{}bic.pdf\PYGZsq{}}\PYG{p}{)}
+\end{MintedVerbatim}

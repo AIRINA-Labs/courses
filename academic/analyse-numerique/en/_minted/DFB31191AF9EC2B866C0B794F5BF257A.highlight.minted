@@ -1,0 +1,68 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{euler\PYGZus{}explicit}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{n}{t0}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{y0}\PYG{p}{,} \PYG{n}{N}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Explicit Euler method.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{h} \PYG{o}{=} \PYG{p}{(}\PYG{n}{T} \PYG{o}{\PYGZhy{}} \PYG{n}{t0}\PYG{p}{)} \PYG{o}{/} \PYG{n}{N}
+    \PYG{n}{t} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{n}{t0}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{N} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{n}{y} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{N} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{atleast\PYGZus{}1d}\PYG{p}{(}\PYG{n}{y0}\PYG{p}{))))}
+    \PYG{n}{y}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{n}{y0}
+    \PYG{k}{for} \PYG{n}{n} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{N}\PYG{p}{):}
+        \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{=} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{+} \PYG{n}{h} \PYG{o}{*} \PYG{n}{f}\PYG{p}{(}\PYG{n}{t}\PYG{p}{[}\PYG{n}{n}\PYG{p}{],} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{])}
+    \PYG{k}{return} \PYG{n}{t}\PYG{p}{,} \PYG{n}{y}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{euler\PYGZus{}implicit}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{n}{jac}\PYG{p}{,} \PYG{n}{t0}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{y0}\PYG{p}{,} \PYG{n}{N}\PYG{p}{,} \PYG{n}{tol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}12}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Implicit Euler method (Newton iteration).\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{h} \PYG{o}{=} \PYG{p}{(}\PYG{n}{T} \PYG{o}{\PYGZhy{}} \PYG{n}{t0}\PYG{p}{)} \PYG{o}{/} \PYG{n}{N}
+    \PYG{n}{t} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{n}{t0}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{N} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{n}{d} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{atleast\PYGZus{}1d}\PYG{p}{(}\PYG{n}{y0}\PYG{p}{))}
+    \PYG{n}{y} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{N} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{d}\PYG{p}{))}
+    \PYG{n}{y}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{n}{y0}
+    \PYG{k}{for} \PYG{n}{n} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{N}\PYG{p}{):}
+        \PYG{c+c1}{\PYGZsh{} Newton iteration: G(u) = u \PYGZhy{} y[n] \PYGZhy{} h*f(t[n+1], u) = 0}
+        \PYG{n}{u} \PYG{o}{=} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}  \PYG{c+c1}{\PYGZsh{} initial guess}
+        \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{50}\PYG{p}{):}
+            \PYG{n}{G} \PYG{o}{=} \PYG{n}{u} \PYG{o}{\PYGZhy{}} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{\PYGZhy{}} \PYG{n}{h} \PYG{o}{*} \PYG{n}{f}\PYG{p}{(}\PYG{n}{t}\PYG{p}{[}\PYG{n}{n}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{u}\PYG{p}{)}
+            \PYG{n}{dG} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{eye}\PYG{p}{(}\PYG{n}{d}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{h} \PYG{o}{*} \PYG{n}{jac}\PYG{p}{(}\PYG{n}{t}\PYG{p}{[}\PYG{n}{n}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{u}\PYG{p}{)}
+            \PYG{n}{delta} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{(}\PYG{n}{dG}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{n}{G}\PYG{p}{)}
+            \PYG{n}{u} \PYG{o}{+=} \PYG{n}{delta}
+            \PYG{k}{if} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{norm}\PYG{p}{(}\PYG{n}{delta}\PYG{p}{)} \PYG{o}{\PYGZlt{}} \PYG{n}{tol}\PYG{p}{:}
+                \PYG{k}{break}
+        \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{=} \PYG{n}{u}
+    \PYG{k}{return} \PYG{n}{t}\PYG{p}{,} \PYG{n}{y}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{rk4}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{n}{t0}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{y0}\PYG{p}{,} \PYG{n}{N}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Classical RK4 method.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{h} \PYG{o}{=} \PYG{p}{(}\PYG{n}{T} \PYG{o}{\PYGZhy{}} \PYG{n}{t0}\PYG{p}{)} \PYG{o}{/} \PYG{n}{N}
+    \PYG{n}{t} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{n}{t0}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{N} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{n}{y} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{N} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{atleast\PYGZus{}1d}\PYG{p}{(}\PYG{n}{y0}\PYG{p}{))))}
+    \PYG{n}{y}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{n}{y0}
+    \PYG{k}{for} \PYG{n}{n} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{N}\PYG{p}{):}
+        \PYG{n}{k1} \PYG{o}{=} \PYG{n}{f}\PYG{p}{(}\PYG{n}{t}\PYG{p}{[}\PYG{n}{n}\PYG{p}{],} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{])}
+        \PYG{n}{k2} \PYG{o}{=} \PYG{n}{f}\PYG{p}{(}\PYG{n}{t}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{+} \PYG{n}{h}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{+} \PYG{n}{h}\PYG{o}{/}\PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{k1}\PYG{p}{)}
+        \PYG{n}{k3} \PYG{o}{=} \PYG{n}{f}\PYG{p}{(}\PYG{n}{t}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{+} \PYG{n}{h}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{+} \PYG{n}{h}\PYG{o}{/}\PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{k2}\PYG{p}{)}
+        \PYG{n}{k4} \PYG{o}{=} \PYG{n}{f}\PYG{p}{(}\PYG{n}{t}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{+} \PYG{n}{h}\PYG{p}{,} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{+} \PYG{n}{h} \PYG{o}{*} \PYG{n}{k3}\PYG{p}{)}
+        \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{=} \PYG{n}{y}\PYG{p}{[}\PYG{n}{n}\PYG{p}{]} \PYG{o}{+} \PYG{p}{(}\PYG{n}{h}\PYG{o}{/}\PYG{l+m+mi}{6}\PYG{p}{)} \PYG{o}{*} \PYG{p}{(}\PYG{n}{k1} \PYG{o}{+} \PYG{l+m+mi}{2}\PYG{o}{*}\PYG{n}{k2} \PYG{o}{+} \PYG{l+m+mi}{2}\PYG{o}{*}\PYG{n}{k3} \PYG{o}{+} \PYG{n}{k4}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{t}\PYG{p}{,} \PYG{n}{y}
+
+\PYG{c+c1}{\PYGZsh{} Test: y\PYGZsq{} = \PYGZhy{}y, y(0) = 1}
+\PYG{n}{f} \PYG{o}{=} \PYG{k}{lambda} \PYG{n}{t}\PYG{p}{,} \PYG{n}{y}\PYG{p}{:} \PYG{o}{\PYGZhy{}}\PYG{n}{y}
+\PYG{n}{y0} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mf}{1.0}\PYG{p}{])}
+\PYG{n}{y\PYGZus{}exact} \PYG{o}{=} \PYG{k}{lambda} \PYG{n}{t}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{n}{t}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}N\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}5}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Euler\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}14}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}order\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}6}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZdq{}}
+      \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}RK4\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}14}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}order\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}6}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZdq{}} \PYG{o}{*} \PYG{l+m+mi}{50}\PYG{p}{)}
+\PYG{n}{err\PYGZus{}e\PYGZus{}prev} \PYG{o}{=} \PYG{n}{err\PYGZus{}r\PYGZus{}prev} \PYG{o}{=} \PYG{k+kc}{None}
+\PYG{k}{for} \PYG{n}{N} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{20}\PYG{p}{,} \PYG{l+m+mi}{40}\PYG{p}{,} \PYG{l+m+mi}{80}\PYG{p}{,} \PYG{l+m+mi}{160}\PYG{p}{,} \PYG{l+m+mi}{320}\PYG{p}{]:}
+    \PYG{n}{t\PYGZus{}e}\PYG{p}{,} \PYG{n}{y\PYGZus{}e} \PYG{o}{=} \PYG{n}{euler\PYGZus{}explicit}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{y0}\PYG{p}{,} \PYG{n}{N}\PYG{p}{)}
+    \PYG{n}{t\PYGZus{}r}\PYG{p}{,} \PYG{n}{y\PYGZus{}r} \PYG{o}{=} \PYG{n}{rk4}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{y0}\PYG{p}{,} \PYG{n}{N}\PYG{p}{)}
+    \PYG{n}{err\PYGZus{}e} \PYG{o}{=} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{y\PYGZus{}e}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{\PYGZhy{}} \PYG{n}{y\PYGZus{}exact}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{))}
+    \PYG{n}{err\PYGZus{}r} \PYG{o}{=} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{y\PYGZus{}r}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{\PYGZhy{}} \PYG{n}{y\PYGZus{}exact}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{))}
+    \PYG{n}{ord\PYGZus{}e} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{log2}\PYG{p}{(}\PYG{n}{err\PYGZus{}e\PYGZus{}prev}\PYG{o}{/}\PYG{n}{err\PYGZus{}e}\PYG{p}{)} \PYG{k}{if} \PYG{n}{err\PYGZus{}e\PYGZus{}prev} \PYG{k}{else} \PYG{n+nb}{float}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}nan\PYGZsq{}}\PYG{p}{)}
+    \PYG{n}{ord\PYGZus{}r} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{log2}\PYG{p}{(}\PYG{n}{err\PYGZus{}r\PYGZus{}prev}\PYG{o}{/}\PYG{n}{err\PYGZus{}r}\PYG{p}{)} \PYG{k}{if} \PYG{n}{err\PYGZus{}r\PYGZus{}prev} \PYG{k}{else} \PYG{n+nb}{float}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}nan\PYGZsq{}}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{N}\PYG{l+s+si}{:}\PYG{l+s+s2}{5d}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{err\PYGZus{}e}\PYG{l+s+si}{:}\PYG{l+s+s2}{14.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ord\PYGZus{}e}\PYG{l+s+si}{:}\PYG{l+s+s2}{6.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{err\PYGZus{}r}\PYG{l+s+si}{:}\PYG{l+s+s2}{14.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ord\PYGZus{}r}\PYG{l+s+si}{:}\PYG{l+s+s2}{6.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{err\PYGZus{}e\PYGZus{}prev}\PYG{p}{,} \PYG{n}{err\PYGZus{}r\PYGZus{}prev} \PYG{o}{=} \PYG{n}{err\PYGZus{}e}\PYG{p}{,} \PYG{n}{err\PYGZus{}r}
+\end{MintedVerbatim}

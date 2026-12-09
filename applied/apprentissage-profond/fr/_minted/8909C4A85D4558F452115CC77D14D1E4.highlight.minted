@@ -1,0 +1,139 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torchvision}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{datasets}\PYG{p}{,} \PYG{n}{transforms}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch.utils.data}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DataLoader}
+
+\PYG{c+c1}{\PYGZsh{} Hyperparametres}
+\PYG{n}{LATENT\PYGZus{}DIM} \PYG{o}{=} \PYG{l+m+mi}{100}
+\PYG{n}{IMG\PYGZus{}CHANNELS} \PYG{o}{=} \PYG{l+m+mi}{1}
+\PYG{n}{FEATURES\PYGZus{}G} \PYG{o}{=} \PYG{l+m+mi}{64}
+\PYG{n}{FEATURES\PYGZus{}D} \PYG{o}{=} \PYG{l+m+mi}{64}
+\PYG{n}{LR} \PYG{o}{=} \PYG{l+m+mf}{2e\PYGZhy{}4}
+\PYG{n}{BETAS} \PYG{o}{=} \PYG{p}{(}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mf}{0.999}\PYG{p}{)}
+\PYG{n}{BATCH\PYGZus{}SIZE} \PYG{o}{=} \PYG{l+m+mi}{128}
+\PYG{n}{NUM\PYGZus{}EPOCHS} \PYG{o}{=} \PYG{l+m+mi}{25}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{Generator}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Generateur DCGAN pour images 28x28.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{latent\PYGZus{}dim}\PYG{p}{,} \PYG{n}{features\PYGZus{}g}\PYG{p}{,} \PYG{n}{img\PYGZus{}channels}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{net} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{c+c1}{\PYGZsh{} Entree: (batch, latent\PYGZus{}dim, 1, 1)}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ConvTranspose2d}\PYG{p}{(}\PYG{n}{latent\PYGZus{}dim}\PYG{p}{,} \PYG{n}{features\PYGZus{}g} \PYG{o}{*} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,}
+                               \PYG{n}{bias}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{BatchNorm2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}g} \PYG{o}{*} \PYG{l+m+mi}{4}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(}\PYG{k+kc}{True}\PYG{p}{),}
+            \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} (batch, features\PYGZus{}g*4, 4, 4)}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ConvTranspose2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}g} \PYG{o}{*} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{n}{features\PYGZus{}g} \PYG{o}{*} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,}
+                               \PYG{n}{bias}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{BatchNorm2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}g} \PYG{o}{*} \PYG{l+m+mi}{2}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(}\PYG{k+kc}{True}\PYG{p}{),}
+            \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} (batch, features\PYGZus{}g*2, 7, 7)}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ConvTranspose2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}g} \PYG{o}{*} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{features\PYGZus{}g}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,}
+                               \PYG{n}{bias}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{BatchNorm2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}g}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(}\PYG{k+kc}{True}\PYG{p}{),}
+            \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} (batch, features\PYGZus{}g, 14, 14)}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ConvTranspose2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}g}\PYG{p}{,} \PYG{n}{img\PYGZus{}channels}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,}
+                               \PYG{n}{bias}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Tanh}\PYG{p}{(),}
+            \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} (batch, img\PYGZus{}channels, 28, 28)}
+        \PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{z}\PYG{p}{):}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{net}\PYG{p}{(}\PYG{n}{z}\PYG{p}{)}
+
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{Discriminator}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Discriminateur DCGAN pour images 28x28.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{img\PYGZus{}channels}\PYG{p}{,} \PYG{n}{features\PYGZus{}d}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{net} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{c+c1}{\PYGZsh{} Entree: (batch, img\PYGZus{}channels, 28, 28)}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{n}{img\PYGZus{}channels}\PYG{p}{,} \PYG{n}{features\PYGZus{}d}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{bias}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{LeakyReLU}\PYG{p}{(}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{inplace}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{),}
+            \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} (batch, features\PYGZus{}d, 14, 14)}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}d}\PYG{p}{,} \PYG{n}{features\PYGZus{}d} \PYG{o}{*} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{bias}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{BatchNorm2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}d} \PYG{o}{*} \PYG{l+m+mi}{2}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{LeakyReLU}\PYG{p}{(}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{inplace}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{),}
+            \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} (batch, features\PYGZus{}d*2, 7, 7)}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}d} \PYG{o}{*} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{features\PYGZus{}d} \PYG{o}{*} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{bias}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{BatchNorm2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}d} \PYG{o}{*} \PYG{l+m+mi}{4}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{LeakyReLU}\PYG{p}{(}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{inplace}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{),}
+            \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} (batch, features\PYGZus{}d*4, 4, 4)}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{n}{features\PYGZus{}d} \PYG{o}{*} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{bias}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sigmoid}\PYG{p}{(),}
+            \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} (batch, 1, 1, 1)}
+        \PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{):}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{net}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{o}{.}\PYG{n}{view}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{)}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{weights\PYGZus{}init}\PYG{p}{(}\PYG{n}{m}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Initialisation des poids selon les recommandations DCGAN.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{classname} \PYG{o}{=} \PYG{n}{m}\PYG{o}{.}\PYG{n+nv+vm}{\PYGZus{}\PYGZus{}class\PYGZus{}\PYGZus{}}\PYG{o}{.}\PYG{n+nv+vm}{\PYGZus{}\PYGZus{}name\PYGZus{}\PYGZus{}}
+    \PYG{k}{if} \PYG{l+s+s1}{\PYGZsq{}Conv\PYGZsq{}} \PYG{o+ow}{in} \PYG{n}{classname}\PYG{p}{:}
+        \PYG{n}{nn}\PYG{o}{.}\PYG{n}{init}\PYG{o}{.}\PYG{n}{normal\PYGZus{}}\PYG{p}{(}\PYG{n}{m}\PYG{o}{.}\PYG{n}{weight}\PYG{o}{.}\PYG{n}{data}\PYG{p}{,} \PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{l+m+mf}{0.02}\PYG{p}{)}
+    \PYG{k}{elif} \PYG{l+s+s1}{\PYGZsq{}BatchNorm\PYGZsq{}} \PYG{o+ow}{in} \PYG{n}{classname}\PYG{p}{:}
+        \PYG{n}{nn}\PYG{o}{.}\PYG{n}{init}\PYG{o}{.}\PYG{n}{normal\PYGZus{}}\PYG{p}{(}\PYG{n}{m}\PYG{o}{.}\PYG{n}{weight}\PYG{o}{.}\PYG{n}{data}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mf}{0.02}\PYG{p}{)}
+        \PYG{n}{nn}\PYG{o}{.}\PYG{n}{init}\PYG{o}{.}\PYG{n}{constant\PYGZus{}}\PYG{p}{(}\PYG{n}{m}\PYG{o}{.}\PYG{n}{bias}\PYG{o}{.}\PYG{n}{data}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{)}
+
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Preparation des donnees \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{transform} \PYG{o}{=} \PYG{n}{transforms}\PYG{o}{.}\PYG{n}{Compose}\PYG{p}{([}
+    \PYG{n}{transforms}\PYG{o}{.}\PYG{n}{ToTensor}\PYG{p}{(),}
+    \PYG{n}{transforms}\PYG{o}{.}\PYG{n}{Normalize}\PYG{p}{([}\PYG{l+m+mf}{0.5}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mf}{0.5}\PYG{p}{]),}  \PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZgt{} [\PYGZhy{}1, 1]}
+\PYG{p}{])}
+\PYG{n}{dataset} \PYG{o}{=} \PYG{n}{datasets}\PYG{o}{.}\PYG{n}{FashionMNIST}\PYG{p}{(}
+    \PYG{n}{root}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}./data\PYGZsq{}}\PYG{p}{,} \PYG{n}{train}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{download}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{transform}\PYG{o}{=}\PYG{n}{transform}
+\PYG{p}{)}
+\PYG{n}{dataloader} \PYG{o}{=} \PYG{n}{DataLoader}\PYG{p}{(}\PYG{n}{dataset}\PYG{p}{,} \PYG{n}{batch\PYGZus{}size}\PYG{o}{=}\PYG{n}{BATCH\PYGZus{}SIZE}\PYG{p}{,} \PYG{n}{shuffle}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,}
+                        \PYG{n}{num\PYGZus{}workers}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{drop\PYGZus{}last}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Initialisation \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{device} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{device}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}cuda\PYGZsq{}} \PYG{k}{if} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cuda}\PYG{o}{.}\PYG{n}{is\PYGZus{}available}\PYG{p}{()} \PYG{k}{else} \PYG{l+s+s1}{\PYGZsq{}cpu\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{G} \PYG{o}{=} \PYG{n}{Generator}\PYG{p}{(}\PYG{n}{LATENT\PYGZus{}DIM}\PYG{p}{,} \PYG{n}{FEATURES\PYGZus{}G}\PYG{p}{,} \PYG{n}{IMG\PYGZus{}CHANNELS}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+\PYG{n}{D} \PYG{o}{=} \PYG{n}{Discriminator}\PYG{p}{(}\PYG{n}{IMG\PYGZus{}CHANNELS}\PYG{p}{,} \PYG{n}{FEATURES\PYGZus{}D}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+\PYG{n}{G}\PYG{o}{.}\PYG{n}{apply}\PYG{p}{(}\PYG{n}{weights\PYGZus{}init}\PYG{p}{)}
+\PYG{n}{D}\PYG{o}{.}\PYG{n}{apply}\PYG{p}{(}\PYG{n}{weights\PYGZus{}init}\PYG{p}{)}
+
+\PYG{n}{opt\PYGZus{}G} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{G}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{LR}\PYG{p}{,} \PYG{n}{betas}\PYG{o}{=}\PYG{n}{BETAS}\PYG{p}{)}
+\PYG{n}{opt\PYGZus{}D} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{D}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{LR}\PYG{p}{,} \PYG{n}{betas}\PYG{o}{=}\PYG{n}{BETAS}\PYG{p}{)}
+\PYG{n}{criterion} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{BCELoss}\PYG{p}{()}
+
+\PYG{n}{fixed\PYGZus{}noise} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{n}{LATENT\PYGZus{}DIM}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{device}\PYG{o}{=}\PYG{n}{device}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Boucle d\PYGZsq{}entrainement \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{NUM\PYGZus{}EPOCHS}\PYG{p}{):}
+    \PYG{k}{for} \PYG{n}{i}\PYG{p}{,} \PYG{p}{(}\PYG{n}{real\PYGZus{}imgs}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{)} \PYG{o+ow}{in} \PYG{n+nb}{enumerate}\PYG{p}{(}\PYG{n}{dataloader}\PYG{p}{):}
+        \PYG{n}{real\PYGZus{}imgs} \PYG{o}{=} \PYG{n}{real\PYGZus{}imgs}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+        \PYG{n}{batch\PYGZus{}size} \PYG{o}{=} \PYG{n}{real\PYGZus{}imgs}\PYG{o}{.}\PYG{n}{size}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)}
+        \PYG{n}{real\PYGZus{}labels} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{batch\PYGZus{}size}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{device}\PYG{o}{=}\PYG{n}{device}\PYG{p}{)}
+        \PYG{n}{fake\PYGZus{}labels} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{batch\PYGZus{}size}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{device}\PYG{o}{=}\PYG{n}{device}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} (1) Mise a jour du discriminateur}
+        \PYG{n}{noise} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{batch\PYGZus{}size}\PYG{p}{,} \PYG{n}{LATENT\PYGZus{}DIM}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{device}\PYG{o}{=}\PYG{n}{device}\PYG{p}{)}
+        \PYG{n}{fake\PYGZus{}imgs} \PYG{o}{=} \PYG{n}{G}\PYG{p}{(}\PYG{n}{noise}\PYG{p}{)}\PYG{o}{.}\PYG{n}{detach}\PYG{p}{()}
+
+        \PYG{n}{loss\PYGZus{}D\PYGZus{}real} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{D}\PYG{p}{(}\PYG{n}{real\PYGZus{}imgs}\PYG{p}{),} \PYG{n}{real\PYGZus{}labels}\PYG{p}{)}
+        \PYG{n}{loss\PYGZus{}D\PYGZus{}fake} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{D}\PYG{p}{(}\PYG{n}{fake\PYGZus{}imgs}\PYG{p}{),} \PYG{n}{fake\PYGZus{}labels}\PYG{p}{)}
+        \PYG{n}{loss\PYGZus{}D} \PYG{o}{=} \PYG{n}{loss\PYGZus{}D\PYGZus{}real} \PYG{o}{+} \PYG{n}{loss\PYGZus{}D\PYGZus{}fake}
+
+        \PYG{n}{opt\PYGZus{}D}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{loss\PYGZus{}D}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{opt\PYGZus{}D}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} (2) Mise a jour du generateur}
+        \PYG{n}{noise} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{batch\PYGZus{}size}\PYG{p}{,} \PYG{n}{LATENT\PYGZus{}DIM}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{device}\PYG{o}{=}\PYG{n}{device}\PYG{p}{)}
+        \PYG{n}{fake\PYGZus{}imgs} \PYG{o}{=} \PYG{n}{G}\PYG{p}{(}\PYG{n}{noise}\PYG{p}{)}
+        \PYG{n}{loss\PYGZus{}G} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{D}\PYG{p}{(}\PYG{n}{fake\PYGZus{}imgs}\PYG{p}{),} \PYG{n}{real\PYGZus{}labels}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} non\PYGZhy{}saturating}
+
+        \PYG{n}{opt\PYGZus{}G}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{loss\PYGZus{}G}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{opt\PYGZus{}G}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Epoch [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{epoch}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{/}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{NUM\PYGZus{}EPOCHS}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]  \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Loss\PYGZus{}D: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{loss\PYGZus{}D}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{  Loss\PYGZus{}G: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{loss\PYGZus{}G}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

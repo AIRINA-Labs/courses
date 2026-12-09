@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} WHO GHO: Estimated malaria incidence (per 1000 population at risk)}
+\PYG{n}{url} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}https://apps.who.int/gho/athena/api/GHO/MALARIA\PYGZus{}INCIDENCE?format=csv\PYGZdq{}}
+\PYG{n}{malaria} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{malaria}\PYG{o}{.}\PYG{n}{columns}\PYG{o}{.}\PYG{n}{tolist}\PYG{p}{())}
+\PYG{n}{malaria}\PYG{o}{.}\PYG{n}{head}\PYG{p}{()}
+\end{MintedVerbatim}

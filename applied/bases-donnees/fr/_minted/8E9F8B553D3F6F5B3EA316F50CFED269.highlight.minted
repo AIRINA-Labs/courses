@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{WITH}\PYG{+w}{ }\PYG{n}{Moyennes}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{id\PYGZus{}etudiant}\PYG{p}{,}\PYG{+w}{ }\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{note}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{moy}
+\PYG{+w}{    }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Inscriptions}
+\PYG{+w}{    }\PYG{k}{GROUP}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{id\PYGZus{}etudiant}
+\PYG{p}{)}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{m}\PYG{p}{.}\PYG{n}{moy}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{n}{e}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Moyennes}\PYG{+w}{ }\PYG{n}{m}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{m}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{m}\PYG{p}{.}\PYG{n}{moy}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mi}{14}
+\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{m}\PYG{p}{.}\PYG{n}{moy}\PYG{+w}{ }\PYG{k}{DESC}\PYG{p}{;}
+\end{MintedVerbatim}

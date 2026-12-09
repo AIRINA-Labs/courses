@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Drift tests for CI pipeline.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.test\PYGZus{}suite}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TestSuite}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.tests}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{TestShareOfDriftedColumns}\PYG{p}{,}
+    \PYG{n}{TestColumnDrift}\PYG{p}{,}
+    \PYG{n}{TestMeanInNSigmas}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{n}{suite} \PYG{o}{=} \PYG{n}{TestSuite}\PYG{p}{(}\PYG{n}{tests}\PYG{o}{=}\PYG{p}{[}
+    \PYG{n}{TestShareOfDriftedColumns}\PYG{p}{(}\PYG{n}{lt}\PYG{o}{=}\PYG{l+m+mf}{0.3}\PYG{p}{),}  \PYG{c+c1}{\PYGZsh{} \PYGZlt{} 30\PYGZpc{} drifted}
+    \PYG{n}{TestColumnDrift}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}1\PYGZdq{}}\PYG{p}{),}
+    \PYG{n}{TestColumnDrift}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}2\PYGZdq{}}\PYG{p}{),}
+    \PYG{n}{TestMeanInNSigmas}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}1\PYGZdq{}}\PYG{p}{,} \PYG{n}{n}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{),}
+\PYG{p}{])}
+
+\PYG{n}{suite}\PYG{o}{.}\PYG{n}{run}\PYG{p}{(}\PYG{n}{reference\PYGZus{}data}\PYG{o}{=}\PYG{n}{reference}\PYG{p}{,} \PYG{n}{current\PYGZus{}data}\PYG{o}{=}\PYG{n}{current}\PYG{p}{,}
+          \PYG{n}{column\PYGZus{}mapping}\PYG{o}{=}\PYG{n}{column\PYGZus{}mapping}\PYG{p}{)}
+\PYG{n}{suite}\PYG{o}{.}\PYG{n}{save\PYGZus{}html}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}drift\PYGZus{}tests.html\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Use in CI: exit 1 if tests fail}
+\PYG{n}{test\PYGZus{}results} \PYG{o}{=} \PYG{n}{suite}\PYG{o}{.}\PYG{n}{as\PYGZus{}dict}\PYG{p}{()}
+\PYG{n}{all\PYGZus{}passed} \PYG{o}{=} \PYG{n+nb}{all}\PYG{p}{(}
+    \PYG{n}{t}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}status\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}SUCCESS\PYGZdq{}}
+    \PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n}{test\PYGZus{}results}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}tests\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{)}
+\PYG{k}{if} \PYG{o+ow}{not} \PYG{n}{all\PYGZus{}passed}\PYG{p}{:}
+    \PYG{k}{raise} \PYG{n+ne}{SystemExit}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Drift tests FAILED\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

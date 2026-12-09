@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Configurer le stockage distant}
+dvc\PYG{+w}{ }remote\PYG{+w}{ }add\PYG{+w}{ }\PYGZhy{}d\PYG{+w}{ }myremote\PYG{+w}{ }s3://mon\PYGZhy{}bucket/dvc\PYGZhy{}store
+git\PYG{+w}{ }add\PYG{+w}{ }.dvc/config
+git\PYG{+w}{ }commit\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Configurer le remote DVC\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} Suivre un jeu de donn\PYGZbs{}\PYGZsq{}ees}
+dvc\PYG{+w}{ }add\PYG{+w}{ }data/raw/dataset.csv
+git\PYG{+w}{ }add\PYG{+w}{ }data/raw/dataset.csv.dvc\PYG{+w}{ }data/raw/.gitignore
+git\PYG{+w}{ }commit\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Ajouter dataset v1\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} Envoyer les donn\PYGZbs{}\PYGZsq{}ees}
+dvc\PYG{+w}{ }push
+
+\PYG{c+c1}{\PYGZsh{} R\PYGZbs{}\PYGZsq{}ecup\PYGZbs{}\PYGZsq{}erer les donn\PYGZbs{}\PYGZsq{}ees (apr\PYGZbs{}`es un clone)}
+git\PYG{+w}{ }clone\PYG{+w}{ }\PYGZlt{}url\PYGZhy{}du\PYGZhy{}repo\PYGZgt{}
+dvc\PYG{+w}{ }pull
+\end{MintedVerbatim}

@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Cumulative \PYGZhy{}\PYGZgt{} daily new cases}
+\PYG{n}{daily} \PYG{o}{=} \PYG{n}{africa\PYGZus{}long}\PYG{o}{.}\PYG{n}{diff}\PYG{p}{()}\PYG{o}{.}\PYG{n}{clip}\PYG{p}{(}\PYG{n}{lower}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} 7\PYGZhy{}day rolling average}
+\PYG{n}{daily\PYGZus{}7d} \PYG{o}{=} \PYG{n}{daily}\PYG{o}{.}\PYG{n}{rolling}\PYG{p}{(}\PYG{l+m+mi}{7}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{14}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{country} \PYG{o+ow}{in} \PYG{n}{countries}\PYG{p}{:}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{daily\PYGZus{}7d}\PYG{o}{.}\PYG{n}{index}\PYG{p}{,} \PYG{n}{daily\PYGZus{}7d}\PYG{p}{[}\PYG{n}{country}\PYG{p}{],}
+            \PYG{n}{linewidth}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{n}{country}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}ylabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Daily new cases (7\PYGZhy{}day average)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}COVID\PYGZhy{}19 in 5 African countries\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\end{MintedVerbatim}

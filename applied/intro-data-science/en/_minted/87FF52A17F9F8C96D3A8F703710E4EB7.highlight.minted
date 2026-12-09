@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+MAE    | Linear Reg.: 0.5332 | Random Forest: 0.3276
+RMSE   | Linear Reg.: 0.7456 | Random Forest: 0.5012
+R2     | Linear Reg.: 0.5757 | Random Forest: 0.8083
+\end{MintedVerbatim}

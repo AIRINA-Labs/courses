@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{notes}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{c}\PYG{p}{(}\PYG{l+m}{12}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{15}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{8}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{14}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{16}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{11}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{13}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{9}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{17}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{10}\PYG{p}{)}
+
+\PYG{n+nf}{cat}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Moyenne     :\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n+nf}{mean}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{),}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}\PYGZbs{}n\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nf}{cat}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}M\PYGZbs{}\PYGZsq{}ediane    :\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n+nf}{median}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{),}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}\PYGZbs{}n\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nf}{cat}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}\PYGZbs{}\PYGZsq{}Ecart\PYGZhy{}type :\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n+nf}{sd}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{),}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}\PYGZbs{}n\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nf}{cat}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Variance    :\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n+nf}{var}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{),}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}\PYGZbs{}n\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nf}{cat}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Min / Max   :\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n+nf}{min}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{),}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}/\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n+nf}{max}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{),}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}\PYGZbs{}n\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} R\PYGZbs{}\PYGZsq{}esum\PYGZbs{}\PYGZsq{}e complet}
+\PYG{n+nf}{summary}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,143 @@
+\begin{theindex}
+
+  \item adjusted R-squared, \hyperpage{36}
+  \item alternative hypothesis, \hyperpage{23}
+  \item ANOVA, \hyperpage{36}
+
+  \indexspace
+
+  \item Bayes' theorem, \hyperpage{39}
+  \item Bayesian statistics, \hyperpage{39}
+  \item bias, \hyperpage{15}
+  \item boxplot, \hyperpage{3}
+
+  \indexspace
+
+  \item central limit theorem, \hyperpage{8}
+  \item chi-squared test, \hyperpage{28}
+  \item coefficient of variation, \hyperpage{2}
+  \item confidence interval, \hyperpage{19}
+  \item conjugate prior, \hyperpage{40}
+  \item consistency, \hyperpage{16}
+  \item correlation, \hyperpage{4}
+  \item covariance, \hyperpage{4}
+  \item Cram\'er--Rao, \hyperpage{16}
+
+  \indexspace
+
+  \item efficiency, \hyperpage{16}
+  \item empirical distribution function, \hyperpage{4}
+  \item estimator, \hyperpage{11}
+
+  \indexspace
+
+  \item $F$-test, \hyperpage{28}
+  \item Fisher information, \hyperpage{13}
+  \item Fisher--Neyman, \hyperpage{8}
+
+  \indexspace
+
+  \item Gauss--Markov, \hyperpage{32}
+  \item Glivenko--Cantelli, \hyperpage{9}
+
+  \indexspace
+
+  \item hat matrix, \hyperpage{35}
+  \item histogram, \hyperpage{3}
+
+  \indexspace
+
+  \item identifiability, \hyperpage{8}
+  \item interquartile range, \hyperpage{2}
+  \item invariance, \hyperpage{12}
+
+  \indexspace
+
+  \item KDE, \hyperpage{44}
+  \item kernel density estimation, \hyperpage{44}
+  \item Kolmogorov--Smirnov, \hyperpage{44}
+  \item Kruskal--Wallis, \hyperpage{44}
+  \item kurtosis, \hyperpage{3}
+
+  \indexspace
+
+  \item law of large numbers, \hyperpage{8}
+  \item Lehmann--Scheff\'e, \hyperpage{17}
+  \item likelihood ratio test, \hyperpage{24}
+  \item linear regression
+    \subitem multiple, \hyperpage{35}
+    \subitem simple, \hyperpage{31}
+
+  \indexspace
+
+  \item Mann--Whitney, \hyperpage{44}
+  \item maximum likelihood, \hyperpage{12}
+  \item mean, \hyperpage{2}
+  \item mean squared error, \hyperpage{16}
+  \item median, \hyperpage{2}
+  \item method of moments, \hyperpage{12}
+  \item MLE, \hyperpage{12}
+  \item mode, \hyperpage{2}
+  \item MSE, \hyperpage{16}
+
+  \indexspace
+
+  \item Neyman--Pearson, \hyperpage{24}
+  \item noninformative prior, \hyperpage{40}
+  \item null hypothesis, \hyperpage{23}
+
+  \indexspace
+
+  \item OLS, \hyperpage{31}
+
+  \indexspace
+
+  \item $p$-value, \hyperpage{24}
+  \item parametric model, \hyperpage{7}
+  \item pivotal quantity, \hyperpage{19}
+  \item population, \hyperpage{1}
+  \item power, \hyperpage{24}
+
+  \indexspace
+
+  \item $R^2$, \hyperpage{32}
+  \item random sample, \hyperpage{8}
+  \item range, \hyperpage{2}
+  \item Rao--Blackwell, \hyperpage{17}
+  \item residuals, \hyperpage{32}
+
+  \indexspace
+
+  \item sample, \hyperpage{1}
+  \item sign test, \hyperpage{44}
+  \item skewness, \hyperpage{3}
+  \item Spearman correlation, \hyperpage{45}
+  \item standard deviation, \hyperpage{2}
+  \item statistic, \hyperpage{8}
+  \item statistical model, \hyperpage{7}
+  \item sufficient statistic, \hyperpage{8}
+
+  \indexspace
+
+  \item $t$-test, \hyperpage{27}
+  \item Type I error, \hyperpage{24}
+  \item Type II error, \hyperpage{24}
+
+  \indexspace
+
+  \item variable
+    \subitem qualitative, \hyperpage{2}
+    \subitem quantitative, \hyperpage{2}
+  \item variance, \hyperpage{2}
+
+  \indexspace
+
+  \item Wilcoxon
+    \subitem signed-rank, \hyperpage{44}
+  \item Wilks, \hyperpage{24}
+
+  \indexspace
+
+  \item $z$-test, \hyperpage{27}
+
+\end{theindex}

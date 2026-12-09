@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Random forest}
+\PYG{n}{RandomForestClassifier}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@load}\PYG{+w}{ }\PYG{n}{RandomForestClassifier}\PYG{+w}{ }\PYG{n}{pkg}\PYG{o}{=}\PYG{n}{DecisionTree}
+\PYG{n}{rf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{RandomForestClassifier}\PYG{p}{(}\PYG{n}{n\PYGZus{}trees}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{max\PYGZus{}depth}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}
+\PYG{n}{mach\PYGZus{}rf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{machine}\PYG{p}{(}\PYG{n}{rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{)}
+\PYG{n}{fit!}\PYG{p}{(}\PYG{n}{mach\PYGZus{}rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rows}\PYG{o}{=}\PYG{n}{train}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}pred\PYGZus{}rf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{predict\PYGZus{}mode}\PYG{p}{(}\PYG{n}{mach\PYGZus{}rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rows}\PYG{o}{=}\PYG{n}{test}\PYG{p}{)}
+\PYG{n}{acc\PYGZus{}rf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{(}\PYG{n}{y\PYGZus{}pred\PYGZus{}rf}\PYG{+w}{ }\PYG{o}{.==}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{[}\PYG{n}{test}\PYG{p}{])}\PYG{+w}{ }\PYG{o}{/}\PYG{+w}{ }\PYG{n}{length}\PYG{p}{(}\PYG{n}{test}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Random forest accuracy: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{round}\PYG{p}{(}\PYG{n}{acc\PYGZus{}rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{digits}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{))}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

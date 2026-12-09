@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n+nt}{model\PYGZus{}card}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{model\PYGZus{}details}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}sentiment\PYGZhy{}classifier\PYGZhy{}v2\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{version}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}2.1.0\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{architecture}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}BERT\PYGZhy{}base}\PYG{n+nv}{ }\PYG{l+s}{fine\PYGZhy{}tuned\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{parameters}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{110\PYGZus{}000\PYGZus{}000}
+\PYG{+w}{    }\PYG{n+nt}{license}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Apache\PYGZhy{}2.0\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{training\PYGZus{}date}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}2025\PYGZhy{}01\PYGZhy{}15\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{training\PYGZus{}cost}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}8}\PYG{n+nv}{ }\PYG{l+s}{GPU\PYGZhy{}hours}\PYG{n+nv}{ }\PYG{l+s}{(A100)\PYGZdq{}}
+
+\PYG{+w}{  }\PYG{n+nt}{intended\PYGZus{}use}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{primary}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Sentiment}\PYG{n+nv}{ }\PYG{l+s}{analysis}\PYG{n+nv}{ }\PYG{l+s}{of}\PYG{n+nv}{ }\PYG{l+s}{product}\PYG{n+nv}{ }\PYG{l+s}{reviews\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{out\PYGZus{}of\PYGZus{}scope}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Medical}\PYG{n+nv}{ }\PYG{l+s}{text,}\PYG{n+nv}{ }\PYG{l+s}{legal}\PYG{n+nv}{ }\PYG{l+s}{documents\PYGZdq{}}
+
+\PYG{+w}{  }\PYG{n+nt}{metrics}\PYG{p}{:}
+\PYG{+w}{    }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}F1\PYGZhy{}score}\PYG{n+nv}{ }\PYG{l+s}{(macro)\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nt}{value}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{0.892}
+\PYG{+w}{      }\PYG{n+nt}{confidence\PYGZus{}interval}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{[}\PYG{n+nv}{0.885}\PYG{p+pIndicator}{,}\PYG{+w}{ }\PYG{n+nv}{0.899}\PYG{p+pIndicator}{]}
+\PYG{+w}{    }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Accuracy\PYGZdq{}}
+\PYG{+w}{      }\PYG{n+nt}{value}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{0.904}
+
+\PYG{+w}{  }\PYG{n+nt}{training\PYGZus{}data}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{name}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Amazon}\PYG{n+nv}{ }\PYG{l+s}{Reviews}\PYG{n+nv}{ }\PYG{l+s}{(2023)\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{size}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}3.6M}\PYG{n+nv}{ }\PYG{l+s}{reviews\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{preprocessing}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Lowercased,}\PYG{n+nv}{ }\PYG{l+s}{truncated}\PYG{n+nv}{ }\PYG{l+s}{to}\PYG{n+nv}{ }\PYG{l+s}{512}\PYG{n+nv}{ }\PYG{l+s}{tokens\PYGZdq{}}
+
+\PYG{+w}{  }\PYG{n+nt}{ethical\PYGZus{}considerations}\PYG{p}{:}
+\PYG{+w}{    }\PYG{n+nt}{bias}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Lower}\PYG{n+nv}{ }\PYG{l+s}{performance}\PYG{n+nv}{ }\PYG{l+s}{on}\PYG{n+nv}{ }\PYG{l+s}{non\PYGZhy{}English}\PYG{n+nv}{ }\PYG{l+s}{reviews\PYGZdq{}}
+\PYG{+w}{    }\PYG{n+nt}{fairness\PYGZus{}evaluation}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Tested}\PYG{n+nv}{ }\PYG{l+s}{across}\PYG{n+nv}{ }\PYG{l+s}{5}\PYG{n+nv}{ }\PYG{l+s}{product}\PYG{n+nv}{ }\PYG{l+s}{categories\PYGZdq{}}
+\end{MintedVerbatim}

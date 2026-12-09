@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{policy\PYGZus{}evaluation}\PYG{p}{(}\PYG{n}{P}\PYG{p}{,} \PYG{n}{R}\PYG{p}{,} \PYG{n}{pi}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,} \PYG{n}{theta}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}8}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{l+s+sd}{    Iterative policy evaluation.}
+\PYG{l+s+sd}{    P: transition matrix (nS, nA, nS)}
+\PYG{l+s+sd}{    R: reward matrix (nS, nA, nS)}
+\PYG{l+s+sd}{    pi: deterministic policy (nS,) \PYGZhy{}\PYGZgt{} action indices}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{nS} \PYG{o}{=} \PYG{n}{P}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{n}{V} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{nS}\PYG{p}{)}
+
+    \PYG{k}{while} \PYG{k+kc}{True}\PYG{p}{:}
+        \PYG{n}{delta} \PYG{o}{=} \PYG{l+m+mf}{0.0}
+        \PYG{k}{for} \PYG{n}{s} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{nS}\PYG{p}{):}
+            \PYG{n}{a} \PYG{o}{=} \PYG{n}{pi}\PYG{p}{[}\PYG{n}{s}\PYG{p}{]}
+            \PYG{n}{v} \PYG{o}{=} \PYG{n}{V}\PYG{p}{[}\PYG{n}{s}\PYG{p}{]}
+            \PYG{n}{V}\PYG{p}{[}\PYG{n}{s}\PYG{p}{]} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{P}\PYG{p}{[}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{p}{:]} \PYG{o}{*} \PYG{p}{(}\PYG{n}{R}\PYG{p}{[}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{p}{:]} \PYG{o}{+} \PYG{n}{gamma} \PYG{o}{*} \PYG{n}{V}\PYG{p}{))}
+            \PYG{n}{delta} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{delta}\PYG{p}{,} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{v} \PYG{o}{\PYGZhy{}} \PYG{n}{V}\PYG{p}{[}\PYG{n}{s}\PYG{p}{]))}
+        \PYG{k}{if} \PYG{n}{delta} \PYG{o}{\PYGZlt{}} \PYG{n}{theta}\PYG{p}{:}
+            \PYG{k}{break}
+    \PYG{k}{return} \PYG{n}{V}
+\end{MintedVerbatim}

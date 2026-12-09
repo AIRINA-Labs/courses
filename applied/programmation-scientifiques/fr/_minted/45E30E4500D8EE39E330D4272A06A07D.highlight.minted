@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Erreur de syntaxe : parenthèse oubliée}
+\PYG{c+c1}{\PYGZsh{} print(\PYGZdq{}Bonjour\PYGZdq{}}
+\PYG{c+c1}{\PYGZsh{} SyntaxError: \PYGZsq{}(\PYGZsq{} was never closed}
+
+\PYG{c+c1}{\PYGZsh{} Erreur de nom : variable non définie}
+\PYG{c+c1}{\PYGZsh{} print(x)}
+\PYG{c+c1}{\PYGZsh{} NameError: name \PYGZsq{}x\PYGZsq{} is not defined}
+
+\PYG{c+c1}{\PYGZsh{} Erreur de type : opération impossible}
+\PYG{c+c1}{\PYGZsh{} \PYGZdq{}abc\PYGZdq{} + 5}
+\PYG{c+c1}{\PYGZsh{} TypeError: can only concatenate str to str}
+
+\PYG{c+c1}{\PYGZsh{} Division par zéro}
+\PYG{c+c1}{\PYGZsh{} 10 / 0}
+\PYG{c+c1}{\PYGZsh{} ZeroDivisionError: division by zero}
+\end{MintedVerbatim}

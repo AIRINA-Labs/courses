@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+capstone\PYGZus{}project/
+    data/raw/
+    data/cleaned/
+    notebooks/
+    figures/
+    report.pdf
+\end{MintedVerbatim}

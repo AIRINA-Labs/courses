@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Covering} \PYG{n}{index}\PYG{p}{:} \PYG{n+nb}{all} \PYG{n}{columns} \PYG{o+ow}{in} \PYG{n}{the} \PYG{n}{query} \PYG{n}{are} \PYG{o+ow}{in} \PYG{n}{the} \PYG{n}{index}
+\PYG{n}{CREATE} \PYG{n}{INDEX} \PYG{n}{idx\PYGZus{}covering} \PYG{n}{ON} \PYG{n}{orders} \PYG{p}{(}\PYG{n}{customer\PYGZus{}id}\PYG{p}{,} \PYG{n}{order\PYGZus{}date}\PYG{p}{)}
+    \PYG{n}{INCLUDE} \PYG{p}{(}\PYG{n}{amount}\PYG{p}{);}
+
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{The} \PYG{n}{following} \PYG{n}{query} \PYG{n}{can} \PYG{n}{be} \PYG{n}{satisfied} \PYG{n}{without} \PYG{n}{accessing} \PYG{n}{the} \PYG{n}{table}
+\PYG{n}{SELECT} \PYG{n}{order\PYGZus{}date}\PYG{p}{,} \PYG{n}{amount}
+\PYG{n}{FROM} \PYG{n}{orders}
+\PYG{n}{WHERE} \PYG{n}{customer\PYGZus{}id} \PYG{o}{=} \PYG{l+m+mi}{42}
+\PYG{n}{ORDER} \PYG{n}{BY} \PYG{n}{order\PYGZus{}date} \PYG{n}{DESC}\PYG{p}{;}
+\end{MintedVerbatim}

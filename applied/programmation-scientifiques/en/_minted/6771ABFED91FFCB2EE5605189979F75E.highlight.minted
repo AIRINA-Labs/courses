@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} This is a comment — Python ignores it}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+m+mi}{2} \PYG{o}{+} \PYG{l+m+mi}{3}\PYG{p}{)}   \PYG{c+c1}{\PYGZsh{} You can comment at end of line}
+
+\PYG{c+c1}{\PYGZsh{} Speed of light in m/s}
+\PYG{n}{c} \PYG{o}{=} \PYG{l+m+mi}{299792458}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Speed of light: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{c}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ m/s\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

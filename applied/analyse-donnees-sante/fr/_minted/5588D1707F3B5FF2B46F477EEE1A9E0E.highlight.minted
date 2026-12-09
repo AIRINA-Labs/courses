@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Definir les variables et la cible}
+\PYG{n}{feature\PYGZus{}cols} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}cp\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}trestbps\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}chol\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}fbs\PYGZdq{}}\PYG{p}{,}
+                \PYG{l+s+s2}{\PYGZdq{}restecg\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}thalach\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}exang\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}oldpeak\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}slope\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}ca\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}thal\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{heart}\PYG{p}{[}\PYG{n}{feature\PYGZus{}cols}\PYG{p}{]}
+\PYG{n}{y} \PYG{o}{=} \PYG{n}{heart}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}target\PYGZdq{}}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Separation 70/30 (stratifiee pour preserver l\PYGZsq{}equilibre des classes)}
+\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{X\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}test} \PYG{o}{=} \PYG{n}{train\PYGZus{}test\PYGZus{}split}\PYG{p}{(}
+    \PYG{n}{X}\PYG{p}{,} \PYG{n}{y}\PYG{p}{,} \PYG{n}{test\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{,} \PYG{n}{stratify}\PYG{o}{=}\PYG{n}{y}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Ensemble d\PYGZsq{}entrainement : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{X\PYGZus{}train}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ patients\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Ensemble de test :        }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{X\PYGZus{}test}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ patients\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Prevalence entrainement : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{y\PYGZus{}train}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Prevalence test :         }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{y\PYGZus{}test}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

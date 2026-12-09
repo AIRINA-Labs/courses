@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} 1. Does the fare differ by class? (ANOVA)}
+\PYG{n}{groups\PYGZus{}fare} \PYG{o}{=} \PYG{p}{[}\PYG{n}{titanic}\PYG{p}{[}\PYG{n}{titanic}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}pclass\PYGZsq{}}\PYG{p}{]} \PYG{o}{==} \PYG{n}{c}\PYG{p}{][}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{]}
+                \PYG{k}{for} \PYG{n}{c} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{]]}
+\PYG{n}{f}\PYG{p}{,} \PYG{n}{p} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{f\PYGZus{}oneway}\PYG{p}{(}\PYG{o}{*}\PYG{n}{groups\PYGZus{}fare}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ANOVA fare \PYGZti{} class: F=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} 2. Survival vs class? (Chi\PYGZhy{}squared)}
+\PYG{n}{ct2} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{crosstab}\PYG{p}{(}\PYG{n}{titanic}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}pclass\PYGZsq{}}\PYG{p}{],} \PYG{n}{titanic}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}survived\PYGZsq{}}\PYG{p}{])}
+\PYG{n}{chi2}\PYG{p}{,} \PYG{n}{p2}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{chi2\PYGZus{}contingency}\PYG{p}{(}\PYG{n}{ct2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Chi2 survival \PYGZti{} class: chi2=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{chi2}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p2}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} 3. Correlation age\PYGZhy{}fare}
+\PYG{n}{age\PYGZus{}clean} \PYG{o}{=} \PYG{n}{titanic}\PYG{o}{.}\PYG{n}{dropna}\PYG{p}{(}\PYG{n}{subset}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{])}
+\PYG{n}{r}\PYG{p}{,} \PYG{n}{p3} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{pearsonr}\PYG{p}{(}\PYG{n}{age\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{],} \PYG{n}{age\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{])}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Pearson age \PYGZti{} fare: r=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{r}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p3}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

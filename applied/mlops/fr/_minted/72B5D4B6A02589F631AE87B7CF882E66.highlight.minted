@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Pre\PYGZhy{}commit}
+pre\PYGZhy{}commit\PYG{+w}{ }install\PYG{+w}{          }\PYG{c+c1}{\PYGZsh{} Activer les hooks}
+pre\PYGZhy{}commit\PYG{+w}{ }run\PYG{+w}{ }\PYGZhy{}\PYGZhy{}all\PYGZhy{}files\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} Executer sur tout}
+
+\PYG{c+c1}{\PYGZsh{} DVC dans la CI}
+dvc\PYG{+w}{ }pull\PYG{+w}{                    }\PYG{c+c1}{\PYGZsh{} Telecharger les donnees}
+dvc\PYG{+w}{ }repro\PYG{+w}{                   }\PYG{c+c1}{\PYGZsh{} Reproduire le pipeline}
+dvc\PYG{+w}{ }metrics\PYG{+w}{ }diff\PYG{+w}{ }main\PYG{+w}{       }\PYG{c+c1}{\PYGZsh{} Comparer les metriques}
+
+\PYG{c+c1}{\PYGZsh{} GitHub Actions (debug local)}
+act\PYG{+w}{ }\PYGZhy{}j\PYG{+w}{ }\PYG{n+nb}{test}\PYG{+w}{                 }\PYG{c+c1}{\PYGZsh{} Executer un job localement}
+\end{MintedVerbatim}

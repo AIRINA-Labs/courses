@@ -1,0 +1,89 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} scripts/validate\PYGZus{}model.py}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{argparse}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{json}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{sys}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{pathlib}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Path}
+
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{joblib}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{,} \PYG{n}{f1\PYGZus{}score}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{load\PYGZus{}metrics}\PYG{p}{(}\PYG{n}{path}\PYG{p}{:} \PYG{n+nb}{str} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}metrics.json\PYGZdq{}}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{dict}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Charge les metriques du modele entraine.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{with} \PYG{n+nb}{open}\PYG{p}{(}\PYG{n}{path}\PYG{p}{)} \PYG{k}{as} \PYG{n}{f}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n}{json}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{n}{f}\PYG{p}{)}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{check\PYGZus{}performance}\PYG{p}{(}\PYG{n}{metrics}\PYG{p}{:} \PYG{n+nb}{dict}\PYG{p}{,} \PYG{n}{min\PYGZus{}accuracy}\PYG{p}{:} \PYG{n+nb}{float}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{bool}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Verifie que les metriques depassent les seuils.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{accuracy} \PYG{o}{=} \PYG{n}{metrics}\PYG{o}{.}\PYG{n}{get}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{0.0}\PYG{p}{)}
+    \PYG{k}{if} \PYG{n}{accuracy} \PYG{o}{\PYGZlt{}} \PYG{n}{min\PYGZus{}accuracy}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ECHEC: accuracy=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{accuracy}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZlt{} }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{min\PYGZus{}accuracy}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+        \PYG{k}{return} \PYG{k+kc}{False}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}OK: accuracy=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{accuracy}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZgt{}= }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{min\PYGZus{}accuracy}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{return} \PYG{k+kc}{True}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{check\PYGZus{}data\PYGZus{}drift}\PYG{p}{(}
+    \PYG{n}{reference\PYGZus{}path}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{,} \PYG{n}{current\PYGZus{}path}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{,} \PYG{n}{threshold}\PYG{p}{:} \PYG{n+nb}{float} \PYG{o}{=} \PYG{l+m+mf}{0.05}
+\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{bool}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Detecte le drift via le test de Kolmogorov\PYGZhy{}Smirnov.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{ref} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{n}{reference\PYGZus{}path}\PYG{p}{)}
+    \PYG{n}{cur} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{n}{current\PYGZus{}path}\PYG{p}{)}
+
+    \PYG{n}{drift\PYGZus{}detected} \PYG{o}{=} \PYG{k+kc}{False}
+    \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{ref}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]):}
+        \PYG{n}{stat}\PYG{p}{,} \PYG{n}{p\PYGZus{}value} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{ks\PYGZus{}2samp}\PYG{p}{(}\PYG{n}{ref}\PYG{p}{[:,} \PYG{n}{i}\PYG{p}{],} \PYG{n}{cur}\PYG{p}{[:,} \PYG{n}{i}\PYG{p}{])}
+        \PYG{k}{if} \PYG{n}{p\PYGZus{}value} \PYG{o}{\PYGZlt{}} \PYG{n}{threshold}\PYG{p}{:}
+            \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}DRIFT feature }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{i}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: KS=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{stat}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+            \PYG{n}{drift\PYGZus{}detected} \PYG{o}{=} \PYG{k+kc}{True}
+
+    \PYG{k}{return} \PYG{o+ow}{not} \PYG{n}{drift\PYGZus{}detected}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{check\PYGZus{}latency}\PYG{p}{(}\PYG{n}{model\PYGZus{}path}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{,} \PYG{n}{sample\PYGZus{}path}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{,}
+                  \PYG{n}{max\PYGZus{}latency\PYGZus{}ms}\PYG{p}{:} \PYG{n+nb}{float}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{bool}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Verifie la latence d\PYGZsq{}inference.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{time}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{joblib}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{n}{model\PYGZus{}path}\PYG{p}{)}
+    \PYG{n}{sample} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{n}{sample\PYGZus{}path}\PYG{p}{)[:}\PYG{l+m+mi}{100}\PYG{p}{]}
+
+    \PYG{n}{start} \PYG{o}{=} \PYG{n}{time}\PYG{o}{.}\PYG{n}{perf\PYGZus{}counter}\PYG{p}{()}
+    \PYG{k}{for} \PYG{n}{x} \PYG{o+ow}{in} \PYG{n}{sample}\PYG{p}{:}
+        \PYG{n}{model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{x}\PYG{o}{.}\PYG{n}{reshape}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{))}
+    \PYG{n}{elapsed\PYGZus{}ms} \PYG{o}{=} \PYG{p}{(}\PYG{n}{time}\PYG{o}{.}\PYG{n}{perf\PYGZus{}counter}\PYG{p}{()} \PYG{o}{\PYGZhy{}} \PYG{n}{start}\PYG{p}{)} \PYG{o}{/} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{sample}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{1000}
+
+    \PYG{k}{if} \PYG{n}{elapsed\PYGZus{}ms} \PYG{o}{\PYGZgt{}} \PYG{n}{max\PYGZus{}latency\PYGZus{}ms}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ECHEC: latence=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{elapsed\PYGZus{}ms}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ms \PYGZgt{} }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{max\PYGZus{}latency\PYGZus{}ms}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ms\PYGZdq{}}\PYG{p}{)}
+        \PYG{k}{return} \PYG{k+kc}{False}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}OK: latence=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{elapsed\PYGZus{}ms}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ms \PYGZlt{}= }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{max\PYGZus{}latency\PYGZus{}ms}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ms\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{return} \PYG{k+kc}{True}
+
+
+\PYG{k}{if} \PYG{n+nv+vm}{\PYGZus{}\PYGZus{}name\PYGZus{}\PYGZus{}} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}\PYGZus{}\PYGZus{}main\PYGZus{}\PYGZus{}\PYGZdq{}}\PYG{p}{:}
+    \PYG{n}{parser} \PYG{o}{=} \PYG{n}{argparse}\PYG{o}{.}\PYG{n}{ArgumentParser}\PYG{p}{()}
+    \PYG{n}{parser}\PYG{o}{.}\PYG{n}{add\PYGZus{}argument}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}min\PYGZhy{}accuracy\PYGZdq{}}\PYG{p}{,} \PYG{n+nb}{type}\PYG{o}{=}\PYG{n+nb}{float}\PYG{p}{,} \PYG{n}{default}\PYG{o}{=}\PYG{l+m+mf}{0.85}\PYG{p}{)}
+    \PYG{n}{parser}\PYG{o}{.}\PYG{n}{add\PYGZus{}argument}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}max\PYGZhy{}latency\PYGZhy{}ms\PYGZdq{}}\PYG{p}{,} \PYG{n+nb}{type}\PYG{o}{=}\PYG{n+nb}{float}\PYG{p}{,} \PYG{n}{default}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{)}
+    \PYG{n}{parser}\PYG{o}{.}\PYG{n}{add\PYGZus{}argument}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}check\PYGZhy{}drift\PYGZdq{}}\PYG{p}{,} \PYG{n}{action}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}store\PYGZus{}true\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{args} \PYG{o}{=} \PYG{n}{parser}\PYG{o}{.}\PYG{n}{parse\PYGZus{}args}\PYG{p}{()}
+
+    \PYG{n}{metrics} \PYG{o}{=} \PYG{n}{load\PYGZus{}metrics}\PYG{p}{()}
+    \PYG{n}{checks} \PYG{o}{=} \PYG{p}{[}\PYG{n}{check\PYGZus{}performance}\PYG{p}{(}\PYG{n}{metrics}\PYG{p}{,} \PYG{n}{args}\PYG{o}{.}\PYG{n}{min\PYGZus{}accuracy}\PYG{p}{)]}
+
+    \PYG{k}{if} \PYG{n}{args}\PYG{o}{.}\PYG{n}{check\PYGZus{}drift}\PYG{p}{:}
+        \PYG{n}{checks}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{check\PYGZus{}data\PYGZus{}drift}\PYG{p}{(}
+            \PYG{l+s+s2}{\PYGZdq{}data/reference.npy\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}data/current.npy\PYGZdq{}}
+        \PYG{p}{))}
+
+    \PYG{n}{checks}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{check\PYGZus{}latency}\PYG{p}{(}
+        \PYG{l+s+s2}{\PYGZdq{}models/model.pkl\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}data/current.npy\PYGZdq{}}\PYG{p}{,} \PYG{n}{args}\PYG{o}{.}\PYG{n}{max\PYGZus{}latency\PYGZus{}ms}
+    \PYG{p}{))}
+
+    \PYG{k}{if} \PYG{o+ow}{not} \PYG{n+nb}{all}\PYG{p}{(}\PYG{n}{checks}\PYG{p}{):}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Validation ECHOUEE \PYGZhy{}\PYGZhy{} deploiement bloque.\PYGZdq{}}\PYG{p}{)}
+        \PYG{n}{sys}\PYG{o}{.}\PYG{n}{exit}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Validation REUSSIE \PYGZhy{}\PYGZhy{} pret pour le deploiement.\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

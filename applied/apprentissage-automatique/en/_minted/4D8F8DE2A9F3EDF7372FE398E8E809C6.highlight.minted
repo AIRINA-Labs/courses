@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{optuna}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{cross\PYGZus{}val\PYGZus{}score}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.ensemble}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{GradientBoostingClassifier}
+
+\PYG{n}{optuna}\PYG{o}{.}\PYG{n}{logging}\PYG{o}{.}\PYG{n}{set\PYGZus{}verbosity}\PYG{p}{(}\PYG{n}{optuna}\PYG{o}{.}\PYG{n}{logging}\PYG{o}{.}\PYG{n}{WARNING}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{objective}\PYG{p}{(}\PYG{n}{trial}\PYG{p}{):}
+    \PYG{n}{params} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}estimators\PYGZdq{}}\PYG{p}{:} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}int}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}estimators\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{500}\PYG{p}{),}
+        \PYG{l+s+s2}{\PYGZdq{}max\PYGZus{}depth\PYGZdq{}}\PYG{p}{:} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}int}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}max\PYGZus{}depth\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{),}
+        \PYG{l+s+s2}{\PYGZdq{}learning\PYGZus{}rate\PYGZdq{}}\PYG{p}{:} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}float}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}learning\PYGZus{}rate\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{l+m+mf}{0.3}\PYG{p}{,}
+                                              \PYG{n}{log}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{),}
+        \PYG{l+s+s2}{\PYGZdq{}subsample\PYGZdq{}}\PYG{p}{:} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}float}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}subsample\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{0.6}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{),}
+    \PYG{p}{\PYGZcb{}}
+    \PYG{n}{clf} \PYG{o}{=} \PYG{n}{GradientBoostingClassifier}\PYG{p}{(}\PYG{o}{**}\PYG{n}{params}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{cross\PYGZus{}val\PYGZus{}score}\PYG{p}{(}\PYG{n}{clf}\PYG{p}{,} \PYG{n}{X}\PYG{p}{,} \PYG{n}{y}\PYG{p}{,} \PYG{n}{cv}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{n}{scoring}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+
+\PYG{n}{study} \PYG{o}{=} \PYG{n}{optuna}\PYG{o}{.}\PYG{n}{create\PYGZus{}study}\PYG{p}{(}\PYG{n}{direction}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}maximize\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{study}\PYG{o}{.}\PYG{n}{optimize}\PYG{p}{(}\PYG{n}{objective}\PYG{p}{,} \PYG{n}{n\PYGZus{}trials}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Best accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{study}\PYG{o}{.}\PYG{n}{best\PYGZus{}value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Best params: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{study}\PYG{o}{.}\PYG{n}{best\PYGZus{}params}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

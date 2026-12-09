@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+// Creer des noeuds et des relations
+CREATE (a:Personne \PYGZob{}nom: \PYGZsq{}Alice\PYGZsq{}, age: 30\PYGZcb{})
+CREATE (b:Personne \PYGZob{}nom: \PYGZsq{}Bob\PYGZsq{}, age: 25\PYGZcb{})
+CREATE (a)\PYGZhy{}[:AMIS\PYGZus{}AVEC \PYGZob{}depuis: 2020\PYGZcb{}]\PYGZhy{}\PYGZgt{}(b)
+CREATE (a)\PYGZhy{}[:TRAVAILLE\PYGZus{}A]\PYGZhy{}\PYGZgt{}(:Entreprise \PYGZob{}nom: \PYGZsq{}TechCorp\PYGZsq{}\PYGZcb{})
+
+// Trouver les amis d\PYGZsq{}amis (distance 2)
+MATCH (p:Personne \PYGZob{}nom: \PYGZsq{}Alice\PYGZsq{}\PYGZcb{})\PYGZhy{}[:AMIS\PYGZus{}AVEC*2]\PYGZhy{}(fof)
+WHERE fof \PYGZlt{}\PYGZgt{} p
+RETURN DISTINCT fof.nom
+
+// Plus court chemin
+MATCH path = shortestPath(
+    (a:Personne \PYGZob{}nom: \PYGZsq{}Alice\PYGZsq{}\PYGZcb{})\PYGZhy{}[*..6]\PYGZhy{}(b:Personne \PYGZob{}nom: \PYGZsq{}Charlie\PYGZsq{}\PYGZcb{})
+)
+RETURN path
+\end{MintedVerbatim}

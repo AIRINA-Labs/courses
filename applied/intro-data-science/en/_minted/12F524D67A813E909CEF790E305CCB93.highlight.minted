@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Feature importances:
+  MedInc       0.5234 \PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}
+  AveOccup     0.1187 \PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}
+  Latitude     0.0923 \PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}
+  Longitude    0.0891 \PYGZsh{}\PYGZsh{}\PYGZsh{}\PYGZsh{}
+  HouseAge     0.0542 \PYGZsh{}\PYGZsh{}
+  AveRooms     0.0468 \PYGZsh{}\PYGZsh{}
+  Population   0.0402 \PYGZsh{}\PYGZsh{}
+  AveBedrms    0.0353 \PYGZsh{}
+\end{MintedVerbatim}

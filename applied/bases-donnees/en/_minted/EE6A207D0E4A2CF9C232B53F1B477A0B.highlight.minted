@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{p}{[}\PYG{k}{DISTINCT}\PYG{p}{]}\PYG{+w}{ }\PYG{n}{columns}
+\PYG{k}{FROM}\PYG{+w}{   }\PYG{n}{tables}
+\PYG{p}{[}\PYG{k}{WHERE}\PYG{+w}{  }\PYG{n}{condition}\PYG{p}{]}
+\PYG{p}{[}\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{k}{column}\PYG{+w}{ }\PYG{p}{[}\PYG{k}{ASC}\PYG{o}{|}\PYG{k}{DESC}\PYG{p}{]]}
+\PYG{p}{[}\PYG{k}{LIMIT}\PYG{+w}{  }\PYG{n}{n}\PYG{+w}{ }\PYG{p}{[}\PYG{k}{OFFSET}\PYG{+w}{ }\PYG{n}{m}\PYG{p}{]];}
+\end{MintedVerbatim}

@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Index} \PYG{n}{couvrant} \PYG{p}{:} \PYG{n}{toutes} \PYG{n}{les} \PYG{n}{colonnes} \PYG{n}{de} \PYG{n}{la} \PYG{n}{requete} \PYG{n}{sont} \PYG{n}{dans} \PYG{n}{l}\PYG{l+s+s1}{\PYGZsq{}index}
+\PYG{n}{CREATE} \PYG{n}{INDEX} \PYG{n}{idx\PYGZus{}covering} \PYG{n}{ON} \PYG{n}{commandes} \PYG{p}{(}\PYG{n}{client\PYGZus{}id}\PYG{p}{,} \PYG{n}{date\PYGZus{}commande}\PYG{p}{)}
+    \PYG{n}{INCLUDE} \PYG{p}{(}\PYG{n}{montant}\PYG{p}{);}
+
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{La} \PYG{n}{requete} \PYG{n}{suivante} \PYG{n}{peut} \PYG{n}{etre} \PYG{n}{satisfaite} \PYG{n}{sans} \PYG{n}{acceder} \PYG{n}{a} \PYG{n}{la} \PYG{n}{table}
+\PYG{n}{SELECT} \PYG{n}{date\PYGZus{}commande}\PYG{p}{,} \PYG{n}{montant}
+\PYG{n}{FROM} \PYG{n}{commandes}
+\PYG{n}{WHERE} \PYG{n}{client\PYGZus{}id} \PYG{o}{=} \PYG{l+m+mi}{42}
+\PYG{n}{ORDER} \PYG{n}{BY} \PYG{n}{date\PYGZus{}commande} \PYG{n}{DESC}\PYG{p}{;}
+\end{MintedVerbatim}

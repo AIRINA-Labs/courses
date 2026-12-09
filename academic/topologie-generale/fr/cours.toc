@@ -1,0 +1,147 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Préface}{8}{chapter*.2}%
+\contentsline {chapter}{Notations}{9}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Espaces topologiques --- Définitions et axiomes}{10}{chapter.1}%
+\contentsline {section}{Introduction}{10}{section*.4}%
+\contentsline {section}{\numberline {1.1}Définition d'un espace topologique}{10}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Exemples fondamentaux}{11}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Comparaison de topologies}{12}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Voisinages}{13}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Illustrations}{14}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Contre-exemple : intersection infinie d'ouverts}{15}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Exemples travaillés}{15}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exercices}{16}{section.1.8}%
+\contentsline {section}{Résumé du chapitre}{17}{section*.5}%
+\contentsline {chapter}{\numberline {2}Ouverts, fermés, intérieur, adhérence, frontière}{18}{chapter.2}%
+\contentsline {section}{Introduction}{18}{section*.6}%
+\contentsline {section}{\numberline {2.1}Ensembles fermés}{18}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Intérieur}{19}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Adhérence}{20}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Frontière}{21}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Ensemble dérivé, points isolés, ensembles denses}{22}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Axiomes de fermeture de Kuratowski}{23}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Théorème des 14 ensembles de Kuratowski}{24}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Illustrations}{25}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Contre-exemples}{26}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Exemples travaillés}{27}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercices}{28}{section.2.11}%
+\contentsline {section}{Résumé du chapitre}{29}{section*.7}%
+\contentsline {chapter}{\numberline {3}Bases et sous-bases, topologies engendrées}{30}{chapter.3}%
+\contentsline {section}{Introduction}{30}{section*.8}%
+\contentsline {section}{\numberline {3.1}Bases d'une topologie}{31}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Définition et premières propriétés}{31}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Conditions nécessaires et suffisantes}{31}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Sous-bases et topologies engendrées}{32}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Sous-base}{32}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Topologie engendrée comme intersection}{33}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Exemples de bases}{33}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Axiomes de dénombrabilité}{34}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Espaces premier et second dénombrable}{34}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Espaces séparables}{34}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Théorème de Lindelöf}{35}{subsection.3.4.3}%
+\contentsline {section}{\numberline {3.5}Espaces métriques et dénombrabilité}{35}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Contre-exemples}{36}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Exemples résolus}{36}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercices}{37}{section.3.8}%
+\contentsline {section}{Résumé du chapitre}{38}{section*.9}%
+\contentsline {chapter}{\numberline {4}Continuité, homéomorphismes, invariants topologiques}{39}{chapter.4}%
+\contentsline {section}{Introduction}{39}{section*.10}%
+\contentsline {section}{\numberline {4.1}Applications continues}{40}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Définition par image réciproque d'ouverts}{40}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Caractérisations équivalentes}{40}{subsection.4.1.2}%
+\contentsline {subsection}{\numberline {4.1.3}Composition}{41}{subsection.4.1.3}%
+\contentsline {section}{\numberline {4.2}Homéomorphismes}{41}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Définition}{41}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Applications ouvertes et fermées}{42}{subsection.4.2.2}%
+\contentsline {section}{\numberline {4.3}Le théorème compact-Hausdorff}{42}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Exemples d'homéomorphismes}{43}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Plongements topologiques}{43}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Lemme de recollement}{44}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Contre-exemples}{45}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Invariance du domaine}{45}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Exemples résolus}{45}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercices}{46}{section.4.10}%
+\contentsline {section}{Résumé du chapitre}{47}{section*.11}%
+\contentsline {chapter}{\numberline {5}Axiomes de séparation}{48}{chapter.5}%
+\contentsline {section}{Introduction}{48}{section*.12}%
+\contentsline {section}{\numberline {5.1}L'axiome $T_0$ (Kolmogorov)}{48}{section.5.1}%
+\contentsline {section}{\numberline {5.2}L'axiome $T_1$}{49}{section.5.2}%
+\contentsline {section}{\numberline {5.3}L'axiome $T_2$ (Hausdorff)}{50}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Espaces réguliers et axiome $T_3$}{51}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Espaces normaux et axiome $T_4$}{51}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Implications entre axiomes de séparation}{51}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Contre-exemples}{52}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Exemples résolus}{53}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercices}{54}{section.5.9}%
+\contentsline {section}{Résumé du chapitre}{54}{section*.13}%
+\contentsline {chapter}{\numberline {6}Compacité et théorème de Tychonoff}{56}{chapter.6}%
+\contentsline {section}{Introduction}{56}{section*.14}%
+\contentsline {section}{\numberline {6.1}Définition et premières propriétés}{56}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Propriété de l'intersection finie}{57}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Compacité et opérations topologiques}{57}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Compacité séquentielle et compacité par point d'accumulation}{58}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Théorème de la sous-base d'Alexander}{60}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Théorème de Tychonoff}{61}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Compactification}{62}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Contre-exemples}{63}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exemples résolus}{64}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercices}{65}{section.6.10}%
+\contentsline {section}{Résumé du chapitre}{66}{section*.15}%
+\contentsline {chapter}{\numberline {7}Connexité et connexité par arcs}{67}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Espaces connexes}{67}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Image continue d'un connexe}{68}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Composantes connexes}{69}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Connexité par arcs}{70}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Contre-exemple : la courbe du topologiste}{70}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Connexité locale}{71}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Produit d'espaces connexes}{72}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Exemples et illustrations}{73}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Exercices}{73}{section.7.9}%
+\contentsline {section}{Résumé du chapitre~7}{74}{section*.16}%
+\contentsline {chapter}{\numberline {8}Espaces produits et topologie quotient}{76}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Topologie produit : produits finis}{76}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Topologie produit : cas général}{77}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Propriété universelle de la topologie produit}{77}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Projections et lemme du tube}{78}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Topologie quotient}{78}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Propriété universelle de la topologie quotient}{79}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Composition d'applications quotient}{80}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exemples classiques de quotients}{80}{section.8.8}%
+\contentsline {section}{\numberline {8.9}La topologie boîte et ses défauts}{81}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Topologie somme (coproduit)}{82}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Exemples résolus}{83}{section.8.11}%
+\contentsline {section}{\numberline {8.12}Exercices}{83}{section.8.12}%
+\contentsline {section}{Résumé du chapitre~8}{84}{section*.17}%
+\contentsline {chapter}{\numberline {9}Lemme d'Urysohn et théorème d'extension de Tietze}{85}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Espaces complètement réguliers}{85}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Lemme d'Urysohn}{86}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Théorème d'extension de Tietze}{87}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Partitions de l'unité}{89}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Théorème de métrisation d'Urysohn}{90}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Un contre-exemple fondamental}{90}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exemples développés}{91}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercices}{91}{section.9.8}%
+\contentsline {section}{Résumé du chapitre~9}{92}{section*.19}%
+\contentsline {chapter}{\numberline {10}Aperçu sur la topologie algébrique}{93}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Homotopie de applications}{93}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Le groupe fondamental}{94}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Groupe fondamental du cercle}{95}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Espaces de revêtement}{95}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Théorème du point fixe de Brouwer en dimension $2$}{96}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Groupes d'homotopie supérieurs et homologie}{96}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Notes historiques}{97}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Exercices}{97}{section.10.8}%
+\contentsline {section}{Résumé du chapitre~10}{98}{section*.22}%
+\contentsline {chapter}{\numberline {A}Répertoire de contre-exemples}{101}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Droite de Sorgenfrey}{101}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Plan de Sorgenfrey}{101}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Topologie cofinie}{102}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Topologie codénombrable}{102}{section.A.4}%
+\contentsline {section}{\numberline {A.5}Espace de Sierpiński}{103}{section.A.5}%
+\contentsline {section}{\numberline {A.6}Ensemble de Cantor}{103}{section.A.6}%
+\contentsline {section}{\numberline {A.7}Courbe du topologiste (\textit {topologist's sine curve})}{103}{section.A.7}%
+\contentsline {section}{\numberline {A.8}Longue droite}{104}{section.A.8}%
+\contentsline {section}{\numberline {A.9}Droite à double origine (\textit {bug-eyed line})}{104}{section.A.9}%
+\contentsline {section}{\numberline {A.10}Topologie du point particulier}{104}{section.A.10}%
+\contentsline {section}{\numberline {A.11}Espace de Moore (plan de Niemytzki)}{105}{section.A.11}%
+\contentsline {section}{\numberline {A.12}Planche de Tychonoff}{105}{section.A.12}%

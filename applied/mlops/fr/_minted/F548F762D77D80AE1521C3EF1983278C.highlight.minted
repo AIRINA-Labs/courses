@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Se connecter}
+docker\PYG{+w}{ }login
+
+\PYG{c+c1}{\PYGZsh{} Taguer l\PYGZsq{}image}
+docker\PYG{+w}{ }tag\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml:v1.0\PYG{+w}{ }monuser/mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+
+\PYG{c+c1}{\PYGZsh{} Pousser l\PYGZsq{}image}
+docker\PYG{+w}{ }push\PYG{+w}{ }monuser/mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+
+\PYG{c+c1}{\PYGZsh{} Tirer l\PYGZsq{}image (sur une autre machine)}
+docker\PYG{+w}{ }pull\PYG{+w}{ }monuser/mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+\end{MintedVerbatim}

@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Supprimer les doublons exacts}
+\PYG{n}{patients\PYGZus{}clean} \PYG{o}{=} \PYG{n}{patients}\PYG{o}{.}\PYG{n}{drop\PYGZus{}duplicates}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Apres suppression des doublons exacts : }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{patients\PYGZus{}clean}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ lignes\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Ne garder que la premiere visite par patient}
+\PYG{n}{first\PYGZus{}visits} \PYG{o}{=} \PYG{n}{patients}\PYG{o}{.}\PYG{n}{drop\PYGZus{}duplicates}\PYG{p}{(}\PYG{n}{subset}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}patient\PYGZus{}id\PYGZdq{}}\PYG{p}{,} \PYG{n}{keep}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}first\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Premieres visites uniquement : }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{first\PYGZus{}visits}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ lignes\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Ne garder que la derniere visite par patient}
+\PYG{n}{last\PYGZus{}visits} \PYG{o}{=} \PYG{n}{patients}\PYG{o}{.}\PYG{n}{drop\PYGZus{}duplicates}\PYG{p}{(}\PYG{n}{subset}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}patient\PYGZus{}id\PYGZdq{}}\PYG{p}{,} \PYG{n}{keep}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}last\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

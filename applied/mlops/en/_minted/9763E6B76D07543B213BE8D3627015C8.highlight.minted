@@ -1,0 +1,36 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{} Stage 1: Builder \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{l+s}{python:3.11\PYGZhy{}slim}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{l+s}{builder}
+
+\PYG{k}{WORKDIR}\PYG{+w}{ }\PYG{l+s}{/build}
+\PYG{k}{COPY}\PYG{+w}{ }requirements.txt\PYG{+w}{ }.
+\PYG{k}{RUN}\PYG{+w}{ }pip\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}cache\PYGZhy{}dir\PYG{+w}{ }\PYGZhy{}\PYGZhy{}prefix\PYG{o}{=}/install\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYGZhy{}r\PYG{+w}{ }requirements.txt
+
+\PYG{c}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{} Stage 2: Training \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{l+s}{python:3.11\PYGZhy{}slim}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{l+s}{trainer}
+
+\PYG{k}{WORKDIR}\PYG{+w}{ }\PYG{l+s}{/app}
+\PYG{k}{COPY}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}from\PYG{o}{=}builder\PYG{+w}{ }/install\PYG{+w}{ }/usr/local
+\PYG{k}{COPY}\PYG{+w}{ }src/\PYG{+w}{ }./src/
+\PYG{k}{COPY}\PYG{+w}{ }configs/\PYG{+w}{ }./configs/
+\PYG{k}{COPY}\PYG{+w}{ }data/\PYG{+w}{ }./data/
+
+\PYG{k}{RUN}\PYG{+w}{ }python\PYG{+w}{ }src/train.py\PYG{+w}{ }\PYGZhy{}\PYGZhy{}config\PYG{+w}{ }configs/config.yaml
+
+\PYG{c}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{} Stage 3: Production \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{l+s}{python:3.11\PYGZhy{}slim}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{l+s}{production}
+
+\PYG{k}{RUN}\PYG{+w}{ }useradd\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }mluser
+\PYG{k}{WORKDIR}\PYG{+w}{ }\PYG{l+s}{/app}
+
+\PYG{k}{COPY}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}from\PYG{o}{=}builder\PYG{+w}{ }/install\PYG{+w}{ }/usr/local
+\PYG{k}{COPY}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}from\PYG{o}{=}trainer\PYG{+w}{ }/app/models/\PYG{+w}{ }./models/
+\PYG{k}{COPY}\PYG{+w}{ }src/api.py\PYG{+w}{ }./src/
+\PYG{k}{COPY}\PYG{+w}{ }src/predict.py\PYG{+w}{ }./src/
+
+\PYG{k}{USER}\PYG{+w}{ }\PYG{l+s}{mluser}
+\PYG{k}{EXPOSE}\PYG{+w}{ }\PYG{l+s}{8000}
+\PYG{k}{CMD}\PYG{+w}{ }\PYG{o}{[}\PYG{l+s+s2}{\PYGZdq{}uvicorn\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}src.api:app\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}host\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}0.0.0.0\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{     }\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}port\PYGZdq{}},\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}8000\PYGZdq{}}\PYG{o}{]}
+\end{MintedVerbatim}

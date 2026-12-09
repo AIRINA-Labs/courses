@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Construire une image}
+docker\PYG{+w}{ }build\PYG{+w}{ }\PYGZhy{}t\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml:v1.0\PYG{+w}{ }.
+
+\PYG{c+c1}{\PYGZsh{} Lancer un conteneur}
+docker\PYG{+w}{ }run\PYG{+w}{ }\PYGZhy{}\PYGZhy{}name\PYG{+w}{ }ml\PYGZhy{}train\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+
+\PYG{c+c1}{\PYGZsh{} Lancer en mode interactif}
+docker\PYG{+w}{ }run\PYG{+w}{ }\PYGZhy{}it\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml:v1.0\PYG{+w}{ }bash
+
+\PYG{c+c1}{\PYGZsh{} Lancer avec un volume (donnees persistantes)}
+docker\PYG{+w}{ }run\PYG{+w}{ }\PYGZhy{}v\PYG{+w}{ }\PYG{k}{\PYGZdl{}(}\PYG{n+nb}{pwd}\PYG{k}{)}/data:/app/data\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+
+\PYG{c+c1}{\PYGZsh{} Lancer avec GPU}
+docker\PYG{+w}{ }run\PYG{+w}{ }\PYGZhy{}\PYGZhy{}gpus\PYG{+w}{ }all\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+
+\PYG{c+c1}{\PYGZsh{} Lister les conteneurs}
+docker\PYG{+w}{ }ps\PYG{+w}{ }\PYGZhy{}a
+
+\PYG{c+c1}{\PYGZsh{} Voir les logs}
+docker\PYG{+w}{ }logs\PYG{+w}{ }ml\PYGZhy{}train
+
+\PYG{c+c1}{\PYGZsh{} Arreter et supprimer}
+docker\PYG{+w}{ }stop\PYG{+w}{ }ml\PYGZhy{}train\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }docker\PYG{+w}{ }rm\PYG{+w}{ }ml\PYGZhy{}train
+
+\PYG{c+c1}{\PYGZsh{} Lister et supprimer les images}
+docker\PYG{+w}{ }images
+docker\PYG{+w}{ }rmi\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+\end{MintedVerbatim}

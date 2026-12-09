@@ -1,0 +1,124 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Motivations et Vue d'Ensemble}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Le probl\`eme fondamental}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Limites des approches classiques}{6}{section.1.2}%
+\contentsline {section}{\numberline {1.3}La philosophie de la TDA}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Illustration visuelle : du nuage au complexe}{6}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Nombres de Betti : une premi\`ere intuition}{6}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Pipeline typique de la TDA}{7}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Aper\c {c}u des applications}{8}{section.1.7}%
+\contentsline {subsection}{\numberline {1.7.1}Biologie et m\'edecine}{8}{subsection.1.7.1}%
+\contentsline {subsection}{\numberline {1.7.2}Neurosciences}{8}{subsection.1.7.2}%
+\contentsline {subsection}{\numberline {1.7.3}Science des mat\'eriaux}{8}{subsection.1.7.3}%
+\contentsline {subsection}{\numberline {1.7.4}Donn\'ees temporelles et signaux}{9}{subsection.1.7.4}%
+\contentsline {section}{\numberline {1.8}Formalisme math\'ematique~: un premier aper\c {c}u}{9}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Pourquoi la topologie et pas seulement la g\'eom\'etrie~?}{9}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercices}{9}{section.1.10}%
+\contentsline {chapter}{\numberline {2}Complexes Simpliciaux et Homologie}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Simplexes}{11}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Complexes simpliciaux abstraits}{12}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Cha\^{\i }nes, bords et cycles}{12}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Homologie simpliciale}{13}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Calcul matriciel de l'homologie}{14}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Exemples de calcul}{15}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Homologie relative et suites exactes}{15}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Homologie avec GUDHI}{15}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Homologie r\'eduite et caract\'eristique d'Euler}{16}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Applications simpliciales et fonctorialit\'e}{16}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercices}{16}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Homologie Persistante}{19}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Filtrations}{19}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Homologie persistante~: d\'efinition}{20}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Le th\'eor\`eme de d\'ecomposition}{20}{section.3.3}%
+\contentsline {section}{\numberline {3.4}L'algorithme standard}{21}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Complexit\'e algorithmique}{22}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Homologie persistante avec Ripser}{22}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Homologie persistante avec GUDHI}{23}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Modules de persistance et repr\'esentations de carquois}{24}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Persistance \'etendue}{24}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Exercices}{24}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Codes-Barres et Diagrammes de Persistance}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Diagrammes de persistance}{27}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Codes-barres}{28}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Fonctions de Betti}{28}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Paysages de persistance}{29}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Images de persistance}{29}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Impl\'ementation des repr\'esentations}{29}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Entropie de persistance}{31}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Courbe de Betti}{31}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Silhouettes de persistance}{31}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Statistiques sur les diagrammes}{32}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Exercices}{32}{section.4.11}%
+\contentsline {chapter}{\numberline {5}Th\'eor\`emes de Stabilit\'e}{33}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Distances entre diagrammes~: rappels}{33}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Th\'eor\`eme de stabilit\'e bottleneck}{34}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Stabilit\'e pour les nuages de points}{34}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Stabilit\'e de Wasserstein}{35}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Stabilit\'e des repr\'esentations}{35}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Th\'eor\`eme de stabilit\'e g\'en\'eralis\'e}{35}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Applications de la stabilit\'e}{36}{section.5.7}%
+\contentsline {subsection}{\numberline {5.7.1}Inf\'erence topologique}{36}{subsection.5.7.1}%
+\contentsline {subsection}{\numberline {5.7.2}Robustesse au bruit}{36}{subsection.5.7.2}%
+\contentsline {section}{\numberline {5.8}D\'emonstration illustr\'ee}{36}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Limites de la stabilit\'e}{37}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Exercices}{37}{section.5.10}%
+\contentsline {chapter}{\numberline {6}Complexes de Vietoris-Rips, \v {C}ech et Alpha}{39}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Complexe de Vietoris--Rips}{39}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Complexe de \v {C}ech}{40}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Complexe Alpha}{40}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Construction en pratique}{41}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Rips clairsem\'e et variantes pond\'er\'ees}{42}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Complexes cubiques}{43}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Choix du complexe en pratique}{44}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Exercices}{44}{section.6.8}%
+\contentsline {chapter}{\numberline {7}L'Algorithme Mapper}{45}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Motivation}{45}{section.7.1}%
+\contentsline {section}{\numberline {7.2}L'algorithme Mapper}{46}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Choix des param\`etres}{46}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Fonction filtre}{46}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Recouvrement}{46}{subsection.7.3.2}%
+\contentsline {section}{\numberline {7.4}Impl\'ementation avec KeplerMapper}{47}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Mapper avec GUDHI}{48}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Fondements th\'eoriques}{49}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Mapper multidimensionnel}{49}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Applications c\'el\`ebres de Mapper}{50}{section.7.8}%
+\contentsline {subsection}{\numberline {7.8.1}Cancer du sein (Nicolau, Levine, Carlsson, 2011)}{50}{subsection.7.8.1}%
+\contentsline {subsection}{\numberline {7.8.2}Analyse des joueurs de basketball (Lum et al., 2013)}{50}{subsection.7.8.2}%
+\contentsline {subsection}{\numberline {7.8.3}Diabète de type 2 (Li et al., 2015)}{50}{subsection.7.8.3}%
+\contentsline {section}{\numberline {7.9}Coloration du graphe Mapper}{50}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Ball Mapper}{50}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Exercices}{51}{section.7.11}%
+\contentsline {chapter}{\numberline {8}Distances entre Diagrammes}{53}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Rappels sur les diagrammes de persistance}{53}{section.8.1}%
+\contentsline {section}{\numberline {8.2}La distance bottleneck}{54}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Les distances de Wasserstein}{54}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Le th\'eor\`eme de stabilit\'e}{55}{section.8.4}%
+\contentsline {section}{\numberline {8.5}La distance d'entrelacement}{55}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Stabilit\'e alg\'ebrique}{56}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Calcul pratique des distances}{56}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercices}{57}{section.8.8}%
+\contentsline {chapter}{\numberline {9}Apprentissage Machine avec la TDA}{59}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Paysages de persistance}{59}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Images de persistance}{60}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Silhouettes de persistance}{60}{section.9.3}%
+\contentsline {section}{\numberline {9.4}M\'ethodes \`a noyaux}{60}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Int\'egration dans un pipeline ML}{61}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Scikit-TDA et \'ecosyst\`eme logiciel}{62}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercices}{62}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Applications}{65}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Analyse de formes}{65}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Structure des prot\'eines}{66}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Analyse de s\'eries temporelles}{67}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Analyse d'images}{67}{section.10.4}%
+\contentsline {section}{\numberline {10.5}R\'eseaux de capteurs}{68}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Science des mat\'eriaux}{68}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercices}{68}{section.10.7}%
+\contentsline {chapter}{\numberline {11}TDA et Apprentissage Profond}{69}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Persistance diff\'erentiable}{69}{section.11.1}%
+\contentsline {section}{\numberline {11.2}PersLay~: couche de persistance g\'en\'erique}{70}{section.11.2}%
+\contentsline {section}{\numberline {11.3}R\'egularisation topologique}{70}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Auto-encodeurs topologiques}{71}{section.11.4}%
+\contentsline {section}{\numberline {11.5}R\'eseaux de neurones sur graphes et homologie persistante}{72}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Impl\'ementation avec PyTorch}{72}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Exercices}{73}{section.11.7}%

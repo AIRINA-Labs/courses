@@ -1,0 +1,46 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{cvxpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{cp}
+
+\PYG{c+c1}{\PYGZsh{} Exemple: min ||x||\PYGZca{}2 s.t. Ax = b}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{m}\PYG{p}{,} \PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{10}
+\PYG{n}{A} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{m}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+\PYG{n}{b} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{m}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Primal}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Variable}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{primal} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Problem}\PYG{p}{(}\PYG{n}{cp}\PYG{o}{.}\PYG{n}{Minimize}\PYG{p}{(}\PYG{n}{cp}\PYG{o}{.}\PYG{n}{sum\PYGZus{}squares}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)),} \PYG{p}{[}\PYG{n}{A} \PYG{o}{@} \PYG{n}{x} \PYG{o}{==} \PYG{n}{b}\PYG{p}{])}
+\PYG{n}{primal}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{()}
+\PYG{n}{p\PYGZus{}star} \PYG{o}{=} \PYG{n}{primal}\PYG{o}{.}\PYG{n}{value}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Valeur primale p* = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}star}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Multiplicateurs: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{primal}\PYG{o}{.}\PYG{n}{constraints}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{dual\PYGZus{}value}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Dual analytique: max \PYGZhy{}1/4 nu\PYGZca{}T A A\PYGZca{}T nu \PYGZhy{} nu\PYGZca{}T b}
+\PYG{n}{nu} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Variable}\PYG{p}{(}\PYG{n}{m}\PYG{p}{)}
+\PYG{n}{M} \PYG{o}{=} \PYG{n}{A} \PYG{o}{@} \PYG{n}{A}\PYG{o}{.}\PYG{n}{T}
+\PYG{n}{dual} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Problem}\PYG{p}{(}\PYG{n}{cp}\PYG{o}{.}\PYG{n}{Maximize}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{0.25} \PYG{o}{*} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{quad\PYGZus{}form}\PYG{p}{(}\PYG{n}{nu}\PYG{p}{,} \PYG{n}{M}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{b} \PYG{o}{@} \PYG{n}{nu}\PYG{p}{))}
+\PYG{n}{dual}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{()}
+\PYG{n}{d\PYGZus{}star} \PYG{o}{=} \PYG{n}{dual}\PYG{o}{.}\PYG{n}{value}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Valeur duale d*   = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d\PYGZus{}star}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Saut de dualite   = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}star}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{d\PYGZus{}star}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Programmation lineaire: verification dualite forte}
+\PYG{n}{c} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{A\PYGZus{}ineq} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{m}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+\PYG{n}{b\PYGZus{}ineq} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{abs}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{m}\PYG{p}{))} \PYG{o}{+} \PYG{l+m+mi}{1}
+
+\PYG{n}{x\PYGZus{}lp} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Variable}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{primal\PYGZus{}lp} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Problem}\PYG{p}{(}\PYG{n}{cp}\PYG{o}{.}\PYG{n}{Minimize}\PYG{p}{(}\PYG{n}{c} \PYG{o}{@} \PYG{n}{x\PYGZus{}lp}\PYG{p}{),}
+                        \PYG{p}{[}\PYG{n}{A\PYGZus{}ineq} \PYG{o}{@} \PYG{n}{x\PYGZus{}lp} \PYG{o}{\PYGZlt{}=} \PYG{n}{b\PYGZus{}ineq}\PYG{p}{,} \PYG{n}{x\PYGZus{}lp} \PYG{o}{\PYGZgt{}=} \PYG{l+m+mi}{0}\PYG{p}{])}
+\PYG{n}{primal\PYGZus{}lp}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{()}
+
+\PYG{n}{y\PYGZus{}lp} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Variable}\PYG{p}{(}\PYG{n}{m}\PYG{p}{)}
+\PYG{n}{dual\PYGZus{}lp} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Problem}\PYG{p}{(}\PYG{n}{cp}\PYG{o}{.}\PYG{n}{Maximize}\PYG{p}{(}\PYG{n}{b\PYGZus{}ineq} \PYG{o}{@} \PYG{n}{y\PYGZus{}lp}\PYG{p}{),}
+                      \PYG{p}{[}\PYG{n}{A\PYGZus{}ineq}\PYG{o}{.}\PYG{n}{T} \PYG{o}{@} \PYG{n}{y\PYGZus{}lp} \PYG{o}{+} \PYG{n}{c} \PYG{o}{\PYGZgt{}=} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{y\PYGZus{}lp} \PYG{o}{\PYGZlt{}=} \PYG{l+m+mi}{0}\PYG{p}{])}
+\PYG{n}{dual\PYGZus{}lp}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{()}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{PL primal: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{primal\PYGZus{}lp}\PYG{o}{.}\PYG{n}{value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}PL dual:   }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{dual\PYGZus{}lp}\PYG{o}{.}\PYG{n}{value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Gap:       }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{primal\PYGZus{}lp}\PYG{o}{.}\PYG{n}{value}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{dual\PYGZus{}lp}\PYG{o}{.}\PYG{n}{value}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

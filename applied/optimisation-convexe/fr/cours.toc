@@ -1,0 +1,121 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Ensembles Convexes}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction et motivation}{7}{section.1.1}%
+\contentsline {section}{\numberline {1.2}D\'efinitions fondamentales}{7}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Exemples d'ensembles convexes}{8}{section.1.3}%
+\contentsline {section}{\numberline {1.4}C\^ones convexes}{8}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Op\'erations pr\'eservant la convexit\'e}{9}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Th\'eor\`emes de s\'eparation}{10}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Hyperplan d'appui}{10}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Fonction d'appui et fonction indicatrice}{10}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Projection sur un convexe ferm\'e}{11}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Poly\`edres et repr\'esentations}{11}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Interpr\'etation g\'eom\'etrique}{12}{section.1.11}%
+\contentsline {section}{\numberline {1.12}Impl\'ementation Python}{12}{section.1.12}%
+\contentsline {section}{\numberline {1.13}Exercices}{13}{section.1.13}%
+\contentsline {chapter}{\numberline {2}Fonctions Convexes}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}D\'efinitions et premi\`eres propri\'et\'es}{15}{section.2.2}%
+\contentsline {section}{\numberline {2.3}\'Epigraphe et caract\'erisation}{16}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Ensembles de sous-niveau}{16}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Caract\'erisations diff\'erentielles}{16}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Condition du premier ordre}{16}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Condition du second ordre}{17}{subsection.2.5.2}%
+\contentsline {section}{\numberline {2.6}In\'egalit\'e de Jensen}{18}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Op\'erations pr\'eservant la convexit\'e des fonctions}{18}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Convexit\'e et lissit\'e}{18}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exemples importants}{19}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Continuit\'e des fonctions convexes}{19}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Fonctions convexes conjugu\'ees --- aper\c {c}u}{19}{section.2.11}%
+\contentsline {section}{\numberline {2.12}Impl\'ementation Python}{20}{section.2.12}%
+\contentsline {section}{\numberline {2.13}Exercices}{20}{section.2.13}%
+\contentsline {chapter}{\numberline {3}Sous-diff\'erentiels et Sous-gradients}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{23}{section.3.1}%
+\contentsline {section}{\numberline {3.2}D\'efinition du sous-gradient et du sous-diff\'erentiel}{24}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Propri\'et\'es du sous-diff\'erentiel}{24}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Exemples de sous-diff\'erentiels}{25}{section.3.4}%
+\contentsline {section}{\numberline {3.5}R\`egles de calcul sous-diff\'erentiel}{25}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Monotonie du sous-diff\'erentiel}{26}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Sous-gradient et direction de descente}{26}{section.3.7}%
+\contentsline {section}{\numberline {3.8}M\'ethode du sous-gradient}{26}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Interpr\'etation g\'eom\'etrique}{27}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Impl\'ementation Python}{27}{section.3.10}%
+\contentsline {section}{\numberline {3.11}Exercices}{28}{section.3.11}%
+\contentsline {chapter}{\numberline {4}Dualit\'e de Fenchel--Moreau--Rockafellar}{31}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction}{31}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Conjugu\'ee de Fenchel}{31}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Exemples de conjugu\'ees}{32}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Th\'eor\`eme de biconjugaison de Fenchel--Moreau}{32}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Lien entre conjugu\'ee et sous-diff\'erentiel}{33}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Dualit\'e de Fenchel--Rockafellar}{33}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Cas particulier~: $A = I$}{34}{section.4.7}%
+\contentsline {section}{\numberline {4.8}R\`egles de calcul des conjugu\'ees}{34}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Application~: formulation duale du LASSO}{34}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Impl\'ementation Python}{34}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Exercices}{36}{section.4.11}%
+\contentsline {chapter}{\numberline {5}Conditions d'Optimalit\'e --- KKT}{37}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Introduction}{37}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Probl\`eme d'optimisation convexe sous contraintes}{37}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Conditions KKT}{38}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Qualification des contraintes}{38}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Exemples d'application des conditions KKT}{39}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Interpr\'etation g\'eom\'etrique}{40}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Autres qualifications de contraintes}{40}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Sensibilit\'e et interpr\'etation \'economique}{40}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Impl\'ementation Python}{40}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Exercices}{41}{section.5.10}%
+\contentsline {chapter}{\numberline {6}Dualit\'e de Lagrange}{43}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Introduction}{43}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Le lagrangien}{43}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Fonction duale de Lagrange}{44}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Probl\`eme dual}{44}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Dualit\'e forte}{44}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Exemples de calcul dual}{45}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Interpr\'etation min-max}{45}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Point-selle du lagrangien}{46}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Interpr\'etation \'economique}{46}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Impl\'ementation Python}{46}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Exercices}{47}{section.6.11}%
+\contentsline {chapter}{\numberline {7}Descente de Gradient et Variantes}{49}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Introduction}{49}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Descente de gradient \`a pas fixe}{50}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Analyse de convergence --- fonctions $L$-lisses}{50}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Convergence pour fonctions fortement convexes}{51}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Recherche de pas (line search)}{51}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Gradient acc\'el\'er\'e de Nesterov}{51}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Gradient conjugu\'e}{52}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Gradient stochastique (SGD)}{53}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Variantes modernes du SGD}{53}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Interpr\'etation g\'eom\'etrique}{54}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Impl\'ementation Python}{54}{section.7.11}%
+\contentsline {section}{\numberline {7.12}Exercices}{55}{section.7.12}%
+\contentsline {chapter}{\numberline {8}M\'ethodes Proximales}{57}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Introduction}{57}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Op\'erateur proximal}{58}{section.8.2}%
+\contentsline {section}{\numberline {8.3}M\'ethode de gradient proximal}{58}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Acc\'el\'eration de Nesterov : FISTA}{59}{section.8.4}%
+\contentsline {section}{\numberline {8.5}ADMM}{59}{section.8.5}%
+\contentsline {section}{\numberline {8.6}S\'eparation de Douglas-Rachford}{60}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Applications}{60}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercices}{61}{section.8.8}%
+\contentsline {chapter}{\numberline {9}M\'ethodes de Points Int\'erieurs}{63}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Introduction}{63}{section.9.1}%
+\contentsline {section}{\numberline {9.2}M\'ethode de barri\`ere}{64}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Formulation}{64}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}Chemin central}{64}{subsection.9.2.2}%
+\contentsline {section}{\numberline {9.3}M\'ethodes \`a pas court et \`a pas long}{65}{section.9.3}%
+\contentsline {section}{\numberline {9.4}M\'ethode primale-duale}{65}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Application \`a la programmation lin\'eaire}{66}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Exercices}{66}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Applications}{67}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Introduction}{67}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Compressed sensing}{68}{section.10.2}%
+\contentsline {section}{\numberline {10.3}LASSO et r\'egularisation $\ell _1$}{68}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Optimisation de portefeuille}{69}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Transport optimal}{69}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Applications en apprentissage automatique}{70}{section.10.6}%
+\contentsline {subsection}{\numberline {10.6.1}SVM dual}{70}{subsection.10.6.1}%
+\contentsline {subsection}{\numberline {10.6.2}R\'egression logistique}{70}{subsection.10.6.2}%
+\contentsline {section}{\numberline {10.7}Impl\'ementation Python}{70}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Exercices}{71}{section.10.8}%

@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{v\PYGZus{}any}\PYG{+w}{   }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{Any}\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{3.0}\PYG{p}{]}\PYG{+w}{       }\PYG{c}{\PYGZsh{} BAD: boxed elements}
+\PYG{n}{v\PYGZus{}typed}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{Float64}\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{3.0}\PYG{p}{]}\PYG{+w}{   }\PYG{c}{\PYGZsh{} GOOD: contiguous memory}
+
+\PYG{k}{struct} \PYG{k+kt}{BadPoint}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{x}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{;}\PYG{+w}{ }\PYG{k}{end}\PYG{+w}{                    }\PYG{c}{\PYGZsh{} BAD: fields are ::Any}
+\PYG{k}{struct} \PYG{k+kt}{GoodPoint}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{x}\PYG{o}{::}\PYG{k+kt}{Float64}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{y}\PYG{o}{::}\PYG{k+kt}{Float64}\PYG{p}{;}\PYG{+w}{ }\PYG{k}{end}\PYG{+w}{ }\PYG{c}{\PYGZsh{} GOOD: concrete types}
+\PYG{k}{struct} \PYG{k+kt}{FlexPoint}\PYG{p}{\PYGZob{}}\PYG{k+kt}{T}\PYG{o}{\PYGZlt{}:}\PYG{k+kt}{Real}\PYG{p}{\PYGZcb{};}\PYG{+w}{ }\PYG{n}{x}\PYG{o}{::}\PYG{k+kt}{T}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{y}\PYG{o}{::}\PYG{k+kt}{T}\PYG{p}{;}\PYG{+w}{ }\PYG{k}{end}\PYG{+w}{   }\PYG{c}{\PYGZsh{} BEST: generic AND fast}
+\end{MintedVerbatim}

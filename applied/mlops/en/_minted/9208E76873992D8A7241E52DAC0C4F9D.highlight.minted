@@ -1,0 +1,51 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{airflow}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DAG}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{airflow.operators.python}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{PythonOperator}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{datetime}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{datetime}\PYG{p}{,} \PYG{n}{timedelta}
+
+\PYG{n}{default\PYGZus{}args} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}owner\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}ml\PYGZhy{}team\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}retries\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{2}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}retry\PYGZus{}delay\PYGZdq{}}\PYG{p}{:} \PYG{n}{timedelta}\PYG{p}{(}\PYG{n}{minutes}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{),}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{k}{with} \PYG{n}{DAG}\PYG{p}{(}
+    \PYG{n}{dag\PYGZus{}id}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}ml\PYGZus{}training\PYGZus{}pipeline\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{default\PYGZus{}args}\PYG{o}{=}\PYG{n}{default\PYGZus{}args}\PYG{p}{,}
+    \PYG{n}{schedule\PYGZus{}interval}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}@daily\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{start\PYGZus{}date}\PYG{o}{=}\PYG{n}{datetime}\PYG{p}{(}\PYG{l+m+mi}{2025}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{),}
+    \PYG{n}{catchup}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{,}
+    \PYG{n}{tags}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}ml\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}training\PYGZdq{}}\PYG{p}{],}
+\PYG{p}{)} \PYG{k}{as} \PYG{n}{dag}\PYG{p}{:}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{extract\PYGZus{}data}\PYG{p}{(}\PYG{o}{**}\PYG{n}{kwargs}\PYG{p}{):}
+\PYG{+w}{        }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Extract data from source.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+        \PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+        \PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}sql}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}SELECT * FROM events\PYGZdq{}}\PYG{p}{,} \PYG{n}{conn}\PYG{p}{)}
+        \PYG{n}{df}\PYG{o}{.}\PYG{n}{to\PYGZus{}parquet}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}/data/raw/events.parquet\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{transform\PYGZus{}data}\PYG{p}{(}\PYG{o}{**}\PYG{n}{kwargs}\PYG{p}{):}
+\PYG{+w}{        }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Clean and engineer features.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+        \PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+        \PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}parquet}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}/data/raw/events.parquet\PYGZdq{}}\PYG{p}{)}
+        \PYG{n}{df} \PYG{o}{=} \PYG{n}{df}\PYG{o}{.}\PYG{n}{dropna}\PYG{p}{(}\PYG{n}{subset}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}target\PYGZdq{}}\PYG{p}{])}
+        \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}hour\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}ts\PYGZdq{}}\PYG{p}{])}\PYG{o}{.}\PYG{n}{dt}\PYG{o}{.}\PYG{n}{hour}
+        \PYG{n}{df}\PYG{o}{.}\PYG{n}{to\PYGZus{}parquet}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}/data/processed/features.parquet\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{train\PYGZus{}model}\PYG{p}{(}\PYG{o}{**}\PYG{n}{kwargs}\PYG{p}{):}
+\PYG{+w}{        }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Train and log the model.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+        \PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow}
+        \PYG{c+c1}{\PYGZsh{} ... training with MLflow logging ...}
+
+    \PYG{n}{extract} \PYG{o}{=} \PYG{n}{PythonOperator}\PYG{p}{(}
+        \PYG{n}{task\PYGZus{}id}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}extract\PYGZus{}data\PYGZdq{}}\PYG{p}{,} \PYG{n}{python\PYGZus{}callable}\PYG{o}{=}\PYG{n}{extract\PYGZus{}data}
+    \PYG{p}{)}
+    \PYG{n}{transform} \PYG{o}{=} \PYG{n}{PythonOperator}\PYG{p}{(}
+        \PYG{n}{task\PYGZus{}id}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}transform\PYGZus{}data\PYGZdq{}}\PYG{p}{,} \PYG{n}{python\PYGZus{}callable}\PYG{o}{=}\PYG{n}{transform\PYGZus{}data}
+    \PYG{p}{)}
+    \PYG{n}{train} \PYG{o}{=} \PYG{n}{PythonOperator}\PYG{p}{(}
+        \PYG{n}{task\PYGZus{}id}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}train\PYGZus{}model\PYGZdq{}}\PYG{p}{,} \PYG{n}{python\PYGZus{}callable}\PYG{o}{=}\PYG{n}{train\PYGZus{}model}
+    \PYG{p}{)}
+
+    \PYG{n}{extract} \PYG{o}{\PYGZgt{}\PYGZgt{}} \PYG{n}{transform} \PYG{o}{\PYGZgt{}\PYGZgt{}} \PYG{n}{train}
+\end{MintedVerbatim}

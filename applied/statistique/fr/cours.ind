@@ -1,0 +1,159 @@
+\begin{theindex}
+
+  \item ANOVA, \hyperpage{53}
+  \item aplatissement, \hyperpage{3}
+  \item asym\'etrie, \hyperpage{3}
+
+  \indexspace
+
+  \item Bayes, \hyperpage{58}
+  \item biais, \hyperpage{21}
+  \item bo\^ite \`a moustaches, \hyperpage{4}
+
+  \indexspace
+
+  \item coefficient de variation, \hyperpage{2}
+  \item consistance, \hyperpage{23}
+  \item convergence, \hyperpage{23}
+  \item corr\'elation, \hyperpage{4}
+  \item covariance, \hyperpage{4}
+  \item Cram\'er--Rao, \hyperpage{23}
+
+  \indexspace
+
+  \item d\'ecomposition de la variance, \hyperpage{46}
+
+  \indexspace
+
+  \item \'ecart interquartile, \hyperpage{2}
+  \item \'ecart-type, \hyperpage{2}
+  \item \'echantillon, \hyperpage{1}
+  \item \'echantillon al\'eatoire, \hyperpage{10}
+  \item efficacit\'e, \hyperpage{24}
+  \item EMV, \hyperpage{16}
+  \item EQM, \hyperpage{22}
+  \item erreur de type I, \hyperpage{34}
+  \item erreur de type II, \hyperpage{34}
+  \item erreur quadratique moyenne, \hyperpage{22}
+  \item estimateur, \hyperpage{15}
+  \item estimation \`a noyau, \hyperpage{65}
+  \item \'etendue, \hyperpage{2}
+
+  \indexspace
+
+  \item Fisher--Neyman, \hyperpage{10}
+  \item fonction de r\'epartition empirique, \hyperpage{4}
+
+  \indexspace
+
+  \item Gauss--Markov, \hyperpage{46}
+  \item Glivenko--Cantelli, \hyperpage{12}
+
+  \indexspace
+
+  \item histogramme, \hyperpage{3}
+  \item hypoth\`ese alternative, \hyperpage{33}
+  \item hypoth\`ese nulle, \hyperpage{33}
+
+  \indexspace
+
+  \item identifiabilit\'e, \hyperpage{10}
+  \item information de Fisher, \hyperpage{18}
+  \item intervalle de confiance, \hyperpage{27}
+  \item intervalle de cr\'edibilit\'e, \hyperpage{59}
+  \item invariance de l'EMV, \hyperpage{17}
+
+  \indexspace
+
+  \item KDE, \hyperpage{65}
+  \item Kolmogorov--Smirnov, \hyperpage{65}
+  \item Kruskal--Wallis, \hyperpage{65}
+  \item kurtosis, \hyperpage{3}
+
+  \indexspace
+
+  \item Lehmann--Scheff\'e, \hyperpage{24}
+  \item loi des grands nombres, \hyperpage{11}
+
+  \indexspace
+
+  \item Mann--Whitney, \hyperpage{64}
+  \item matrice de projection, \hyperpage{52}
+  \item maximum de vraisemblance, \hyperpage{16}
+  \item m\'ediane, \hyperpage{2}
+  \item m\'ethode des moments, \hyperpage{16}
+  \item mode, \hyperpage{2}
+  \item mod\`ele param\'etrique, \hyperpage{10}
+  \item mod\`ele statistique, \hyperpage{9}
+  \item moindres carr\'es, \hyperpage{46}
+  \item moyenne, \hyperpage{2}
+
+  \indexspace
+
+  \item Neyman--Pearson, \hyperpage{35}
+
+  \indexspace
+
+  \item $p$-valeur, \hyperpage{34}
+  \item population, \hyperpage{1}
+  \item prieur conjugu\'e, \hyperpage{58}
+  \item prieur non informatif, \hyperpage{58}
+  \item puissance, \hyperpage{35}
+
+  \indexspace
+
+  \item quantit\'e pivotale, \hyperpage{28}
+
+  \indexspace
+
+  \item $R^2$, \hyperpage{46}
+  \item $R^2$ ajust\'e, \hyperpage{52}
+  \item Rao--Blackwell, \hyperpage{24}
+  \item rapport de vraisemblance, \hyperpage{36}
+  \item r\'egression lin\'eaire
+    \subitem multiple, \hyperpage{51}
+    \subitem simple, \hyperpage{45}
+  \item r\'esidus, \hyperpage{47}
+
+  \indexspace
+
+  \item score, \hyperpage{23}
+  \item skewness, \hyperpage{3}
+  \item Spearman, \hyperpage{66}
+  \item statistique, \hyperpage{10}
+  \item statistique bay\'esienne, \hyperpage{57}
+  \item statistique exhaustive, \hyperpage{10}
+  \item statistique suffisante, \hyperpage{10}
+
+  \indexspace
+
+  \item test $\chi^2$, \hyperpage{41}
+  \item test d'ad\'equation, \hyperpage{41}
+  \item test d'ind\'ependance, \hyperpage{41}
+  \item test des signes, \hyperpage{64}
+  \item test $F$, \hyperpage{41}
+  \item test statistique, \hyperpage{34}
+  \item test $t$, \hyperpage{40}
+  \item test $z$, \hyperpage{39}
+  \item th\'eor\`eme central limite, \hyperpage{11}
+
+  \indexspace
+
+  \item UMVUE, \hyperpage{24}
+
+  \indexspace
+
+  \item variable
+    \subitem qualitative, \hyperpage{1}
+    \subitem quantitative, \hyperpage{1}
+  \item variance, \hyperpage{2}
+  \item vraisemblance, \hyperpage{16}
+
+  \indexspace
+
+  \item Wilcoxon
+    \subitem deux \'echantillons, \hyperpage{64}
+    \subitem rangs sign\'es, \hyperpage{64}
+  \item Wilks, \hyperpage{36}
+
+\end{theindex}

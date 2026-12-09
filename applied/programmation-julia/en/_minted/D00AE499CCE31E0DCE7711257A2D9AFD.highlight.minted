@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DifferentialEquations}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Optimization}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{OptimizationOptimJL}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Plots}
+
+\PYG{c}{\PYGZsh{} Generate synthetic \PYGZdq{}observed\PYGZdq{} data with noise}
+\PYG{n}{true\PYGZus{}p}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{0.35}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{0.1}\PYG{p}{)}
+\PYG{n}{prob\PYGZus{}true}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{ODEProblem}\PYG{p}{(}\PYG{n}{sir!}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{0.99}\PYG{p}{,}\PYG{l+m+mf}{0.01}\PYG{p}{,}\PYG{l+m+mf}{0.0}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{0.0}\PYG{p}{,}\PYG{l+m+mf}{100.0}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{true\PYGZus{}p}\PYG{p}{)}
+\PYG{n}{sol\PYGZus{}true}\PYG{+w}{  }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob\PYGZus{}true}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Tsit5}\PYG{p}{();}\PYG{+w}{ }\PYG{n}{saveat}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{)}
+\PYG{n}{I\PYGZus{}obs}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{max}\PYG{o}{.}\PYG{p}{(}\PYG{n}{sol\PYGZus{}true}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{o}{:}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{.+}\PYG{+w}{ }\PYG{l+m+mf}{0.005}\PYG{+w}{ }\PYG{o}{.*}\PYG{+w}{ }\PYG{n}{randn}\PYG{p}{(}\PYG{n}{length}\PYG{p}{(}\PYG{n}{sol\PYGZus{}true}\PYG{o}{.}\PYG{n}{t}\PYG{p}{)),}\PYG{+w}{ }\PYG{l+m+mf}{0.0}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Loss function: sum of squared errors on infected curve}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{loss}\PYG{p}{(}\PYG{n}{params}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{data}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{t\PYGZus{}obs}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{I\PYGZus{}obs}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{u0}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{data}
+\PYG{+w}{    }\PYG{n}{prob}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{ODEProblem}\PYG{p}{(}\PYG{n}{sir!}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{u0}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{t\PYGZus{}obs}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{t\PYGZus{}obs}\PYG{p}{[}\PYG{k}{end}\PYG{p}{]),}\PYG{+w}{ }\PYG{n}{params}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{sol}\PYG{+w}{  }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Tsit5}\PYG{p}{();}\PYG{+w}{ }\PYG{n}{saveat}\PYG{o}{=}\PYG{n}{t\PYGZus{}obs}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{sol}\PYG{o}{.}\PYG{n}{retcode}\PYG{+w}{ }\PYG{o}{!=}\PYG{+w}{ }\PYG{l+s+ss}{:Success}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{k}{return}\PYG{+w}{ }\PYG{n+nb}{Inf}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{((}\PYG{n}{sol}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{o}{:}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{.\PYGZhy{}}\PYG{+w}{ }\PYG{n}{I\PYGZus{}obs}\PYG{p}{)}\PYG{o}{.\PYGZca{}}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Optimize from a wrong initial guess}
+\PYG{n}{data}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{sol\PYGZus{}true}\PYG{o}{.}\PYG{n}{t}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{I\PYGZus{}obs}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{0.99}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{0.01}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{0.0}\PYG{p}{])}
+\PYG{n}{optf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{OptimizationFunction}\PYG{p}{(}\PYG{n}{loss}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Optimization}\PYG{o}{.}\PYG{n}{AutoForwardDiff}\PYG{p}{())}
+\PYG{n}{prob}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{OptimizationProblem}\PYG{p}{(}\PYG{n}{optf}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{0.5}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{0.2}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{data}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{lb}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mf}{0.01}\PYG{p}{,}\PYG{l+m+mf}{0.01}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{ub}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{l+m+mf}{1.0}\PYG{p}{])}
+\PYG{n}{result}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{LBFGS}\PYG{p}{())}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}True: β=0.35, γ=0.1\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Fitted: β=}\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{round}\PYG{p}{(}\PYG{n}{result}\PYG{o}{.}\PYG{n}{u}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],}\PYG{n}{digits}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{))}\PYG{l+s}{, γ=}\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{round}\PYG{p}{(}\PYG{n}{result}\PYG{o}{.}\PYG{n}{u}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{],}\PYG{n}{digits}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{))}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

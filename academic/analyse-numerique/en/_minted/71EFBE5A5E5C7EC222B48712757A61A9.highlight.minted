@@ -1,0 +1,42 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{jacobi}\PYG{p}{(}\PYG{n}{A}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{x0}\PYG{p}{,} \PYG{n}{tol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{,} \PYG{n}{maxiter}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{):}
+    \PYG{n}{D} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{diag}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{diag}\PYG{p}{(}\PYG{n}{A}\PYG{p}{))}
+    \PYG{n}{R} \PYG{o}{=} \PYG{n}{A} \PYG{o}{\PYGZhy{}} \PYG{n}{D}
+    \PYG{n}{x} \PYG{o}{=} \PYG{n}{x0}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}
+    \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{maxiter}\PYG{p}{):}
+        \PYG{n}{x\PYGZus{}new} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{(}\PYG{n}{D}\PYG{p}{,} \PYG{n}{b} \PYG{o}{\PYGZhy{}} \PYG{n}{R} \PYG{o}{@} \PYG{n}{x}\PYG{p}{)}
+        \PYG{k}{if} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{norm}\PYG{p}{(}\PYG{n}{x\PYGZus{}new} \PYG{o}{\PYGZhy{}} \PYG{n}{x}\PYG{p}{)} \PYG{o}{\PYGZlt{}} \PYG{n}{tol}\PYG{p}{:}
+            \PYG{k}{return} \PYG{n}{x\PYGZus{}new}\PYG{p}{,} \PYG{n}{k}\PYG{o}{+}\PYG{l+m+mi}{1}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{x\PYGZus{}new}
+    \PYG{k}{return} \PYG{n}{x}\PYG{p}{,} \PYG{n}{maxiter}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{conjugate\PYGZus{}gradient}\PYG{p}{(}\PYG{n}{A}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{x0}\PYG{p}{,} \PYG{n}{tol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{,} \PYG{n}{maxiter}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{):}
+    \PYG{n}{x} \PYG{o}{=} \PYG{n}{x0}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}
+    \PYG{n}{r} \PYG{o}{=} \PYG{n}{b} \PYG{o}{\PYGZhy{}} \PYG{n}{A} \PYG{o}{@} \PYG{n}{x}
+    \PYG{n}{p} \PYG{o}{=} \PYG{n}{r}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}
+    \PYG{n}{rs\PYGZus{}old} \PYG{o}{=} \PYG{n}{r} \PYG{o}{@} \PYG{n}{r}
+    \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{maxiter}\PYG{p}{):}
+        \PYG{n}{Ap} \PYG{o}{=} \PYG{n}{A} \PYG{o}{@} \PYG{n}{p}
+        \PYG{n}{alpha} \PYG{o}{=} \PYG{n}{rs\PYGZus{}old} \PYG{o}{/} \PYG{p}{(}\PYG{n}{p} \PYG{o}{@} \PYG{n}{Ap}\PYG{p}{)}
+        \PYG{n}{x} \PYG{o}{+=} \PYG{n}{alpha} \PYG{o}{*} \PYG{n}{p}
+        \PYG{n}{r} \PYG{o}{\PYGZhy{}=} \PYG{n}{alpha} \PYG{o}{*} \PYG{n}{Ap}
+        \PYG{n}{rs\PYGZus{}new} \PYG{o}{=} \PYG{n}{r} \PYG{o}{@} \PYG{n}{r}
+        \PYG{k}{if} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{rs\PYGZus{}new}\PYG{p}{)} \PYG{o}{\PYGZlt{}} \PYG{n}{tol}\PYG{p}{:}
+            \PYG{k}{return} \PYG{n}{x}\PYG{p}{,} \PYG{n}{k}\PYG{o}{+}\PYG{l+m+mi}{1}
+        \PYG{n}{p} \PYG{o}{=} \PYG{n}{r} \PYG{o}{+} \PYG{p}{(}\PYG{n}{rs\PYGZus{}new} \PYG{o}{/} \PYG{n}{rs\PYGZus{}old}\PYG{p}{)} \PYG{o}{*} \PYG{n}{p}
+        \PYG{n}{rs\PYGZus{}old} \PYG{o}{=} \PYG{n}{rs\PYGZus{}new}
+    \PYG{k}{return} \PYG{n}{x}\PYG{p}{,} \PYG{n}{maxiter}
+
+\PYG{c+c1}{\PYGZsh{} Test : matrice tridiagonale}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{100}
+\PYG{n}{A} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{diag}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{n}\PYG{p}{))} \PYG{o}{\PYGZhy{}} \PYG{n}{np}\PYG{o}{.}\PYG{n}{diag}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{),} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{np}\PYG{o}{.}\PYG{n}{diag}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{),} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{b} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{x0} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+
+\PYG{n}{x\PYGZus{}j}\PYG{p}{,} \PYG{n}{nj} \PYG{o}{=} \PYG{n}{jacobi}\PYG{p}{(}\PYG{n}{A}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{x0}\PYG{p}{)}
+\PYG{n}{x\PYGZus{}cg}\PYG{p}{,} \PYG{n}{ncg} \PYG{o}{=} \PYG{n}{conjugate\PYGZus{}gradient}\PYG{p}{(}\PYG{n}{A}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{x0}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Jacobi: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{nj}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ iterations\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}CG:     }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ncg}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ iterations\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

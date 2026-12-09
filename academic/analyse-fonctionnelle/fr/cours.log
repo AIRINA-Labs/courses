@@ -1,0 +1,2641 @@
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.2.26)  15 MAY 2026 13:26
+entering extended mode
+ \write18 enabled.
+ %&-line parsing enabled.
+**./cours.tex
+(cours.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-29>
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\book.cls
+Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\bk12.clo
+File: bk12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count271
+\c@chapter=\count272
+\c@section=\count273
+\c@subsection=\count274
+\c@subsubsection=\count275
+\c@paragraph=\count276
+\c@subparagraph=\count277
+\c@figure=\count278
+\c@table=\count279
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+Package: inputenc 2024/02/08 v1.3d Input encoding file
+\inpenc@prehook=\toks17
+\inpenc@posthook=\toks18
+
+
+Package inputenc Warning: inputenc package ignored with utf8 based engines.
+
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+LaTeX Font Info:    Trying to load font information for T1+lmr on input line 11
+6.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmr.fd
+File: t1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+Package: babel 2025/12/30 v25.18 The multilingual framework for LuaLaTeX, pdfLa
+TeX and XeLaTeX
+\babel@savecnt=\count280
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input li
+ne 2068.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input li
+ne 2070.
+LaTeX Encoding Info:    Redeclaring text command \ij (encoding T1) on input lin
+e 2072.
+LaTeX Encoding Info:    Redeclaring text command \IJ (encoding T1) on input lin
+e 2073.
+LaTeX Encoding Info:    Ignoring declaration for text command \ij (encoding ?) 
+on input line 2074.
+LaTeX Encoding Info:    Ignoring declaration for text command \IJ (encoding ?) 
+on input line 2076.
+LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) 
+on input line 2101.
+\U@D=\dimen149
+\l@unhyphenated=\language79
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/babel\xebabel.def)
+\bbl@readstream=\read2
+\bbl@dirlevel=\count281
+Package babel Info: Configuration files are deprecated, as
+(babel)             they can break document portability.
+(babel)             Reported on input line 4197.
+
+*************************************
+* Local config file bblopts.cfg used
+*
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
+ babel
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/fr\babel-
+french.tex)
+Package babel Info: Importing font and identification data for french
+(babel)             from babel-fr.ini. Reported on input line 4321.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/babel-french\french.ld
+f
+Language: french 2025-08-15 v4.0e French support from the babel system
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/babel-french\french3.l
+df
+Language: french 2025-08-15 v3.7e French support from the babel system
+\FB@stdchar=\count282
+Package french3.ldf Info: No need for active punctuation characters
+(french3.ldf)             with this version of XeTeX!
+(french3.ldf)             reported on input line 154.
+\FB@punctthick=\XeTeXcharclass4
+\FB@punctthin=\XeTeXcharclass5
+\FB@punctnul=\XeTeXcharclass6
+\FB@guilo=\XeTeXcharclass7
+\FB@guilf=\XeTeXcharclass8
+\FB@guilnul=\XeTeXcharclass9
+\FBguill@level=\count283
+\FBold@everypar=\toks19
+\FB@Mht=\dimen150
+\mc@charclass=\count284
+\mc@charfam=\count285
+\mc@charslot=\count286
+\std@mcc=\count287
+\dec@mcc=\count288
+\FB@pardim=\dimen151
+\listindentFB=\dimen152
+\descindentFB=\dimen153
+\labelindentFB=\dimen154
+\labelwidthFB=\dimen155
+\leftmarginFB=\dimen156
+\parindentFFN=\dimen157
+\FBfnindent=\dimen158
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/carlisle\scalefnt.sty)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip51
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks20
+\ex@=\dimen159
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen160
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count289
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count290
+\leftroot@=\count291
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count292
+\DOTSCASE@=\count293
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen161
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count294
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count295
+\dotsspace@=\muskip17
+\c@parentequation=\count296
+\dspbrk@lvl=\count297
+\tag@help=\toks21
+\row@=\count298
+\column@=\count299
+\maxfields@=\count300
+\andhelp@=\toks22
+\eqnshift@=\dimen162
+\alignsep@=\dimen163
+\tagshift@=\dimen164
+\tagwidth@=\dimen165
+\totwidth@=\dimen166
+\lineht@=\dimen167
+\@envbody=\toks23
+\multlinegap=\skip52
+\multlinetaggap=\skip53
+\mathdisplay@stack=\toks24
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks25
+\thm@bodyfont=\toks26
+\thm@headfont=\toks27
+\thm@notefont=\toks28
+\thm@headpunct=\toks29
+\thm@preskip=\skip54
+\thm@postskip=\skip55
+\thm@headsep=\skip56
+\dth@everypar=\toks30
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/mathtools\mathtools.sty
+Package: mathtools 2024/10/04 v1.31 mathematical typesetting tools
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks31
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count301
+\calc@Bcount=\count302
+\calc@Adimen=\dimen168
+\calc@Bdimen=\dimen169
+\calc@Askip=\skip57
+\calc@Bskip=\skip58
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count303
+\calc@Cskip=\skip59
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/mathtools\mhsetup.sty
+Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
+)
+\g_MT_multlinerow_int=\count304
+\l_MT_multwidth_dim=\dimen170
+\origjot=\skip60
+\l_MT_shortvdotswithinadjustabove_dim=\dimen171
+\l_MT_shortvdotswithinadjustbelow_dim=\dimen172
+\l_MT_above_intertext_sep=\dimen173
+\l_MT_below_intertext_sep=\dimen174
+\l_MT_above_shortintertext_sep=\dimen175
+\l_MT_below_shortintertext_sep=\dimen176
+\xmathstrut@box=\box55
+\xmathstrut@dim=\dimen177
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcolorbox.sty
+Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.s
+ty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-
+common.tex
+\pgfutil@everybye=\toks32
+\pgfutil@tempdima=\dimen178
+\pgfutil@tempdimb=\dimen179
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-
+latex.def
+\pgfutil@abb=\box56
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.c
+ode.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.s
+ty (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cf
+g
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.def
+File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen180
+\Gin@req@width=\dimen181
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.s
+ty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.
+code.tex
+\pgfkeys@pathtoks=\toks33
+\pgfkeys@temptoks=\toks34
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeysl
+ibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks35
+))
+\pgf@x=\dimen182
+\pgf@y=\dimen183
+\pgf@xa=\dimen184
+\pgf@ya=\dimen185
+\pgf@xb=\dimen186
+\pgf@yb=\dimen187
+\pgf@xc=\dimen188
+\pgf@yc=\dimen189
+\pgf@xd=\dimen190
+\pgf@yd=\dimen191
+\w@pgf@writea=\write3
+\r@pgf@reada=\read3
+\c@pgf@counta=\count305
+\c@pgf@countb=\count306
+\c@pgf@countc=\count307
+\c@pgf@countd=\count308
+\t@pgf@toka=\toks36
+\t@pgf@tokb=\toks37
+\t@pgf@tokc=\toks38
+\pgf@sys@id@count=\count309
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cf
+g
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-xetex.def
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+-xetex.def
+File: pgfsys-xetex.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+-dvipdfmx.def
+File: pgfsys-dvipdfmx.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+)
+\pgfsys@objnum=\count310
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+softpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count311
+\pgfsyssoftpath@bigbuffer@items=\count312
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+protocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 274.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.
+tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.c
+ode.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser
+.code.tex
+\pgfmath@dimen=\dimen192
+\pgfmath@count=\count313
+\pgfmath@box=\box57
+\pgfmath@toks=\toks39
+\pgfmath@stack@operand=\toks40
+\pgfmath@stack@operation=\toks41
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.basic.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.trigonometric.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.random.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.comparison.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.base.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.round.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.misc.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.integerarithmetics.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.c
+ode.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.
+code.tex
+\c@pgfmathroundto@lastzeros=\count314
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.t
+ex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+points.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen193
+\pgf@picmaxx=\dimen194
+\pgf@picminy=\dimen195
+\pgf@picmaxy=\dimen196
+\pgf@pathminx=\dimen197
+\pgf@pathmaxx=\dimen198
+\pgf@pathminy=\dimen199
+\pgf@pathmaxy=\dimen256
+\pgf@xx=\dimen257
+\pgf@xy=\dimen258
+\pgf@yx=\dimen259
+\pgf@yy=\dimen260
+\pgf@zx=\dimen261
+\pgf@zy=\dimen262
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen263
+\pgf@path@lasty=\dimen264
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen265
+\pgf@shorten@start@additional=\dimen266
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+scopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box58
+\pgf@hbox=\box59
+\pgf@layerbox@main=\box60
+\pgf@picture@serial@count=\count315
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+graphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen267
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+transformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen268
+\pgf@pt@y=\dimen269
+\pgf@pt@temp=\dimen270
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+quick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+objects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+arrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen271
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+shade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen272
+\pgf@sys@shading@range@num=\count316
+\pgf@shadingcount=\count317
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+image.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+external.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box61
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+layers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+transparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+patterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+rdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodules
+hapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box62
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulep
+lot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcom
+p-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen273
+\pgf@nodesepend=\dimen274
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcom
+p-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.st
+y
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.
+code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.
+tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.c
+ode.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen275
+\pgffor@skip=\dimen276
+\pgffor@stack=\toks42
+\pgffor@toks=\toks43
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+\tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count318
+\pgfplotmarksize=\dimen277
+)
+\tikz@lastx=\dimen278
+\tikz@lasty=\dimen279
+\tikz@lastxsaved=\dimen280
+\tikz@lastysaved=\dimen281
+\tikz@lastmovetox=\dimen282
+\tikz@lastmovetoy=\dimen283
+\tikzleveldistance=\dimen284
+\tikzsiblingdistance=\dimen285
+\tikz@figbox=\box63
+\tikz@figbox@bg=\box64
+\tikz@tempbox=\box65
+\tikz@tempbox@bg=\box66
+\tikztreelevel=\count319
+\tikznumberofchildren=\count320
+\tikznumberofcurrentchild=\count321
+\tikz@fig@count=\count322
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulem
+atrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count323
+\pgfmatrixcurrentcolumn=\count324
+\pgf@matrix@numberofcolumns=\count325
+)
+\tikz@expandcount=\count326
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks44
+\verbatim@line=\toks45
+\verbatim@in@stream=\read4
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/environ\environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/trimspaces\trimspaces.st
+y
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count327
+)
+\tcb@titlebox=\box67
+\tcb@upperbox=\box68
+\tcb@lowerbox=\box69
+\tcb@phantombox=\box70
+\c@tcbbreakpart=\count328
+\c@tcblayer=\count329
+\c@tcolorbox@number=\count330
+\l__tcobox_tmpa_box=\box71
+\l__tcobox_tmpa_dim=\dimen286
+\tcb@temp=\box72
+\tcb@temp=\box73
+\tcb@temp=\box74
+\tcb@temp=\box75
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbtheorems.co
+de.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.9.0'
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskins.code.
+tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.9.0'
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzfill.image.
+sty
+Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzfill-common
+.sty
+Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzlibraryfill
+.image.code.tex
+File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
+\l__tikzfill_img_box=\box76
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskinsjigsaw
+.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.9.0'
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbbreakable.c
+ode.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.9.0'
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pdfcol\pdfcol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.st
+y
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+Package pdfcol Info: Interface disabled because of missing PDF mode of pdfTeX.
+)
+Package pdfcol Info: pdfTeX's color stacks are not available.
+\tcb@testbox=\box77
+\tcb@totalupperbox=\box78
+\tcb@totallowerbox=\box79
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tikz-cd\tikz-cd.sty
+Package: tikz-cd 2021/05/04 v1.0 Commutative diagrams with TikZ
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tikz-cd\tikzlibrarycd.co
+de.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarymatrix.code.tex
+File: tikzlibrarymatrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryquotes.code.tex
+File: tikzlibraryquotes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryarrows.meta.code.tex
+File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowinset=\dimen287
+\pgfarrowlength=\dimen288
+\pgfarrowwidth=\dimen289
+\pgfarrowlinewidth=\dimen290
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.revi
+sion.tex)
+Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.code
+.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscore.
+code.tex
+\t@pgfplots@toka=\toks46
+\t@pgfplots@tokb=\toks47
+\t@pgfplots@tokc=\toks48
+\pgfplots@tmpa=\dimen291
+\c@pgfplots@coordindex=\count331
+\c@pgfplots@scanlineindex=\count332
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfplotss
+ysgeneric.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfplots
+library.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompati
+b\pgfplotsoldpgfsupp_loader.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryfpu.code.tex)
+Package pgfplots: loading complementary utilities for your pgf version...
+\t@pgf@toka=\toks49
+\t@pgf@tokb=\toks50
+\t@pgf@tokc=\toks51
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompati
+b\pgfplotsoldpgfsupp_pgfutil-common-lists.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+util.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsliststructure.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsliststructureext.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count333
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsmatrix.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\pgfp
+lotstableshared.code.tex
+\c@pgfplotstable@counta=\count334
+\t@pgfplotstable@a=\toks52
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsdeque.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+binary.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+binary.data.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+util.verb.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgflibra
+rypgfplots.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count335
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibrar
+ypgfplots.surfshading.pgfsys-xetex.def
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibrar
+ypgfplots.surfshading.pgfsys-dvipdfmx.def
+\c@pgfplotslibrarysurf@streamlen=\count336
+))))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+colormap.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+color.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstack
+edplots.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsploth
+andlers.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshp
+lothandler.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshp
+lotimage.code.tex)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.scal
+ing.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoord
+processing.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.erro
+rbars.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.mark
+ers.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsticks
+.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.path
+s.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarydecorations.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduled
+ecorations.code.tex
+\pgfdecoratedcompleteddistance=\dimen292
+\pgfdecoratedremainingdistance=\dimen293
+\pgfdecoratedinputsegmentcompleteddistance=\dimen294
+\pgfdecoratedinputsegmentremainingdistance=\dimen295
+\pgf@decorate@distancetomove=\dimen296
+\pgf@decorate@repeatstate=\count337
+\pgfdecorationsegmentamplitude=\dimen297
+\pgfdecorationsegmentlength=\dimen298
+)
+\tikz@lib@dec@box=\box80
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarydecorations.pathmorphing.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorati
+ons\pgflibrarydecorations.pathmorphing.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarydecorations.pathreplacing.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorati
+ons\pgflibrarydecorations.pathreplacing.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlibr
+arypgfplots.contourlua.code.tex)
+\pgfplots@numplots=\count338
+\pgfplots@xmin@reg=\dimen299
+\pgfplots@xmax@reg=\dimen300
+\pgfplots@ymin@reg=\dimen301
+\pgfplots@ymax@reg=\dimen302
+\pgfplots@zmin@reg=\dimen303
+\pgfplots@zmax@reg=\dimen304
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryplotmarks.code.tex
+File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryplotmarks.code.tex
+File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarypatterns.code.tex
+File: tikzlibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+rypatterns.code.tex
+File: pgflibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarydecorations.markings.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorati
+ons\pgflibrarydecorations.markings.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count339
+\float@exts=\toks53
+\float@box=\box81
+\@float@everytoks=\toks54
+\@floatcapt=\box82
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+Package: caption 2023/08/05 v3.6o Customizing captions (AR)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
+\caption@tempdima=\dimen305
+\captionmargin=\dimen306
+\caption@leftmargin=\dimen307
+\caption@rightmargin=\dimen308
+\caption@width=\dimen309
+\caption@indent=\dimen310
+\caption@parindent=\dimen311
+\caption@hangindent=\dimen312
+Package caption Info: Standard document class detected.
+Package caption Info: french babel package is loaded.
+)
+\c@caption@flags=\count340
+\c@continuedfloat=\count341
+Package caption Info: float package is loaded.
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/enumitem\enumitem.sty
+Package: enumitem 2025/02/06 v3.11 Customized lists
+\labelindent=\skip61
+\enit@outerparindent=\dimen313
+\enit@toks=\toks55
+\enit@inbox=\box83
+\enit@count@id=\count342
+\enitdp@description=\count343
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen314
+\lightrulewidth=\dimen315
+\cmidrulewidth=\dimen316
+\belowrulesep=\dimen317
+\belowbottomsep=\dimen318
+\aboverulesep=\dimen319
+\abovetopsep=\dimen320
+\cmidrulesep=\dimen321
+\cmidrulekern=\dimen322
+\defaultaddspace=\dimen323
+\@cmidla=\count344
+\@cmidlb=\count345
+\@aboverulesep=\dimen324
+\@belowrulesep=\dimen325
+\@thisruleclass=\count346
+\@lastruleclass=\count347
+\@thisrulewidth=\dimen326
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen327
+\ar@mcellbox=\box84
+\extrarowheight=\dimen328
+\NC@list=\toks56
+\extratabsurround=\skip62
+\backup@length=\skip63
+\ar@cellbox=\box85
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip64
+\LTright=\skip65
+\LTpre=\skip66
+\LTpost=\skip67
+\LTchunksize=\count348
+\LTcapwidth=\dimen329
+\LT@head=\box86
+\LT@firsthead=\box87
+\LT@foot=\box88
+\LT@lastfoot=\box89
+\LT@gbox=\box90
+\LT@cols=\count349
+\LT@rows=\count350
+\c@LT@tables=\count351
+\c@LT@chunks=\count352
+\LT@p@ftn=\toks57
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinek
+eys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.st
+y
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.
+sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitl
+estring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+))
+\c@section@level=\count353
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.st
+y
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen330
+\Hy@linkcounter=\count354
+\Hy@pagecounter=\count355
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count356
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count357
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen331
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.
+sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count358
+\Field@Width=\dimen332
+\Fld@charsize=\dimen333
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring OFF on input line 6098.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count359
+\c@Item=\count360
+\c@Hfootnote=\count361
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
+File: hxetex.def 2025-07-12 v7.01o Hyperref driver for XeTeX
+\pdfm@box=\box91
+\c@Hy@AnnotLevel=\count362
+\HyField@AnnotCount=\count363
+\Fld@listcount=\count364
+\c@bookmark@seq@number=\count365
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfile
+check.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniqueco
+unter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip68
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\makeidx.sty
+Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/minitoc\minitoc.sty
+Package: minitoc 2018/07/12 v62 Package minitoc
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/minitoc\mtcmess.sty
+Package: mtcmess 2006/03/14
+)
+Package minitoc Info: I0001
+(minitoc)             *** minitoc package, version 62 ***.
+\tf@mtc=\write4
+\mtcindent=\skip69
+\mtcskipamount=\skip70
+Package minitoc Info: I0005
+(minitoc)             compatible with hyperref.
+Package minitoc Info: I0023
+(minitoc)             part level macros available.
+Package minitoc Info: I0003
+(minitoc)             chapter level macros available.
+\mtc@toks=\toks58
+\mtc@strutbox=\box92
+\mtc@hstrutbox=\box93
+Package minitoc Info: I0002
+(minitoc)             Autoconfiguration of extensions.
+\openout4 = `cours.mtc0'.
+
+\openout4 = `cours.mtc'.
+
+
+(cours.mtc0)
+Package minitoc Info: I0012
+(minitoc)             Long extensions (Unix-like) will be used.
+Package minitoc Info: I0031
+(minitoc)             ==> this version is configured for UNIX-like 
+(minitoc)                 (long extensions) file names.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc0'.
+
+\c@mtc=\count366
+\c@minitocdepth=\count367
+\c@ptc=\count368
+\c@parttocdepth=\count369
+\ptcindent=\skip71
+Package minitoc Info: I0010
+(minitoc)             The english language is selected.
+(minitoc)              on input line 4910.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/minitoc\english.mld
+File: english.mld 2006/01/13
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/minitoc\english.mld
+File: english.mld 2006/01/13
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/esint\esint.sty
+Package: esint 
+\symlargesymbolsA=\mathgroup6
+)
+\@indexfile=\write5
+\openout5 = `cours.idx'.
+
+
+Writing index file cours.idx
+\c@definition=\count370
+\c@exercice=\count371
+Package french3.ldf Info: Setting StandardItemizeEnv=true for
+(french3.ldf)             compatibility with enumitem package,
+(french3.ldf)             reported on input line 86.
+Package french3.ldf Info: Setting StandardEnumerateEnv=true for
+(french3.ldf)             compatibility with enumitem package,
+(french3.ldf)             reported on input line 86.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-xete
+x.def
+File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
+\g__graphics_track_int=\count372
+\g__pdfannot_backend_int=\count373
+\g__pdfannot_backend_link_int=\count374
+) (cours.aux
+
+LaTeX Warning: Label `def:norme-operateur' multiply defined.
+
+
+LaTeX Warning: Label `cor:dual-banach' multiply defined.
+
+
+LaTeX Warning: Label `prop:proprietes-adjoint' multiply defined.
+
+
+LaTeX Warning: Label `thm:dual-lp' multiply defined.
+
+
+LaTeX Warning: Label `def:bidual' multiply defined.
+
+
+LaTeX Warning: Label `def:reflexif' multiply defined.
+
+
+LaTeX Warning: Label `ex:reflexifs' multiply defined.
+
+
+LaTeX Warning: Label `thm:banach-alaoglu' multiply defined.
+
+
+LaTeX Warning: Label `def:graphe' multiply defined.
+
+
+LaTeX Warning: Label `thm:dual-Lp' multiply defined.
+
+
+LaTeX Warning: Label `thm:rayon-spectral' multiply defined.
+
+)
+\openout1 = `cours.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 86.
+LaTeX Font Info:    ... okay on input line 86.
+LaTeX Info: Redefining \degres on input line 86.
+
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+Package caption Info: Begin \AtBeginDocument code.
+Package caption Info: hyperref package is loaded.
+Package caption Info: longtable package is loaded.
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/caption\ltcaption.sty
+Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
+)
+Package caption Info: End \AtBeginDocument code.
+Package hyperref Info: Link coloring OFF on input line 86.
+
+(cours.out) (cours.out)
+\@outlinefile=\write6
+\openout6 = `cours.out'.
+
+Package minitoc(hints) Info: I0049
+(minitoc(hints))             ==> You requested the hints option. 
+(minitoc(hints))             Some hints are eventually given below.
+ [1
+
+
+]
+Package minitoc Info: I0024
+(minitoc)             PREPARING MINITOCS FROM cours.toc on input line 115.
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc1.
+\openout4 = `cours.mtc1'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc2.
+\openout4 = `cours.mtc2'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc3.
+\openout4 = `cours.mtc3'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc4.
+\openout4 = `cours.mtc4'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc5.
+\openout4 = `cours.mtc5'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc6.
+\openout4 = `cours.mtc6'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc7.
+\openout4 = `cours.mtc7'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc8.
+\openout4 = `cours.mtc8'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc9.
+\openout4 = `cours.mtc9'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc10.
+\openout4 = `cours.mtc10'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc11.
+\openout4 = `cours.mtc11'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc12.
+\openout4 = `cours.mtc12'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc13.
+\openout4 = `cours.mtc13'.
+
+Package minitoc Info: I0033
+(minitoc)             Writing cours.mtc14.
+\openout4 = `cours.mtc14'.
+
+ [2
+
+] (cours.toc
+LaTeX Font Info:    Trying to load font information for U+msa on input line 4.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 4.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+LaTeX Font Info:    Trying to load font information for U+esint on input line 4
+.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/esint\uesint.fd
+File: uesint.fd 
+)
+[3]
+Overfull \hbox (0.58617pt too wide) in paragraph at lines 47--47
+ [][] [][]\T1/lmr/m/n/12 Application aux sé-ries de Fou-rier : théo-rème de du 
+Bois-Reymond[] [][]  
+ []
+
+[4] [5] [6] [7])
+\tf@toc=\write7
+\openout7 = `cours.toc'.
+
+ [8] [9
+
+] [10
+
+]
+Chapitre 1.
+Package minitoc Info: I0006
+(minitoc)             cours.mtc1 is empty on input line 145.
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [11]
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 212.
+See the caption package documentation for explanation.
+
+[12]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [13]
+[14]
+Overfull \hbox (5.05522pt too wide) detected at line 274
+[]
+ []
+
+[15] [16]
+Overfull \hbox (9.0832pt too wide) in paragraph at lines 384--386
+\T1/lmr/m/n/12 Donc $\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x[]\OT1/cmr/m/n/12 )[]$ 
+\T1/lmr/m/n/12 est de Cau-chy dans $\U/msb/m/n/12 K$\T1/lmr/m/n/12 , qui est co
+m-plet. Po-sons $\OML/cmm/m/it/12 x[] \OT1/cmr/m/n/12 = [][] \OML/cmm/m/it/12 x
+[]$\T1/lmr/m/n/12 . 
+ []
+
+[17]
+Overfull \hbox (27.06091pt too wide) in paragraph at lines 403--404
+[] \OMS/cmsy/m/n/12 ^^T \OML/cmm/m/it/12 "$ \T1/lmr/m/n/12 pour tout $\OML/cmm/
+m/it/12 n$\T1/lmr/m/n/12 , donc $[][] \OMS/cmsy/m/n/12 ^^T \OML/cmm/m/it/12 "$\
+T1/lmr/m/n/12 . Comme $[][] \OMS/cmsy/m/n/12 ^^T [][] \OT1/cmr/m/n/12 +
+ []
+
+
+Overfull \hbox (0.92754pt too wide) in paragraph at lines 418--419
+\OML/cmm/m/it/12 k; j \OMS/cmsy/m/n/12 ^^U \OML/cmm/m/it/12 K[]$\T1/lmr/m/n/12 
+. Pour tout $\OML/cmm/m/it/12 t \OMS/cmsy/m/n/12 2 \OML/cmm/m/it/12 K$ \T1/lmr/
+m/n/12 et $\OML/cmm/m/it/12 k \OMS/cmsy/m/n/12 ^^U \OML/cmm/m/it/12 K[]$\T1/lmr
+/m/n/12 , en fai-sant $\OML/cmm/m/it/12 j \OMS/cmsy/m/n/12 ! 1$ \T1/lmr/m/n/12 
+dans $[] \OML/cmm/m/it/12 <
+ []
+
+[18] [19] [20]
+Overfull \hbox (68.48581pt too wide) detected at line 523
+[] \OT1/cmr/m/n/12 = [] [] = [] [] \OMS/cmsy/m/n/12 ^^U [] ^^U \OML/cmm/m/it/12
+ ^^R:
+ []
+
+[21] [22]
+Overfull \hbox (4.83575pt too wide) in paragraph at lines 607--609
+\T1/lmr/m/n/12 Donc $\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T[]\OT1/cmr/m/n/12 (\OML
+/cmm/m/it/12 x\OT1/cmr/m/n/12 ))[]$ \T1/lmr/m/n/12 est de Cau-chy dans $\OML/cm
+m/m/it/12 F$ \T1/lmr/m/n/12 (com-plet). On pose $\OML/cmm/m/it/12 T\OT1/cmr/m/n
+/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) = [][] \OML/cmm/m/it/12 T[]\OT1/cmr/m/
+n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 )$\T1/lmr/m/n/12 . 
+ []
+
+
+Overfull \hbox (33.70824pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 1.5.  APPLICATIONS LINÉAIRES CONTINUES ET NORME D'OPÉRATEUR \T1
+/lmr/m/n/12 23
+ []
+
+[23] [24]
+Underfull \vbox (badness 1910) has occurred while \output is active []
+
+
+Overfull \hbox (33.70824pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 1.5.  APPLICATIONS LINÉAIRES CONTINUES ET NORME D'OPÉRATEUR \T1
+/lmr/m/n/12 25
+ []
+
+[25] [26] [27]
+Overfull \hbox (7.0549pt too wide) in paragraph at lines 769--770
+[]$\T1/lmr/m/n/12 . Alors $\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 (
+\OML/cmm/m/it/12 x[]\OT1/cmr/m/n/12 ))$ \T1/lmr/m/n/12 est de Cau-chy dans $\OM
+L/cmm/m/it/12 F$ \T1/lmr/m/n/12 car $[] \OMS/cmsy/m/n/12 ^^T [] []$\T1/lmr/m/n/
+12 .
+ []
+
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 778.
+See the caption package documentation for explanation.
+
+[28]
+Underfull \hbox (badness 2556) in paragraph at lines 808--809
+[][]\T1/lmr/bx/n/12 Exercice 1.2 \T1/lmr/m/n/12 ($\OML/cmm/m/it/12 ?$\T1/lmr/m/
+n/12 )\T1/lmr/bx/n/12 . []\T1/lmr/m/n/12 Mon-trer que $\OT1/cmr/m/n/12 (\OML/cm
+m/m/it/12 C\OT1/cmr/m/n/12 ([0\OML/cmm/m/it/12 ; \OT1/cmr/m/n/12 1])\OML/cmm/m/
+it/12 ; [][]\OT1/cmr/m/n/12 )$ \T1/lmr/m/n/12 avec $[][] \OT1/cmr/m/n/12 =
+ []
+
+[29]
+Underfull \vbox (badness 2376) has occurred while \output is active []
+
+ [30]
+[31] [32
+
+]
+Chapitre 2.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc2) [33] [34]
+Overfull \hbox (9.57452pt too wide) detected at line 957
+[]
+ []
+
+[35]
+Overfull \hbox (7.60474pt too wide) detected at line 994
+[][] \OT1/cmr/m/n/12 + [][] = 2 [][] + 2 [] [] + 2 [][] \OMS/cmsy/m/n/12 ^^@ \O
+T1/cmr/m/n/12 2 [] [] = 2 [][] + 2 [][] \OML/cmm/m/it/12 :
+ []
+
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 1013.
+See the caption package documentation for explanation.
+
+
+Overfull \hbox (6.36899pt too wide) in paragraph at lines 1017--1017
+[]\T1/lmr/bx/n/17.28 Espaces de Hil-bert : dé-fi-ni-tion et exemples 
+ []
+
+[36] [37]
+Underfull \vbox (badness 1320) has occurred while \output is active []
+
+ [38]
+Overfull \hbox (16.66267pt too wide) in paragraph at lines 1110--1111
+[]\T1/lmr/m/n/12 Par ré-cur-rence. Pour $\OML/cmm/m/it/12 n \OT1/cmr/m/n/12 = 2
+$ \T1/lmr/m/n/12 : $[][] \OT1/cmr/m/n/12 = [][] + 2 [] [] +
+ []
+
+
+Overfull \hbox (67.78072pt too wide) in paragraph at lines 1132--1134
+\T1/lmr/m/n/12 Or $[] \OMS/cmsy/m/n/12 2 \OML/cmm/m/it/12 C$ \T1/lmr/m/n/12 (pa
+r convexité), donc $[] \OMS/cmsy/m/n/12 ^^U \OML/cmm/m/it/12 d$\T1/lmr/m/n/12 ,
+ c'est-à-dire $[] \OMS/cmsy/m/n/12 ^^U
+ []
+
+
+Overfull \hbox (25.52873pt too wide) detected at line 1139
+\OT1/cmr/m/n/12 = 2 [][] + 2 [][] \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 4 [] [][
+] \OMS/cmsy/m/n/12 ^^T \OT1/cmr/m/n/12 2 [][] + 2 [][] \OMS/cmsy/m/n/12 ^^@ \OT
+1/cmr/m/n/12 4\OML/cmm/m/it/12 d[]:
+ []
+
+[39]
+Overfull \hbox (3.30101pt too wide) detected at line 1161
+[][] \OMS/cmsy/m/n/12 ^^T [][] \OT1/cmr/m/n/12 = [][] \OMS/cmsy/m/n/12 ^^@ \OT1
+/cmr/m/n/12 2\OML/cmm/m/it/12 t [] [] \OT1/cmr/m/n/12 + \OML/cmm/m/it/12 t[] []
+[] :
+ []
+
+
+Overfull \hbox (53.01949pt too wide) detected at line 1167
+[][] \OT1/cmr/m/n/12 = [][] = [][] \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 2 [] []
+ + [][] \OMS/cmsy/m/n/12 ^^U [][] \OML/cmm/m/it/12 :
+ []
+
+
+Overfull \hbox (8.99312pt too wide) in paragraph at lines 1181--1183
+[]\T1/lmr/bx/n/12 Caractérisation. \T1/lmr/m/n/12 La condi-tion de la ef-prop :
+caract-projection
+ []
+
+[40]
+Underfull \vbox (badness 5050) has occurred while \output is active []
+
+ [41]
+Overfull \hbox (1.86833pt too wide) in paragraph at lines 1232--1233
+[]\T1/lmr/bx/n/12 Unicité. \T1/lmr/m/n/12 Si $[] \OT1/cmr/m/n/12 = []$ \T1/lmr/
+m/n/12 pour tout $\OML/cmm/m/it/12 x$\T1/lmr/m/n/12 , alors $[] \OT1/cmr/m/n/12
+ =
+ []
+
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 1264.
+See the caption package documentation for explanation.
+
+[42]
+Overfull \hbox (0.6192pt too wide) in paragraph at lines 1294--1296
+[] \OT1/cmr/m/n/12 = 0$ \T1/lmr/m/n/12 pour tout $\OML/cmm/m/it/12 u$\T1/lmr/m/
+n/12 , en pre-nant $\OML/cmm/m/it/12 u \OT1/cmr/m/n/12 = \OML/cmm/m/it/12 w$ \T
+1/lmr/m/n/12 on ob-tient $\OML/cmm/m/it/12 ^^K [][] \OMS/cmsy/m/n/12 ^^T [] [] 
+\OT1/cmr/m/n/12 =
+ []
+
+[43] [44] [45] [46]
+Overfull \hbox (1.99858pt too wide) in paragraph at lines 1414--1414
+[]\T1/lmr/bx/n/17.28 Espaces sé-pa-rables et bases dé-nom-brables 
+ []
+
+
+Overfull \hbox (18.91327pt too wide) in paragraph at lines 1428--1429
+[]$\OT1/cmr/m/n/12 (\OMS/cmsy/m/n/12 (\OT1/cmr/m/n/12 )$ \T1/lmr/m/n/12 Si $\OT
+1/cmr/m/n/12 (\OML/cmm/m/it/12 e[]\OT1/cmr/m/n/12 )[]$ \T1/lmr/m/n/12 est une b
+ase hil-ber-tienne, alors $\OML/cmm/m/it/12 D \OT1/cmr/m/n/12 = \OMS/cmsy/m/n/1
+2 f[][] \OML/cmm/m/it/12 q[]e[] \OT1/cmr/m/n/12 :
+ []
+
+[47]
+Overfull \hbox (17.25856pt too wide) in paragraph at lines 1460--1461
+\T1/lmr/m/n/12 sante de $\OML/cmm/m/it/12 x[]$ \T1/lmr/m/n/12 or-tho-go-nale à 
+$[]\OMS/cmsy/m/n/12 f\OML/cmm/m/it/12 e[]; [] ; e[]\OMS/cmsy/m/n/12 g$\T1/lmr/m
+/n/12 . Comme $\OML/cmm/m/it/12 x[] [] []\OMS/cmsy/m/n/12 f\OML/cmm/m/it/12 x[]
+; [] ; x[]\OMS/cmsy/m/n/12 g \OT1/cmr/m/n/12 =
+ []
+
+[48] [49]
+Overfull \hbox (3.00964pt too wide) in paragraph at lines 1561--1562
+[]\T1/lmr/m/n/12 L'application $\OML/cmm/m/it/12 U \OT1/cmr/m/n/12 : [][] \OML/
+cmm/m/it/12 F[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 H$ \T1/lmr/m/n/12 dé-fi-nie
+ par $\OML/cmm/m/it/12 U\OT1/cmr/m/n/12 ((\OML/cmm/m/it/12 x[]\OT1/cmr/m/n/12 )
+) = [][] \OML/cmm/m/it/12 x[]$
+ []
+
+[50]
+Overfull \hbox (28.1814pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 2.10.  OPÉRATEURS DANS LES ESPACES DE HILBERT : INTRODUCTION \T
+1/lmr/m/n/12 51
+ []
+
+[51] [52]
+
+Package caption Warning: The option `hypcap=true' will be ignored for this
+(caption)                particular \caption on input line 1667.
+See the caption package documentation for explanation.
+
+
+Overfull \hbox (28.1814pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 2.10.  OPÉRATEURS DANS LES ESPACES DE HILBERT : INTRODUCTION \T
+1/lmr/m/n/12 53
+ []
+
+[53] [54]
+Underfull \vbox (badness 1102) has occurred while \output is active []
+
+ [55]
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [56]
+Underfull \hbox (badness 10000) in paragraph at lines 1812--1813
+[]\T1/lmr/m/n/12 Montrer que $\OML/cmm/m/it/12 P[]$ \T1/lmr/m/n/12 est un opé-r
+a-teur mo-no-tone[] :
+ []
+
+[57] [58]
+Chapitre 3.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc3) [59
+
+]
+Overfull \hbox (9.99294pt too wide) in paragraph at lines 1932--1934
+[]$\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 iii\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 ) \O
+T1/cmr/m/n/12 (\OML/cmm/m/it/12 iv\OT1/cmr/m/n/12 )$ \T1/lmr/m/n/12 : Si $[][] 
+\OMS/cmsy/m/n/12 ^^T \OML/cmm/m/it/12 C [][]$ \T1/lmr/m/n/12 pour tout $\OML/cm
+m/m/it/12 x$\T1/lmr/m/n/12 , alors par li-néa-rité $[][] \OT1/cmr/m/n/12 =
+ []
+
+[60]
+Overfull \hbox (6.8681pt too wide) in paragraph at lines 1957--1960
+\T1/lmr/m/n/12 Donc $\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T[]x\OT1/cmr/m/n/12 )$ \
+T1/lmr/m/n/12 est de Cau-chy dans $\OML/cmm/m/it/12 F$\T1/lmr/m/n/12 , qui est 
+com-plet. On pose $\OML/cmm/m/it/12 Tx \OT1/cmr/m/n/12 := [][] \OML/cmm/m/it/12
+ T[]x$\T1/lmr/m/n/12 .
+ []
+
+[61]
+Overfull \hbox (25.81532pt too wide) in paragraph at lines 2029--2030
+[][]
+ []
+
+
+Overfull \hbox (19.98373pt too wide) in paragraph at lines 2056--2062
+\OML/cmm/m/it/12 " > \OT1/cmr/m/n/12 0$\T1/lmr/m/n/12 , choi-sis-sons $\OML/cmm
+/m/it/12 k$ \T1/lmr/m/n/12 tel que $[] \OML/cmm/m/it/12 < "=\OT1/cmr/m/n/12 (3\
+OML/cmm/m/it/12 M\OT1/cmr/m/n/12 )$\T1/lmr/m/n/12 , puis $\OML/cmm/m/it/12 J$ \
+T1/lmr/m/n/12 tel que $[] \OML/cmm/m/it/12 <
+ []
+
+[62]
+Underfull \hbox (badness 1308) in paragraph at lines 2077--2078
+[][]\T1/lmr/bx/n/12 Exemple 3.13. []\T1/lmr/m/n/12 Soit $\OML/cmm/m/it/12 k \OM
+S/cmsy/m/n/12 2 \OML/cmm/m/it/12 C\OT1/cmr/m/n/12 ([0\OML/cmm/m/it/12 ; \OT1/cm
+r/m/n/12 1][])$\T1/lmr/m/n/12 . L'opé-ra-teur in-té-gral $\OML/cmm/m/it/12 T \O
+T1/cmr/m/n/12 :
+ []
+
+[63]
+Overfull \hbox (3.94255pt too wide) in paragraph at lines 2131--2137
+\T1/lmr/m/n/12 Écri-vons $\OML/cmm/m/it/12 T \OT1/cmr/m/n/12 = \OML/cmm/m/it/12
+ T[]\OT1/cmr/m/n/12 ([] \OMS/cmsy/m/n/12 ^^@\OML/cmm/m/it/12 T[]\OT1/cmr/m/n/12
+ (\OML/cmm/m/it/12 T[] \OMS/cmsy/m/n/12 ^^@ \OML/cmm/m/it/12 T\OT1/cmr/m/n/12 )
+)$\T1/lmr/m/n/12 . On a $[] \OMS/cmsy/m/n/12 ^^T [] ^^A [] \OML/cmm/m/it/12 <
+ []
+
+
+Overfull \hbox (64.05226pt too wide) in paragraph at lines 2139--2143
+\T1/lmr/m/n/12 La conti-nuité de l'in-ver-sion[] dé-coule de l'es-ti-ma-tion $[
+] \OMS/cmsy/m/n/12 ^^T [][] [] \OML/cmm/m/it/12 =\OT1/cmr/m/n/12 (1 \OMS/cmsy/m
+/n/12 ^^@
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 2186--2188
+[]\T1/lmr/m/n/12 le \T1/lmr/bx/n/12 spectre ponc-tuel $\OML/cmm/m/it/12 ^^[[]\O
+T1/cmr/m/n/12 (\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 ) := \OMS/cmsy/m/n/12 f\OML/cm
+m/m/it/12 ^^U \OMS/cmsy/m/n/12 2 \U/msb/m/n/12 C \OT1/cmr/m/n/12 :
+ []
+
+[64] [65]
+Overfull \hbox (2.49065pt too wide) in paragraph at lines 2267--2277
+\T1/lmr/m/n/12 que $\OML/cmm/m/it/12 ^^U[] \OMS/cmsy/m/n/12 2 \OML/cmm/m/it/12 
+^^[\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T[]\OT1/cmr/m/n/12 )$ \T1/lmr/m/n/12 pour 
+tout $\OML/cmm/m/it/12 n \OMS/cmsy/m/n/12 ^^U \OT1/cmr/m/n/12 1$\T1/lmr/m/n/12 
+, car $\OML/cmm/m/it/12 ^^U[] [] \OMS/cmsy/m/n/12 ^^@\OML/cmm/m/it/12 T[] \OT1/
+cmr/m/n/12 = (\OML/cmm/m/it/12 ^^U [] \OMS/cmsy/m/n/12 ^^@\OML/cmm/m/it/12 T\OT
+1/cmr/m/n/12 )(\OML/cmm/m/it/12 ^^U[] [] \OT1/cmr/m/n/12 +\OML/cmm/m/it/12 ^^U[
+]T \OT1/cmr/m/n/12 +
+ []
+
+[66]
+Overfull \hbox (47.77356pt too wide) detected at line 2355
+[][] \OT1/cmr/m/n/12 = [][] = [] [][] + [][] = [][]
+ []
+
+[67]
+Overfull \hbox (7.88968pt too wide) in paragraph at lines 2405--2405
+[]\T1/lmr/bx/n/17.28 Opérateurs nor-maux, auto-adjoints et uni-
+ []
+
+[68] [69]
+Overfull \hbox (5.07338pt too wide) in paragraph at lines 2501--2508
+[]$\OML/cmm/m/it/12 ^^[\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 ) \OM
+S/cmsy/m/n/12 ^^Z \OT1/cmr/m/n/12 [\OML/cmm/m/it/12 m; M\OT1/cmr/m/n/12 ]$\T1/l
+mr/m/it/12 . \T1/lmr/m/n/12 Soit $\OML/cmm/m/it/12 ^^U > M$\T1/lmr/m/n/12 . Alo
+rs pour tout $\OML/cmm/m/it/12 x$ \T1/lmr/m/n/12 avec $[] \OT1/cmr/m/n/12 = 1$\
+T1/lmr/m/n/12 , $[] \OT1/cmr/m/n/12 =
+ []
+
+
+Overfull \hbox (3.13416pt too wide) in paragraph at lines 2509--2522
+\OML/cmm/m/it/12 M[] \OMS/cmsy/m/n/12 ^^@ \OML/cmm/m/it/12 M[] \OT1/cmr/m/n/12 
+= 0$ \T1/lmr/m/n/12 lors-qu'on raf-fine l'ar-gu-ment en uti-li-sant $[][] \OMS/
+cmsy/m/n/12 ^^T [] []$
+ []
+
+
+Underfull \hbox (badness 5077) in paragraph at lines 2526--2527
+[][]\T1/lmr/bx/n/12 Corollaire 3.33. []\T1/lmr/m/it/12 Si $\OML/cmm/m/it/12 T$ 
+\T1/lmr/m/it/12 est auto-adjoint, $[] \OT1/cmr/m/n/12 = \OML/cmm/m/it/12 r\OT1/
+cmr/m/n/12 (\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 ) =
+ []
+
+[70] [71] [72] [73] [74
+
+]
+Chapitre 4.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc4)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [75]
+[76] [77]
+Overfull \hbox (35.50807pt too wide) in paragraph at lines 2880--2880
+[]\T1/lmr/bx/n/17.28 Formes géo-mé-triques : sé-pa-ra-tion de convexes 
+ []
+
+[78] [79] [80]
+Overfull \hbox (9.64969pt too wide) detected at line 3049
+\OT1/cmr/m/n/12 ^^H : \OML/cmm/m/it/12 `[] \OMS/cmsy/m/n/12 ! \OT1/cmr/m/n/12 (
+\OML/cmm/m/it/12 `[]\OT1/cmr/m/n/12 )[]\OML/cmm/m/it/12 ;  \OT1/cmr/m/n/12 ^^H(
+\OML/cmm/m/it/12 y\OT1/cmr/m/n/12 )(\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) = [] \O
+ML/cmm/m/it/12 x[]y[] []y \OT1/cmr/m/n/12 = (\OML/cmm/m/it/12 y[]\OT1/cmr/m/n/1
+2 ) \OMS/cmsy/m/n/12 2 \OML/cmm/m/it/12 `[];  x \OT1/cmr/m/n/12 = (\OML/cmm/m/i
+t/12 x[]\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 2 \OML/cmm/m/it/12 `[]:
+ []
+
+[81]
+Overfull \hbox (14.08324pt too wide) in paragraph at lines 3073--3078
+[]\T1/lmr/m/n/12 Pour $\OT1/cmr/m/n/12 1 \OML/cmm/m/it/12 < p < \OMS/cmsy/m/n/1
+2 1$\T1/lmr/m/n/12 , en pre-nant $\OML/cmm/m/it/12 x[] \OT1/cmr/m/n/12 = [][] [
+]$ \T1/lmr/m/n/12 : $[][] [][] \OMS/cmsy/m/n/12 ^^T [] [][]$\T1/lmr/m/n/12 ,
+ []
+
+[82] [83] [84]
+Underfull \vbox (badness 6927) has occurred while \output is active []
+
+ [85]
+Underfull \hbox (badness 10000) in paragraph at lines 3332--3334
+[][]\T1/lmr/m/n/12 Soit
+ []
+
+[86] [87] [88
+
+]
+Chapitre 5.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc5) [89]
+Overfull \hbox (30.11403pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 90 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET 
+APPLICATIONS
+ []
+
+[90] [91]
+Overfull \hbox (36.89221pt too wide) detected at line 3559
+[][] \OT1/cmr/m/n/12 = [][] \OMS/cmsy/m/n/12 ^^T [][] \OT1/cmr/m/n/12 + [][] \O
+MS/cmsy/m/n/12 ^^T \OML/cmm/m/it/12 n[] \OT1/cmr/m/n/12 + \OML/cmm/m/it/12 n[] 
+\OT1/cmr/m/n/12 = 2\OML/cmm/m/it/12 n[]:
+ []
+
+
+Overfull \hbox (30.11403pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 92 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET 
+APPLICATIONS
+ []
+
+[92] [93]
+Overfull \hbox (7.23946pt too wide) in paragraph at lines 3667--3667
+[]\T1/lmr/bx/n/17.28 Convergence forte ver-sus conver-gence uni-
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+Overfull \hbox (30.11403pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 94 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET 
+APPLICATIONS
+ []
+
+[94]
+Overfull \hbox (94.4147pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 5.4.  CONVERGENCE FORTE VERSUS CONVERGENCE UNIFORME D'OPÉRATEUR
+S \T1/lmr/m/n/12 95
+ []
+
+[95]
+Overfull \hbox (30.11403pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 96 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET 
+APPLICATIONS
+ []
+
+[96]
+Overfull \hbox (95.05592pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 5.5.  APPLICATION AUX SÉRIES DE FOURIER : THÉORÈME DE DU BOIS-R
+EYMOND \T1/lmr/m/n/12 97
+ []
+
+[97]
+Overfull \hbox (56.96843pt too wide) in paragraph at lines 3866--3866
+[]\T1/lmr/bx/n/17.28 Théorème de conden-sa-tion de Banach-Steinhaus 
+ []
+
+
+Overfull \hbox (30.11403pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 98 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET 
+APPLICATIONS
+ []
+
+[98] [99]
+Overfull \hbox (35.98901pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 100 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET
+ APPLICATIONS
+ []
+
+[100] [101]
+Overfull \hbox (76.89853pt too wide) detected at line 4076
+[]
+ []
+
+
+Overfull \hbox (35.98901pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 102 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET
+ APPLICATIONS
+ []
+
+[102] [103]
+Overfull \hbox (35.98901pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 104 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET
+ APPLICATIONS
+ []
+
+[104] [105]
+Overfull \hbox (35.98901pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 106 \T1/lmr/m/sl/12 CHAPITRE 5.  THÉORÈME DE BANACH-STEINHAUS ET
+ APPLICATIONS
+ []
+
+[106
+
+]
+Chapitre 6.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc6)
+Overfull \hbox (3.17538pt too wide) in paragraph at lines 4246--4254
+\T1/lmr/m/it/12 théo-rème de l'ap-pli-ca-tion ou-verte[] \T1/lmr/m/n/12 (aussi 
+ap-pelé théo-rème de Banach-Schauder[])
+ []
+
+[107]
+Overfull \hbox (40.34679pt too wide) in paragraph at lines 4305--4309
+\T1/lmr/m/n/12 tient $\OML/cmm/m/it/12 B[]\OT1/cmr/m/n/12 (\OMS/cmsy/m/n/12 ^^@
+\OML/cmm/m/it/12 y[]; r\OT1/cmr/m/n/12 ) \OMS/cmsy/m/n/12 ^^Z []$ \T1/lmr/m/n/1
+2 (car $\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 B[]\OT1/cmr/m/n/12 
+(0\OML/cmm/m/it/12 ; n[]\OT1/cmr/m/n/12 ))$ \T1/lmr/m/n/12 est sy-mé-trique : $
+\OMS/cmsy/m/n/12 ^^@\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 B[]\OT1
+/cmr/m/n/12 (0\OML/cmm/m/it/12 ; n[]\OT1/cmr/m/n/12 )) =
+ []
+
+
+Overfull \hbox (94.80743pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 108 \T1/lmr/m/sl/12 CHAPITRE 6.  THÉORÈME DE L'APPLICATION OUVER
+TE ET DU GRAPHE FERMÉ
+ []
+
+[108] [109]
+Overfull \hbox (94.80743pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 110 \T1/lmr/m/sl/12 CHAPITRE 6.  THÉORÈME DE L'APPLICATION OUVER
+TE ET DU GRAPHE FERMÉ
+ []
+
+[110]
+Underfull \vbox (badness 1062) has occurred while \output is active []
+
+ [111]
+Overfull \hbox (94.80743pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 112 \T1/lmr/m/sl/12 CHAPITRE 6.  THÉORÈME DE L'APPLICATION OUVER
+TE ET DU GRAPHE FERMÉ
+ []
+
+[112] [113]
+Overfull \hbox (94.80743pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 114 \T1/lmr/m/sl/12 CHAPITRE 6.  THÉORÈME DE L'APPLICATION OUVER
+TE ET DU GRAPHE FERMÉ
+ []
+
+[114]
+Overfull \hbox (10.1799pt too wide) in paragraph at lines 4675--4679
+[]\T1/lmr/m/n/12 L'application $\OT1/cmr/m/n/12 ^^H : (\OML/cmm/m/it/12 D\OT1/c
+mr/m/n/12 (\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ; [][]\OT1/cmr/m
+/n/12 ) \OMS/cmsy/m/n/12 ! \OT1/cmr/m/n/12 (^^@(\OML/cmm/m/it/12 T\OT1/cmr/m/n/
+12 )\OML/cmm/m/it/12 ; [][]\OT1/cmr/m/n/12 )$\T1/lmr/m/n/12 , $\OML/cmm/m/it/12
+ x \OMS/cmsy/m/n/12 7! \OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x; Tx\OT1/cmr/m/n/12 )
+$
+ []
+
+
+Overfull \hbox (18.01369pt too wide) in paragraph at lines 4692--4698
+[]\T1/lmr/m/n/12 Si $\OML/cmm/m/it/12 D\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T\OT1/
+cmr/m/n/12 )$ \T1/lmr/m/n/12 est fermé dans l'es-pace de Ba-nach $\OML/cmm/m/it
+/12 X$\T1/lmr/m/n/12 , alors $\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 D\OT1/cmr/m/n/1
+2 (\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ; [][]\OT1/cmr/m/n/12 )$
+
+ []
+
+[115]
+Overfull \hbox (94.80743pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 116 \T1/lmr/m/sl/12 CHAPITRE 6.  THÉORÈME DE L'APPLICATION OUVER
+TE ET DU GRAPHE FERMÉ
+ []
+
+[116]
+Overfull \hbox (2.90942pt too wide) in paragraph at lines 4842--4842
+[]\T1/lmr/bx/n/17.28 Espaces de Fré-chet et théo-rème du graphe
+ []
+
+[117]
+Underfull \hbox (badness 10000) in paragraph at lines 4870--4872
+[]\T1/lmr/m/n/12 L'espace $\OMS/cmsy/m/n/12 C[]\OT1/cmr/m/n/12 ([0\OML/cmm/m/it
+/12 ; \OT1/cmr/m/n/12 1])$[] \T1/lmr/m/n/12 muni des semi-normes $\OML/cmm/m/it
+/12 p[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 f\OT1/cmr/m/n/12 ) =
+ []
+
+
+Overfull \hbox (94.80743pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 118 \T1/lmr/m/sl/12 CHAPITRE 6.  THÉORÈME DE L'APPLICATION OUVER
+TE ET DU GRAPHE FERMÉ
+ []
+
+[118]
+Underfull \hbox (badness 1502) in paragraph at lines 4944--4947
+[][]\T1/lmr/bx/n/12 Exercice 6.2 \T1/lmr/m/n/12 ($\OML/cmm/m/it/12 ?$\T1/lmr/m/
+n/12 )\T1/lmr/bx/n/12 . []\T1/lmr/m/n/12 Soit $\OML/cmm/m/it/12 T \OT1/cmr/m/n/
+12 : \OML/cmm/m/it/12 `[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/12 `[]$ \T1/lmr/m/n/
+12 l'opé-ra-teur dé-fini par
+ []
+
+[119]
+Overfull \hbox (94.80743pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 120 \T1/lmr/m/sl/12 CHAPITRE 6.  THÉORÈME DE L'APPLICATION OUVER
+TE ET DU GRAPHE FERMÉ
+ []
+
+[120] [121]
+Overfull \hbox (94.80743pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 122 \T1/lmr/m/sl/12 CHAPITRE 6.  THÉORÈME DE L'APPLICATION OUVER
+TE ET DU GRAPHE FERMÉ
+ []
+
+[122
+
+]
+Chapitre 7.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc7) [123]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5167.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\ell' on input line 5167.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 5167.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5167.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5167.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\le' on input line 5167.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\infty' on input line 5167.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5167.
+
+
+Underfull \vbox (badness 1845) has occurred while \output is active []
+
+ [124]
+[125]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5269.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 5269.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5269.
+
+[126]
+
+Package tcolorbox Warning: Using nobreak failed. Try to enlarge `lines before b
+reak' or set page breaks manually on input line 5284.
+
+
+Overfull \hbox (31.81194pt too wide) in paragraph at lines 5326--5329
+[]\T1/lmr/m/n/12 Il reste à mon-trer $\OML/cmm/m/it/12 y \OMS/cmsy/m/n/12 2 \OM
+L/cmm/m/it/12 `[]$\T1/lmr/m/n/12 . Pour $\OML/cmm/m/it/12 N \OMS/cmsy/m/n/12 ^^
+U \OT1/cmr/m/n/12 1$\T1/lmr/m/n/12 , po-sons $\OML/cmm/m/it/12 x[] \OT1/cmr/m/n
+/12 = ([]([])\OML/cmm/m/it/12 ; [] ; []\OT1/cmr/m/n/12 ([])\OML/cmm/m/it/12 ; \
+OT1/cmr/m/n/12 0\OML/cmm/m/it/12 ; \OT1/cmr/m/n/12 0\OML/cmm/m/it/12 ; []\OT1/c
+mr/m/n/12 )$\T1/lmr/m/n/12 .
+ []
+
+[127]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5347.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 5347.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5347.
+
+[128]
+Overfull \hbox (1.23471pt too wide) in paragraph at lines 5421--5424
+\T1/lmr/m/n/12 où la der-nière éga-lité dé-coule du co-rol-laire []7.7[] (consé
+-quence de Hahn-Banach[]). 
+ []
+
+
+Underfull \hbox (badness 4168) in paragraph at lines 5467--5469
+[][]\T1/lmr/m/n/12 Tout es-pace de
+ []
+
+[129] [130]
+Underfull \vbox (badness 2790) has occurred while \output is active []
+
+ [131]
+[132] [133] [134]
+Overfull \hbox (2.40678pt too wide) in paragraph at lines 5766--5768
+[]\T1/lmr/m/n/12 Ces es-paces sont uni-for-mé-ment convexes (in-éga-li-tés de C
+lark-
+ []
+
+[135] [136]
+Chapitre 8.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc8)
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5894.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\sigma' on input line 5894.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 5894.
+
+
+Underfull \vbox (badness 1953) has occurred while \output is active []
+
+ [137
+
+]
+Overfull \hbox (10.50716pt too wide) in paragraph at lines 5923--5931
+\T1/lmr/m/n/12 forme $\OML/cmm/m/it/12 f[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 U\O
+T1/cmr/m/n/12 )$ \T1/lmr/m/n/12 avec $\OML/cmm/m/it/12 f \OMS/cmsy/m/n/12 2 \OM
+L/cmm/m/it/12 E[]$ \T1/lmr/m/n/12 et $\OML/cmm/m/it/12 U$ \T1/lmr/m/n/12 ou-ver
+t dans $\U/msb/m/n/12 K$\T1/lmr/m/n/12 . Les en-sembles $\OML/cmm/m/it/12 V\OT1
+/cmr/m/n/12 (\OML/cmm/m/it/12 x[]\OT1/cmr/m/n/12 ; \OML/cmm/m/it/12 f[]; [] ; f
+[]\OT1/cmr/m/n/12 ; \OML/cmm/m/it/12 "\OT1/cmr/m/n/12 )$
+ []
+
+[138]
+Overfull \hbox (15.60355pt too wide) in paragraph at lines 6025--6028
+[]\T1/lmr/m/n/12 Pour la se-conde in-éga-lité, soit $\OML/cmm/m/it/12 f \OMS/cm
+sy/m/n/12 2 \OML/cmm/m/it/12 E[]$ \T1/lmr/m/n/12 avec $[] \OMS/cmsy/m/n/12 ^^T 
+\OT1/cmr/m/n/12 1$\T1/lmr/m/n/12 . Alors $[] \OT1/cmr/m/n/12 = [][] [] \OMS/cms
+y/m/n/12 ^^T
+ []
+
+[139]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 6063.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\sigma' on input line 6063.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 6063.
+
+[140] [141] [142] [143] [144] [145]
+Overfull \hbox (5.48712pt too wide) in paragraph at lines 6452--6458
+\T1/lmr/bx/n/12 Étape 3 : Ex-trac-tion d'une sous-suite fai-ble-ment conver-gen
+te. \T1/lmr/m/n/12 Comme
+ []
+
+[146] [147]
+Underfull \hbox (badness 1226) in paragraph at lines 6544--6546
+[][]\T1/lmr/bx/n/12 Proposition 8.29 \T1/lmr/m/n/12 (Dual faible)\T1/lmr/bx/n/1
+2 . []\T1/lmr/m/it/12 Les formes li-néaires $\OML/cmm/m/it/12 ^^[\OT1/cmr/m/n/1
+2 (\OML/cmm/m/it/12 E; E[]\OT1/cmr/m/n/12 )$\T1/lmr/m/it/12 -
+ []
+
+[148] [149] [150] [151] [152
+
+]
+Chapitre 9.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc9)
+Overfull \hbox (9.84808pt too wide) in paragraph at lines 6714--6714
+[]\T1/lmr/bx/n/17.28 Opérateurs com-pacts : rap-pels et exemples 
+ []
+
+[153]
+Overfull \hbox (19.04762pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 154 \T1/lmr/m/sl/12 CHAPITRE 9.  THÉORIE SPECTRALE DES OPÉRATEUR
+S COMPACTS
+ []
+
+[154]
+Overfull \hbox (6.83775pt too wide) in paragraph at lines 6809--6809
+[]\T1/lmr/bx/n/17.28 Fermeture de l'es-pace des opé-ra-teurs com-
+ []
+
+[155]
+Overfull \hbox (19.04762pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 156 \T1/lmr/m/sl/12 CHAPITRE 9.  THÉORIE SPECTRALE DES OPÉRATEUR
+S COMPACTS
+ []
+
+[156]
+Overfull \hbox (30.36873pt too wide) detected at line 6925
+\OML/cmm/m/it/12 Tx[] \OMS/cmsy/m/n/12 ^^@ \OML/cmm/m/it/12 Tx[] \OT1/cmr/m/n/1
+2 = \OML/cmm/m/it/12 x[] \OMS/cmsy/m/n/12 ^^@ []\OT1/cmr/m/n/12 (\OML/cmm/m/it/
+12 x[] \OMS/cmsy/m/n/12 ^^@ \OML/cmm/m/it/12 Tx[]\OT1/cmr/m/n/12 ) + \OML/cmm/m
+/it/12 x[] \OMS/cmsy/m/n/12 ^^@ \OT1/cmr/m/n/12 (\OML/cmm/m/it/12 x[] \OMS/cmsy
+/m/n/12 ^^@ \OML/cmm/m/it/12 Tx[]\OT1/cmr/m/n/12 )[] = \OML/cmm/m/it/12 x[] \OM
+S/cmsy/m/n/12 ^^@ [] \OML/cmm/m/it/12 :
+ []
+
+[157]
+Overfull \hbox (19.04762pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 158 \T1/lmr/m/sl/12 CHAPITRE 9.  THÉORIE SPECTRALE DES OPÉRATEUR
+S COMPACTS
+ []
+
+[158]
+Overfull \hbox (4.9283pt too wide) in paragraph at lines 7045--7045
+[]\T1/lmr/bx/n/17.28 Opérateurs com-pacts auto-adjoints : théo-
+ []
+
+
+Overfull \hbox (50.87355pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 9.5.  OPÉRATEURS COMPACTS AUTO-ADJOINTS : THÉORÈME SPECTRAL \T1
+/lmr/m/n/12 159
+ []
+
+[159]
+Overfull \hbox (11.15468pt too wide) in paragraph at lines 7075--7078
+\T1/lmr/m/n/12 par l'iden-tité du pa-ral-lé-lo-gramme[]. Pour $[] \OT1/cmr/m/n/
+12 = [] = 1$\T1/lmr/m/n/12 , on ob-tient $[] \OMS/cmsy/m/n/12 ^^T
+ []
+
+
+Overfull \hbox (19.04762pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 160 \T1/lmr/m/sl/12 CHAPITRE 9.  THÉORIE SPECTRALE DES OPÉRATEUR
+S COMPACTS
+ []
+
+[160]
+Overfull \hbox (50.87355pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 9.5.  OPÉRATEURS COMPACTS AUTO-ADJOINTS : THÉORÈME SPECTRAL \T1
+/lmr/m/n/12 161
+ []
+
+[161]
+Overfull \hbox (19.04762pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 162 \T1/lmr/m/sl/12 CHAPITRE 9.  THÉORIE SPECTRALE DES OPÉRATEUR
+S COMPACTS
+ []
+
+[162]
+Overfull \hbox (45.1114pt too wide) in paragraph at lines 7259--7262
+[]\T1/lmr/bx/n/12 (ii) \T1/lmr/m/n/12 L'in-éga-lité $[] \OMS/cmsy/m/n/12 ^^T []
+[]$ \T1/lmr/m/n/12 dé-coule de : $[][] \OT1/cmr/m/n/12 = [][] [][] = [][] [][] 
+\OMS/cmsy/m/n/12 ^^T
+ []
+
+
+Overfull \hbox (5.97011pt too wide) in paragraph at lines 7282--7282
+[]\T1/lmr/bx/n/17.28 Application : équa-tions in-té-grales de Fred-
+ []
+
+[163]
+Overfull \hbox (19.04762pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 164 \T1/lmr/m/sl/12 CHAPITRE 9.  THÉORIE SPECTRALE DES OPÉRATEUR
+S COMPACTS
+ []
+
+[164]
+Underfull \hbox (badness 1769) in paragraph at lines 7354--7356
+[][]\T1/lmr/bx/n/12 Exercice 9.3 \T1/lmr/m/n/12 ($\OML/cmm/m/it/12 ??$\T1/lmr/m
+/n/12 )\T1/lmr/bx/n/12 . []\T1/lmr/m/n/12 Mon-trer que l'opé-ra-teur de Vol-ter
+ra $\OML/cmm/m/it/12 V \OT1/cmr/m/n/12 :
+ []
+
+[165]
+Overfull \hbox (19.04762pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 166 \T1/lmr/m/sl/12 CHAPITRE 9.  THÉORIE SPECTRALE DES OPÉRATEUR
+S COMPACTS
+ []
+
+[166
+
+]
+Chapitre 10.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc10) [167]
+Overfull \hbox (9.32187pt too wide) in paragraph at lines 7433--7437
+[]\T1/lmr/bx/n/12 Étape 1 : Po-ly-nômes. \T1/lmr/m/n/12 Pour un po-ly-nôme $\OM
+L/cmm/m/it/12 p\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 ^^U\OT1/cmr/m/n/12 ) = [][] \O
+ML/cmm/m/it/12 a[]^^U[]$\T1/lmr/m/n/12 ,
+ []
+
+
+Overfull \hbox (12.39395pt too wide) in paragraph at lines 7466--7466
+[]\T1/lmr/bx/n/17.28 Mesures spec-trales et ré-so-lu-tion de l'iden-
+ []
+
+
+Underfull \vbox (badness 2213) has occurred while \output is active []
+
+
+Overfull \hbox (99.47673pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 168 \T1/lmr/m/sl/12 CHAPITRE 10.  THÉORÈME SPECTRAL POUR LES OPÉ
+RATEURS AUTO-ADJOINTS
+ []
+
+[168]
+Overfull \hbox (6.13861pt too wide) in paragraph at lines 7507--7507
+[]\T1/lmr/bx/n/17.28 Théorème spec-tral : ver-sion me-sure spec-
+ []
+
+[169]
+Overfull \hbox (0.15552pt too wide) in paragraph at lines 7566--7571
+\T1/lmr/m/n/12 bor-née $\OML/cmm/m/it/12 f$\T1/lmr/m/n/12 , on dé-fi-nit $\OML/
+cmm/m/it/12 f\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 ) = [] \OML/cmm
+/m/it/12 f \OT1/cmr/m/n/12 d\OML/cmm/m/it/12 E$\T1/lmr/m/n/12 . Par construc-ti
+on : $[] \OT1/cmr/m/n/12 = [] \OML/cmm/m/it/12 f \OT1/cmr/m/n/12 d\OML/cmm/m/it
+/12 ^^V[]$\T1/lmr/m/n/12 .
+ []
+
+
+Overfull \hbox (99.47673pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 170 \T1/lmr/m/sl/12 CHAPITRE 10.  THÉORÈME SPECTRAL POUR LES OPÉ
+RATEURS AUTO-ADJOINTS
+ []
+
+[170]
+Overfull \hbox (6.31795pt too wide) in paragraph at lines 7572--7575
+[]\T1/lmr/bx/n/12 Unicité. \T1/lmr/m/n/12 Si $\OML/cmm/m/it/12 E[]$ \T1/lmr/m/n
+/12 est une autre me-sure spec-trale vé-ri-fiant l'énoncé, alors $[] \OML/cmm/m
+/it/12 f \OT1/cmr/m/n/12 d\OML/cmm/m/it/12 E \OT1/cmr/m/n/12 =
+ []
+
+
+Underfull \vbox (badness 5475) has occurred while \output is active []
+
+ [171]
+Overfull \hbox (102.36685pt too wide) detected at line 7653
+[] \OT1/cmr/m/n/12 + [] = [] = [] = [] = [] = 0\OML/cmm/m/it/12 :
+ []
+
+
+Overfull \hbox (99.47673pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 172 \T1/lmr/m/sl/12 CHAPITRE 10.  THÉORÈME SPECTRAL POUR LES OPÉ
+RATEURS AUTO-ADJOINTS
+ []
+
+[172] [173]
+Overfull \hbox (99.47673pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 174 \T1/lmr/m/sl/12 CHAPITRE 10.  THÉORÈME SPECTRAL POUR LES OPÉ
+RATEURS AUTO-ADJOINTS
+ []
+
+[174] [175]
+Overfull \hbox (20.20558pt too wide) detected at line 7876
+\OML/cmm/m/it/12 f\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T\OT1/cmr/m/n/12 ) = [][] \
+OML/cmm/m/it/12 f\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 ^^U\OT1/cmr/m/n/12 ) d\OML/c
+mm/m/it/12 E\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 ^^U\OT1/cmr/m/n/12 )\OML/cmm/m/it
+/12 ;  []\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 f\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 T
+\OT1/cmr/m/n/12 )) = []\OML/cmm/m/it/12 x \OMS/cmsy/m/n/12 2 \OML/cmm/m/it/12 H
+ \OT1/cmr/m/n/12 : [][] [][]  d\OML/cmm/m/it/12 ^^V[]\OT1/cmr/m/n/12 (\OML/cmm/
+m/it/12 ^^U\OT1/cmr/m/n/12 ) \OML/cmm/m/it/12 < \OMS/cmsy/m/n/12 1[]\OML/cmm/m/
+it/12 :
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 7897--7899
+[][]\T1/lmr/m/n/12 L'\T1/lmr/m/it/12 état
+ []
+
+
+Overfull \hbox (99.47673pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 176 \T1/lmr/m/sl/12 CHAPITRE 10.  THÉORÈME SPECTRAL POUR LES OPÉ
+RATEURS AUTO-ADJOINTS
+ []
+
+[176] [177]
+Overfull \hbox (99.47673pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 178 \T1/lmr/m/sl/12 CHAPITRE 10.  THÉORÈME SPECTRAL POUR LES OPÉ
+RATEURS AUTO-ADJOINTS
+ []
+
+[178]
+Chapitre 11.
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8001.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8001.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8001.
+
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc11
+Overfull \hbox (20.75821pt too wide) in paragraph at lines 9--9
+ [][] [][]\T1/lmr/bx/n/10.95 Théorème spec-tral pour les opé-ra-teurs auto-adjo
+ints 
+ []
+
+)
+Overfull \hbox (5.59364pt too wide) in paragraph at lines 8008--8011
+[]\T1/lmr/m/n/12 Soit $\OT1/cmr/m/n/12 (
+\OML/cmm/m/it/12 ; \OMS/cmsy/m/n/12 A\OML/cmm/m/it/12 ; ^^V\OT1/cmr/m/n/12 )$ \
+T1/lmr/m/n/12 un es-pace me-suré. Pour $\OT1/cmr/m/n/12 1 \OMS/cmsy/m/n/12 ^^T 
+\OML/cmm/m/it/12 p \OMS/cmsy/m/n/12 ^^T 1$\T1/lmr/m/n/12 , on note $\OML/cmm/m/
+it/12 L[]\OT1/cmr/m/n/12 (
+) = \OML/cmm/m/it/12 L[]\OT1/cmr/m/n/12 (
+\OML/cmm/m/it/12 ; \OMS/cmsy/m/n/12 A\OML/cmm/m/it/12 ; ^^V\OT1/cmr/m/n/12 )$
+ []
+
+[179
+
+] [180]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8099.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8099.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8099.
+
+[181]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8149.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `subscript' on input line 8149.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8149.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\infty' on input line 8149.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8149.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8149.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8149.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8149.
+
+[182] [183]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8266.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8266.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8266.
+
+[184]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8356.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8356.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8356.
+
+[185]
+
+Package tcolorbox Warning: Using nobreak failed. Try to enlarge `lines before b
+reak' or set page breaks manually on input line 8368.
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 8374--8376
+[][]\T1/lmr/m/n/12 Sur
+ []
+
+
+Overfull \hbox (9.43477pt too wide) in paragraph at lines 8411--8411
+[]\T1/lmr/bx/n/17.28 Interpolation : théo-rème de Riesz--Thorin 
+ []
+
+[186] [187] [188] [189] [190
+
+]
+Chapitre 12.
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8592.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8592.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8592.
+
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc12)
+Overfull \hbox (24.891pt too wide) in paragraph at lines 8596--8596
+[]\T1/lmr/bx/n/17.28 Algèbres de Ba-nach : dé-fi-ni-tion et exemples 
+ []
+
+[191]
+Overfull \hbox (61.60803pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 192 \T1/lmr/m/sl/12 CHAPITRE 12.  ALGÈBRES DE BANACH ET $\OML/cm
+m/m/it/12 C[]$\T1/lmr/m/sl/12 -ALGÈBRES : INTRODUCTION
+ []
+
+[192]
+Overfull \hbox (9.48383pt too wide) in paragraph at lines 8685--8687
+[]\T1/lmr/m/n/12 Posons $\OML/cmm/m/it/12 R \OT1/cmr/m/n/12 = [][] [][]$ \T1/lm
+r/m/n/12 (la li-mite existe car la suite $\OT1/cmr/m/n/12 ([] [])$
+ []
+
+
+Overfull \hbox (7.72983pt too wide) in paragraph at lines 8713--8713
+[]\T1/lmr/bx/n/17.28 Algèbres de Ba-nach com-mu-ta-tives : théo-
+ []
+
+
+Overfull \hbox (41.22328pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 12.3.  ALGÈBRES DE BANACH COMMUTATIVES : THÉORIE DE GELFAND \T1
+/lmr/m/n/12 193
+ []
+
+[193]
+Overfull \hbox (17.0435pt too wide) in paragraph at lines 8758--8765
+\OML/cmm/m/it/12 ^^[\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 A[]; A\OT1/cmr/m/n/12 )$\
+T1/lmr/m/n/12 ) : si $\OML/cmm/m/it/12 ^^_[] \OMS/cmsy/m/n/12 ! \OML/cmm/m/it/1
+2 '$ \T1/lmr/m/n/12 dans $\OML/cmm/m/it/12 ^^[\OT1/cmr/m/n/12 (\OML/cmm/m/it/12
+ A[]; A\OT1/cmr/m/n/12 )$\T1/lmr/m/n/12 , alors $\OML/cmm/m/it/12 '\OT1/cmr/m/n
+/12 (\OML/cmm/m/it/12 ab\OT1/cmr/m/n/12 ) = [] \OML/cmm/m/it/12 ^^_[]\OT1/cmr/m
+/n/12 (\OML/cmm/m/it/12 ab\OT1/cmr/m/n/12 ) = [] \OML/cmm/m/it/12 ^^_[]\OT1/cmr
+/m/n/12 (\OML/cmm/m/it/12 a\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 ^^_[]\OT1/cmr/m/n/
+12 (\OML/cmm/m/it/12 b\OT1/cmr/m/n/12 ) =
+ []
+
+
+Overfull \hbox (61.60803pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 194 \T1/lmr/m/sl/12 CHAPITRE 12.  ALGÈBRES DE BANACH ET $\OML/cm
+m/m/it/12 C[]$\T1/lmr/m/sl/12 -ALGÈBRES : INTRODUCTION
+ []
+
+[194]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8804.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8804.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8804.
+
+
+Underfull \vbox (badness 1158) has occurred while \output is active []
+
+ [195]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8893.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `superscript' on input line 8893.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 8893.
+
+
+Overfull \hbox (61.60803pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 196 \T1/lmr/m/sl/12 CHAPITRE 12.  ALGÈBRES DE BANACH ET $\OML/cm
+m/m/it/12 C[]$\T1/lmr/m/sl/12 -ALGÈBRES : INTRODUCTION
+ []
+
+[196]
+Overfull \hbox (2.1362pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 12.6.  CALCUL FONCTIONNEL CONTINU DANS LES $\OML/cmm/m/it/12 C[
+]$\T1/lmr/m/sl/12 -ALGÈBRES \T1/lmr/m/n/12 197
+ []
+
+[197]
+Overfull \hbox (61.60803pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 198 \T1/lmr/m/sl/12 CHAPITRE 12.  ALGÈBRES DE BANACH ET $\OML/cm
+m/m/it/12 C[]$\T1/lmr/m/sl/12 -ALGÈBRES : INTRODUCTION
+ []
+
+[198]
+Overfull \hbox (22.474pt too wide) in paragraph at lines 9050--9050
+[]\T1/lmr/bx/n/17.28 Application : mé-ca-nique quan-tique et théo-
+ []
+
+
+Overfull \hbox (123.61305pt too wide) has occurred while \output is active
+\T1/lmr/m/sl/12 12.9.  APPLICATION : MÉCANIQUE QUANTIQUE ET THÉORIE DES REPRÉSE
+NTATIONS \T1/lmr/m/n/12 199
+ []
+
+[199]
+Overfull \hbox (61.60803pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 200 \T1/lmr/m/sl/12 CHAPITRE 12.  ALGÈBRES DE BANACH ET $\OML/cm
+m/m/it/12 C[]$\T1/lmr/m/sl/12 -ALGÈBRES : INTRODUCTION
+ []
+
+[200] [201]
+Overfull \hbox (61.60803pt too wide) has occurred while \output is active
+\T1/lmr/m/n/12 202 \T1/lmr/m/sl/12 CHAPITRE 12.  ALGÈBRES DE BANACH ET $\OML/cm
+m/m/it/12 C[]$\T1/lmr/m/sl/12 -ALGÈBRES : INTRODUCTION
+ []
+
+[202
+
+]
+Annexe A.
+\openout4 = `cours.mtc'.
+
+\openout4 = `cours.mtc'.
+
+(cours.mtc13)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [203]
+[204]
+Overfull \hbox (1.01369pt too wide) in paragraph at lines 9193--9195
+[]\T1/lmr/m/n/12 Pour tout bo-ré-lien $\OML/cmm/m/it/12 B$ \T1/lmr/m/n/12 : $\O
+ML/cmm/m/it/12 ^^U\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 B\OT1/cmr/m/n/12 ) = []\OMS
+/cmsy/m/n/12 f[][] [] \OT1/cmr/m/n/12 : \OML/cmm/m/it/12 B \OMS/cmsy/m/n/12 ^^Z
+ [][] \OML/cmm/m/it/12 I[]; []\OMS/cmsy/m/n/12 g$\T1/lmr/m/n/12 . 
+ []
+
+
+Overfull \hbox (125.73697pt too wide) detected at line 9227
+[][] \OML/cmm/m/it/12 f \OT1/cmr/m/n/12 d(\OML/cmm/m/it/12 ^^V[] \OMS/cmsy/m/n/
+12 
+ \OML/cmm/m/it/12 ^^V[]\OT1/cmr/m/n/12 ) = [][] [] d\OML/cmm/m/it/12 ^^V[]\OT1/
+cmr/m/n/12 (\OML/cmm/m/it/12 x\OT1/cmr/m/n/12 ) = [][] [] d\OML/cmm/m/it/12 ^^V
+[]\OT1/cmr/m/n/12 (\OML/cmm/m/it/12 y\OT1/cmr/m/n/12 )\OML/cmm/m/it/12 :
+ []
+
+
+Underfull \vbox (badness 1845) has occurred while \output is active []
+
+ [205]
+[206]
+No file cours.ind.
+Package minitoc Info: I0009
+(minitoc)             Listing minitoc auxiliary files. 
+(minitoc)             Creating the cours.maf file.
+\openout4 = `cours.maf'.
+
+Package minitoc(hints) Info: I0053
+(minitoc(hints))             You have loaded the float package; 
+(minitoc(hints))             please be aware that the minitoc package 
+(minitoc(hints))             facilities can not be used for new types 
+(minitoc(hints))             of floats defined by the float package.
+
+Package minitoc(hints) Warning: W0024
+(minitoc(hints))                Some hints have been written 
+(minitoc(hints))                in the cours.log file.
+
+[207
+
+] (cours.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-29>
+ ***********
+
+
+LaTeX Warning: There were multiply-defined labels.
+
+Package rerunfilecheck Info: File `cours.out' has not changed.
+(rerunfilecheck)             Checksum: 1B7D7BCD8D219FB50FD1401A51BDD059;30068.
+ ) 
+Here is how much of TeX's memory you used:
+ 43342 strings out of 402987
+ 995567 string characters out of 5448731
+ 1560413 words of memory out of 5000000
+ 71431 multiletter control sequences out of 15000+600000
+ 710500 words of font info for 132 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 116i,14n,121p,728b,1127s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on cours.pdf (207 pages).

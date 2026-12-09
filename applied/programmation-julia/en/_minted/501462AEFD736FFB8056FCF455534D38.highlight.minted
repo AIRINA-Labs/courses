@@ -1,0 +1,37 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DataFrames}
+
+\PYG{c}{\PYGZsh{} Two related tables}
+\PYG{n}{employees}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{name}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s}{\PYGZdq{}Alice\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Bob\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Charlie\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Diana\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Eve\PYGZdq{}}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{dept\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{10}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{20}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{10}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{30}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{20}\PYG{p}{]}
+\PYG{p}{)}
+
+\PYG{n}{departments}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{dept\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{10}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{20}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{30}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{40}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{dept\PYGZus{}name}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s}{\PYGZdq{}Engineering\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Marketing\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}HR\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Finance\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Inner join (only matching rows)}
+\PYG{n}{innerjoin}\PYG{p}{(}\PYG{n}{employees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{departments}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{on}\PYG{o}{=}\PYG{l+s+ss}{:dept\PYGZus{}id}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Left join (keep all employees)}
+\PYG{n}{leftjoin}\PYG{p}{(}\PYG{n}{employees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{departments}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{on}\PYG{o}{=}\PYG{l+s+ss}{:dept\PYGZus{}id}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Right join (keep all departments)}
+\PYG{n}{rightjoin}\PYG{p}{(}\PYG{n}{employees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{departments}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{on}\PYG{o}{=}\PYG{l+s+ss}{:dept\PYGZus{}id}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Outer join (keep everything)}
+\PYG{n}{outerjoin}\PYG{p}{(}\PYG{n}{employees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{departments}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{on}\PYG{o}{=}\PYG{l+s+ss}{:dept\PYGZus{}id}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Join on different column names}
+\PYG{n}{sales}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{emp\PYGZus{}id}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{l+m+mi}{3}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{revenue}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{1000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1500}\PYG{p}{])}
+\PYG{n}{innerjoin}\PYG{p}{(}\PYG{n}{employees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{sales}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{on}\PYG{o}{=}\PYG{l+s+ss}{:id}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:emp\PYGZus{}id}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Anti\PYGZhy{}join (employees NOT in sales)}
+\PYG{n}{antijoin}\PYG{p}{(}\PYG{n}{employees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{sales}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{on}\PYG{o}{=}\PYG{l+s+ss}{:id}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:emp\PYGZus{}id}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Semi\PYGZhy{}join (employees who ARE in sales, but only employee columns)}
+\PYG{n}{semijoin}\PYG{p}{(}\PYG{n}{employees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{sales}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{on}\PYG{o}{=}\PYG{l+s+ss}{:id}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:emp\PYGZus{}id}\PYG{p}{)}
+\end{MintedVerbatim}

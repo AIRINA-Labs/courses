@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Brier score: lower is better (0 = perfect)}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{brier\PYGZus{}score\PYGZus{}loss}
+
+\PYG{n}{brier\PYGZus{}lr} \PYG{o}{=} \PYG{n}{brier\PYGZus{}score\PYGZus{}loss}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}prob\PYGZus{}lr}\PYG{p}{)}
+\PYG{n}{brier\PYGZus{}rf} \PYG{o}{=} \PYG{n}{brier\PYGZus{}score\PYGZus{}loss}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}prob\PYGZus{}rf}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Brier score (Logistic Regression): }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{brier\PYGZus{}lr}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Brier score (Random Forest):       }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{brier\PYGZus{}rf}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

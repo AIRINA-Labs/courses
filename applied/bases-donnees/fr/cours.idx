@@ -1,0 +1,33 @@
+\indexentry{transaction|hyperpage}{71}
+\indexentry{ACID|hyperpage}{72}
+\indexentry{anomalies de concurrence|hyperpage}{72}
+\indexentry{niveaux d'isolation|hyperpage}{73}
+\indexentry{ordonnancement|hyperpage}{73}
+\indexentry{s\'erialisabilit\'e|hyperpage}{73}
+\indexentry{graphe de pr\'ec\'edence|hyperpage}{73}
+\indexentry{verrouillage \`a deux phases|hyperpage}{74}
+\indexentry{interblocage|hyperpage}{74}
+\indexentry{MVCC|hyperpage}{74}
+\indexentry{WAL|hyperpage}{75}
+\indexentry{arbre B|hyperpage}{77}
+\indexentry{arbre B+|hyperpage}{77}
+\indexentry{index de hachage|hyperpage}{78}
+\indexentry{hachage extensible|hyperpage}{78}
+\indexentry{index bitmap|hyperpage}{79}
+\indexentry{R-tree|hyperpage}{79}
+\indexentry{index invers\'e|hyperpage}{79}
+\indexentry{s\'election d'index|hyperpage}{80}
+\indexentry{entrep\^ot de donn\'ees|hyperpage}{83}
+\indexentry{sch\'ema en \'etoile|hyperpage}{84}
+\indexentry{sch\'ema en flocon|hyperpage}{84}
+\indexentry{ETL|hyperpage}{84}
+\indexentry{ELT|hyperpage}{85}
+\indexentry{SCD|hyperpage}{85}
+\indexentry{OLAP|hyperpage}{86}
+\indexentry{vue mat\'erialis\'ee|hyperpage}{87}
+\indexentry{th\'eor\`eme CAP|hyperpage}{89}
+\indexentry{coh\'erence \'eventuelle|hyperpage}{90}
+\indexentry{base cl\'e-valeur|hyperpage}{90}
+\indexentry{base document|hyperpage}{90}
+\indexentry{base orient\'ee colonnes|hyperpage}{91}
+\indexentry{base de donn\'ees graphe|hyperpage}{92}

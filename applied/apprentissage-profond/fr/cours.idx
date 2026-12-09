@@ -1,0 +1,241 @@
+\indexentry{neurone formel|hyperpage}{1}
+\indexentry{fonction d'activation|hyperpage}{1}
+\indexentry{fonction d'activation!sigmo\"ide|hyperpage}{2}
+\indexentry{fonction d'activation!ReLU|hyperpage}{2}
+\indexentry{fonction d'activation!tanh|hyperpage}{2}
+\indexentry{gradient \'evanescent|hyperpage}{2}
+\indexentry{perceptron multicouche|hyperpage}{3}
+\indexentry{MLP|hyperxindexformat{\see{perceptron multicouche}}}{3}
+\indexentry{fonction de perte|hyperpage}{3}
+\indexentry{MSE|hyperxindexformat{\see{erreur quadratique moyenne}}}{3}
+\indexentry{entropie crois\'ee|hyperpage}{4}
+\indexentry{entropie crois\'ee!binaire|hyperpage}{4}
+\indexentry{approximation universelle|hyperpage}{4}
+\indexentry{initialisation des poids|hyperpage}{5}
+\indexentry{Xavier|hyperxindexformat{\see{initialisation des poids}}}{5}
+\indexentry{He|hyperxindexformat{\see{initialisation des poids}}}{5}
+\indexentry{descente de gradient|hyperpage}{11}
+\indexentry{taux d'apprentissage|hyperpage}{12}
+\indexentry{SGD|hyperpage}{12}
+\indexentry{mini-batch|hyperpage}{12}
+\indexentry{r\'etropropagation|hyperpage}{12}
+\indexentry{r\`egle de cha\^ine|hyperpage}{12}
+\indexentry{diff\'erentiation automatique|hyperpage}{13}
+\indexentry{graphe de calcul|hyperpage}{13}
+\indexentry{autograd|hyperpage}{13}
+\indexentry{momentum|hyperpage}{14}
+\indexentry{RMSProp|hyperpage}{14}
+\indexentry{Adam|hyperpage}{14}
+\indexentry{AdamW|hyperpage}{15}
+\indexentry{taux d'apprentissage!planification|hyperpage}{15}
+\indexentry{cosine annealing|hyperpage}{16}
+\indexentry{warmup|hyperpage}{16}
+\indexentry{gradient \'evanescent|hyperpage}{17}
+\indexentry{gradient explosif|hyperpage}{17}
+\indexentry{gradient clipping|hyperpage}{17}
+\indexentry{surapprentissage|hyperpage}{23}
+\indexentry{sous-apprentissage|hyperpage}{23}
+\indexentry{biais-variance|hyperpage}{23}
+\indexentry{r\'egularisation!L2|hyperpage}{24}
+\indexentry{Ridge|hyperpage}{24}
+\indexentry{weight decay|hyperpage}{24}
+\indexentry{r\'egularisation!L1|hyperpage}{25}
+\indexentry{Lasso|hyperpage}{25}
+\indexentry{Dropout|hyperpage}{26}
+\indexentry{Dropout!invers\'e|hyperpage}{26}
+\indexentry{Batch Normalization|hyperpage}{27}
+\indexentry{d\'ecalage interne des covariables|hyperpage}{27}
+\indexentry{Layer Normalization|hyperpage}{28}
+\indexentry{augmentation des donn\'ees|hyperpage}{29}
+\indexentry{Mixup|hyperpage}{29}
+\indexentry{CutMix|hyperpage}{29}
+\indexentry{arr\^et pr\'ecoce|hyperpage}{29}
+\indexentry{weight decay!Adam|hyperpage}{30}
+\indexentry{AdamW|hyperpage}{30}
+\indexentry{Stochastic Depth|hyperpage}{34}
+\indexentry{DropPath|hyperpage}{34}
+\indexentry{Label Smoothing|hyperpage}{34}
+\indexentry{R-Drop|hyperpage}{35}
+\indexentry{CNN!motivations|hyperpage}{37}
+\indexentry{localit\'e|hyperpage}{37}
+\indexentry{invariance par translation|hyperpage}{37}
+\indexentry{partage des param\`etres|hyperpage}{37}
+\indexentry{convolution|hyperpage}{37}
+\indexentry{pooling|hyperpage}{38}
+\indexentry{Global Average Pooling|hyperpage}{39}
+\indexentry{LeNet-5|hyperpage}{39}
+\indexentry{AlexNet|hyperpage}{39}
+\indexentry{VGGNet|hyperpage}{39}
+\indexentry{ResNet|hyperpage}{40}
+\indexentry{transfert d'apprentissage|hyperpage}{41}
+\indexentry{fine-tuning|hyperpage}{41}
+\indexentry{convolution!s\'eparable en profondeur|hyperpage}{46}
+\indexentry{EfficientNet|hyperpage}{47}
+\indexentry{ConvNeXt|hyperpage}{47}
+\indexentry{convolution!d\'eformable|hyperpage}{47}
+\indexentry{donn\'ees s\'equentielles|hyperpage}{49}
+\indexentry{RNN|hyperpage}{49}
+\indexentry{BPTT|hyperpage}{50}
+\indexentry{r\'etropropagation!travers le temps|hyperpage}{50}
+\indexentry{disparition des gradients|hyperpage}{51}
+\indexentry{explosion des gradients|hyperpage}{51}
+\indexentry{gradient clipping|hyperpage}{51}
+\indexentry{LSTM|hyperpage}{52}
+\indexentry{GRU|hyperpage}{53}
+\indexentry{RNN!bidirectionnel|hyperpage}{54}
+\indexentry{Transformer|hyperpage}{59}
+\indexentry{mod\`eles d'espace d'\'etats|hyperpage}{59}
+\indexentry{Mamba|hyperpage}{59}
+\indexentry{xLSTM|hyperpage}{59}
+\indexentry{attention!motivation|hyperpage}{61}
+\indexentry{attention!Bahdanau|hyperpage}{62}
+\indexentry{attention!additive|hyperpage}{62}
+\indexentry{attention!Luong|hyperpage}{62}
+\indexentry{attention!scaled dot-product|hyperpage}{63}
+\indexentry{attention!multi-t\^ete|hyperpage}{64}
+\indexentry{self-attention|hyperpage}{65}
+\indexentry{cross-attention|hyperpage}{65}
+\indexentry{complexit\'e!attention|hyperpage}{65}
+\indexentry{masque causal|hyperpage}{70}
+\indexentry{Flash Attention|hyperpage}{72}
+\indexentry{attention!lin\'eaire|hyperpage}{72}
+\indexentry{attention!creuse|hyperpage}{72}
+\indexentry{Multi-Query Attention|hyperpage}{73}
+\indexentry{Grouped-Query Attention|hyperpage}{73}
+\indexentry{Differential Attention|hyperpage}{73}
+\indexentry{Attention Is All You Need|hyperpage}{75}
+\indexentry{Transformer|hyperpage}{75}
+\indexentry{attention|hyperpage}{75}
+\indexentry{sequence-to-sequence|hyperpage}{75}
+\indexentry{multi-head attention|hyperpage}{76}
+\indexentry{encodage positionnel|hyperpage}{76}
+\indexentry{masked attention|hyperpage}{77}
+\indexentry{cross-attention|hyperpage}{78}
+\indexentry{Vision Transformer|hyperpage}{78}
+\indexentry{ViT|hyperpage}{78}
+\indexentry{CLS token|hyperpage}{78}
+\indexentry{BERT|hyperpage}{79}
+\indexentry{Masked Language Modeling|hyperpage}{79}
+\indexentry{GPT|hyperpage}{79}
+\indexentry{masque causal|hyperpage}{79}
+\indexentry{AdamW|hyperpage}{82}
+\indexentry{LLM|hyperpage}{83}
+\indexentry{large language model|hyperpage}{83}
+\indexentry{scaling laws|hyperpage}{83}
+\indexentry{GPT-4|hyperpage}{83}
+\indexentry{Mixture of Experts|hyperpage}{83}
+\indexentry{Claude|hyperpage}{83}
+\indexentry{RLHF|hyperpage}{83}
+\indexentry{LLaMA|hyperpage}{83}
+\indexentry{RMSNorm|hyperpage}{83}
+\indexentry{RoPE|hyperpage}{83}
+\indexentry{SwiGLU|hyperpage}{83}
+\indexentry{GQA|hyperpage}{83}
+\indexentry{MoE|hyperpage}{84}
+\indexentry{mod\`ele discriminatif|hyperpage}{87}
+\indexentry{mod\`ele g\'en\'eratif|hyperpage}{87}
+\indexentry{GAN|hyperpage}{87}
+\indexentry{objectif minimax|hyperpage}{88}
+\indexentry{discriminateur optimal|hyperpage}{88}
+\indexentry{divergence de Jensen-Shannon|hyperpage}{88}
+\indexentry{mode collapse|hyperpage}{89}
+\indexentry{non-saturating loss|hyperpage}{90}
+\indexentry{distance de Wasserstein|hyperpage}{90}
+\indexentry{Earth Mover's distance|hyperpage}{90}
+\indexentry{Lipschitz|hyperpage}{90}
+\indexentry{WGAN|hyperpage}{90}
+\indexentry{gradient penalty|hyperpage}{90}
+\indexentry{WGAN-GP|hyperpage}{90}
+\indexentry{conditional GAN|hyperpage}{91}
+\indexentry{cGAN|hyperpage}{91}
+\indexentry{DCGAN|hyperpage}{91}
+\indexentry{Batch Normalization|hyperpage}{91}
+\indexentry{Inception Score|hyperpage}{95}
+\indexentry{IS|hyperpage}{95}
+\indexentry{FID|hyperpage}{95}
+\indexentry{Fr\'echet Inception Distance|hyperpage}{95}
+\indexentry{TTUR|hyperpage}{96}
+\indexentry{StyleGAN|hyperpage}{96}
+\indexentry{mod\`eles de diffusion|hyperpage}{96}
+\indexentry{Consistency Models|hyperpage}{96}
+\indexentry{cGAN|hyperpage}{97}
+\indexentry{variable latente|hyperpage}{99}
+\indexentry{auto-encodeur|hyperpage}{99}
+\indexentry{ELBO|hyperpage}{100}
+\indexentry{ELBO|hyperpage}{101}
+\indexentry{reparameterization trick|hyperpage}{101}
+\indexentry{divergence KL!gaussiennes|hyperpage}{102}
+\indexentry{beta-VAE@$\beta $-VAE|hyperpage}{103}
+\indexentry{disentangled representations|hyperpage}{103}
+\indexentry{VQ-VAE|hyperpage}{103}
+\indexentry{stop-gradient|hyperpage}{103}
+\indexentry{straight-through estimator|hyperpage}{103}
+\indexentry{straight-through estimator|hyperpage}{103}
+\indexentry{posterior collapse|hyperpage}{107}
+\indexentry{posterior collapse|hyperpage}{107}
+\indexentry{KL annealing|hyperpage}{107}
+\indexentry{NVAE|hyperpage}{108}
+\indexentry{VQ-VAE-2|hyperpage}{108}
+\indexentry{mod\`eles de diffusion|hyperpage}{108}
+\indexentry{Latent Diffusion|hyperpage}{108}
+\indexentry{diffusion!processus direct|hyperpage}{111}
+\indexentry{schedule de bruit|hyperpage}{111}
+\indexentry{diffusion!forme ferm\'ee|hyperpage}{111}
+\indexentry{diffusion!processus inverse|hyperpage}{112}
+\indexentry{ELBO|hyperpage}{113}
+\indexentry{diffusion!objectif simplifi\'e|hyperpage}{113}
+\indexentry{schedule de bruit!lin\'eaire|hyperpage}{113}
+\indexentry{schedule de bruit!cosinus|hyperpage}{113}
+\indexentry{U-Net|hyperpage}{114}
+\indexentry{diffusion!architecture|hyperpage}{114}
+\indexentry{skip connections|hyperpage}{114}
+\indexentry{embedding temporel|hyperpage}{114}
+\indexentry{DDPM|hyperpage}{115}
+\indexentry{DDIM|hyperpage}{115}
+\indexentry{guidage sans classifieur|hyperpage}{115}
+\indexentry{classifier-free guidance|hyperpage}{115}
+\indexentry{flow matching|hyperpage}{120}
+\indexentry{consistency models|hyperpage}{120}
+\indexentry{PAC learning|hyperpage}{123}
+\indexentry{apprentissage PAC|hyperpage}{123}
+\indexentry{dimension VC|hyperpage}{124}
+\indexentry{complexit\'e de Rademacher|hyperpage}{124}
+\indexentry{double descente|hyperpage}{125}
+\indexentry{surparam\'etrisation|hyperpage}{125}
+\indexentry{NTK|hyperpage}{126}
+\indexentry{noyau tangent neural|hyperpage}{126}
+\indexentry{expressivit\'e|hyperpage}{127}
+\indexentry{billet gagnant|hyperpage}{127}
+\indexentry{lottery ticket hypothesis|hyperpage}{127}
+\indexentry{paysage de perte|hyperpage}{128}
+\indexentry{SAM|hyperpage}{128}
+\indexentry{goulot d'\'etranglement informationnel|hyperpage}{128}
+\indexentry{grokking|hyperpage}{130}
+\indexentry{lois d'\'echelle|hyperpage}{130}
+\indexentry{interpr\'etabilit\'e m\'ecaniste|hyperpage}{130}
+\indexentry{vision par ordinateur|hyperpage}{133}
+\indexentry{d\'etection d'objets|hyperpage}{133}
+\indexentry{YOLO|hyperpage}{133}
+\indexentry{segmentation|hyperpage}{134}
+\indexentry{U-Net|hyperpage}{134}
+\indexentry{g\'en\'eration d'images|hyperpage}{134}
+\indexentry{traitement du langage naturel|hyperpage}{134}
+\indexentry{mod\`ele de langage|hyperpage}{134}
+\indexentry{LLM|hyperpage}{134}
+\indexentry{Transformer|hyperpage}{134}
+\indexentry{applications scientifiques|hyperpage}{135}
+\indexentry{AlphaFold|hyperpage}{135}
+\indexentry{GraphCast|hyperpage}{135}
+\indexentry{interpr\'etabilit\'e|hyperpage}{136}
+\indexentry{carte de saillance|hyperpage}{136}
+\indexentry{Grad-CAM|hyperpage}{136}
+\indexentry{SHAP|hyperpage}{137}
+\indexentry{biais|hyperpage}{137}
+\indexentry{\'equit\'e|hyperpage}{137}
+\indexentry{confidentialit\'e|hyperpage}{138}
+\indexentry{confidentialit\'e diff\'erentielle|hyperpage}{138}
+\indexentry{apprentissage f\'ed\'er\'e|hyperpage}{138}
+\indexentry{impact environnemental|hyperpage}{138}
+\indexentry{r\'eglementation|hyperpage}{139}
+\indexentry{EU AI Act|hyperpage}{139}
+\indexentry{multimodal|hyperpage}{139}

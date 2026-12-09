@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Diabetes prevalence from a health survey}
+\PYG{n}{n\PYGZus{}total} \PYG{o}{=} \PYG{l+m+mi}{5000}
+\PYG{n}{n\PYGZus{}diabetic} \PYG{o}{=} \PYG{l+m+mi}{625}
+
+\PYG{n}{prevalence} \PYG{o}{=} \PYG{n}{n\PYGZus{}diabetic} \PYG{o}{/} \PYG{n}{n\PYGZus{}total} \PYG{o}{*} \PYG{l+m+mi}{100}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Diabetes prevalence: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{prevalence}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{}\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} With 95\PYGZpc{} confidence interval (normal approximation)}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+\PYG{n}{p} \PYG{o}{=} \PYG{n}{n\PYGZus{}diabetic} \PYG{o}{/} \PYG{n}{n\PYGZus{}total}
+\PYG{n}{se} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{p} \PYG{o}{*} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{p}\PYG{p}{)} \PYG{o}{/} \PYG{n}{n\PYGZus{}total}\PYG{p}{)}
+\PYG{n}{ci\PYGZus{}low} \PYG{o}{=} \PYG{p}{(}\PYG{n}{p} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{se}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{100}
+\PYG{n}{ci\PYGZus{}high} \PYG{o}{=} \PYG{p}{(}\PYG{n}{p} \PYG{o}{+} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{se}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{100}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}95\PYGZpc{} CI: [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}low}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{}, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}high}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{}]\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

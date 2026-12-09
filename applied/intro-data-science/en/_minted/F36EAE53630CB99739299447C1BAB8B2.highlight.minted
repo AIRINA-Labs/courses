@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{load\PYGZus{}iris}
+
+\PYG{c+c1}{\PYGZsh{} 1. Load data}
+\PYG{n}{iris} \PYG{o}{=} \PYG{n}{load\PYGZus{}iris}\PYG{p}{(}\PYG{n}{as\PYGZus{}frame}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{iris}\PYG{o}{.}\PYG{n}{frame}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{df}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{df}\PYG{o}{.}\PYG{n}{head}\PYG{p}{())}
+\end{MintedVerbatim}

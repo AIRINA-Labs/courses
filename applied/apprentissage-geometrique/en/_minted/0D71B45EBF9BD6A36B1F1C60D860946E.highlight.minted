@@ -1,0 +1,41 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn.functional}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{F}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.nn}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{GATConv}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Planetoid}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{GAT}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{in\PYGZus{}channels}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}channels}\PYG{p}{,} \PYG{n}{out\PYGZus{}channels}\PYG{p}{,}
+                 \PYG{n}{heads}\PYG{o}{=}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{n}{dropout}\PYG{o}{=}\PYG{l+m+mf}{0.6}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv1} \PYG{o}{=} \PYG{n}{GATConv}\PYG{p}{(}\PYG{n}{in\PYGZus{}channels}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}channels}\PYG{p}{,}
+                             \PYG{n}{heads}\PYG{o}{=}\PYG{n}{heads}\PYG{p}{,} \PYG{n}{dropout}\PYG{o}{=}\PYG{n}{dropout}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv2} \PYG{o}{=} \PYG{n}{GATConv}\PYG{p}{(}\PYG{n}{hidden\PYGZus{}channels} \PYG{o}{*} \PYG{n}{heads}\PYG{p}{,} \PYG{n}{out\PYGZus{}channels}\PYG{p}{,}
+                             \PYG{n}{heads}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{concat}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{,} \PYG{n}{dropout}\PYG{o}{=}\PYG{n}{dropout}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dropout} \PYG{o}{=} \PYG{n}{dropout}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{):}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{dropout}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{p}\PYG{o}{=}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dropout}\PYG{p}{,} \PYG{n}{training}\PYG{o}{=}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{training}\PYG{p}{)}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{elu}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv1}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{))}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{dropout}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{p}\PYG{o}{=}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dropout}\PYG{p}{,} \PYG{n}{training}\PYG{o}{=}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{training}\PYG{p}{)}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv2}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n}{x}
+
+\PYG{n}{dataset} \PYG{o}{=} \PYG{n}{Planetoid}\PYG{p}{(}\PYG{n}{root}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}/tmp/Cora\PYGZsq{}}\PYG{p}{,} \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Cora\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{data} \PYG{o}{=} \PYG{n}{dataset}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{GAT}\PYG{p}{(}\PYG{n}{dataset}\PYG{o}{.}\PYG{n}{num\PYGZus{}features}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{,} \PYG{n}{dataset}\PYG{o}{.}\PYG{n}{num\PYGZus{}classes}\PYG{p}{,} \PYG{n}{heads}\PYG{o}{=}\PYG{l+m+mi}{8}\PYG{p}{)}
+\PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{0.005}\PYG{p}{,} \PYG{n}{weight\PYGZus{}decay}\PYG{o}{=}\PYG{l+m+mf}{5e\PYGZhy{}4}\PYG{p}{)}
+
+\PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{200}\PYG{p}{):}
+    \PYG{n}{model}\PYG{o}{.}\PYG{n}{train}\PYG{p}{()}
+    \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+    \PYG{n}{out} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{n}{data}\PYG{o}{.}\PYG{n}{x}\PYG{p}{,} \PYG{n}{data}\PYG{o}{.}\PYG{n}{edge\PYGZus{}index}\PYG{p}{)}
+    \PYG{n}{loss} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{cross\PYGZus{}entropy}\PYG{p}{(}\PYG{n}{out}\PYG{p}{[}\PYG{n}{data}\PYG{o}{.}\PYG{n}{train\PYGZus{}mask}\PYG{p}{],} \PYG{n}{data}\PYG{o}{.}\PYG{n}{y}\PYG{p}{[}\PYG{n}{data}\PYG{o}{.}\PYG{n}{train\PYGZus{}mask}\PYG{p}{])}
+    \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+    \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+\PYG{n}{model}\PYG{o}{.}\PYG{n}{eval}\PYG{p}{()}
+\PYG{n}{pred} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{n}{data}\PYG{o}{.}\PYG{n}{x}\PYG{p}{,} \PYG{n}{data}\PYG{o}{.}\PYG{n}{edge\PYGZus{}index}\PYG{p}{)}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{n}{dim}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{acc} \PYG{o}{=} \PYG{p}{(}\PYG{n}{pred}\PYG{p}{[}\PYG{n}{data}\PYG{o}{.}\PYG{n}{test\PYGZus{}mask}\PYG{p}{]} \PYG{o}{==} \PYG{n}{data}\PYG{o}{.}\PYG{n}{y}\PYG{p}{[}\PYG{n}{data}\PYG{o}{.}\PYG{n}{test\PYGZus{}mask}\PYG{p}{])}\PYG{o}{.}\PYG{n}{float}\PYG{p}{()}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}GAT test accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{acc}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

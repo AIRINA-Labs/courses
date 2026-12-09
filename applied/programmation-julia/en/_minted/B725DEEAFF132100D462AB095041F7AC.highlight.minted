@@ -1,0 +1,25 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Row elements separated by spaces, rows by semicolons}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{+w}{ }\PYG{l+m+mi}{6}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{7}\PYG{+w}{ }\PYG{l+m+mi}{8}\PYG{+w}{ }\PYG{l+m+mi}{9}\PYG{p}{]}\PYG{+w}{    }\PYG{c}{\PYGZsh{} 3×3 Matrix\PYGZob{}Int64\PYGZcb{}}
+
+\PYG{c}{\PYGZsh{} Or with newlines}
+\PYG{n}{B}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{+w}{ }\PYG{l+m+mf}{2.0}
+\PYG{+w}{     }\PYG{l+m+mf}{3.0}\PYG{+w}{ }\PYG{l+m+mf}{4.0}\PYG{p}{]}\PYG{+w}{                 }\PYG{c}{\PYGZsh{} 2×2 Matrix\PYGZob{}Float64\PYGZcb{}}
+
+\PYG{c}{\PYGZsh{} Constructor functions}
+\PYG{n}{zeros}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{)}\PYG{+w}{                    }\PYG{c}{\PYGZsh{} 3×4 zero matrix}
+\PYG{n}{ones}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{)}\PYG{+w}{                     }\PYG{c}{\PYGZsh{} 2×3 ones matrix}
+\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{)}\PYG{+w}{                     }\PYG{c}{\PYGZsh{} 3×3 random matrix}
+\PYG{k+kt}{Matrix}\PYG{p}{\PYGZob{}}\PYG{k+kt}{Float64}\PYG{p}{\PYGZcb{}(}\PYG{n}{I}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{)}\PYG{+w}{      }\PYG{c}{\PYGZsh{} 3×3 identity (need: using LinearAlgebra)}
+
+\PYG{c}{\PYGZsh{} Useful constructors}
+\PYG{n}{diagm}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{])}\PYG{+w}{               }\PYG{c}{\PYGZsh{} 3×3 diagonal matrix}
+\PYG{n}{reshape}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{12}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{)}\PYG{+w}{            }\PYG{c}{\PYGZsh{} 3×4 matrix filled column\PYGZhy{}major}
+
+\PYG{c}{\PYGZsh{} Properties}
+\PYG{n}{size}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                        }\PYG{c}{\PYGZsh{} (3, 3)}
+\PYG{n}{size}\PYG{p}{(}\PYG{n}{A}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{+w}{                     }\PYG{c}{\PYGZsh{} 3 (rows)}
+\PYG{n}{ndims}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                       }\PYG{c}{\PYGZsh{} 2}
+\PYG{n}{length}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                      }\PYG{c}{\PYGZsh{} 9 (total elements)}
+\PYG{n}{eltype}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                      }\PYG{c}{\PYGZsh{} Int64}
+\end{MintedVerbatim}

@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Survival rate by sex:
+sex
+female    0.742
+male      0.189
+Name: survived, dtype: float64
+
+Survival rate by class:
+pclass
+1    0.630
+2    0.473
+3    0.242
+Name: survived, dtype: float64
+
+Missing values:
+age            177
+embarked         2
+deck           688
+embark\PYGZus{}town      2
+dtype: int64
+\end{MintedVerbatim}

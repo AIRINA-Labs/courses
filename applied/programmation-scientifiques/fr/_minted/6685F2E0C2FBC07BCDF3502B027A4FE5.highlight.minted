@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Addition et soustraction}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+m+mi}{3} \PYG{o}{+} \PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+m+mi}{10} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{4}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Multiplication et division}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+m+mi}{6} \PYG{o}{*} \PYG{l+m+mi}{7}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+m+mi}{15} \PYG{o}{/} \PYG{l+m+mi}{4}\PYG{p}{)}     \PYG{c+c1}{\PYGZsh{} Division réelle}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+m+mi}{15} \PYG{o}{//} \PYG{l+m+mi}{4}\PYG{p}{)}    \PYG{c+c1}{\PYGZsh{} Division entière}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+m+mi}{15} \PYG{o}{\PYGZpc{}} \PYG{l+m+mi}{4}\PYG{p}{)}     \PYG{c+c1}{\PYGZsh{} Reste (modulo)}
+
+\PYG{c+c1}{\PYGZsh{} Puissance}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+m+mi}{2} \PYG{o}{**} \PYG{l+m+mi}{10}\PYG{p}{)}     \PYG{c+c1}{\PYGZsh{} 2 puissance 10}
+\end{MintedVerbatim}

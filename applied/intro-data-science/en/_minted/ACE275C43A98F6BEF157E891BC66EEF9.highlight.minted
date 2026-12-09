@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Logistic Regression:
+  Train accuracy: 0.7963
+  Test accuracy:  0.7821
+
+Random Forest:
+  Train accuracy: 0.8539
+  Test accuracy:  0.8212
+\end{MintedVerbatim}

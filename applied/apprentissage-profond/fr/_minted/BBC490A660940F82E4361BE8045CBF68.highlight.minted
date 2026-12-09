@@ -1,0 +1,64 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{FlexibleRNN}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{vocab\PYGZus{}size}\PYG{p}{,} \PYG{n}{rnn\PYGZus{}type}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}LSTM\PYGZsq{}}\PYG{p}{,}
+                 \PYG{n}{hidden\PYGZus{}dim}\PYG{o}{=}\PYG{l+m+mi}{128}\PYG{p}{,} \PYG{n}{num\PYGZus{}layers}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{embedding} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Embedding}\PYG{p}{(}\PYG{n}{vocab\PYGZus{}size}\PYG{p}{,} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{n}{padding\PYGZus{}idx}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{)}
+        \PYG{n}{RNNClass} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{LSTM} \PYG{k}{if} \PYG{n}{rnn\PYGZus{}type} \PYG{o}{==} \PYG{l+s+s1}{\PYGZsq{}LSTM\PYGZsq{}} \PYG{k}{else} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{GRU}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{rnn} \PYG{o}{=} \PYG{n}{RNNClass}\PYG{p}{(}\PYG{l+m+mi}{128}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}dim}\PYG{p}{,} \PYG{n}{num\PYGZus{}layers}\PYG{p}{,}
+                            \PYG{n}{batch\PYGZus{}first}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{bidirectional}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{fc} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{hidden\PYGZus{}dim} \PYG{o}{*} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{lengths}\PYG{p}{):}
+        \PYG{n}{embedded} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{embedding}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+        \PYG{n}{packed} \PYG{o}{=} \PYG{n}{pack\PYGZus{}padded\PYGZus{}sequence}\PYG{p}{(}\PYG{n}{embedded}\PYG{p}{,} \PYG{n}{lengths}\PYG{o}{.}\PYG{n}{cpu}\PYG{p}{(),}
+                                     \PYG{n}{batch\PYGZus{}first}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,}
+                                     \PYG{n}{enforce\PYGZus{}sorted}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+        \PYG{k}{if} \PYG{n+nb}{isinstance}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{rnn}\PYG{p}{,} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{LSTM}\PYG{p}{):}
+            \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{p}{(}\PYG{n}{h\PYGZus{}n}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{)} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{rnn}\PYG{p}{(}\PYG{n}{packed}\PYG{p}{)}
+        \PYG{k}{else}\PYG{p}{:}
+            \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{h\PYGZus{}n} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{rnn}\PYG{p}{(}\PYG{n}{packed}\PYG{p}{)}
+        \PYG{n}{hidden} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cat}\PYG{p}{([}\PYG{n}{h\PYGZus{}n}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{2}\PYG{p}{],} \PYG{n}{h\PYGZus{}n}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]],} \PYG{n}{dim}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{fc}\PYG{p}{(}\PYG{n}{hidden}\PYG{p}{)}
+
+\PYG{n}{configs} \PYG{o}{=} \PYG{p}{[}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}rnn\PYGZus{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}LSTM\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}hidden\PYGZus{}dim\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{64}\PYG{p}{,}  \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}layers\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}rnn\PYGZus{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}LSTM\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}hidden\PYGZus{}dim\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}layers\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}rnn\PYGZus{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}LSTM\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}hidden\PYGZus{}dim\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{256}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}layers\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}rnn\PYGZus{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}LSTM\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}hidden\PYGZus{}dim\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}layers\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{2}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}rnn\PYGZus{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}LSTM\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}hidden\PYGZus{}dim\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}layers\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{3}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}rnn\PYGZus{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}GRU\PYGZsq{}}\PYG{p}{,}  \PYG{l+s+s1}{\PYGZsq{}hidden\PYGZus{}dim\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}layers\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}rnn\PYGZus{}type\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}GRU\PYGZsq{}}\PYG{p}{,}  \PYG{l+s+s1}{\PYGZsq{}hidden\PYGZus{}dim\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}num\PYGZus{}layers\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{2}\PYG{p}{\PYGZcb{},}
+\PYG{p}{]}
+
+\PYG{n}{results} \PYG{o}{=} \PYG{p}{[]}
+\PYG{k}{for} \PYG{n}{cfg} \PYG{o+ow}{in} \PYG{n}{configs}\PYG{p}{:}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{FlexibleRNN}\PYG{p}{(}\PYG{n}{vocab\PYGZus{}size}\PYG{p}{,} \PYG{o}{**}\PYG{n}{cfg}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+    \PYG{n}{n\PYGZus{}params} \PYG{o}{=} \PYG{n+nb}{sum}\PYG{p}{(}\PYG{n}{p}\PYG{o}{.}\PYG{n}{numel}\PYG{p}{()} \PYG{k}{for} \PYG{n}{p} \PYG{o+ow}{in} \PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{())}
+    \PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} Entra\PYGZca{}iner 15 \PYGZsq{}epoques}
+    \PYG{n}{best\PYGZus{}acc} \PYG{o}{=} \PYG{l+m+mf}{0.0}
+    \PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{15}\PYG{p}{):}
+        \PYG{n}{model}\PYG{o}{.}\PYG{n}{train}\PYG{p}{()}
+        \PYG{k}{for} \PYG{n}{tokens}\PYG{p}{,} \PYG{n}{labels}\PYG{p}{,} \PYG{n}{lengths} \PYG{o+ow}{in} \PYG{n}{train\PYGZus{}loader}\PYG{p}{:}
+            \PYG{n}{tokens}\PYG{p}{,} \PYG{n}{labels} \PYG{o}{=} \PYG{n}{tokens}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{),} \PYG{n}{labels}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+            \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+            \PYG{n}{loss} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{model}\PYG{p}{(}\PYG{n}{tokens}\PYG{p}{,} \PYG{n}{lengths}\PYG{p}{),} \PYG{n}{labels}\PYG{p}{)}
+            \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+            \PYG{n}{torch}\PYG{o}{.}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{utils}\PYG{o}{.}\PYG{n}{clip\PYGZus{}grad\PYGZus{}norm\PYGZus{}}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{l+m+mf}{1.0}\PYG{p}{)}
+            \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+        \PYG{n}{model}\PYG{o}{.}\PYG{n}{eval}\PYG{p}{()}
+        \PYG{n}{correct} \PYG{o}{=} \PYG{n}{total} \PYG{o}{=} \PYG{l+m+mi}{0}
+        \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+            \PYG{k}{for} \PYG{n}{tokens}\PYG{p}{,} \PYG{n}{labels}\PYG{p}{,} \PYG{n}{lengths} \PYG{o+ow}{in} \PYG{n}{val\PYGZus{}loader}\PYG{p}{:}
+                \PYG{n}{tokens}\PYG{p}{,} \PYG{n}{labels} \PYG{o}{=} \PYG{n}{tokens}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{),} \PYG{n}{labels}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+                \PYG{n}{preds} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{n}{tokens}\PYG{p}{,} \PYG{n}{lengths}\PYG{p}{)}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+                \PYG{n}{correct} \PYG{o}{+=} \PYG{p}{(}\PYG{n}{preds} \PYG{o}{==} \PYG{n}{labels}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+                \PYG{n}{total} \PYG{o}{+=} \PYG{n}{labels}\PYG{o}{.}\PYG{n}{size}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)}
+        \PYG{n}{best\PYGZus{}acc} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{best\PYGZus{}acc}\PYG{p}{,} \PYG{n}{correct} \PYG{o}{/} \PYG{n}{total}\PYG{p}{)}
+    \PYG{n}{results}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(\PYGZob{}}\PYG{o}{**}\PYG{n}{cfg}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}params\PYGZsq{}}\PYG{p}{:} \PYG{n}{n\PYGZus{}params}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}val\PYGZus{}acc\PYGZsq{}}\PYG{p}{:} \PYG{n}{best\PYGZus{}acc}\PYG{p}{\PYGZcb{})}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{results}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to\PYGZus{}string}\PYG{p}{(}\PYG{n}{index}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{))}
+\end{MintedVerbatim}

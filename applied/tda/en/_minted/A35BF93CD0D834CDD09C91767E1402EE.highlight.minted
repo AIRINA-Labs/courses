@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gudhi}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} 2D point cloud}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} The Alpha complex is homotopy\PYGZhy{}equivalent to Čech}
+\PYG{c+c1}{\PYGZsh{} and much smaller}
+\PYG{n}{alpha} \PYG{o}{=} \PYG{n}{gudhi}\PYG{o}{.}\PYG{n}{AlphaComplex}\PYG{p}{(}\PYG{n}{points}\PYG{o}{=}\PYG{n}{X}\PYG{p}{)}
+\PYG{n}{st} \PYG{o}{=} \PYG{n}{alpha}\PYG{o}{.}\PYG{n}{create\PYGZus{}simplex\PYGZus{}tree}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Filtration values are squared radii of the}
+\PYG{c+c1}{\PYGZsh{} smallest enclosing ball of each simplex}
+\PYG{k}{for} \PYG{n}{simplex}\PYG{p}{,} \PYG{n}{filt} \PYG{o+ow}{in} \PYG{n}{st}\PYG{o}{.}\PYG{n}{get\PYGZus{}filtration}\PYG{p}{():}
+    \PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{simplex}\PYG{p}{)} \PYG{o}{\PYGZlt{}=} \PYG{l+m+mi}{3}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{simplex}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: radius\PYGZca{}2 = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{filt}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{if} \PYG{n}{filt} \PYG{o}{\PYGZgt{}} \PYG{l+m+mf}{0.5}\PYG{p}{:}
+        \PYG{k}{break}
+\end{MintedVerbatim}

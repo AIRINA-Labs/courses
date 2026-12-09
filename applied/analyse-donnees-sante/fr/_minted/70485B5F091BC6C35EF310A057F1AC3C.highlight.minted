@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+\PYG{c+c1}{\PYGZsh{} Charger Gapminder}
+\PYG{n}{url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/datasets/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}gapminder/main/data/gapminder.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Statistiques descriptives par continent (2007)}
+\PYG{n}{recent} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}year\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+m+mi}{2007}\PYG{p}{]}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}
+\PYG{n}{summary} \PYG{o}{=} \PYG{n}{recent}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{)[}\PYG{l+s+s2}{\PYGZdq{}lifeExp\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{agg}\PYG{p}{(}
+    \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}count\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}mean\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}median\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}std\PYGZdq{}}\PYG{p}{,}
+     \PYG{k}{lambda} \PYG{n}{x}\PYG{p}{:} \PYG{n}{x}\PYG{o}{.}\PYG{n}{quantile}\PYG{p}{(}\PYG{l+m+mf}{0.25}\PYG{p}{),}
+     \PYG{k}{lambda} \PYG{n}{x}\PYG{p}{:} \PYG{n}{x}\PYG{o}{.}\PYG{n}{quantile}\PYG{p}{(}\PYG{l+m+mf}{0.75}\PYG{p}{)]}
+\PYG{p}{)}
+\PYG{n}{summary}\PYG{o}{.}\PYG{n}{columns} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}n\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}mean\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}median\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}sd\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Q1\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Q3\PYGZdq{}}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{summary}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}
+\end{MintedVerbatim}

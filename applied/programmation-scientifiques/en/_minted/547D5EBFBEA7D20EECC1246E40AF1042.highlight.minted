@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Example .gitignore file}
+\PYG{c+c1}{\PYGZsh{}}
+\PYG{c+c1}{\PYGZsh{} \PYGZus{}\PYGZus{}pycache\PYGZus{}\PYGZus{}/}
+\PYG{c+c1}{\PYGZsh{} *.pyc}
+\PYG{c+c1}{\PYGZsh{} my\PYGZus{}env/}
+\PYG{c+c1}{\PYGZsh{} .ipynb\PYGZus{}checkpoints/}
+\PYG{c+c1}{\PYGZsh{} results/figures/*.png}
+\end{MintedVerbatim}

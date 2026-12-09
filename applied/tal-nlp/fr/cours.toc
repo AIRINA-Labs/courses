@@ -1,0 +1,141 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Introduction au TAL}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Qu'est-ce que le TAL ?}{7}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Niveaux d'analyse linguistique}{8}{section.1.2}%
+\contentsline {section}{\numberline {1.3}T\^aches fondamentales du TAL}{8}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Classification de texte}{8}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}\'Etiquetage de s\'equences}{8}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Traduction automatique}{9}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.4}Question-r\'eponse}{9}{subsection.1.3.4}%
+\contentsline {subsection}{\numberline {1.3.5}R\'esum\'e automatique}{9}{subsection.1.3.5}%
+\contentsline {section}{\numberline {1.4}Fondements probabilistes}{9}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Th\'eorie de l'information et langage}{10}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Pipeline classique de TAL}{10}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Tokenisation}{11}{section.1.7}%
+\contentsline {subsection}{\numberline {1.7.1}Tokenisation par sous-mots}{11}{subsection.1.7.1}%
+\contentsline {section}{\numberline {1.8}Bref historique du TAL}{12}{section.1.8}%
+\contentsline {section}{\numberline {1.9}D\'efis ouverts}{12}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercices}{12}{section.1.10}%
+\contentsline {chapter}{\numberline {2}Repr\'esentations Textuelles Classiques}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Repr\'esentation sac-de-mots}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Pond\'eration TF-IDF}{16}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Mod\`eles $n$-grammes}{17}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Mod\`ele de langue $n$-gramme}{17}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Lissage de Laplace (add-$\alpha $)}{17}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Lissage de Kneser-Ney}{18}{subsection.2.3.3}%
+\contentsline {section}{\numberline {2.4}Similarit\'e entre documents}{18}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Matrice documents-termes et SVD}{18}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Repr\'esentations par caract\`eres $n$-grammes}{19}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Mod\`ele BM25}{19}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Limites des repr\'esentations creuses}{19}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Application : classification na\"ive de Bayes}{20}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Exercices}{20}{section.2.10}%
+\contentsline {chapter}{\numberline {3}Plongements de Mots}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}De la repr\'esentation creuse \`a la repr\'esentation dense}{23}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Word2Vec}{24}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Architecture CBOW}{24}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Architecture Skip-gram}{24}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}\'Echantillonnage n\'egatif (NEG)}{24}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}GloVe}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}FastText}{25}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Propri\'et\'es g\'eom\'etriques}{25}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Analogies vectorielles}{25}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Visualisation par t-SNE}{26}{subsection.3.5.2}%
+\contentsline {section}{\numberline {3.6}\'Evaluation des plongements}{26}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}\'Evaluation intrins\`eque}{26}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}\'Evaluation extrins\`eque}{27}{subsection.3.6.2}%
+\contentsline {section}{\numberline {3.7}Biais dans les plongements}{27}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Plongements contextuels vs.\ statiques}{27}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Impl\'ementation compl\`ete}{28}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Exercices}{28}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Mod\`eles de S\'equences}{31}{chapter.4}%
+\contentsline {section}{\numberline {4.1}R\'eseaux de neurones r\'ecurrents (RNN)}{31}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Probl\`eme du gradient \'evanescent et explosif}{32}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Long Short-Term Memory (LSTM)}{32}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Gated Recurrent Unit (GRU)}{33}{section.4.4}%
+\contentsline {section}{\numberline {4.5}RNN bidirectionnels}{33}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Architecture encodeur-d\'ecodeur (Seq2Seq)}{33}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Impl\'ementation avec PyTorch}{34}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Teacher forcing et scheduled sampling}{35}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Exercices}{36}{section.4.9}%
+\contentsline {chapter}{\numberline {5}M\'ecanisme d'Attention et Transformers}{37}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Attention dans les mod\`eles Seq2Seq}{37}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Auto-attention (Self-Attention)}{38}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Attention multi-t\^etes}{38}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Architecture Transformer}{38}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Encodage positionnel}{39}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Diagramme de l'architecture Transformer}{39}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Complexit\'e computationnelle}{40}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Variantes d'attention efficace}{40}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Visualisation de l'attention}{40}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Impl\'ementation compl\`ete d'un bloc Transformer}{41}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Exercices}{42}{section.5.11}%
+\contentsline {chapter}{\numberline {6}Mod\`eles Pr\'e-entra\^in\'es}{43}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Apprentissage de repr\'esentations contextuelles}{43}{section.6.1}%
+\contentsline {section}{\numberline {6.2}ELMo : contexte par RNN bidirectionnel}{43}{section.6.2}%
+\contentsline {section}{\numberline {6.3}BERT : Bidirectional Encoder Representations from Transformers}{44}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Architecture}{44}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Objectifs de pr\'e-entra\^inement}{44}{subsection.6.3.2}%
+\contentsline {subsection}{\numberline {6.3.3}Tokenisation WordPiece}{45}{subsection.6.3.3}%
+\contentsline {section}{\numberline {6.4}GPT : Generative Pre-trained Transformer}{45}{section.6.4}%
+\contentsline {section}{\numberline {6.5}T5 : Text-to-Text Transfer Transformer}{45}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Lois d'\'echelle (Scaling Laws)}{46}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Utilisation avec Hugging Face}{46}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Variantes et \'evolution}{47}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Extraction de features et probing}{47}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercices}{48}{section.6.10}%
+\contentsline {chapter}{\numberline {7}Fine-tuning et Apprentissage par Instruction}{49}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Fine-tuning classique}{49}{section.7.1}%
+\contentsline {section}{\numberline {7.2}M\'ethodes d'adaptation efficace en param\`etres (PEFT)}{51}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}LoRA : Low-Rank Adaptation}{51}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}QLoRA}{52}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}Autres m\'ethodes PEFT}{52}{subsection.7.2.3}%
+\contentsline {section}{\numberline {7.3}Instruction tuning}{52}{section.7.3}%
+\contentsline {section}{\numberline {7.4}RLHF : Apprentissage par renforcement \`a partir de retours humains}{52}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Alignement et s\'ecurit\'e}{53}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Transfer learning et adaptation de domaine}{53}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Exercices}{53}{section.7.7}%
+\contentsline {chapter}{\numberline {8}G\'en\'eration de Texte}{55}{chapter.8}%
+\contentsline {section}{\numberline {8.1}D\'ecodage glouton}{55}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Recherche en faisceau (Beam Search)}{56}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}Normalisation par la longueur}{56}{subsection.8.2.1}%
+\contentsline {section}{\numberline {8.3}\'Echantillonnage stochastique}{56}{section.8.3}%
+\contentsline {section}{\numberline {8.4}P\'enalit\'es de r\'ep\'etition}{57}{section.8.4}%
+\contentsline {section}{\numberline {8.5}D\'ecodage contrast\'e}{57}{section.8.5}%
+\contentsline {section}{\numberline {8.6}D\'ecodage sp\'eculatif}{57}{section.8.6}%
+\contentsline {section}{\numberline {8.7}M\'etriques de qualit\'e de g\'en\'eration}{57}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Impl\'ementation}{58}{section.8.8}%
+\contentsline {section}{\numberline {8.9}G\'en\'eration contr\^ol\'ee}{59}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Exercices}{59}{section.8.10}%
+\contentsline {chapter}{\numberline {9}RAG --- G\'en\'eration Augment\'ee par R\'ecup\'eration}{61}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Principe du RAG}{61}{section.9.1}%
+\contentsline {section}{\numberline {9.2}R\'ecup\'eration dense}{62}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Bases de donn\'ees vectorielles}{63}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Strat\'egies de d\'ecoupage (Chunking)}{63}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Architectures RAG}{63}{section.9.5}%
+\contentsline {subsection}{\numberline {9.5.1}RAG avanc\'e}{64}{subsection.9.5.1}%
+\contentsline {section}{\numberline {9.6}\'Evaluation des syst\`emes RAG}{64}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Impl\'ementation Python}{64}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercices}{65}{section.9.8}%
+\contentsline {chapter}{\numberline {10}\'Evaluation des Mod\`eles de Langage}{67}{chapter.10}%
+\contentsline {section}{\numberline {10.1}\'Evaluation intrins\`eque vs extrins\`eque}{67}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Perplexit\'e}{68}{section.10.2}%
+\contentsline {section}{\numberline {10.3}BLEU}{68}{section.10.3}%
+\contentsline {section}{\numberline {10.4}ROUGE}{69}{section.10.4}%
+\contentsline {section}{\numberline {10.5}BERTScore}{69}{section.10.5}%
+\contentsline {section}{\numberline {10.6}\'Evaluation humaine}{69}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Benchmarks~: GLUE et SuperGLUE}{70}{section.10.7}%
+\contentsline {section}{\numberline {10.8}LLM comme juge}{70}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Impl\'ementation Python}{71}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Exercices}{72}{section.10.10}%
+\contentsline {chapter}{\numberline {11}\'Ethique, Biais et S\'ecurit\'e}{73}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Biais dans les plongements de mots}{73}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Biais dans les mod\`eles de langue}{73}{section.11.2}%
+\contentsline {section}{\numberline {11.3}M\'etriques d'\'equit\'e}{74}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Techniques de d\'ebiaisage}{74}{section.11.4}%
+\contentsline {section}{\numberline {11.5}D\'etection de toxicit\'e}{75}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Impact environnemental}{75}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Pratiques responsables en IA}{76}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Impl\'ementation Python}{76}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Exercices}{77}{section.11.9}%

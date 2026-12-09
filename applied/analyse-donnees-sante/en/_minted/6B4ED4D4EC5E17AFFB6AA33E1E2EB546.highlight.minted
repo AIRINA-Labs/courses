@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Odds ratios with 95\PYGZpc{} confidence intervals}
+\PYG{n}{odds\PYGZus{}ratios} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{logit\PYGZus{}model}\PYG{o}{.}\PYG{n}{params}\PYG{p}{)}
+\PYG{n}{ci} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{logit\PYGZus{}model}\PYG{o}{.}\PYG{n}{conf\PYGZus{}int}\PYG{p}{())}
+
+\PYG{n}{or\PYGZus{}df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}Odds Ratio\PYGZdq{}}\PYG{p}{:} \PYG{n}{odds\PYGZus{}ratios}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}95\PYGZpc{} CI lower\PYGZdq{}}\PYG{p}{:} \PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}95\PYGZpc{} CI upper\PYGZdq{}}\PYG{p}{:} \PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}p\PYGZhy{}value\PYGZdq{}}\PYG{p}{:} \PYG{n}{logit\PYGZus{}model}\PYG{o}{.}\PYG{n}{pvalues}
+\PYG{p}{\PYGZcb{})}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{or\PYGZus{}df}\PYG{p}{)}
+\end{MintedVerbatim}

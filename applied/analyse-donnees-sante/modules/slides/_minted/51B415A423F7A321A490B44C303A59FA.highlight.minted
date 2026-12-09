@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{dates\PYGZus{}to\PYGZus{}plot} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}2020\PYGZhy{}06\PYGZhy{}01\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2021\PYGZhy{}01\PYGZhy{}01\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2021\PYGZhy{}06\PYGZhy{}01\PYGZdq{}}\PYG{p}{]}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{18}\PYG{p}{,} \PYG{l+m+mi}{7}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{ax}\PYG{p}{,} \PYG{n}{date\PYGZus{}str} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{axes}\PYG{p}{,} \PYG{n}{dates\PYGZus{}to\PYGZus{}plot}\PYG{p}{):}
+    \PYG{c+c1}{\PYGZsh{} Merge case data for this date with map}
+    \PYG{n}{temp} \PYG{o}{=} \PYG{n}{africa\PYGZus{}map}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}
+    \PYG{c+c1}{\PYGZsh{} ... merge logic ...}
+    \PYG{n}{temp}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{column}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}cases\PYGZdq{}}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Reds\PYGZdq{}}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{,}
+              \PYG{n}{edgecolor}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}black\PYGZdq{}}\PYG{p}{,} \PYG{n}{linewidth}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{n}{date\PYGZus{}str}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}axis\PYGZus{}off}\PYG{p}{()}
+
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{suptitle}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}COVID\PYGZhy{}19 cumulative cases in Africa\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

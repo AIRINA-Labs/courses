@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{policy\PYGZus{}iteration}\PYG{p}{(}\PYG{n}{P}\PYG{p}{,} \PYG{n}{R}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,} \PYG{n}{theta}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}8}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Iteration sur la politique complete.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{nS}\PYG{p}{,} \PYG{n}{nA} \PYG{o}{=} \PYG{n}{P}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{P}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}
+    \PYG{n}{pi} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{nS}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n+nb}{int}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} politique initiale}
+
+    \PYG{k}{while} \PYG{k+kc}{True}\PYG{p}{:}
+        \PYG{c+c1}{\PYGZsh{} Evaluation}
+        \PYG{n}{V} \PYG{o}{=} \PYG{n}{policy\PYGZus{}evaluation}\PYG{p}{(}\PYG{n}{P}\PYG{p}{,} \PYG{n}{R}\PYG{p}{,} \PYG{n}{pi}\PYG{p}{,} \PYG{n}{gamma}\PYG{p}{,} \PYG{n}{theta}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} Amelioration}
+        \PYG{n}{stable} \PYG{o}{=} \PYG{k+kc}{True}
+        \PYG{k}{for} \PYG{n}{s} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{nS}\PYG{p}{):}
+            \PYG{n}{old\PYGZus{}action} \PYG{o}{=} \PYG{n}{pi}\PYG{p}{[}\PYG{n}{s}\PYG{p}{]}
+            \PYG{n}{Q\PYGZus{}s} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}
+                \PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{P}\PYG{p}{[}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{p}{:]} \PYG{o}{*} \PYG{p}{(}\PYG{n}{R}\PYG{p}{[}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{p}{:]} \PYG{o}{+} \PYG{n}{gamma} \PYG{o}{*} \PYG{n}{V}\PYG{p}{))}
+                \PYG{k}{for} \PYG{n}{a} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{nA}\PYG{p}{)}
+            \PYG{p}{])}
+            \PYG{n}{pi}\PYG{p}{[}\PYG{n}{s}\PYG{p}{]} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{n}{Q\PYGZus{}s}\PYG{p}{)}
+            \PYG{k}{if} \PYG{n}{old\PYGZus{}action} \PYG{o}{!=} \PYG{n}{pi}\PYG{p}{[}\PYG{n}{s}\PYG{p}{]:}
+                \PYG{n}{stable} \PYG{o}{=} \PYG{k+kc}{False}
+
+        \PYG{k}{if} \PYG{n}{stable}\PYG{p}{:}
+            \PYG{k}{break}
+
+    \PYG{k}{return} \PYG{n}{V}\PYG{p}{,} \PYG{n}{pi}
+\end{MintedVerbatim}

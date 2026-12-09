@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Se connecter avec un token GitHub}
+\PYG{n+nb}{echo}\PYG{+w}{ }\PYG{n+nv}{\PYGZdl{}GITHUB\PYGZus{}TOKEN}\PYG{+w}{ }\PYG{p}{|}\PYG{+w}{ }docker\PYG{+w}{ }login\PYG{+w}{ }ghcr.io\PYG{+w}{ }\PYGZhy{}u\PYG{+w}{ }USERNAME\PYG{+w}{ }\PYGZhy{}\PYGZhy{}password\PYGZhy{}stdin
+
+\PYG{c+c1}{\PYGZsh{} Taguer et pousser}
+docker\PYG{+w}{ }tag\PYG{+w}{ }mon\PYGZhy{}projet\PYGZhy{}ml:v1.0\PYG{+w}{ }ghcr.io/USERNAME/mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+docker\PYG{+w}{ }push\PYG{+w}{ }ghcr.io/USERNAME/mon\PYGZhy{}projet\PYGZhy{}ml:v1.0
+\end{MintedVerbatim}

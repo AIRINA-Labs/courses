@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{max\PYGZus{}iter} \PYG{o}{=} \PYG{l+m+mi}{10000}
+\PYG{k}{while} \PYG{n}{condition} \PYG{o+ow}{and} \PYG{n}{iterations} \PYG{o}{\PYGZlt{}} \PYG{n}{max\PYGZus{}iter}\PYG{p}{:}
+    \PYG{o}{...}
+\end{MintedVerbatim}

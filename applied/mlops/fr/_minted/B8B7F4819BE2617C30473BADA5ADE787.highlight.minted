@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Installer FastAPI et uvicorn}
+pip\PYG{+w}{ }install\PYG{+w}{ }fastapi\PYG{+w}{ }uvicorn
+
+\PYG{c+c1}{\PYGZsh{} Lancer le serveur}
+uvicorn\PYG{+w}{ }app:app\PYG{+w}{ }\PYGZhy{}\PYGZhy{}host\PYG{+w}{ }\PYG{l+m}{0}.0.0.0\PYG{+w}{ }\PYGZhy{}\PYGZhy{}port\PYG{+w}{ }\PYG{l+m}{8000}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}reload
+
+\PYG{c+c1}{\PYGZsh{} Tester avec curl}
+curl\PYG{+w}{ }\PYGZhy{}X\PYG{+w}{ }POST\PYG{+w}{ }http://localhost:8000/predict\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{  }\PYGZhy{}H\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Content\PYGZhy{}Type: application/json\PYGZdq{}}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{  }\PYGZhy{}d\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}\PYGZob{}\PYGZdq{}sepal\PYGZus{}length\PYGZdq{}: 5.1, \PYGZdq{}sepal\PYGZus{}width\PYGZdq{}: 3.5,}
+\PYG{l+s+s1}{       \PYGZdq{}petal\PYGZus{}length\PYGZdq{}: 1.4, \PYGZdq{}petal\PYGZus{}width\PYGZdq{}: 0.2\PYGZcb{}\PYGZsq{}}
+
+\PYG{c+c1}{\PYGZsh{} Documentation automatique}
+\PYG{c+c1}{\PYGZsh{} Swagger UI : http://localhost:8000/docs}
+\PYG{c+c1}{\PYGZsh{} ReDoc :      http://localhost:8000/redoc}
+\end{MintedVerbatim}

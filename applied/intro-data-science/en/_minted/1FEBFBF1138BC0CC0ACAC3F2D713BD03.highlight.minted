@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Feature importance}
+\PYG{n}{best\PYGZus{}rf} \PYG{o}{=} \PYG{n}{grid\PYGZus{}search}\PYG{o}{.}\PYG{n}{best\PYGZus{}estimator\PYGZus{}}
+\PYG{n}{importances} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{(}
+    \PYG{n}{best\PYGZus{}rf}\PYG{o}{.}\PYG{n}{feature\PYGZus{}importances\PYGZus{}}\PYG{p}{,}
+    \PYG{n}{index}\PYG{o}{=}\PYG{n}{housing}\PYG{o}{.}\PYG{n}{feature\PYGZus{}names}
+\PYG{p}{)}\PYG{o}{.}\PYG{n}{sort\PYGZus{}values}\PYG{p}{(}\PYG{n}{ascending}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Feature importances:\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{feat}\PYG{p}{,} \PYG{n}{imp} \PYG{o+ow}{in} \PYG{n}{importances}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n}{bar} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}\PYGZsh{}\PYGZsq{}} \PYG{o}{*} \PYG{n+nb}{int}\PYG{p}{(}\PYG{n}{imp} \PYG{o}{*} \PYG{l+m+mi}{50}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{feat}\PYG{l+s+si}{:}\PYG{l+s+s2}{12s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{imp}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{bar}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

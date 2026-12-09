@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Importance des variables de la foret aleatoire}
+\PYG{n}{importances} \PYG{o}{=} \PYG{n}{rf}\PYG{o}{.}\PYG{n}{feature\PYGZus{}importances\PYGZus{}}
+\PYG{n}{importance\PYGZus{}df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}Feature\PYGZdq{}}\PYG{p}{:} \PYG{n}{feature\PYGZus{}cols}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Importance\PYGZdq{}}\PYG{p}{:} \PYG{n}{importances}
+\PYG{p}{\PYGZcb{})}\PYG{o}{.}\PYG{n}{sort\PYGZus{}values}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Importance\PYGZdq{}}\PYG{p}{,} \PYG{n}{ascending}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{))}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{barh}\PYG{p}{(}\PYG{n}{importance\PYGZus{}df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Feature\PYGZdq{}}\PYG{p}{],} \PYG{n}{importance\PYGZus{}df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Importance\PYGZdq{}}\PYG{p}{],} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}steelblue\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xlabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Importance des variables (Gini)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Quels facteurs de risque predisent la maladie cardiaque ?\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

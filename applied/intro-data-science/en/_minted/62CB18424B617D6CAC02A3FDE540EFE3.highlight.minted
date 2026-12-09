@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} 95\PYGZpc{} CI for the mean tip}
+\PYG{n}{tip} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{]}
+\PYG{n}{n} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{tip}\PYG{p}{)}
+\PYG{n}{mean} \PYG{o}{=} \PYG{n}{tip}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+\PYG{n}{se} \PYG{o}{=} \PYG{n}{tip}\PYG{o}{.}\PYG{n}{std}\PYG{p}{()} \PYG{o}{/} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+
+\PYG{n}{ci\PYGZus{}low} \PYG{o}{=} \PYG{n}{mean} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{se}
+\PYG{n}{ci\PYGZus{}high} \PYG{o}{=} \PYG{n}{mean} \PYG{o}{+} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{se}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Mean: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mean}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}95\PYGZpc{} CI: [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}low}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}high}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} With scipy (exact method, t\PYGZhy{}distribution)}
+\PYG{n}{ci} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{t}\PYG{o}{.}\PYG{n}{interval}\PYG{p}{(}\PYG{n}{confidence}\PYG{o}{=}\PYG{l+m+mf}{0.95}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,}
+                      \PYG{n}{loc}\PYG{o}{=}\PYG{n}{mean}\PYG{p}{,} \PYG{n}{scale}\PYG{o}{=}\PYG{n}{se}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}95\PYGZpc{} CI (t\PYGZhy{}Student): [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

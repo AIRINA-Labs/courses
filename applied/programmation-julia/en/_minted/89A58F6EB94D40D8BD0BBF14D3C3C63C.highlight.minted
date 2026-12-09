@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Integers}
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{42}\PYG{+w}{              }\PYG{c}{\PYGZsh{} Int64 (on 64\PYGZhy{}bit systems)}
+\PYG{n}{y}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{Int32}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}\PYG{+w}{       }\PYG{c}{\PYGZsh{} explicitly 32\PYGZhy{}bit}
+\PYG{n}{big}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{Int128}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{)}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{30}\PYG{+w}{ }\PYG{c}{\PYGZsh{} 128\PYGZhy{}bit integer}
+\PYG{n}{huge}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s+sa}{big}\PYG{l+s}{\PYGZdq{}999999999999999999999999999999999\PYGZdq{}}\PYG{+w}{  }\PYG{c}{\PYGZsh{} BigInt (arbitrary precision)}
+
+\PYG{n}{typeof}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{+w}{           }\PYG{c}{\PYGZsh{} Int64}
+\PYG{n}{sizeof}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{+w}{           }\PYG{c}{\PYGZsh{} 8 bytes}
+
+\PYG{c}{\PYGZsh{} Floating\PYGZhy{}point}
+\PYG{n}{a}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{3.14}\PYG{+w}{            }\PYG{c}{\PYGZsh{} Float64 (double precision)}
+\PYG{n}{b}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{Float32}\PYG{p}{(}\PYG{l+m+mf}{3.14}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} single precision}
+\PYG{n}{c}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{BigFloat}\PYG{p}{(}\PYG{n+nb}{π}\PYG{p}{)}\PYG{+w}{     }\PYG{c}{\PYGZsh{} arbitrary precision}
+
+\PYG{c}{\PYGZsh{} Boolean}
+\PYG{n}{flag}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nb}{true}\PYG{+w}{         }\PYG{c}{\PYGZsh{} Bool (subtype of Integer)}
+\PYG{n}{flag}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{            }\PYG{c}{\PYGZsh{} 2 — true is 1, false is 0}
+
+\PYG{c}{\PYGZsh{} Characters and strings}
+\PYG{n}{ch}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s+sc}{\PYGZsq{}α\PYGZsq{}}\PYG{+w}{            }\PYG{c}{\PYGZsh{} Char (Unicode character, 4 bytes)}
+\PYG{n}{s}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Hello, Julia\PYGZdq{}}\PYG{+w}{  }\PYG{c}{\PYGZsh{} String (UTF\PYGZhy{}8 encoded)}
+\end{MintedVerbatim}

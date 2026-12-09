@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{MLJ}
+
+\PYG{c}{\PYGZsh{} 5\PYGZhy{}fold cross\PYGZhy{}validation}
+\PYG{n}{evaluate}\PYG{p}{(}\PYG{n}{rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{;}
+\PYG{+w}{    }\PYG{n}{resampling}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{CV}\PYG{p}{(}\PYG{n}{nfolds}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{shuffle}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rng}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{measures}\PYG{+w}{   }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{n}{accuracy}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{log\PYGZus{}loss}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{kappa}\PYG{p}{])}
+
+\PYG{c}{\PYGZsh{} Stratified CV (preserves class proportions)}
+\PYG{n}{evaluate}\PYG{p}{(}\PYG{n}{rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{;}
+\PYG{+w}{    }\PYG{n}{resampling}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{StratifiedCV}\PYG{p}{(}\PYG{n}{nfolds}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{shuffle}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rng}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{measures}\PYG{+w}{   }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{n}{accuracy}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{balanced\PYGZus{}accuracy}\PYG{p}{])}
+\end{MintedVerbatim}

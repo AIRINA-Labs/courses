@@ -1,0 +1,457 @@
+\indexentry{manifold!smooth|hyperpage}{9}
+\indexentry{second-countable|hyperpage}{9}
+\indexentry{Hausdorff|hyperpage}{9}
+\indexentry{paracompact|hyperpage}{9}
+\indexentry{paracompact!from second-countability|hyperpage}{9}
+\indexentry{manifold!topological|hyperpage}{10}
+\indexentry{chart|hyperpage}{10}
+\indexentry{chart!domain|hyperpage}{10}
+\indexentry{coordinate map|hyperpage}{10}
+\indexentry{chart!centred|hyperpage}{10}
+\indexentry{transition map|hyperpage}{10}
+\indexentry{atlas!smooth|hyperpage}{11}
+\indexentry{atlas!maximal|hyperpage}{11}
+\indexentry{smooth structure|hyperpage}{11}
+\indexentry{smooth structure|hyperpage}{11}
+\indexentry{manifold!smooth|hyperpage}{11}
+\indexentry{dimension|hyperpage}{11}
+\indexentry{invariance of domain|hyperpage}{11}
+\indexentry{Euclidean space|hyperpage}{12}
+\indexentry{sphere!$S^n$|hyperpage}{12}
+\indexentry{stereographic projection|hyperpage}{12}
+\indexentry{projective space!real|hyperpage}{12}
+\indexentry{projective space!complex|hyperpage}{13}
+\indexentry{torus|hyperpage}{13}
+\indexentry{Lie group!$\GL(n,\R)$|hyperpage}{13}
+\indexentry{general linear group|hyperpage}{13}
+\indexentry{Lie group|hyperpage}{13}
+\indexentry{Lie group!$\SL(n,\R)$|hyperpage}{13}
+\indexentry{special linear group|hyperpage}{13}
+\indexentry{Lie group!$\Orth(n)$|hyperpage}{13}
+\indexentry{Lie group!$\SO(n)$|hyperpage}{13}
+\indexentry{orthogonal group|hyperpage}{13}
+\indexentry{special orthogonal group|hyperpage}{13}
+\indexentry{Lie group!$\Uni(n)$|hyperpage}{13}
+\indexentry{Lie group!$\SU(n)$|hyperpage}{13}
+\indexentry{unitary group|hyperpage}{13}
+\indexentry{special unitary group|hyperpage}{13}
+\indexentry{Grassmannian|hyperpage}{13}
+\indexentry{smooth function|hyperpage}{14}
+\indexentry{$C^\infty(M)$|hyperpage}{14}
+\indexentry{algebra of smooth functions|hyperpage}{14}
+\indexentry{height function|hyperpage}{14}
+\indexentry{projective space!smooth functions|hyperpage}{14}
+\indexentry{half-space|hyperpage}{15}
+\indexentry{manifold!with boundary|hyperpage}{15}
+\indexentry{boundary|hyperpage}{15}
+\indexentry{invariance of domain|hyperpage}{15}
+\indexentry{disk, closed|hyperpage}{15}
+\indexentry{cylinder|hyperpage}{15}
+\indexentry{M\"obius band|hyperpage}{15}
+\indexentry{half-space!examples|hyperpage}{15}
+\indexentry{manifold!with corners|hyperpage}{15}
+\indexentry{partition of unity|hyperpage}{16}
+\indexentry{support|hyperpage}{16}
+\indexentry{partition of unity|hyperpage}{16}
+\indexentry{bump function|hyperpage}{16}
+\indexentry{partition of unity!existence|hyperpage}{17}
+\indexentry{Urysohn-type lemma|hyperpage}{18}
+\indexentry{extension lemma|hyperpage}{18}
+\indexentry{projective space!$\RP^1$|hyperpage}{18}
+\indexentry{projective space!$\CP^1$|hyperpage}{18}
+\indexentry{product manifold|hyperpage}{18}
+\indexentry{general linear group!components|hyperpage}{18}
+\indexentry{Lie group!$\SU(2)$|hyperpage}{18}
+\indexentry{Grassmannian!compactness|hyperpage}{18}
+\indexentry{partition of unity!application|hyperpage}{18}
+\indexentry{smooth map|hyperpage}{20}
+\indexentry{map!smooth|hyperpage}{20}
+\indexentry{$C^\infty(M,N)$|hyperpage}{20}
+\indexentry{smooth map!composition|hyperpage}{21}
+\indexentry{category of smooth manifolds|hyperpage}{21}
+\indexentry{diffeomorphism|hyperpage}{21}
+\indexentry{diffeomorphic|hyperpage}{21}
+\indexentry{diffeomorphism group|hyperpage}{22}
+\indexentry{differential|hyperpage}{22}
+\indexentry{inverse function theorem|hyperpage}{22}
+\indexentry{inverse function theorem!classical|hyperpage}{22}
+\indexentry{open map|hyperpage}{22}
+\indexentry{implicit function theorem|hyperpage}{22}
+\indexentry{regular value|hyperpage}{22}
+\indexentry{preimage theorem|hyperpage}{23}
+\indexentry{sphere!as preimage|hyperpage}{23}
+\indexentry{orthogonal group!as preimage|hyperpage}{23}
+\indexentry{immersion|hyperpage}{23}
+\indexentry{submersion|hyperpage}{23}
+\indexentry{local diffeomorphism|hyperpage}{23}
+\indexentry{immersion!canonical form|hyperpage}{23}
+\indexentry{submersion!canonical form|hyperpage}{24}
+\indexentry{constant rank theorem|hyperpage}{24}
+\indexentry{projection|hyperpage}{25}
+\indexentry{inclusion map|hyperpage}{25}
+\indexentry{Hopf map|hyperpage}{25}
+\indexentry{determinant|hyperpage}{26}
+\indexentry{sphere!maps between|hyperpage}{26}
+\indexentry{covering map|hyperpage}{26}
+\indexentry{local diffeomorphism!example|hyperpage}{26}
+\indexentry{Gauss map|hyperpage}{26}
+\indexentry{power map|hyperpage}{26}
+\indexentry{local diffeomorphism!injective implies diffeomorphism|hyperpage}{27}
+\indexentry{local diffeomorphism!as covering map|hyperpage}{27}
+\indexentry{embedding|hyperpage}{28}
+\indexentry{embedding!from compact domain|hyperpage}{28}
+\indexentry{embedding!image is submanifold|hyperpage}{28}
+\indexentry{embedding!standard examples|hyperpage}{29}
+\indexentry{Segre embedding|hyperpage}{29}
+\indexentry{Veronese embedding|hyperpage}{29}
+\indexentry{smooth map!on manifolds with boundary|hyperpage}{29}
+\indexentry{smooth map!component criterion|hyperpage}{30}
+\indexentry{graph of a smooth map|hyperpage}{30}
+\indexentry{Hopf map!is a submersion|hyperpage}{30}
+\indexentry{projective space!quotient map|hyperpage}{30}
+\indexentry{submersion!is an open map|hyperpage}{30}
+\indexentry{immersion!injective|hyperpage}{30}
+\indexentry{submersion!product|hyperpage}{30}
+\indexentry{figure-eight curve|hyperpage}{30}
+\indexentry{diffeomorphism!of $\R^n$|hyperpage}{31}
+\indexentry{Ehresmann's lemma|hyperpage}{31}
+\indexentry{retraction|hyperpage}{31}
+\indexentry{tangent vector!derivation|hyperpage}{32}
+\indexentry{derivation|hyperpage}{32}
+\indexentry{germ|hyperpage}{32}
+\indexentry{tangent space|hyperpage}{32}
+\indexentry{tangent space!basis|hyperpage}{33}
+\indexentry{Hadamard's lemma|hyperpage}{33}
+\indexentry{tangent vector!curves approach|hyperpage}{33}
+\indexentry{tangent space!equivalence of definitions|hyperpage}{34}
+\indexentry{tangent space!of Euclidean space|hyperpage}{34}
+\indexentry{tangent space!of sphere|hyperpage}{34}
+\indexentry{differential|hyperpage}{35}
+\indexentry{pushforward|hyperxindexformat{\see{differential}}}{35}
+\indexentry{differential!coordinate expression|hyperpage}{35}
+\indexentry{Jacobian matrix|hyperpage}{35}
+\indexentry{chain rule|hyperpage}{35}
+\indexentry{diffeomorphism!induces isomorphism|hyperpage}{35}
+\indexentry{functoriality!tangent functor|hyperpage}{36}
+\indexentry{tangent bundle|hyperpage}{36}
+\indexentry{tangent bundle!smooth structure|hyperpage}{36}
+\indexentry{tangent bundle!of the circle|hyperpage}{37}
+\indexentry{tangent bundle!of $S^2$|hyperpage}{37}
+\indexentry{hairy ball theorem|hyperpage}{37}
+\indexentry{tangent functor!on maps|hyperpage}{37}
+\indexentry{bundle map|hyperpage}{37}
+\indexentry{cotangent space|hyperpage}{38}
+\indexentry{cotangent bundle|hyperpage}{38}
+\indexentry{covector|hyperpage}{38}
+\indexentry{cotangent bundle|hyperpage}{38}
+\indexentry{differential!of a function|hyperpage}{38}
+\indexentry{cotangent space!basis|hyperpage}{38}
+\indexentry{pullback!covector|hyperpage}{38}
+\indexentry{vector field|hyperpage}{39}
+\indexentry{$\mathfrak{X}(M)$|hyperpage}{39}
+\indexentry{component functions|hyperpage}{39}
+\indexentry{vector field!module structure|hyperpage}{39}
+\indexentry{Lie bracket|hyperpage}{39}
+\indexentry{bracket|hyperxindexformat{\see{Lie bracket}}}{39}
+\indexentry{Lie bracket!coordinate expression|hyperpage}{39}
+\indexentry{Lie bracket!properties|hyperpage}{40}
+\indexentry{Jacobi identity|hyperpage}{40}
+\indexentry{Lie algebra|hyperpage}{40}
+\indexentry{$f$-related vector fields|hyperpage}{40}
+\indexentry{$f$-related|hyperpage}{40}
+\indexentry{integral curve|hyperpage}{41}
+\indexentry{Cauchy--Lipschitz theorem|hyperpage}{41}
+\indexentry{integral curve!existence and uniqueness|hyperpage}{41}
+\indexentry{flow|hyperpage}{41}
+\indexentry{flow domain|hyperpage}{41}
+\indexentry{flow!properties|hyperpage}{41}
+\indexentry{vector field!complete|hyperpage}{41}
+\indexentry{complete vector field|hyperpage}{41}
+\indexentry{one-parameter group of diffeomorphisms|hyperpage}{41}
+\indexentry{vector field!complete!on compact manifold|hyperpage}{41}
+\indexentry{flow!rotation on $S^1$|hyperpage}{41}
+\indexentry{flow!incomplete|hyperpage}{42}
+\indexentry{Lie derivative!of a function|hyperpage}{42}
+\indexentry{tangent space!of product manifold|hyperpage}{42}
+\indexentry{tangent bundle!trivialisable|hyperpage}{43}
+\indexentry{flow!of linear vector field|hyperpage}{43}
+\indexentry{Lie bracket!and flow|hyperpage}{43}
+\indexentry{Lie derivative!of a vector field|hyperpage}{43}
+\indexentry{tangent bundle!of projective space|hyperpage}{43}
+\indexentry{immersion|hyperpage}{44}
+\indexentry{submersion|hyperpage}{44}
+\indexentry{submanifold!immersed|hyperpage}{45}
+\indexentry{codimension|hyperpage}{45}
+\indexentry{figure-eight|hyperpage}{45}
+\indexentry{embedding|hyperpage}{45}
+\indexentry{submanifold!embedded|hyperpage}{45}
+\indexentry{slice chart|hyperpage}{45}
+\indexentry{adapted chart|hyperpage}{45}
+\indexentry{submanifold!embedded!characterisation|hyperpage}{45}
+\indexentry{immersion!compact domain|hyperpage}{45}
+\indexentry{regular value|hyperpage}{46}
+\indexentry{critical value|hyperpage}{46}
+\indexentry{critical point|hyperpage}{46}
+\indexentry{regular point|hyperpage}{46}
+\indexentry{submersion!local normal form|hyperpage}{46}
+\indexentry{regular value theorem|hyperpage}{46}
+\indexentry{preimage theorem|hyperxindexformat{\see{regular value theorem}}}{46}
+\indexentry{tangent space!of a level set|hyperpage}{47}
+\indexentry{sphere!as submanifold|hyperpage}{48}
+\indexentry{orthogonal group|hyperpage}{48}
+\indexentry{$O(n)$|hyperpage}{48}
+\indexentry{orthogonal group!tangent space|hyperpage}{48}
+\indexentry{$\mathfrak{o}(n)$|hyperpage}{48}
+\indexentry{special linear group|hyperpage}{49}
+\indexentry{$\SL(n, \R)$|hyperpage}{49}
+\indexentry{special linear group!tangent space|hyperpage}{49}
+\indexentry{$\mathfrak{sl}(n, \R)$|hyperpage}{49}
+\indexentry{special orthogonal group|hyperpage}{49}
+\indexentry{$\SO(n)$|hyperpage}{49}
+\indexentry{special unitary group|hyperpage}{49}
+\indexentry{$\SU(n)$|hyperpage}{49}
+\indexentry{constant rank theorem|hyperpage}{49}
+\indexentry{immersion!local normal form|hyperpage}{50}
+\indexentry{local normal forms!summary|hyperpage}{50}
+\indexentry{constant rank theorem!level set|hyperpage}{50}
+\indexentry{manifold with boundary|hyperpage}{50}
+\indexentry{boundary!of manifold|hyperpage}{50}
+\indexentry{submanifold!neat|hyperpage}{50}
+\indexentry{transversality|hyperpage}{51}
+\indexentry{transversality!preimage theorem|hyperpage}{51}
+\indexentry{normal bundle|hyperpage}{52}
+\indexentry{tubular neighbourhood theorem|hyperpage}{52}
+\indexentry{tubular neighbourhood|hyperpage}{52}
+\indexentry{Stiefel manifold|hyperpage}{52}
+\indexentry{submanifold!graph|hyperpage}{52}
+\indexentry{hyperboloid|hyperpage}{53}
+\indexentry{submersion!is an open map|hyperpage}{53}
+\indexentry{$\SL(n, \R)$!connected|hyperpage}{53}
+\indexentry{transversality!of a map|hyperpage}{54}
+\indexentry{transverse|hyperpage}{55}
+\indexentry{transversality!of submanifolds|hyperpage}{55}
+\indexentry{transversality!examples|hyperpage}{55}
+\indexentry{transversality theorem|hyperpage}{56}
+\indexentry{transverse intersection|hyperpage}{57}
+\indexentry{stability!of transversality|hyperpage}{58}
+\indexentry{residual set|hyperpage}{58}
+\indexentry{generic property|hyperpage}{58}
+\indexentry{Thom transversality theorem|hyperpage}{58}
+\indexentry{Sard's theorem|hyperpage}{59}
+\indexentry{generic immersion|hyperpage}{60}
+\indexentry{intersection number!orientation|hyperpage}{60}
+\indexentry{intersection number|hyperpage}{60}
+\indexentry{intersection number!on the torus|hyperpage}{61}
+\indexentry{self-intersection number|hyperpage}{61}
+\indexentry{Euler class!and self-intersection|hyperpage}{62}
+\indexentry{Lefschetz number|hyperpage}{62}
+\indexentry{Lefschetz fixed-point theorem|hyperpage}{62}
+\indexentry{transversality!exercises|hyperpage}{63}
+\indexentry{intersection number!mod 2|hyperpage}{63}
+\indexentry{linking number|hyperpage}{63}
+\indexentry{alternating form|hyperpage}{66}
+\indexentry{exterior algebra|hyperpage}{66}
+\indexentry{exterior power|hyperpage}{66}
+\indexentry{wedge product|hyperpage}{66}
+\indexentry{wedge product!properties|hyperpage}{66}
+\indexentry{exterior algebra|hyperpage}{67}
+\indexentry{differential form|hyperpage}{67}
+\indexentry{$k$-form|hyperpage}{67}
+\indexentry{de Rham algebra|hyperpage}{68}
+\indexentry{exterior derivative|hyperpage}{68}
+\indexentry{pullback!of differential forms|hyperpage}{69}
+\indexentry{pullback!properties|hyperpage}{70}
+\indexentry{exterior derivative!naturality|hyperpage}{70}
+\indexentry{naturality of $\dd$|hyperpage}{70}
+\indexentry{interior product|hyperpage}{70}
+\indexentry{interior product!properties|hyperpage}{71}
+\indexentry{Lie derivative!of differential forms|hyperpage}{71}
+\indexentry{Cartan formula|hyperpage}{71}
+\indexentry{magic formula|hyperpage}{71}
+\indexentry{Lie derivative!properties|hyperpage}{72}
+\indexentry{orientation!of a manifold|hyperpage}{72}
+\indexentry{orientable manifold|hyperpage}{72}
+\indexentry{orientation!via $n$-form|hyperpage}{72}
+\indexentry{volume form|hyperpage}{72}
+\indexentry{orientation!of $S^n$|hyperpage}{73}
+\indexentry{M\"obius band|hyperpage}{73}
+\indexentry{integration!on $\R^n$|hyperpage}{73}
+\indexentry{change of variables!for differential forms|hyperpage}{73}
+\indexentry{integration!on manifolds|hyperpage}{74}
+\indexentry{partition of unity|hyperpage}{74}
+\indexentry{integration!properties|hyperpage}{74}
+\indexentry{integration!on $S^1$|hyperpage}{74}
+\indexentry{integration!on $S^2$|hyperpage}{74}
+\indexentry{compact support|hyperpage}{74}
+\indexentry{differential form!compact support|hyperpage}{74}
+\indexentry{de Rham cohomology!compactly supported|hyperpage}{75}
+\indexentry{wedge product!exercises|hyperpage}{76}
+\indexentry{exterior derivative!exercises|hyperpage}{76}
+\indexentry{pullback!exercises|hyperpage}{76}
+\indexentry{Cartan formula!exercise|hyperpage}{76}
+\indexentry{closed form|hyperpage}{76}
+\indexentry{exact form|hyperpage}{76}
+\indexentry{volume form!on $S^n$|hyperpage}{76}
+\indexentry{Lie derivative!exercises|hyperpage}{76}
+\indexentry{integration!exercises|hyperpage}{77}
+\indexentry{orientation!exercises|hyperpage}{77}
+\indexentry{interior product!exercises|hyperpage}{77}
+\indexentry{Stokes' theorem|hyperpage}{78}
+\indexentry{simplex!standard|hyperpage}{78}
+\indexentry{singular simplex|hyperpage}{79}
+\indexentry{chain!singular|hyperpage}{79}
+\indexentry{boundary operator|hyperpage}{79}
+\indexentry{integration!on chains|hyperpage}{79}
+\indexentry{Stokes' theorem!for simplices|hyperpage}{80}
+\indexentry{integration!on manifolds|hyperpage}{80}
+\indexentry{boundary!orientation|hyperpage}{80}
+\indexentry{Stokes' theorem!general|hyperpage}{81}
+\indexentry{half-space|hyperpage}{81}
+\indexentry{partition of unity|hyperpage}{82}
+\indexentry{Green's theorem|hyperpage}{82}
+\indexentry{divergence theorem|hyperpage}{82}
+\indexentry{Stokes' theorem!classical|hyperpage}{83}
+\indexentry{Green's theorem!area computation|hyperpage}{83}
+\indexentry{closed form|hyperpage}{83}
+\indexentry{exact form|hyperpage}{83}
+\indexentry{de Rham cohomology|hyperpage}{84}
+\indexentry{de Rham cohomology!degree zero|hyperpage}{84}
+\indexentry{Mayer--Vietoris sequence|hyperpage}{84}
+\indexentry{de Rham cohomology!circle|hyperpage}{84}
+\indexentry{star-shaped|hyperpage}{85}
+\indexentry{Poincar\'e lemma|hyperpage}{85}
+\indexentry{chain homotopy|hyperpage}{85}
+\indexentry{angle form|hyperpage}{86}
+\indexentry{homotopy invariance!de Rham cohomology|hyperpage}{86}
+\indexentry{de Rham cohomology!punctured space|hyperpage}{86}
+\indexentry{homotopy equivalence|hyperpage}{87}
+\indexentry{degree!via integration|hyperpage}{87}
+\indexentry{degree!via regular values|hyperpage}{88}
+\indexentry{Hopf map|hyperpage}{88}
+\indexentry{Poincar\'e duality|hyperpage}{88}
+\indexentry{torus!cohomology|hyperpage}{89}
+\indexentry{hairy ball theorem|hyperpage}{89}
+\indexentry{projective space!cohomology|hyperpage}{89}
+\indexentry{fundamental theorem of algebra|hyperpage}{90}
+\indexentry{Sard's theorem|hyperpage}{91}
+\indexentry{critical point|hyperpage}{91}
+\indexentry{regular point|hyperpage}{91}
+\indexentry{critical point|hyperpage}{91}
+\indexentry{critical value|hyperpage}{92}
+\indexentry{regular value|hyperpage}{92}
+\indexentry{submersion|hyperpage}{92}
+\indexentry{Whitney umbrella|hyperpage}{92}
+\indexentry{measure zero|hyperpage}{92}
+\indexentry{measure zero!properties|hyperpage}{93}
+\indexentry{measure zero!in manifolds|hyperpage}{93}
+\indexentry{Fubini!measure zero|hyperpage}{93}
+\indexentry{Sard's theorem|hyperpage}{93}
+\indexentry{regular value!density|hyperpage}{95}
+\indexentry{Sard's theorem!regularity|hyperpage}{96}
+\indexentry{Sard's theorem!consequences|hyperpage}{96}
+\indexentry{orthogonal group|hyperpage}{96}
+\indexentry{classification!1-manifolds|hyperpage}{97}
+\indexentry{retraction|hyperpage}{97}
+\indexentry{no retraction theorem|hyperpage}{97}
+\indexentry{Brouwer fixed-point theorem|hyperpage}{97}
+\indexentry{transversality|hyperpage}{98}
+\indexentry{transversality!preimage theorem|hyperpage}{98}
+\indexentry{transversality!theorem|hyperpage}{99}
+\indexentry{transversality!density|hyperpage}{99}
+\indexentry{transversality!stability|hyperpage}{99}
+\indexentry{intersection number|hyperpage}{99}
+\indexentry{normal bundle|hyperpage}{100}
+\indexentry{Morse function|hyperpage}{100}
+\indexentry{Morse function|hyperpage}{100}
+\indexentry{Whitney embedding theorem|hyperpage}{100}
+\indexentry{classification!1-manifolds|hyperpage}{100}
+\indexentry{Grassmannian|hyperpage}{101}
+\indexentry{linking number|hyperpage}{101}
+\indexentry{critical point|hyperpage}{103}
+\indexentry{critical value|hyperpage}{103}
+\indexentry{non-degenerate critical point|hyperpage}{103}
+\indexentry{Hessian|hyperpage}{103}
+\indexentry{index!of a critical point|hyperpage}{103}
+\indexentry{Morse function|hyperpage}{103}
+\indexentry{height function|hyperpage}{103}
+\indexentry{torus!Morse function|hyperpage}{103}
+\indexentry{real projective plane!Morse function|hyperpage}{104}
+\indexentry{Morse lemma|hyperpage}{104}
+\indexentry{Morse function!density|hyperpage}{106}
+\indexentry{sublevel set|hyperpage}{107}
+\indexentry{regular interval theorem|hyperpage}{107}
+\indexentry{handle attachment|hyperpage}{107}
+\indexentry{handle attachment!Morse theory|hyperpage}{107}
+\indexentry{CW structure!from Morse function|hyperpage}{108}
+\indexentry{complex projective space!CW structure|hyperpage}{109}
+\indexentry{Morse inequalities!weak|hyperpage}{109}
+\indexentry{Morse inequalities!strong|hyperpage}{109}
+\indexentry{perfect Morse function|hyperpage}{110}
+\indexentry{Morse complex|hyperpage}{110}
+\indexentry{Morse--Smale pair|hyperpage}{110}
+\indexentry{Reeb theorem|hyperpage}{111}
+\indexentry{gradient-like vector field|hyperpage}{112}
+\indexentry{degree!mod 2|hyperpage}{113}
+\indexentry{degree!oriented|hyperpage}{114}
+\indexentry{degree!homotopy invariance|hyperpage}{114}
+\indexentry{degree!via differential forms|hyperpage}{115}
+\indexentry{degree!of $z^n$|hyperpage}{115}
+\indexentry{antipodal map!degree|hyperpage}{115}
+\indexentry{degree!covering map|hyperpage}{116}
+\indexentry{winding number|hyperpage}{116}
+\indexentry{Brouwer fixed point theorem|hyperpage}{116}
+\indexentry{hairy ball theorem|hyperpage}{116}
+\indexentry{Borsuk--Ulam theorem|hyperpage}{117}
+\indexentry{ham sandwich theorem|hyperpage}{117}
+\indexentry{Lefschetz number|hyperpage}{117}
+\indexentry{Lefschetz fixed point theorem|hyperpage}{117}
+\indexentry{intersection number|hyperpage}{118}
+\indexentry{self-intersection number|hyperpage}{118}
+\indexentry{immersion|hyperpage}{121}
+\indexentry{embedding|hyperpage}{121}
+\indexentry{proper map|hyperpage}{121}
+\indexentry{Whitney embedding theorem!weak|hyperpage}{121}
+\indexentry{Whitney!dimension reduction|hyperpage}{122}
+\indexentry{Hirsch--Smale theorem|hyperpage}{123}
+\indexentry{Whitney embedding theorem!strong|hyperpage}{123}
+\indexentry{Whitney trick|hyperpage}{123}
+\indexentry{Whitney approximation theorem|hyperpage}{123}
+\indexentry{isotopy|hyperpage}{123}
+\indexentry{isotopy extension theorem|hyperpage}{124}
+\indexentry{embedding!examples|hyperpage}{124}
+\indexentry{real projective plane!embedding|hyperpage}{124}
+\indexentry{Boy's surface|hyperpage}{124}
+\indexentry{Jordan--Brouwer separation theorem|hyperpage}{124}
+\indexentry{Stiefel--Whitney class|hyperpage}{124}
+\indexentry{surface classification|hyperpage}{125}
+\indexentry{exotic sphere|hyperpage}{125}
+\indexentry{Veronese embedding|hyperpage}{126}
+\indexentry{Whitney--Graustein theorem|hyperpage}{126}
+\indexentry{inverse function theorem|hyperpage}{128}
+\indexentry{implicit function theorem|hyperpage}{128}
+\indexentry{Sard's theorem|hyperpage}{128}
+\indexentry{partition of unity|hyperpage}{128}
+\indexentry{transversality|hyperpage}{129}
+\indexentry{transversality!parametric|hyperpage}{129}
+\indexentry{Ehresmann fibration theorem|hyperpage}{129}
+\indexentry{bump function|hyperpage}{129}
+\indexentry{tubular neighborhood|hyperpage}{130}
+\indexentry{Milnor, J.|hyperpage}{131}
+\indexentry{Guillemin, V.|hyperpage}{131}
+\indexentry{Pollack, A.|hyperpage}{131}
+\indexentry{Hirsch, M.|hyperpage}{131}
+\indexentry{Lee, J.M.|hyperpage}{131}
+\indexentry{Br\"{o}cker, Th.|hyperpage}{131}
+\indexentry{J\"{a}nich, K.|hyperpage}{131}
+\indexentry{Bott, R.|hyperpage}{131}
+\indexentry{Tu, L.W.|hyperpage}{131}
+\indexentry{Whitney, H.|hyperpage}{131}
+\indexentry{Adachi, M.|hyperpage}{131}
+\indexentry{Matsumoto, Y.|hyperpage}{131}
+\indexentry{Kosinski, A.|hyperpage}{131}
+\indexentry{Rudin, W.|hyperpage}{131}
+\indexentry{Lee, J.M.|hyperpage}{131}
+\indexentry{Guillemin, V.|hyperpage}{131}
+\indexentry{Pollack, A.|hyperpage}{131}
+\indexentry{Tu, L.W.|hyperpage}{132}
+\indexentry{Hirsch, M.|hyperpage}{132}

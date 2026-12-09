@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+pip\PYG{+w}{ }install\PYG{+w}{ }wandb
+wandb\PYG{+w}{ }login\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} Saisir la cl\PYGZbs{}\PYGZsq{}e API depuis wandb.ai}
+\end{MintedVerbatim}

@@ -1,0 +1,479 @@
+\indexentry{sphères exotiques|hyperpage}{8}
+\indexentry{Whitney, Hassler|hyperpage}{8}
+\indexentry{Thom, René|hyperpage}{8}
+\indexentry{Smale, Stephen|hyperpage}{8}
+\indexentry{Milnor, John|hyperpage}{8}
+\indexentry{espace séparé|hyperpage}{9}
+\indexentry{Hausdorff|hyperxindexformat{\see{espace séparé}}}{9}
+\indexentry{base dénombrable|hyperpage}{9}
+\indexentry{second dénombrable|hyperxindexformat{\see{base dénombrable}}}{9}
+\indexentry{paracompact|hyperpage}{9}
+\indexentry{paracompact!et base dénombrable|hyperpage}{9}
+\indexentry{variété topologique|hyperpage}{10}
+\indexentry{carte locale|hyperpage}{10}
+\indexentry{coordonnées locales|hyperpage}{10}
+\indexentry{atlas|hyperpage}{10}
+\indexentry{changement de cartes|hyperpage}{10}
+\indexentry{application de transition|hyperpage}{10}
+\indexentry{atlas!lisse|hyperpage}{10}
+\indexentry{atlas!maximal|hyperpage}{11}
+\indexentry{structure différentiable|hyperpage}{11}
+\indexentry{variété différentielle|hyperpage}{11}
+\indexentry{variété lisse|hyperpage}{11}
+\indexentry{structures exotiques|hyperpage}{12}
+\indexentry{variété lisse!Rn@$\R^n$|hyperpage}{12}
+\indexentry{variété lisse!ouverts de Rn@ouverts de $\R^n$|hyperpage}{12}
+\indexentry{sphère|hyperpage}{12}
+\indexentry{projection stéréographique|hyperpage}{12}
+\indexentry{inversion|hyperpage}{13}
+\indexentry{espace projectif réel|hyperpage}{13}
+\indexentry{RPn@$\RP^n$|hyperpage}{13}
+\indexentry{espace projectif complexe|hyperpage}{14}
+\indexentry{CPn@$\CP^n$|hyperpage}{14}
+\indexentry{tore|hyperpage}{14}
+\indexentry{T@$\mathbb{T}^n$|hyperpage}{14}
+\indexentry{groupe de Lie|hyperpage}{15}
+\indexentry{groupe de Lie!GL(n,R)@$\GL(n,\R)$|hyperpage}{15}
+\indexentry{GL(n,R)@$\GL(n,\R)$|hyperpage}{15}
+\indexentry{groupe de Lie!SL(n,R)@$\SL(n,\R)$|hyperpage}{15}
+\indexentry{SL(n,R)@$\SL(n,\R)$|hyperpage}{15}
+\indexentry{groupe de Lie!SO(n)@$\SO(n)$|hyperpage}{15}
+\indexentry{SO(n)@$\SO(n)$|hyperpage}{15}
+\indexentry{groupe orthogonal|hyperpage}{15}
+\indexentry{groupe de Lie!SU(n)@$\SU(n)$|hyperpage}{16}
+\indexentry{SU(n)@$\SU(n)$|hyperpage}{16}
+\indexentry{groupe unitaire|hyperpage}{16}
+\indexentry{grassmannienne|hyperpage}{16}
+\indexentry{Gr(k,n)@$\operatorname{Gr}(k,n)$|hyperpage}{16}
+\indexentry{demi-espace|hyperpage}{16}
+\indexentry{variété à bord|hyperpage}{17}
+\indexentry{bord|hyperpage}{17}
+\indexentry{bord!d'une variété|hyperpage}{17}
+\indexentry{support|hyperpage}{17}
+\indexentry{partition de l'unité|hyperpage}{17}
+\indexentry{fonction bosse|hyperpage}{18}
+\indexentry{partition de l'unité!existence|hyperpage}{18}
+\indexentry{exercice!atlas de $S^1$|hyperpage}{19}
+\indexentry{exercice!espace projectif|hyperpage}{19}
+\indexentry{exercice!produit de variétés|hyperpage}{19}
+\indexentry{exercice!CP1@$\CP^1 \cong S^2$|hyperpage}{19}
+\indexentry{exercice!connexité de $\SO(n)$|hyperpage}{19}
+\indexentry{exercice!grassmannienne compacte|hyperpage}{19}
+\indexentry{exercice!partition de l'unité et métrique|hyperpage}{19}
+\indexentry{exercice!double d'une variété à bord|hyperpage}{19}
+\indexentry{exercice!sous-groupe fermé|hyperpage}{20}
+\indexentry{application lisse|hyperpage}{21}
+\indexentry{représentation locale|hyperpage}{21}
+\indexentry{C-infini@$C^\infty(M,N)$|hyperpage}{22}
+\indexentry{catégorie lisse|hyperpage}{22}
+\indexentry{Man@$\mathbf{Man}$|hyperpage}{22}
+\indexentry{difféomorphisme|hyperpage}{23}
+\indexentry{invariant différentiel|hyperpage}{23}
+\indexentry{Diff(M)@$\Diff(M)$|hyperpage}{23}
+\indexentry{différentielle|hyperpage}{23}
+\indexentry{application tangente|hyperpage}{23}
+\indexentry{rang|hyperpage}{24}
+\indexentry{rang!d'une application lisse|hyperpage}{24}
+\indexentry{théorème d'inversion locale!version euclidienne|hyperpage}{24}
+\indexentry{théorème d'inversion locale|hyperpage}{24}
+\indexentry{théorème des fonctions implicites!version euclidienne|hyperpage}{24}
+\indexentry{théorème des fonctions implicites|hyperpage}{24}
+\indexentry{valeur régulière|hyperpage}{24}
+\indexentry{théorème de la valeur régulière|hyperpage}{25}
+\indexentry{immersion|hyperpage}{25}
+\indexentry{submersion|hyperpage}{25}
+\indexentry{difféomorphisme local|hyperpage}{25}
+\indexentry{plongement|hyperpage}{25}
+\indexentry{immersion!forme locale|hyperpage}{26}
+\indexentry{forme locale!immersion|hyperpage}{26}
+\indexentry{submersion!forme locale|hyperpage}{26}
+\indexentry{forme locale!submersion|hyperpage}{26}
+\indexentry{submersion!application ouverte|hyperpage}{27}
+\indexentry{théorème de rang constant|hyperpage}{27}
+\indexentry{projection|hyperpage}{28}
+\indexentry{inclusion|hyperpage}{28}
+\indexentry{fibration de Hopf|hyperpage}{28}
+\indexentry{Hopf|hyperpage}{28}
+\indexentry{difféomorphisme local!exemples|hyperpage}{29}
+\indexentry{diagramme commutatif|hyperpage}{29}
+\indexentry{exercice!composition d'immersions|hyperpage}{30}
+\indexentry{exercice!graphe comme sous-variété|hyperpage}{30}
+\indexentry{exercice!déterminant comme submersion|hyperpage}{30}
+\indexentry{exercice!fibration de Hopf|hyperpage}{30}
+\indexentry{exercice!théorème d'inversion locale|hyperpage}{30}
+\indexentry{exercice!section d'une submersion|hyperpage}{31}
+\indexentry{section locale|hyperpage}{31}
+\indexentry{exercice!submersion propre|hyperpage}{31}
+\indexentry{fibration localement triviale|hyperpage}{31}
+\indexentry{théorème d'Ehresmann|hyperpage}{31}
+\indexentry{exercice!image inverse d'une sous-variété|hyperpage}{31}
+\indexentry{exercice!semi-continuité du rang|hyperpage}{31}
+\indexentry{variété lisse|hyperpage}{32}
+\indexentry{espace tangent|hyperpage}{32}
+\indexentry{fonction lisse|hyperpage}{32}
+\indexentry{dérivation|hyperpage}{32}
+\indexentry{TpM@$T_pM$|hyperpage}{32}
+\indexentry{carte locale|hyperpage}{33}
+\indexentry{dérivée partielle|hyperpage}{33}
+\indexentry{lemme de Hadamard|hyperpage}{33}
+\indexentry{courbe lisse|hyperpage}{33}
+\indexentry{équivalence de courbes|hyperpage}{33}
+\indexentry{isomorphisme!espace tangent|hyperpage}{34}
+\indexentry{application lisse|hyperpage}{35}
+\indexentry{différentielle|hyperpage}{35}
+\indexentry{matrice jacobienne|hyperpage}{35}
+\indexentry{règle de chaîne|hyperpage}{35}
+\indexentry{fonctorialité|hyperpage}{35}
+\indexentry{difféomorphisme|hyperpage}{35}
+\indexentry{projection stéréographique!différentielle|hyperpage}{36}
+\indexentry{exponentielle matricielle!différentielle|hyperpage}{36}
+\indexentry{fibré tangent|hyperpage}{36}
+\indexentry{fibré tangent!structure de variété|hyperpage}{36}
+\indexentry{submersion|hyperpage}{36}
+\indexentry{cercle!fibré tangent|hyperpage}{37}
+\indexentry{diagramme commutatif!fibré tangent|hyperpage}{37}
+\indexentry{espace cotangent|hyperpage}{37}
+\indexentry{covecteur|hyperpage}{37}
+\indexentry{différentielle!d'une fonction|hyperpage}{37}
+\indexentry{base duale|hyperpage}{38}
+\indexentry{fibré cotangent|hyperpage}{38}
+\indexentry{application cotangente|hyperpage}{38}
+\indexentry{pull-back|hyperpage}{38}
+\indexentry{contravariante|hyperpage}{38}
+\indexentry{champ de vecteurs|hyperpage}{39}
+\indexentry{X(M)@$\mathfrak{X}(M)$|hyperpage}{39}
+\indexentry{cercle!champ de vecteurs|hyperpage}{39}
+\indexentry{crochet de Lie|hyperpage}{39}
+\indexentry{crochet de Lie!en coordonnées|hyperpage}{40}
+\indexentry{crochet de Lie!propriétés|hyperpage}{40}
+\indexentry{algèbre de Lie|hyperpage}{40}
+\indexentry{identité de Jacobi|hyperpage}{40}
+\indexentry{courbe intégrale|hyperpage}{41}
+\indexentry{théorème!de Cauchy--Lipschitz|hyperpage}{41}
+\indexentry{Cauchy--Lipschitz|hyperpage}{41}
+\indexentry{flot|hyperpage}{41}
+\indexentry{flot!propriétés|hyperpage}{41}
+\indexentry{champ complet|hyperpage}{41}
+\indexentry{champ complet|hyperpage}{42}
+\indexentry{flot!rotation|hyperpage}{42}
+\indexentry{différentielle!et flot|hyperpage}{42}
+\indexentry{flot!commutativité|hyperpage}{42}
+\indexentry{dérivée de Lie|hyperpage}{43}
+\indexentry{crochet de Lie!calcul|hyperpage}{43}
+\indexentry{flot!système linéaire|hyperpage}{43}
+\indexentry{champ d'Euler|hyperpage}{43}
+\indexentry{fibré cotangent!changement de cartes|hyperpage}{44}
+\indexentry{algèbre de Lie!des matrices|hyperpage}{44}
+\indexentry{GL(n,R)@$\GL(n,\R)$|hyperpage}{44}
+\indexentry{immersion|hyperpage}{45}
+\indexentry{submersion|hyperpage}{45}
+\indexentry{point régulier|hyperpage}{45}
+\indexentry{point critique|hyperpage}{45}
+\indexentry{valeur régulière|hyperpage}{45}
+\indexentry{valeur critique|hyperpage}{45}
+\indexentry{plongement|hyperpage}{46}
+\indexentry{immersion!injective propre|hyperpage}{46}
+\indexentry{application propre|hyperpage}{46}
+\indexentry{immersion!forme locale|hyperpage}{46}
+\indexentry{submersion!forme locale|hyperpage}{46}
+\indexentry{sous-variété!plongée|hyperpage}{47}
+\indexentry{carte de sous-variété|hyperpage}{47}
+\indexentry{codimension|hyperpage}{47}
+\indexentry{sous-variété!immergée|hyperpage}{47}
+\indexentry{sphère!comme sous-variété|hyperpage}{47}
+\indexentry{sous-variété!immergée non plongée|hyperpage}{47}
+\indexentry{tore!droite irrationnelle|hyperpage}{47}
+\indexentry{théorème!de la valeur régulière|hyperpage}{48}
+\indexentry{théorème!des fonctions implicites|hyperpage}{48}
+\indexentry{sphère!valeur régulière|hyperpage}{49}
+\indexentry{O(n)@$O(n)$!comme sous-variété|hyperpage}{49}
+\indexentry{groupe orthogonal|hyperpage}{49}
+\indexentry{matrices symétriques|hyperpage}{49}
+\indexentry{algèbre de Lie!o(n)@$\mathfrak{o}(n)$|hyperpage}{50}
+\indexentry{SL(n,R)@$\SL(n,\R)$!comme sous-variété|hyperpage}{50}
+\indexentry{groupe spécial linéaire|hyperpage}{50}
+\indexentry{tore!comme préimage|hyperpage}{50}
+\indexentry{hyperboloïde|hyperpage}{51}
+\indexentry{théorème!de Sard|hyperpage}{51}
+\indexentry{Sard (théorème de)|hyperpage}{51}
+\indexentry{mesure nulle|hyperpage}{51}
+\indexentry{espace tangent!sous-variété|hyperpage}{51}
+\indexentry{espace tangent!préimage|hyperpage}{52}
+\indexentry{théorème!du rang constant|hyperpage}{52}
+\indexentry{théorème!du rang constant!version sous-variété|hyperpage}{52}
+\indexentry{demi-espace|hyperpage}{53}
+\indexentry{variété à bord|hyperpage}{53}
+\indexentry{bord|hyperpage}{53}
+\indexentry{bord!variété sans bord|hyperpage}{53}
+\indexentry{sous-variété!à bord|hyperpage}{53}
+\indexentry{disque!sous-variété à bord|hyperpage}{53}
+\indexentry{fibré normal|hyperpage}{53}
+\indexentry{théorème!du voisinage tubulaire|hyperpage}{54}
+\indexentry{voisinage tubulaire|hyperpage}{54}
+\indexentry{sphère!sous-variété|hyperpage}{54}
+\indexentry{SO(n)@$\SO(n)$!comme sous-variété|hyperpage}{54}
+\indexentry{variété de Stiefel|hyperpage}{54}
+\indexentry{grassmannienne|hyperpage}{55}
+\indexentry{produit de sous-variétés|hyperpage}{55}
+\indexentry{théorème!d'Ehresmann|hyperpage}{55}
+\indexentry{transversalité|hyperpage}{55}
+\indexentry{SU(2)@$\SU(2)$|hyperpage}{55}
+\indexentry{fonction de Morse|hyperpage}{55}
+\indexentry{transversalité!d'une application|hyperpage}{57}
+\indexentry{transversalité!de sous-variétés|hyperpage}{58}
+\indexentry{transversalité!exemples|hyperpage}{58}
+\indexentry{théorème!de la préimage transverse|hyperpage}{59}
+\indexentry{transversalité!théorème de la préimage|hyperpage}{59}
+\indexentry{transversalité!intersection de sous-variétés|hyperpage}{60}
+\indexentry{transversalité!stabilité|hyperpage}{60}
+\indexentry{généricité|hyperpage}{61}
+\indexentry{théorème!de transversalité de Thom|hyperpage}{61}
+\indexentry{Thom!théorème de transversalité|hyperpage}{61}
+\indexentry{Sard!théorème de|hyperpage}{61}
+\indexentry{transversalité!densité|hyperpage}{62}
+\indexentry{nombre d'intersection|hyperpage}{62}
+\indexentry{signe d'intersection|hyperpage}{62}
+\indexentry{nombre d'intersection!invariance homotopique|hyperpage}{62}
+\indexentry{nombre d'intersection!de sous-variétés|hyperpage}{63}
+\indexentry{nombre d'intersection!mod 2|hyperpage}{64}
+\indexentry{auto-intersection|hyperpage}{64}
+\indexentry{Lefschetz!théorème du point fixe|hyperpage}{64}
+\indexentry{théorème!du point fixe de Lefschetz|hyperpage}{64}
+\indexentry{boule chevelue (théorème)|hyperpage}{65}
+\indexentry{algèbre extérieure|hyperpage}{66}
+\indexentry{puissance extérieure|hyperpage}{66}
+\indexentry{produit extérieur|hyperpage}{67}
+\indexentry{$\wedge$|hyperpage}{67}
+\indexentry{algèbre extérieure!totale|hyperpage}{67}
+\indexentry{déterminant|hyperpage}{68}
+\indexentry{forme différentielle|hyperpage}{68}
+\indexentry{forme différentielle!expression locale|hyperpage}{68}
+\indexentry{différentielle extérieure|hyperpage}{68}
+\indexentry{$\dd$|hyperpage}{68}
+\indexentry{différentielle extérieure!formule intrinsèque|hyperpage}{69}
+\indexentry{analyse vectorielle|hyperpage}{69}
+\indexentry{forme fermée|hyperpage}{70}
+\indexentry{forme exacte|hyperpage}{70}
+\indexentry{cohomologie!de de Rham|hyperpage}{70}
+\indexentry{de Rham!cohomologie|hyperpage}{70}
+\indexentry{Poincaré!lemme de|hyperpage}{70}
+\indexentry{lemme!de Poincaré|hyperpage}{70}
+\indexentry{tiré en arrière|hyperpage}{70}
+\indexentry{$f^*$|hyperpage}{70}
+\indexentry{tiré en arrière!propriétés|hyperpage}{70}
+\indexentry{fonctorialité|hyperpage}{70}
+\indexentry{naturalité|hyperpage}{71}
+\indexentry{produit intérieur|hyperpage}{71}
+\indexentry{$\iota_X$|hyperpage}{71}
+\indexentry{dérivée de Lie!des formes différentielles|hyperpage}{72}
+\indexentry{$\mathcal{L}_X$|hyperpage}{72}
+\indexentry{formule de Cartan|hyperpage}{72}
+\indexentry{Cartan!formule magique|hyperpage}{72}
+\indexentry{algèbre de Weil|hyperpage}{72}
+\indexentry{orientation|hyperpage}{73}
+\indexentry{variété!orientée|hyperpage}{73}
+\indexentry{orientabilité!critères|hyperpage}{73}
+\indexentry{bouteille de Klein|hyperpage}{73}
+\indexentry{Möbius!ruban de|hyperpage}{73}
+\indexentry{orientation!du bord|hyperpage}{74}
+\indexentry{forme volume|hyperpage}{74}
+\indexentry{intégration!sur $\R^n$|hyperpage}{75}
+\indexentry{changement de variables|hyperpage}{75}
+\indexentry{intégration!sur une variété|hyperpage}{75}
+\indexentry{partition de l'unité|hyperpage}{75}
+\indexentry{intégration!propriétés|hyperpage}{76}
+\indexentry{support!d'une forme différentielle|hyperpage}{76}
+\indexentry{cohomologie!de de Rham à support compact|hyperpage}{77}
+\indexentry{application propre|hyperpage}{77}
+\indexentry{théorème!de Stokes|hyperpage}{77}
+\indexentry{Stokes!théorème de|hyperpage}{77}
+\indexentry{forme symplectique|hyperpage}{78}
+\indexentry{forme invariante|hyperpage}{78}
+\indexentry{forme volume|hyperpage}{79}
+\indexentry{métrique riemannienne|hyperpage}{79}
+\indexentry{simplexe standard|hyperpage}{80}
+\indexentry{application de face|hyperpage}{81}
+\indexentry{simplexe singulier lisse|hyperpage}{81}
+\indexentry{chaîne singulière|hyperpage}{81}
+\indexentry{opérateur de bord!chaînes singulières|hyperpage}{81}
+\indexentry{chaîne singulière!exemples|hyperpage}{82}
+\indexentry{cycle|hyperpage}{82}
+\indexentry{bord!d'une chaîne|hyperpage}{82}
+\indexentry{intégrale!sur un simplexe singulier|hyperpage}{82}
+\indexentry{intégrale!sur une chaîne|hyperpage}{83}
+\indexentry{théorème de Stokes!pour les chaînes|hyperpage}{83}
+\indexentry{variété à bord|hyperpage}{83}
+\indexentry{orientation induite|hyperpage}{83}
+\indexentry{théorème de Stokes|hyperpage}{83}
+\indexentry{partition de l'unité!dans la preuve de Stokes|hyperpage}{83}
+\indexentry{théorème de Green|hyperpage}{85}
+\indexentry{théorème de la divergence|hyperpage}{85}
+\indexentry{théorème de Stokes!classique en $\R^3$|hyperpage}{85}
+\indexentry{formule de l'aire|hyperpage}{85}
+\indexentry{théorème de la divergence!exemple|hyperpage}{85}
+\indexentry{lois de conservation|hyperpage}{86}
+\indexentry{cohomologie de de Rham|hyperpage}{86}
+\indexentry{complexe de de Rham|hyperpage}{86}
+\indexentry{cohomologie de de Rham!groupes|hyperpage}{86}
+\indexentry{forme fermée|hyperpage}{86}
+\indexentry{forme exacte|hyperpage}{86}
+\indexentry{cohomologie de de Rham!fonctorialité|hyperpage}{87}
+\indexentry{cohomologie de de Rham!du cercle|hyperpage}{87}
+\indexentry{produit cup!en cohomologie de de Rham|hyperpage}{87}
+\indexentry{cohomologie de de Rham!du tore|hyperpage}{87}
+\indexentry{ouvert étoilé|hyperpage}{88}
+\indexentry{lemme de Poincaré|hyperpage}{88}
+\indexentry{homotopie de contraction|hyperpage}{88}
+\indexentry{lemme de Poincaré!interprétation géométrique|hyperpage}{89}
+\indexentry{lemme de Poincaré!calcul explicite|hyperpage}{89}
+\indexentry{homotopie lisse|hyperpage}{89}
+\indexentry{cohomologie de de Rham!invariance homotopique|hyperpage}{89}
+\indexentry{opérateur d'homotopie de chaînes|hyperpage}{90}
+\indexentry{formule de Cartan|hyperpage}{90}
+\indexentry{équivalence d'homotopie|hyperpage}{90}
+\indexentry{variété contractile|hyperpage}{90}
+\indexentry{cohomologie de de Rham!des sphères|hyperpage}{90}
+\indexentry{Mayer--Vietoris|hyperpage}{90}
+\indexentry{degré!via l'intégration|hyperpage}{91}
+\indexentry{degré!exemples|hyperpage}{91}
+\indexentry{degré!propriétés|hyperpage}{91}
+\indexentry{dualité de Poincaré|hyperpage}{92}
+\indexentry{Mayer--Vietoris|hyperpage}{92}
+\indexentry{nombres de Betti|hyperpage}{92}
+\indexentry{forme angulaire|hyperpage}{92}
+\indexentry{lemme de Poincaré!constructif|hyperpage}{93}
+\indexentry{suite exacte de Mayer--Vietoris|hyperpage}{93}
+\indexentry{formule de Künneth|hyperpage}{93}
+\indexentry{cohomologie de de Rham!à support compact|hyperpage}{93}
+\indexentry{point critique|hyperpage}{94}
+\indexentry{valeur critique|hyperpage}{94}
+\indexentry{valeur régulière|hyperpage}{94}
+\indexentry{point critique!exemples|hyperpage}{95}
+\indexentry{point critique!application déterminant|hyperpage}{95}
+\indexentry{mesure nulle|hyperpage}{95}
+\indexentry{mesure nulle!dans une variété|hyperpage}{96}
+\indexentry{Fubini!lemme pour mesure nulle|hyperpage}{96}
+\indexentry{théorème de Sard|hyperpage}{96}
+\indexentry{valeurs régulières!densité|hyperpage}{98}
+\indexentry{non-rétraction|hyperpage}{98}
+\indexentry{théorème de Brouwer|hyperpage}{99}
+\indexentry{théorème de Brouwer!dimension 1|hyperpage}{99}
+\indexentry{Borsuk--Ulam|hyperpage}{99}
+\indexentry{théorème de Brown|hyperpage}{100}
+\indexentry{transversalité|hyperpage}{100}
+\indexentry{théorème de transversalité|hyperpage}{100}
+\indexentry{approximation transverse|hyperpage}{100}
+\indexentry{transversalité!généricité|hyperpage}{100}
+\indexentry{Sard!version paramétrique|hyperpage}{101}
+\indexentry{fonctions de Morse!et Sard|hyperpage}{101}
+\indexentry{mesure nulle!exemples|hyperpage}{101}
+\indexentry{théorème de Brouwer!constructif|hyperpage}{102}
+\indexentry{transversalité!exercice|hyperpage}{102}
+\indexentry{théorème du point fixe!conséquences|hyperpage}{102}
+\indexentry{théorie de Morse|hyperpage}{103}
+\indexentry{point critique!non dégénéré|hyperpage}{103}
+\indexentry{point critique|hyperpage}{103}
+\indexentry{matrice hessienne|hyperpage}{103}
+\indexentry{fonction de Morse|hyperpage}{104}
+\indexentry{indice!d'un point critique|hyperpage}{104}
+\indexentry{loi d'inertie de Sylvester|hyperpage}{104}
+\indexentry{lemme de Morse|hyperpage}{104}
+\indexentry{lemme de Hadamard|hyperpage}{104}
+\indexentry{lemme de Morse!unicité|hyperpage}{105}
+\indexentry{fonction de Morse!densité|hyperpage}{106}
+\indexentry{théorème de Sard|hyperpage}{106}
+\indexentry{théorème de transversalité de Thom|hyperpage}{106}
+\indexentry{ensemble de sous-niveau|hyperpage}{106}
+\indexentry{sous-niveau!passage sans point critique|hyperpage}{106}
+\indexentry{attachement de cellule|hyperpage}{106}
+\indexentry{anse (handle)|hyperpage}{107}
+\indexentry{décomposition en anses|hyperpage}{107}
+\indexentry{décomposition en anses|hyperpage}{107}
+\indexentry{CW-complexe!induit par Morse|hyperpage}{108}
+\indexentry{décomposition en anses!du tore|hyperpage}{108}
+\indexentry{réarrangement des anses|hyperpage}{108}
+\indexentry{nombre de Betti|hyperpage}{108}
+\indexentry{inégalités de Morse!faibles|hyperpage}{108}
+\indexentry{inégalités de Morse!fortes|hyperpage}{109}
+\indexentry{fonction de Morse!sur la sphère|hyperpage}{109}
+\indexentry{fonction de Morse!sur le tore|hyperpage}{109}
+\indexentry{fonction de Morse!parfaite|hyperpage}{110}
+\indexentry{fonction de Morse!sur $\RP^2$|hyperpage}{110}
+\indexentry{complexe de Morse|hyperpage}{111}
+\indexentry{complexe de Morse--Smale--Witten|hyperpage}{111}
+\indexentry{homologie de Morse|hyperpage}{111}
+\indexentry{polynôme de Morse|hyperpage}{112}
+\indexentry{fonction de Morse!sur un groupe de Lie|hyperpage}{112}
+\indexentry{degré!modulo 2|hyperpage}{113}
+\indexentry{valeur régulière|hyperpage}{113}
+\indexentry{degré!invariance homotopique|hyperpage}{114}
+\indexentry{degré!orienté|hyperpage}{114}
+\indexentry{degré!bonne définition|hyperpage}{114}
+\indexentry{degré!formule intégrale|hyperpage}{115}
+\indexentry{degré!de $z^k$ sur $S^1$|hyperpage}{116}
+\indexentry{théorème!de Brouwer (point fixe)|hyperpage}{116}
+\indexentry{théorème!de la sphère chevelue|hyperpage}{116}
+\indexentry{théorème!de Borsuk--Ulam|hyperpage}{117}
+\indexentry{application impaire|hyperpage}{117}
+\indexentry{théorème!de Lefschetz (point fixe)|hyperpage}{117}
+\indexentry{nombre de Lefschetz|hyperpage}{117}
+\indexentry{nombre d'intersection|hyperpage}{118}
+\indexentry{théorème!fondamental de l'algèbre|hyperpage}{118}
+\indexentry{application de Hopf|hyperpage}{118}
+\indexentry{indice!d'un champ de vecteurs|hyperpage}{119}
+\indexentry{théorème!de Poincaré--Hopf|hyperpage}{119}
+\indexentry{théorème!de Whitney|hyperpage}{120}
+\indexentry{immersion|hyperpage}{120}
+\indexentry{plongement|hyperpage}{120}
+\indexentry{théorème!de Whitney (version faible)|hyperpage}{121}
+\indexentry{théorème!de Whitney (version forte)|hyperpage}{121}
+\indexentry{truc de Whitney|hyperpage}{122}
+\indexentry{bouteille de Klein|hyperpage}{122}
+\indexentry{théorème!de Whitney (immersion)|hyperpage}{122}
+\indexentry{théorème!d'approximation de Whitney|hyperpage}{122}
+\indexentry{approximation!relative|hyperpage}{122}
+\indexentry{isotopie|hyperpage}{123}
+\indexentry{isotopie!ambiante|hyperpage}{123}
+\indexentry{théorème!d'extension d'isotopie|hyperpage}{123}
+\indexentry{plongement!de la boule|hyperpage}{123}
+\indexentry{tore!plongement dans $\R^3$|hyperpage}{124}
+\indexentry{espace projectif réel!plongement dans $\R^4$|hyperpage}{124}
+\indexentry{théorème!de Jordan--Brouwer|hyperpage}{124}
+\indexentry{immersion de Boy|hyperpage}{124}
+\indexentry{surface de Boy|hyperpage}{124}
+\indexentry{classification des surfaces|hyperpage}{124}
+\indexentry{surfaces!plongement|hyperpage}{125}
+\indexentry{sphère exotique|hyperpage}{125}
+\indexentry{Milnor|hyperpage}{125}
+\indexentry{classes de Pontryaguine|hyperpage}{125}
+\indexentry{conjecture de Poincaré|hyperpage}{126}
+\indexentry{Donaldson|hyperpage}{126}
+\indexentry{Freedman|hyperpage}{126}
+\indexentry{immersion!de $S^1$|hyperpage}{126}
+\indexentry{bouteille de Klein!non-plongement|hyperpage}{126}
+\indexentry{fibré normal|hyperpage}{126}
+\indexentry{noeud|hyperpage}{127}
+\indexentry{noeud|hyperpage}{127}
+\indexentry{immersion!en codimension 1|hyperpage}{127}
+\indexentry{théorème!d'inversion locale|hyperpage}{128}
+\indexentry{théorème!des fonctions implicites|hyperpage}{128}
+\indexentry{théorème!du rang constant|hyperpage}{128}
+\indexentry{théorème!de Cauchy--Lipschitz|hyperpage}{129}
+\indexentry{dépendance régulière en les conditions initiales|hyperpage}{129}
+\indexentry{ensemble de mesure nulle|hyperpage}{129}
+\indexentry{théorème de Sard|hyperpage}{129}
+\indexentry{partition de l'unité|hyperpage}{130}
+\indexentry{métrique riemannienne|hyperpage}{130}
+\indexentry{voisinage tubulaire|hyperpage}{130}
+\indexentry{lemme de Hadamard|hyperpage}{131}
+\indexentry{Milnor|hyperpage}{132}
+\indexentry{Guillemin|hyperpage}{132}
+\indexentry{Pollack|hyperpage}{132}
+\indexentry{Hirsch|hyperpage}{132}
+\indexentry{Lee|hyperpage}{132}
+\indexentry{Bröcker|hyperpage}{132}
+\indexentry{Jänich|hyperpage}{132}
+\indexentry{Bott|hyperpage}{132}
+\indexentry{Tu|hyperpage}{132}
+\indexentry{Warner|hyperpage}{132}
+\indexentry{Whitney|hyperpage}{132}

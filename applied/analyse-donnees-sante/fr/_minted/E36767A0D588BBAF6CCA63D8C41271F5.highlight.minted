@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Se concentrer sur 5 pays africains}
+\PYG{n}{countries} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}South Africa\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Nigeria\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Kenya\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Egypt\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Morocco\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{africa} \PYG{o}{=} \PYG{n}{confirmed}\PYG{p}{[}\PYG{n}{confirmed}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Country/Region\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{isin}\PYG{p}{(}\PYG{n}{countries}\PYG{p}{)]}
+
+\PYG{c+c1}{\PYGZsh{} Grouper par pays (certains pays ont des lignes par province)}
+\PYG{n}{africa} \PYG{o}{=} \PYG{n}{africa}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Country/Region\PYGZdq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{numeric\PYGZus{}only}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{africa} \PYG{o}{=} \PYG{n}{africa}\PYG{o}{.}\PYG{n}{drop}\PYG{p}{(}\PYG{n}{columns}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Lat\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Long\PYGZdq{}}\PYG{p}{],} \PYG{n}{errors}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}ignore\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Reformater : large \PYGZhy{}\PYGZgt{} long}
+\PYG{n}{africa\PYGZus{}long} \PYG{o}{=} \PYG{n}{africa}\PYG{o}{.}\PYG{n}{T}
+\PYG{n}{africa\PYGZus{}long}\PYG{o}{.}\PYG{n}{index} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{(}\PYG{n}{africa\PYGZus{}long}\PYG{o}{.}\PYG{n}{index}\PYG{p}{)}
+\PYG{n}{africa\PYGZus{}long}\PYG{o}{.}\PYG{n}{index}\PYG{o}{.}\PYG{n}{name} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}date\PYGZdq{}}
+\PYG{n}{africa\PYGZus{}long}\PYG{o}{.}\PYG{n}{head}\PYG{p}{()}
+\end{MintedVerbatim}

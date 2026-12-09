@@ -1,0 +1,40 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+\PYG{c+c1}{\PYGZsh{} Target: Beta\PYGZhy{}Binomial posterior}
+\PYG{n}{n\PYGZus{}data}\PYG{p}{,} \PYG{n}{s} \PYG{o}{=} \PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{15}  \PYG{c+c1}{\PYGZsh{} 15 successes out of 50}
+\PYG{n}{a\PYGZus{}prior}\PYG{p}{,} \PYG{n}{b\PYGZus{}prior} \PYG{o}{=} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{log\PYGZus{}posterior}\PYG{p}{(}\PYG{n}{theta}\PYG{p}{):}
+    \PYG{k}{if} \PYG{n}{theta} \PYG{o}{\PYGZlt{}=} \PYG{l+m+mi}{0} \PYG{o+ow}{or} \PYG{n}{theta} \PYG{o}{\PYGZgt{}=} \PYG{l+m+mi}{1}\PYG{p}{:}
+        \PYG{k}{return} \PYG{o}{\PYGZhy{}}\PYG{n}{np}\PYG{o}{.}\PYG{n}{inf}
+    \PYG{k}{return} \PYG{p}{(}\PYG{n}{a\PYGZus{}prior} \PYG{o}{+} \PYG{n}{s} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{theta}\PYG{p}{)} \PYGZbs{}
+         \PYG{o}{+} \PYG{p}{(}\PYG{n}{b\PYGZus{}prior} \PYG{o}{+} \PYG{n}{n\PYGZus{}data} \PYG{o}{\PYGZhy{}} \PYG{n}{s} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{theta}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} MH random walk}
+\PYG{n}{T} \PYG{o}{=} \PYG{l+m+mi}{50000}
+\PYG{n}{sigma\PYGZus{}q} \PYG{o}{=} \PYG{l+m+mf}{0.1}
+\PYG{n}{samples} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{T}\PYG{p}{)}
+\PYG{n}{samples}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{l+m+mf}{0.5}
+\PYG{n}{accepted} \PYG{o}{=} \PYG{l+m+mi}{0}
+
+\PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{T}\PYG{p}{):}
+    \PYG{c+c1}{\PYGZsh{} Proposal}
+    \PYG{n}{theta\PYGZus{}star} \PYG{o}{=} \PYG{n}{samples}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{+} \PYG{n}{sigma\PYGZus{}q} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{()}
+    \PYG{c+c1}{\PYGZsh{} Ratio (Metropolis since symmetric)}
+    \PYG{n}{log\PYGZus{}alpha} \PYG{o}{=} \PYG{n}{log\PYGZus{}posterior}\PYG{p}{(}\PYG{n}{theta\PYGZus{}star}\PYG{p}{)} \PYGZbs{}
+              \PYG{o}{\PYGZhy{}} \PYG{n}{log\PYGZus{}posterior}\PYG{p}{(}\PYG{n}{samples}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{])}
+    \PYG{k}{if} \PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{rand}\PYG{p}{())} \PYG{o}{\PYGZlt{}} \PYG{n}{log\PYGZus{}alpha}\PYG{p}{:}
+        \PYG{n}{samples}\PYG{p}{[}\PYG{n}{t}\PYG{p}{]} \PYG{o}{=} \PYG{n}{theta\PYGZus{}star}
+        \PYG{n}{accepted} \PYG{o}{+=} \PYG{l+m+mi}{1}
+    \PYG{k}{else}\PYG{p}{:}
+        \PYG{n}{samples}\PYG{p}{[}\PYG{n}{t}\PYG{p}{]} \PYG{o}{=} \PYG{n}{samples}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}
+
+\PYG{n}{burn\PYGZus{}in} \PYG{o}{=} \PYG{l+m+mi}{5000}
+\PYG{n}{samples\PYGZus{}post} \PYG{o}{=} \PYG{n}{samples}\PYG{p}{[}\PYG{n}{burn\PYGZus{}in}\PYG{p}{:]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Acceptance rate: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{accepted}\PYG{o}{/}\PYG{n}{T}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Posterior mean: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{samples\PYGZus{}post}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Analytic: }\PYG{l+s+si}{\PYGZob{}}\PYG{p}{(}\PYG{n}{a\PYGZus{}prior}\PYG{o}{+}\PYG{n}{s}\PYG{p}{)}\PYG{o}{/}\PYG{p}{(}\PYG{n}{a\PYGZus{}prior}\PYG{o}{+}\PYG{n}{b\PYGZus{}prior}\PYG{o}{+}\PYG{n}{n\PYGZus{}data}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,39 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{risk\PYGZus{}ratio}\PYG{p}{(}\PYG{n}{a}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{c}\PYG{p}{,} \PYG{n}{d}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Compute risk ratio with confidence interval.}
+
+\PYG{l+s+sd}{    a = exposed with disease}
+\PYG{l+s+sd}{    b = exposed without disease}
+\PYG{l+s+sd}{    c = unexposed with disease}
+\PYG{l+s+sd}{    d = unexposed without disease}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.stats}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{norm}
+    \PYG{n}{z} \PYG{o}{=} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{alpha} \PYG{o}{/} \PYG{l+m+mi}{2}\PYG{p}{)}
+
+    \PYG{n}{rr} \PYG{o}{=} \PYG{p}{(}\PYG{n}{a} \PYG{o}{/} \PYG{p}{(}\PYG{n}{a} \PYG{o}{+} \PYG{n}{b}\PYG{p}{))} \PYG{o}{/} \PYG{p}{(}\PYG{n}{c} \PYG{o}{/} \PYG{p}{(}\PYG{n}{c} \PYG{o}{+} \PYG{n}{d}\PYG{p}{))}
+    \PYG{n}{se} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{a} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{p}{(}\PYG{n}{a}\PYG{o}{+}\PYG{n}{b}\PYG{p}{)} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{c} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{p}{(}\PYG{n}{c}\PYG{o}{+}\PYG{n}{d}\PYG{p}{))}
+    \PYG{n}{ci} \PYG{o}{=} \PYG{p}{(}\PYG{n}{math}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{math}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{rr}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{z} \PYG{o}{*} \PYG{n}{se}\PYG{p}{),}
+          \PYG{n}{math}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{math}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{rr}\PYG{p}{)} \PYG{o}{+} \PYG{n}{z} \PYG{o}{*} \PYG{n}{se}\PYG{p}{))}
+
+    \PYG{k}{return} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}RR\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{rr}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{),} \PYG{l+s+s2}{\PYGZdq{}CI\PYGZus{}low\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{],} \PYG{l+m+mi}{3}\PYG{p}{),}
+            \PYG{l+s+s2}{\PYGZdq{}CI\PYGZus{}high\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],} \PYG{l+m+mi}{3}\PYG{p}{)\PYGZcb{}}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{odds\PYGZus{}ratio}\PYG{p}{(}\PYG{n}{a}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{c}\PYG{p}{,} \PYG{n}{d}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Compute odds ratio with confidence interval.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.stats}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{norm}
+    \PYG{n}{z} \PYG{o}{=} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{alpha} \PYG{o}{/} \PYG{l+m+mi}{2}\PYG{p}{)}
+
+    \PYG{n}{o\PYGZus{}r} \PYG{o}{=} \PYG{p}{(}\PYG{n}{a} \PYG{o}{*} \PYG{n}{d}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{b} \PYG{o}{*} \PYG{n}{c}\PYG{p}{)}
+    \PYG{n}{se} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{a} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{b} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{c} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{d}\PYG{p}{)}
+    \PYG{n}{ci} \PYG{o}{=} \PYG{p}{(}\PYG{n}{math}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{math}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{o\PYGZus{}r}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{z} \PYG{o}{*} \PYG{n}{se}\PYG{p}{),}
+          \PYG{n}{math}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{math}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{o\PYGZus{}r}\PYG{p}{)} \PYG{o}{+} \PYG{n}{z} \PYG{o}{*} \PYG{n}{se}\PYG{p}{))}
+
+    \PYG{k}{return} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}OR\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{o\PYGZus{}r}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{),} \PYG{l+s+s2}{\PYGZdq{}CI\PYGZus{}low\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{],} \PYG{l+m+mi}{3}\PYG{p}{),}
+            \PYG{l+s+s2}{\PYGZdq{}CI\PYGZus{}high\PYGZdq{}}\PYG{p}{:} \PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],} \PYG{l+m+mi}{3}\PYG{p}{)\PYGZcb{}}
+
+
+\PYG{c+c1}{\PYGZsh{} Example}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{risk\PYGZus{}ratio}\PYG{p}{(}\PYG{l+m+mi}{80}\PYG{p}{,} \PYG{l+m+mi}{920}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{990}\PYG{p}{))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{odds\PYGZus{}ratio}\PYG{p}{(}\PYG{l+m+mi}{120}\PYG{p}{,} \PYG{l+m+mi}{60}\PYG{p}{,} \PYG{l+m+mi}{80}\PYG{p}{,} \PYG{l+m+mi}{140}\PYG{p}{))}
+\end{MintedVerbatim}

@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+F\PYGZhy{}statistic: 1.6724
+p\PYGZhy{}value: 0.1736
+
+Mean tip by day:
+       mean    std  count
+day
+Thur  2.771  1.240     62
+Fri   2.735  1.018     19
+Sat   2.993  1.631     87
+Sun   3.256  1.227     76
+
+\end{MintedVerbatim}

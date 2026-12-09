@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} CQL (Cassandra Query Language)}
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{n}{KEYSPACE}\PYG{+w}{ }\PYG{n}{university}\PYG{+w}{ }\PYG{k}{WITH}\PYG{+w}{ }\PYG{n}{replication}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{err}{\PYGZob{}}
+\PYG{+w}{    }\PYG{l+s+s1}{\PYGZsq{}class\PYGZsq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}SimpleStrategy\PYGZsq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}replication\PYGZus{}factor\PYGZsq{}}\PYG{p}{:}\PYG{+w}{ }\PYG{l+m+mi}{3}
+\PYG{err}{\PYGZcb{}}\PYG{p}{;}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{university}\PYG{p}{.}\PYG{n}{grades}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{n}{UUID}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{course}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{semester}\PYG{+w}{ }\PYG{n+nb}{INT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{grade}\PYG{+w}{ }\PYG{n+nb}{FLOAT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{+w}{ }\PYG{p}{((}\PYG{n}{student\PYGZus{}id}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{course}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{semester}\PYG{p}{)}
+\PYG{p}{)}\PYG{+w}{ }\PYG{k}{WITH}\PYG{+w}{ }\PYG{n}{CLUSTERING}\PYG{+w}{ }\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{course}\PYG{+w}{ }\PYG{k}{ASC}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{semester}\PYG{+w}{ }\PYG{k}{DESC}\PYG{p}{);}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} The partition key (student\PYGZus{}id) determines the storage node}
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Clustering columns order data within the partition}
+\end{MintedVerbatim}

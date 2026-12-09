@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Créer des variables}
+\PYG{n}{masse} \PYG{o}{=} \PYG{l+m+mf}{75.0}         \PYG{c+c1}{\PYGZsh{} nombre décimal (float)}
+\PYG{n}{age} \PYG{o}{=} \PYG{l+m+mi}{20}             \PYG{c+c1}{\PYGZsh{} nombre entier (int)}
+\PYG{n}{nom} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}Alice\PYGZdq{}}        \PYG{c+c1}{\PYGZsh{} chaîne de caractères (str)}
+\PYG{n}{est\PYGZus{}etudiant} \PYG{o}{=} \PYG{k+kc}{True}  \PYG{c+c1}{\PYGZsh{} booléen (bool)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Nom : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{nom}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Âge : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{age}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Masse : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{masse}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ kg\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Étudiant : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{est\PYGZus{}etudiant}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{function}\PYG{p}{(}\PYG{n}{args}\PYG{p}{)}\PYG{+w}{ }\PYG{n}{OVER}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{p}{[}\PYG{n}{PARTITION}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{columns}\PYG{p}{]}
+\PYG{+w}{    }\PYG{p}{[}\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{columns}\PYG{+w}{ }\PYG{p}{[}\PYG{k}{ASC}\PYG{o}{|}\PYG{k}{DESC}\PYG{p}{]]}
+\PYG{+w}{    }\PYG{p}{[}\PYG{k}{ROWS}\PYG{+w}{ }\PYG{k}{BETWEEN}\PYG{+w}{ }\PYG{k}{start}\PYG{+w}{ }\PYG{k}{AND}\PYG{+w}{ }\PYG{k}{end}\PYG{p}{]}
+\PYG{p}{)}
+\end{MintedVerbatim}

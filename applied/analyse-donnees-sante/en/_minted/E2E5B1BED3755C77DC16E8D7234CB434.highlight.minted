@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Multiple aggregations}
+\PYG{n}{recent}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{)[}\PYG{l+s+s2}{\PYGZdq{}lifeExp\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{agg}\PYG{p}{([}\PYG{l+s+s2}{\PYGZdq{}mean\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}median\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}std\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}count\PYGZdq{}}\PYG{p}{])}
+\end{MintedVerbatim}

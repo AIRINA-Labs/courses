@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+\PYG{n}{stats}\PYG{o}{.}\PYG{n}{norm}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mf}{0.975}\PYG{p}{)}       \PYG{c+c1}{\PYGZsh{} z\PYGZus{}\PYGZob{}0.025\PYGZcb{} = 1.96}
+\PYG{n}{stats}\PYG{o}{.}\PYG{n}{t}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mf}{0.975}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}   \PYG{c+c1}{\PYGZsh{} t\PYGZus{}\PYGZob{}0.025,10\PYGZcb{}}
+\PYG{n}{stats}\PYG{o}{.}\PYG{n}{chi2}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mf}{0.95}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} chi2\PYGZus{}\PYGZob{}0.05,5\PYGZcb{}}
+\PYG{n}{stats}\PYG{o}{.}\PYG{n}{f}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mf}{0.95}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{20}\PYG{p}{)}    \PYG{c+c1}{\PYGZsh{} F\PYGZus{}\PYGZob{}0.05,3,20\PYGZcb{}}
+\end{MintedVerbatim}

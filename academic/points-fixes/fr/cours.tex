@@ -1,0 +1,114 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% Infrastructure partagée + étiquettes françaises
+\input{../../_preamble}
+\input{../../_preamble_fr}
+\setmainlanguage{french}
+
+% Bibliographie partagée du catalogue
+\addbibresource{../../_refs.bib}
+
+
+\begin{document}
+
+% ─── Page de titre (composition TikZ signature — conservée) ─────────────────
+\begin{titlepage}
+\definecolor{covNavy}{HTML}{1B2A4A}
+\definecolor{covGold}{HTML}{D4A843}
+\definecolor{covRed}{HTML}{A63028}
+\definecolor{covBlush}{HTML}{E8C7C0}
+\definecolor{covOff}{HTML}{F8F4ED}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[covOff] (current page.south west) rectangle (current page.north east);
+  % lower-left navy quarter-disc blob behind spiral
+  \fill[covNavy]
+    ([xshift=-9cm]current page.south west) rectangle ([xshift=6.5cm,yshift=11cm]current page.south west);
+  % gold thin strip along diagonal edge of blob
+  \draw[covGold, line width=1.3pt]
+    ([xshift=6.5cm]current page.south west) -- ([xshift=6.5cm,yshift=11cm]current page.south west);
+  \draw[covGold, line width=1.3pt]
+    ([xshift=0cm,yshift=11cm]current page.south west) -- ([xshift=6.5cm,yshift=11cm]current page.south west);
+  % Banach contraction spiral inside navy block
+  \begin{scope}[shift={([xshift=3cm,yshift=5.5cm]current page.south west)}, scale=1]
+    % closed disc (Brouwer)
+    \draw[covBlush, line width=0.8pt, fill=covBlush, fill opacity=0.25]
+      (0,0) circle (3);
+    \node[text=covBlush, font=\footnotesize\itshape, anchor=south east]
+      at (3,3) {$D^2$};
+    % spiral: r = 2.6 * k^n with turning angle; produce x_0, x_1, ... converging to origin
+    \pgfmathsetmacro{\kk}{0.72}
+    \foreach \n in {0,...,9}{
+      \pgfmathsetmacro{\r}{2.6*pow(\kk,\n)}
+      \pgfmathsetmacro{\rn}{2.6*pow(\kk,\n+1)}
+      \pgfmathsetmacro{\ang}{30+140*\n}
+      \pgfmathsetmacro{\angn}{30+140*(\n+1)}
+      \coordinate (p\n) at ({\r*cos(\ang)},{\r*sin(\ang)});
+    }
+    \coordinate (p10) at ({2.6*pow(\kk,10)*cos(30+140*10)},{2.6*pow(\kk,10)*sin(30+140*10)});
+    % draw arcs between successive points (shrinking)
+    \foreach \n in {0,...,9}{
+      \pgfmathtruncatemacro{\m}{\n+1}
+      \draw[covGold, line width=1pt, -{Latex[length=1.8mm]}]
+        (p\n) to[bend left=18] (p\m);
+    }
+    % iterate points
+    \foreach \n in {0,...,9}{
+      \fill[covGold] (p\n) circle (2.8pt);
+    }
+    % fixed point at origin
+    \fill[covRed] (0,0) circle (4pt);
+    \draw[covOff, line width=0.6pt] (0,0) circle (4pt);
+    \node[text=covOff, font=\small\itshape, anchor=west] at (0.25,-0.1) {$x^*$};
+    % labels
+    \node[text=covGold, font=\small, anchor=south west] at (p0) {$x_0$};
+    \node[text=covGold, font=\small, anchor=east] at (p1) {$x_1$};
+    \node[text=covGold, font=\small, anchor=south east] at (p2) {$x_2$};
+    % contraction ratio label
+    \node[text=covOff!80, font=\footnotesize\itshape, anchor=south west]
+      at (-2.9,-2.9) {$d(Tx,Ty)\le k\,d(x,y),\ k<1$};
+  \end{scope}
+  % title top-right, right-aligned
+  \node[anchor=north east, text=covNavy, font=\Huge\bfseries]
+    at ([xshift=-1.8cm,yshift=-3.5cm]current page.north east) {Th\'eorie des};
+  \node[anchor=north east, text=covRed, font=\Huge\bfseries]
+    at ([xshift=-1.8cm,yshift=-5cm]current page.north east) {Points Fixes};
+  \draw[covGold, line width=1.4pt]
+    ([xshift=-1.8cm,yshift=-5.7cm]current page.north east) -- ([xshift=-10cm,yshift=-5.7cm]current page.north east);
+  \node[anchor=north east, text=covNavy, font=\large\itshape]
+    at ([xshift=-1.8cm,yshift=-6.1cm]current page.north east) {Notes de Cours};
+  \node[anchor=north east, text=covNavy, font=\large]
+    at ([xshift=-1.8cm,yshift=-7cm]current page.north east) {M1--Doctorat \,---\, 2025--2026};
+  \node[anchor=north east, text=covRed, font=\Large\itshape]
+    at ([xshift=-1.8cm,yshift=-8cm]current page.north east) {Ya\'e Ulrich Gaba};
+  % quote lower right (outside navy block)
+  \node[anchor=south east, text width=9cm, align=right, text=covNavy, font=\itshape\small]
+    at ([xshift=-1.5cm,yshift=1.5cm]current page.south east) {<<~Toute application continue d'un disque ferm\'e dans lui-m\^eme poss\`ede au moins un point fixe.~>>\\[2pt]\textbf{---} L.E.J. Brouwer};
+  \node[anchor=south east, text=gray, font=\small]
+    at ([xshift=-1.5cm,yshift=0.5cm]current page.south east) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+\mainmatter
+
+% Pré-correction P1 du deep-dive : préface unique (celle de chapitres/preface.tex).
+% L'ancienne préface courte en frontmatter a été retirée.
+\input{chapitres/preface}
+\input{chapitres/ch01_introduction}
+\input{chapitres/ch02_banach}
+\input{chapitres/ch03_extensions}
+\input{chapitres/ch04_espaces_generalises}
+\input{chapitres/ch05_brouwer}
+\input{chapitres/ch06_schauder}
+\input{chapitres/ch07_kakutani}
+\input{chapitres/ch08_ordonnes}
+\input{chapitres/ch09_applications}
+\input{chapitres/ch10_markov_kakutani}
+\input{chapitres/ch11_aleatoires}
+
+\backmatter
+\printbibliography[title={R\'ef\'erences}]
+\printindex
+
+\end{document}

@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n+nf}{.PHONY}\PYG{o}{:}\PYG{+w}{ }\PYG{n}{install} \PYG{n}{train} \PYG{n}{test} \PYG{n}{clean}
+
+\PYG{n+nf}{install}\PYG{o}{:}
+\PYG{err}{\PYGZca{}\PYGZca{}Ipip}\PYG{+w}{ }\PYG{err}{install}\PYG{+w}{ }\PYG{err}{\PYGZhy{}r}\PYG{+w}{ }\PYG{err}{requirements.txt}
+
+\PYG{n+nf}{train}\PYG{o}{:}
+\PYG{err}{\PYGZca{}\PYGZca{}Ipython}\PYG{+w}{ }\PYG{err}{src/train.py}\PYG{+w}{ }\PYG{err}{\PYGZhy{}\PYGZhy{}config}\PYG{+w}{ }\PYG{err}{configs/config.yaml}
+
+\PYG{n+nf}{test}\PYG{o}{:}
+\PYG{err}{\PYGZca{}\PYGZca{}Ipytest}\PYG{+w}{ }\PYG{err}{tests/}\PYG{+w}{ }\PYG{err}{\PYGZhy{}v}
+
+\PYG{n+nf}{clean}\PYG{o}{:}
+\PYG{err}{\PYGZca{}\PYGZca{}Irm}\PYG{+w}{ }\PYG{err}{\PYGZhy{}rf}\PYG{+w}{ }\PYG{err}{models/*.joblib}\PYG{+w}{ }\PYG{err}{\PYGZus{}\PYGZus{}pycache\PYGZus{}\PYGZus{}}\PYG{+w}{ }\PYG{err}{.pytest\PYGZus{}cache}
+\end{MintedVerbatim}

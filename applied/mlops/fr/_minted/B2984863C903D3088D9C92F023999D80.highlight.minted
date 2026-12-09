@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+git\PYG{+w}{ }init\PYG{+w}{                    }\PYG{c+c1}{\PYGZsh{} Initialiser un d\PYGZbs{}\PYGZsq{}ep\PYGZbs{}\PYGZca{}ot}
+git\PYG{+w}{ }add\PYG{+w}{ }\PYGZlt{}fichier\PYGZgt{}\PYG{+w}{           }\PYG{c+c1}{\PYGZsh{} Ajouter au staging}
+git\PYG{+w}{ }commit\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}message\PYGZdq{}}\PYG{+w}{     }\PYG{c+c1}{\PYGZsh{} Cr\PYGZbs{}\PYGZsq{}eer un commit}
+git\PYG{+w}{ }log\PYG{+w}{ }\PYGZhy{}\PYGZhy{}oneline\PYG{+w}{ }\PYGZhy{}\PYGZhy{}graph\PYG{+w}{   }\PYG{c+c1}{\PYGZsh{} Visualiser l\PYGZsq{}historique}
+git\PYG{+w}{ }diff\PYG{+w}{                    }\PYG{c+c1}{\PYGZsh{} Voir les modifications}
+\end{MintedVerbatim}

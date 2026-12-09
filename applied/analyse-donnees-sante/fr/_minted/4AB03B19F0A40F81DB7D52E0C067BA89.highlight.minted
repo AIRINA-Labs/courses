@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} Donnees cliniques desordonnees avec des erreurs deliberees}
+\PYG{n}{messy} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}patient\PYGZus{}id\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}P001\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P002\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P003\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P004\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P002\PYGZdq{}}\PYG{p}{,}
+                   \PYG{l+s+s2}{\PYGZdq{}P005\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P006\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P007\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P008\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P009\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{45}\PYG{p}{,} \PYG{l+m+mi}{67}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{52}\PYG{p}{,} \PYG{l+m+mi}{67}\PYG{p}{,} \PYG{l+m+mi}{200}\PYG{p}{,} \PYG{l+m+mi}{38}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+m+mi}{71}\PYG{p}{,} \PYG{l+m+mi}{44}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}M\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Female\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}m\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{,}
+            \PYG{l+s+s2}{\PYGZdq{}Male\PYGZdq{}}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}X\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}M\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+m+mi}{158}\PYG{p}{,} \PYG{l+m+mi}{112}\PYG{p}{,} \PYG{l+m+mi}{450}\PYG{p}{,} \PYG{l+m+mi}{158}\PYG{p}{,}
+                    \PYG{l+m+mi}{135}\PYG{p}{,} \PYG{l+m+mi}{122}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+m+mi}{162}\PYG{p}{,} \PYG{l+m+mi}{118}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}diastolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{82}\PYG{p}{,} \PYG{l+m+mi}{160}\PYG{p}{,} \PYG{l+m+mi}{74}\PYG{p}{,} \PYG{l+m+mi}{92}\PYG{p}{,} \PYG{l+m+mi}{160}\PYG{p}{,}
+                     \PYG{l+m+mi}{88}\PYG{p}{,} \PYG{l+m+mi}{78}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+m+mi}{98}\PYG{p}{,} \PYG{l+m+mi}{76}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}glucose\PYGZus{}mgdl\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{95}\PYG{p}{,} \PYG{l+m+mf}{7.2}\PYG{p}{,} \PYG{l+m+mi}{110}\PYG{p}{,} \PYG{l+m+mi}{180}\PYG{p}{,} \PYG{l+m+mi}{95}\PYG{p}{,}
+                     \PYG{l+m+mi}{88}\PYG{p}{,} \PYG{l+m+mi}{102}\PYG{p}{,} \PYG{l+m+mf}{6.8}\PYG{p}{,} \PYG{l+m+mi}{220}\PYG{p}{,} \PYG{l+m+mf}{5.5}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}hba1c\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mf}{5.4}\PYG{p}{,} \PYG{l+m+mf}{7.8}\PYG{p}{,} \PYG{l+m+mf}{5.1}\PYG{p}{,} \PYG{l+m+mf}{6.3}\PYG{p}{,} \PYG{l+m+mf}{7.8}\PYG{p}{,}
+              \PYG{n}{np}\PYG{o}{.}\PYG{n}{nan}\PYG{p}{,} \PYG{l+m+mf}{5.8}\PYG{p}{,} \PYG{l+m+mf}{6.1}\PYG{p}{,} \PYG{l+m+mi}{55}\PYG{p}{,} \PYG{l+m+mf}{5.2}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}visit\PYGZus{}date\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}15\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}01/16/2023\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}17\PYGZdq{}}\PYG{p}{,}
+                   \PYG{l+s+s2}{\PYGZdq{}2023/01/18\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}16\PYGZdq{}}\PYG{p}{,}
+                   \PYG{l+s+s2}{\PYGZdq{}15\PYGZhy{}Jan\PYGZhy{}2023\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}20\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}21\PYGZdq{}}\PYG{p}{,}
+                   \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}22\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Jan 23, 2023\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}icd\PYGZus{}code\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}I10\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}E119\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}e11.9\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}I10 \PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{} i10\PYGZdq{}}\PYG{p}{,}
+                 \PYG{l+s+s2}{\PYGZdq{}E11.9\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}I10\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}e119\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}I10\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}E11.9\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{\PYGZcb{})}
+\end{MintedVerbatim}

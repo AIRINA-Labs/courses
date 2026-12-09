@@ -1,0 +1,100 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{os}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.distributed}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{dist}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch.nn.parallel}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DistributedDataParallel} \PYG{k}{as} \PYG{n}{DDP}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch.utils.data}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DataLoader}\PYG{p}{,} \PYG{n}{DistributedSampler}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torchvision}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{datasets}\PYG{p}{,} \PYG{n}{transforms}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{setup}\PYG{p}{(}\PYG{n}{rank}\PYG{p}{,} \PYG{n}{world\PYGZus{}size}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Initialise the distributed process group.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{os}\PYG{o}{.}\PYG{n}{environ}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}MASTER\PYGZus{}ADDR\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}localhost\PYGZdq{}}
+    \PYG{n}{os}\PYG{o}{.}\PYG{n}{environ}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}MASTER\PYGZus{}PORT\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}12355\PYGZdq{}}
+    \PYG{n}{dist}\PYG{o}{.}\PYG{n}{init\PYGZus{}process\PYGZus{}group}\PYG{p}{(}
+        \PYG{n}{backend}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}nccl\PYGZdq{}}\PYG{p}{,} \PYG{n}{rank}\PYG{o}{=}\PYG{n}{rank}\PYG{p}{,} \PYG{n}{world\PYGZus{}size}\PYG{o}{=}\PYG{n}{world\PYGZus{}size}
+    \PYG{p}{)}
+    \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cuda}\PYG{o}{.}\PYG{n}{set\PYGZus{}device}\PYG{p}{(}\PYG{n}{rank}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{cleanup}\PYG{p}{():}
+    \PYG{n}{dist}\PYG{o}{.}\PYG{n}{destroy\PYGZus{}process\PYGZus{}group}\PYG{p}{()}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{SimpleCNN}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{num\PYGZus{}classes}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{features} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{padding}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{MaxPool2d}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{padding}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{MaxPool2d}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{),}
+        \PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{classifier} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{l+m+mi}{64} \PYG{o}{*} \PYG{l+m+mi}{7} \PYG{o}{*} \PYG{l+m+mi}{7}\PYG{p}{,} \PYG{l+m+mi}{256}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{l+m+mi}{256}\PYG{p}{,} \PYG{n}{num\PYGZus{}classes}\PYG{p}{),}
+        \PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{):}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{features}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+        \PYG{n}{x} \PYG{o}{=} \PYG{n}{x}\PYG{o}{.}\PYG{n}{view}\PYG{p}{(}\PYG{n}{x}\PYG{o}{.}\PYG{n}{size}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{),} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{classifier}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{train}\PYG{p}{(}\PYG{n}{rank}\PYG{p}{,} \PYG{n}{world\PYGZus{}size}\PYG{p}{,} \PYG{n}{epochs}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{):}
+    \PYG{n}{setup}\PYG{p}{(}\PYG{n}{rank}\PYG{p}{,} \PYG{n}{world\PYGZus{}size}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Data}
+    \PYG{n}{transform} \PYG{o}{=} \PYG{n}{transforms}\PYG{o}{.}\PYG{n}{Compose}\PYG{p}{([}
+        \PYG{n}{transforms}\PYG{o}{.}\PYG{n}{ToTensor}\PYG{p}{(),}
+        \PYG{n}{transforms}\PYG{o}{.}\PYG{n}{Normalize}\PYG{p}{((}\PYG{l+m+mf}{0.1307}\PYG{p}{,),} \PYG{p}{(}\PYG{l+m+mf}{0.3081}\PYG{p}{,)),}
+    \PYG{p}{])}
+    \PYG{n}{dataset} \PYG{o}{=} \PYG{n}{datasets}\PYG{o}{.}\PYG{n}{MNIST}\PYG{p}{(}
+        \PYG{l+s+s2}{\PYGZdq{}data\PYGZdq{}}\PYG{p}{,} \PYG{n}{train}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{download}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{transform}\PYG{o}{=}\PYG{n}{transform}
+    \PYG{p}{)}
+    \PYG{n}{sampler} \PYG{o}{=} \PYG{n}{DistributedSampler}\PYG{p}{(}
+        \PYG{n}{dataset}\PYG{p}{,} \PYG{n}{num\PYGZus{}replicas}\PYG{o}{=}\PYG{n}{world\PYGZus{}size}\PYG{p}{,} \PYG{n}{rank}\PYG{o}{=}\PYG{n}{rank}
+    \PYG{p}{)}
+    \PYG{n}{loader} \PYG{o}{=} \PYG{n}{DataLoader}\PYG{p}{(}
+        \PYG{n}{dataset}\PYG{p}{,} \PYG{n}{batch\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{n}{sampler}\PYG{o}{=}\PYG{n}{sampler}\PYG{p}{,} \PYG{n}{num\PYGZus{}workers}\PYG{o}{=}\PYG{l+m+mi}{4}
+    \PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Model}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{SimpleCNN}\PYG{p}{()}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{rank}\PYG{p}{)}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{DDP}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{n}{device\PYGZus{}ids}\PYG{o}{=}\PYG{p}{[}\PYG{n}{rank}\PYG{p}{])}
+
+    \PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{)}
+    \PYG{n}{criterion} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{CrossEntropyLoss}\PYG{p}{()}
+
+    \PYG{c+c1}{\PYGZsh{} Training loop}
+    \PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{epochs}\PYG{p}{):}
+        \PYG{n}{sampler}\PYG{o}{.}\PYG{n}{set\PYGZus{}epoch}\PYG{p}{(}\PYG{n}{epoch}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} Shuffle differently each epoch}
+        \PYG{n}{model}\PYG{o}{.}\PYG{n}{train}\PYG{p}{()}
+        \PYG{n}{total\PYGZus{}loss} \PYG{o}{=} \PYG{l+m+mi}{0}
+
+        \PYG{k}{for} \PYG{n}{batch\PYGZus{}idx}\PYG{p}{,} \PYG{p}{(}\PYG{n}{data}\PYG{p}{,} \PYG{n}{target}\PYG{p}{)} \PYG{o+ow}{in} \PYG{n+nb}{enumerate}\PYG{p}{(}\PYG{n}{loader}\PYG{p}{):}
+            \PYG{n}{data}\PYG{p}{,} \PYG{n}{target} \PYG{o}{=} \PYG{n}{data}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{rank}\PYG{p}{),} \PYG{n}{target}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{rank}\PYG{p}{)}
+
+            \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+            \PYG{n}{output} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+            \PYG{n}{loss} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{output}\PYG{p}{,} \PYG{n}{target}\PYG{p}{)}
+            \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+            \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+            \PYG{n}{total\PYGZus{}loss} \PYG{o}{+=} \PYG{n}{loss}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+
+        \PYG{k}{if} \PYG{n}{rank} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{:}
+            \PYG{n}{avg\PYGZus{}loss} \PYG{o}{=} \PYG{n}{total\PYGZus{}loss} \PYG{o}{/} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{loader}\PYG{p}{)}
+            \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Epoch }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{epoch}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: loss = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{avg\PYGZus{}loss}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Save model (only on rank 0)}
+    \PYG{k}{if} \PYG{n}{rank} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{:}
+        \PYG{n}{torch}\PYG{o}{.}\PYG{n}{save}\PYG{p}{(}
+            \PYG{n}{model}\PYG{o}{.}\PYG{n}{module}\PYG{o}{.}\PYG{n}{state\PYGZus{}dict}\PYG{p}{(),} \PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}ddp.pt\PYGZdq{}}
+        \PYG{p}{)}
+
+    \PYG{n}{cleanup}\PYG{p}{()}
+
+\PYG{k}{if} \PYG{n+nv+vm}{\PYGZus{}\PYGZus{}name\PYGZus{}\PYGZus{}} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}\PYGZus{}\PYGZus{}main\PYGZus{}\PYGZus{}\PYGZdq{}}\PYG{p}{:}
+    \PYG{n}{world\PYGZus{}size} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cuda}\PYG{o}{.}\PYG{n}{device\PYGZus{}count}\PYG{p}{()}
+    \PYG{n}{torch}\PYG{o}{.}\PYG{n}{multiprocessing}\PYG{o}{.}\PYG{n}{spawn}\PYG{p}{(}
+        \PYG{n}{train}\PYG{p}{,} \PYG{n}{args}\PYG{o}{=}\PYG{p}{(}\PYG{n}{world\PYGZus{}size}\PYG{p}{,),} \PYG{n}{nprocs}\PYG{o}{=}\PYG{n}{world\PYGZus{}size}
+    \PYG{p}{)}
+\end{MintedVerbatim}

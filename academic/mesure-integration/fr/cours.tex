@@ -1,0 +1,236 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{D\'efinition}[chapter]
+\newtheorem{exemple}[definition]{Exemple}
+\newtheorem{exercice}{Exercice}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theoreme}[definition]{Th\'eor\`eme}
+\newtheorem{lemme}[definition]{Lemme}
+\newtheorem{corollaire}[definition]{Corollaire}
+
+\theoremstyle{remark}
+\newtheorem{remarque}[definition]{Remarque}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{formules}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Formules cl\'es},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bonnepratique}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Bonne pratique},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Sortie},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithme},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+% --- French guillemets ---
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+\newcommand{\indep}{\perp\!\!\!\perp}
+\DeclareMathOperator{\esssup}{ess\,sup}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  \definecolor{MInavy}{HTML}{1B2A4A}
+  \definecolor{MIgold}{HTML}{D4A843}
+  \definecolor{MIpurple}{HTML}{6A4E7C}
+  \definecolor{MIoff}{HTML}{F6F3EE}
+  % Background
+  \fill[MIoff] (current page.south west) rectangle (current page.north east);
+  % Right-side purple panel
+  \fill[MIpurple] ([xshift=-7cm]current page.north east)
+    rectangle (current page.south east);
+  % Gold vertical rule between regions
+  \fill[MIgold] ([xshift=-7cm]current page.north east)
+    rectangle ([xshift=-7.15cm]current page.south east);
+  % Title block on the left
+  \node[anchor=west, text=MInavy, font=\Huge\bfseries, align=left]
+    at ([xshift=1.5cm, yshift=-3.5cm]current page.north west) {Mesure};
+  \node[anchor=west, text=MInavy, font=\Huge\bfseries, align=left]
+    at ([xshift=1.5cm, yshift=-5.2cm]current page.north west) {\& Int\'egration};
+  \node[anchor=west, text=MIpurple, font=\Large\itshape]
+    at ([xshift=1.5cm, yshift=-6.8cm]current page.north west) {Notes de Cours};
+  \node[anchor=west, text=MInavy!70, font=\large]
+    at ([xshift=1.5cm, yshift=-7.9cm]current page.north west) {Master M1 \textendash\ 2025--2026};
+  % Cantor-style nested intervals on the right panel
+  \begin{scope}[shift={([xshift=-3.5cm, yshift=-6cm]current page.north east)}]
+    % Level 0: [0,1]
+    \fill[white] (-2.5, 0) rectangle (2.5, 0.5);
+    \draw[white, line width=0.5pt] (-2.5, 0) rectangle (2.5, 0.5);
+    \node[font=\footnotesize, text=white, anchor=west] at (2.7, 0.25) {$\mu=1$};
+    % Level 1: remove middle third => [0, 1/3] U [2/3, 1]
+    \fill[MIgold!80] (-2.5, -1) rectangle (-0.833, -0.5);
+    \fill[MIgold!80] (0.833, -1) rectangle (2.5, -0.5);
+    \node[font=\footnotesize, text=white, anchor=west] at (2.7, -0.75) {$\mu=\tfrac{2}{3}$};
+    % Level 2
+    \foreach \shift in {-2.5, -1.389, 0.833, 1.944}{
+      \fill[MIgold!70] (\shift, -2) rectangle (\shift+0.555, -1.5);
+    }
+    \node[font=\footnotesize, text=white, anchor=west] at (2.7, -1.75) {$\mu=\tfrac{4}{9}$};
+    % Level 3
+    \foreach \shift in {-2.5, -2.13, -1.389, -1.019, 0.833, 1.204, 1.944, 2.315}{
+      \fill[MIgold!60] (\shift, -3) rectangle (\shift+0.185, -2.5);
+    }
+    \node[font=\footnotesize, text=white, anchor=west] at (2.7, -2.75) {$\mu=\tfrac{8}{27}$};
+    % Level 4 (thin slivers)
+    \foreach \shift in {-2.5, -2.377, -2.13, -2.006, -1.389, -1.265, -1.019, -0.895, 0.833, 0.957, 1.204, 1.328, 1.944, 2.068, 2.315, 2.438}{
+      \fill[MIgold!50] (\shift, -4) rectangle (\shift+0.062, -3.5);
+    }
+    \node[font=\footnotesize, text=white, anchor=west] at (2.7, -3.75) {$\mu=\tfrac{16}{81}$};
+    % Limit label
+    \node[font=\footnotesize\itshape, text=white, anchor=center] at (0, -5) {$\mathcal{C}=\bigcap_{n\ge 0} K_n$, \ $\mu(\mathcal{C})=0$};
+  \end{scope}
+  % Panel subtitle
+  \node[anchor=center, text=white!90, font=\itshape\large]
+    at ([xshift=-3.5cm, yshift=-2.5cm]current page.north east) {Ensemble de Cantor};
+  % Author + rule + quote
+  \node[anchor=center, text=MInavy, font=\Large\itshape]
+    at ([xshift=-3.5cm, yshift=-17cm]current page.north west) {Yaé Ulrich Gaba};
+  \draw[MIgold, line width=1.3pt]
+    ([xshift=1.5cm, yshift=-17.8cm]current page.north west) --
+    ([xshift=-8cm, yshift=-17.8cm]current page.north east);
+  \node[anchor=center, text width=10cm, align=center, text=MInavy!80, font=\itshape\small]
+    at ([xshift=-3.5cm, yshift=-19.3cm]current page.north west) {<<\,Il faut savoir douter, l\`a o\`u il faut, se soumettre l\`a o\`u il faut, croire l\`a o\`u il faut.\,>>\\[2pt]--- Blaise Pascal};
+  % Date
+  \node[anchor=south, text=gray, font=\small]
+    at ([yshift=1.3cm]current page.south) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+
+
+\mainmatter
+
+\input{chapitres/preface}
+\input{chapitres/ch01_sigma_algebres}
+\input{chapitres/ch02_mesures}
+\input{chapitres/ch03_caratheodory}
+\input{chapitres/ch04_lebesgue}
+\input{chapitres/ch05_fonctions_mesurables}
+\input{chapitres/ch06_integrale}
+\input{chapitres/ch07_convergence}
+\input{chapitres/ch08_espaces_lp}
+\input{chapitres/ch09_mesures_signees}
+\input{chapitres/ch10_radon_nikodym}
+\input{chapitres/ch11_fubini}
+\input{chapitres/ch12_radon_riesz}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{halmos} Halmos, P.R., \emph{Measure Theory}, Springer, 1974.
+\bibitem{rudinrc} Rudin, W., \emph{Real and Complex Analysis}, 3rd ed., McGraw-Hill, 1987.
+\bibitem{folland} Folland, G.B., \emph{Real Analysis: Modern Techniques and Their Applications}, 2nd ed., Wiley, 1999.
+\bibitem{royden-fitzpatrick} Royden, H.L. et Fitzpatrick, P.M., \emph{Real Analysis}, 4\textsuperscript{e} édition, Prentice Hall, 2010.
+\bibitem{stein-shakarchi} Stein, E.M. et Shakarchi, R., \emph{Real Analysis: Measure Theory, Integration, and Hilbert Spaces}, Princeton Lectures in Analysis~III, Princeton University Press, 2005.
+\bibitem{bogachev} Bogachev, V.I., \emph{Measure Theory}, vol.~I--II, Springer, 2007.
+\bibitem{brezis} Brezis, H., \emph{Functional Analysis, Sobolev Spaces and Partial Differential Equations}, Universitext, Springer, 2011.
+\bibitem{cohn} Cohn, D.L., \emph{Measure Theory}, 2\textsuperscript{e} édition, Birkhäuser Advanced Texts, Birkhäuser, 2013.
+\end{thebibliography}
+\printindex
+\end{document}

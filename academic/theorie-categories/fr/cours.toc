@@ -1,0 +1,120 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Préface}{9}{chapter*.2}%
+\contentsline {chapter}{Notations}{11}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Catégories, Foncteurs, Transformations Naturelles}{13}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Catégories}{13}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Définition d'une catégorie}{13}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Exemples fondamentaux}{14}{subsection.1.1.2}%
+\contentsline {subsection}{\numberline {1.1.3}Petitesse et taille}{15}{subsection.1.1.3}%
+\contentsline {subsection}{\numberline {1.1.4}Monomorphismes, épimorphismes, isomorphismes}{15}{subsection.1.1.4}%
+\contentsline {subsection}{\numberline {1.1.5}Objets initiaux, terminaux, nuls}{17}{subsection.1.1.5}%
+\contentsline {section}{\numberline {1.2}Foncteurs}{18}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Définition et premiers exemples}{18}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Fidélité, plénitude, essentielle surjectivité}{19}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Composition de foncteurs}{20}{subsection.1.2.3}%
+\contentsline {section}{\numberline {1.3}Transformations naturelles}{20}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Définition}{20}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Composition verticale et horizontale}{21}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Catégorie de foncteurs}{22}{subsection.1.3.3}%
+\contentsline {section}{\numberline {1.4}Exercices}{23}{section.1.4}%
+\contentsline {chapter}{\numberline {2}Dualité et Principe de Dualité}{25}{chapter.2}%
+\contentsline {section}{\numberline {2.1}La catégorie opposée}{25}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Le principe de dualité}{26}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Exemples de dualisation}{27}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Dualités concrètes}{27}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Dualité de Pontryagin}{27}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Dualité de Stone}{28}{subsection.2.4.2}%
+\contentsline {section}{\numberline {2.5}Le foncteur Hom}{29}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Exercices}{31}{section.2.6}%
+\contentsline {chapter}{\numberline {3}Limites et Colimites}{33}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Diagrammes et catégories d'indices}{34}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Cônes et cocônes}{34}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Limites}{36}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Colimites}{36}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Produits et coproduits}{37}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Égaliseurs et coégaliseurs}{38}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Noyaux et conoyaux}{38}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Produits fibrés et sommes amalgamées}{39}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Théorème d'existence des limites finies}{40}{section.3.9}%
+\contentsline {section}{\numberline {3.10}$\Hom $ préserve les limites}{41}{section.3.10}%
+\contentsline {section}{\numberline {3.11}Limites filtrantes}{42}{section.3.11}%
+\contentsline {section}{\numberline {3.12}Exercices}{43}{section.3.12}%
+\contentsline {chapter}{\numberline {4}Adjonctions}{45}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Définition par bijection naturelle}{46}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Unité et counité}{46}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Identités triangulaires}{47}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Équivalence des définitions}{48}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Exemples fondamentaux}{49}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Adjoints et limites}{50}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Le théorème de Freyd (GAFT)}{51}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Adjonctions et catégories comma}{53}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Propriétés supplémentaires}{54}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Monades issues d'adjonctions}{54}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Exercices}{55}{section.4.11}%
+\contentsline {chapter}{\numberline {5}Lemme de Yoneda et représentabilité}{57}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Préfaisceaux et foncteurs $\Hom $}{58}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Le plongement de Yoneda}{60}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Le lemme de Yoneda}{61}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Corollaires du lemme de Yoneda}{63}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Foncteurs représentables}{65}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Tout préfaisceau est colimite de représentables}{66}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Exercices}{67}{section.5.7}%
+\contentsline {chapter}{\numberline {6}Monades et algèbres}{69}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Définition et premiers exemples}{70}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Monades issues d'adjonctions}{71}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Algèbres d'Eilenberg--Moore}{72}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Catégorie de Kleisli}{74}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Théorème de monadicité de Beck}{76}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Applications : catégories algébriques}{79}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Exercices}{81}{section.6.7}%
+\contentsline {chapter}{\numberline {7}Catégories abéliennes et suites exactes}{85}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Catégories pré-additives}{86}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Catégories additives et biproduits}{87}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Catégories abéliennes}{88}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Exemples de catégories abéliennes}{90}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Suites exactes}{91}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Foncteurs exacts}{92}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Le lemme du serpent}{93}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Le lemme des cinq}{95}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Objets injectifs et projectifs}{96}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Résolutions}{98}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Exercices}{99}{section.7.11}%
+\contentsline {chapter}{\numberline {8}Catégories dérivées --- Introduction}{103}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Complexes de chaînes}{104}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Homotopie de chaînes et catégorie homotopique}{105}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Quasi-isomorphismes et localisation}{106}{section.8.3}%
+\contentsline {section}{\numberline {8.4}La catégorie dérivée}{108}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Le foncteur de décalage et le cône de mapping}{109}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Structure triangulée}{110}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Foncteurs dérivés}{112}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Suite exacte longue en cohomologie}{113}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Exercices}{115}{section.8.9}%
+\contentsline {chapter}{\numberline {9}Catégories monoïdales et tressées}{117}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Catégories monoïdales}{118}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Exemples fondamentaux}{119}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Catégories monoïdales symétriques et tressées}{120}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Objets monoïdes}{121}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Catégories enrichies}{122}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Catégories fermées}{122}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Correspondance de Curry--Howard--Lambek}{123}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercices}{124}{section.9.8}%
+\contentsline {chapter}{\numberline {10}Topos de Grothendieck --- Introduction}{127}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Sites et topologies de Grothendieck}{128}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Préfaisceaux et faisceaux}{129}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Topos de Grothendieck}{129}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Topos élémentaire}{130}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Logique interne d'un topos}{131}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Morphismes géométriques}{132}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Théorème de Giraud}{132}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Exercices}{133}{section.10.8}%
+\contentsline {chapter}{\numberline {11}Théorie des $\infty $-catégories --- Aperçu}{135}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Motivation}{136}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Quasi-catégories}{136}{section.11.2}%
+\contentsline {section}{\numberline {11.3}$(\infty ,1)$-Catégories}{138}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Yoneda $\infty $-catégorique}{139}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Adjonctions $\infty $-catégoriques}{139}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Topos supérieurs}{140}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Exercices}{141}{section.11.7}%
+\contentsline {chapter}{\numberline {A}Rappels d'algèbre et de topologie}{143}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Algèbre}{143}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Topologie}{144}{section.A.2}%

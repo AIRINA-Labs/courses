@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Setting} \PYG{n}{the} \PYG{n}{isolation} \PYG{n}{level} \PYG{o+ow}{in} \PYG{n}{SQL}
+\PYG{n}{SET} \PYG{n}{TRANSACTION} \PYG{n}{ISOLATION} \PYG{n}{LEVEL} \PYG{n}{SERIALIZABLE}\PYG{p}{;}
+\PYG{n}{BEGIN}\PYG{p}{;}
+    \PYG{n}{SELECT} \PYG{n}{balance} \PYG{n}{FROM} \PYG{n}{accounts} \PYG{n}{WHERE} \PYG{n+nb}{id} \PYG{o}{=} \PYG{l+m+mi}{1}\PYG{p}{;}
+    \PYG{n}{UPDATE} \PYG{n}{accounts} \PYG{n}{SET} \PYG{n}{balance} \PYG{o}{=} \PYG{n}{balance} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{100} \PYG{n}{WHERE} \PYG{n+nb}{id} \PYG{o}{=} \PYG{l+m+mi}{1}\PYG{p}{;}
+\PYG{n}{COMMIT}\PYG{p}{;}
+\end{MintedVerbatim}

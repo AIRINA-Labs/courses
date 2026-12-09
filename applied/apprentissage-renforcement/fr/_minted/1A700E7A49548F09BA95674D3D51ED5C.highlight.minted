@@ -1,0 +1,45 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{LagrangianPPO}\PYG{p}{:}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{actor\PYGZus{}critic}\PYG{p}{,} \PYG{n}{cost\PYGZus{}critic}\PYG{p}{,} \PYG{n}{cost\PYGZus{}limit}\PYG{o}{=}\PYG{l+m+mf}{25.0}\PYG{p}{,}
+                 \PYG{n}{lambda\PYGZus{}lr}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{n}{clip\PYGZus{}eps}\PYG{o}{=}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{):}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{ac} \PYG{o}{=} \PYG{n}{actor\PYGZus{}critic}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{cost\PYGZus{}critic} \PYG{o}{=} \PYG{n}{cost\PYGZus{}critic}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{cost\PYGZus{}limit} \PYG{o}{=} \PYG{n}{cost\PYGZus{}limit}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{log\PYGZus{}lambda} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{tensor}\PYG{p}{(}\PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{n}{requires\PYGZus{}grad}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lambda\PYGZus{}opt} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{([}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{log\PYGZus{}lambda}\PYG{p}{],} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lambda\PYGZus{}lr}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{clip\PYGZus{}eps} \PYG{o}{=} \PYG{n}{clip\PYGZus{}eps}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{gamma} \PYG{o}{=} \PYG{n}{gamma}
+
+    \PYG{n+nd}{@property}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{lam}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{):}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{log\PYGZus{}lambda}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{compute\PYGZus{}policy\PYGZus{}loss}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{states}\PYG{p}{,} \PYG{n}{actions}\PYG{p}{,} \PYG{n}{old\PYGZus{}log\PYGZus{}probs}\PYG{p}{,}
+                            \PYG{n}{reward\PYGZus{}advantages}\PYG{p}{,} \PYG{n}{cost\PYGZus{}advantages}\PYG{p}{):}
+        \PYG{n}{dist}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{ac}\PYG{p}{(}\PYG{n}{states}\PYG{p}{)}
+        \PYG{n}{new\PYGZus{}log\PYGZus{}probs} \PYG{o}{=} \PYG{n}{dist}\PYG{o}{.}\PYG{n}{log\PYGZus{}prob}\PYG{p}{(}\PYG{n}{actions}\PYG{p}{)}
+        \PYG{n}{ratio} \PYG{o}{=} \PYG{p}{(}\PYG{n}{new\PYGZus{}log\PYGZus{}probs} \PYG{o}{\PYGZhy{}} \PYG{n}{old\PYGZus{}log\PYGZus{}probs}\PYG{p}{)}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Objectif PPO\PYGZhy{}Clip pour la recompense}
+        \PYG{n}{surr1} \PYG{o}{=} \PYG{n}{ratio} \PYG{o}{*} \PYG{n}{reward\PYGZus{}advantages}
+        \PYG{n}{surr2} \PYG{o}{=} \PYG{n}{ratio}\PYG{o}{.}\PYG{n}{clamp}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{clip\PYGZus{}eps}\PYG{p}{,} \PYG{l+m+mi}{1} \PYG{o}{+} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{clip\PYGZus{}eps}\PYG{p}{)} \PYG{o}{*} \PYG{n}{reward\PYGZus{}advantages}
+        \PYG{n}{reward\PYGZus{}loss} \PYG{o}{=} \PYG{o}{\PYGZhy{}}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{min}\PYG{p}{(}\PYG{n}{surr1}\PYG{p}{,} \PYG{n}{surr2}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Objectif PPO pour le cout (on veut le minimiser)}
+        \PYG{n}{cost\PYGZus{}loss} \PYG{o}{=} \PYG{p}{(}\PYG{n}{ratio} \PYG{o}{*} \PYG{n}{cost\PYGZus{}advantages}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Objectif lagrangien}
+        \PYG{n}{total\PYGZus{}loss} \PYG{o}{=} \PYG{n}{reward\PYGZus{}loss} \PYG{o}{+} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lam} \PYG{o}{*} \PYG{n}{cost\PYGZus{}loss}
+        \PYG{k}{return} \PYG{n}{total\PYGZus{}loss}\PYG{p}{,} \PYG{n}{dist}\PYG{o}{.}\PYG{n}{entropy}\PYG{p}{()}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{update\PYGZus{}lambda}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{mean\PYGZus{}episode\PYGZus{}cost}\PYG{p}{):}
+\PYG{+w}{        }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Mise a jour du multiplicateur de Lagrange.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+        \PYG{n}{lambda\PYGZus{}loss} \PYG{o}{=} \PYG{o}{\PYGZhy{}}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{log\PYGZus{}lambda}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{()} \PYG{o}{*} \PYG{p}{(}\PYG{n}{mean\PYGZus{}episode\PYGZus{}cost} \PYG{o}{\PYGZhy{}} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{cost\PYGZus{}limit}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lambda\PYGZus{}opt}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{lambda\PYGZus{}loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{lambda\PYGZus{}opt}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+\end{MintedVerbatim}

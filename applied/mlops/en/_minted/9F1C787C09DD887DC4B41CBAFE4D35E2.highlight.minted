@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Run the full pipeline (only re\PYGZhy{}runs changed stages)}
+dvc\PYG{+w}{ }repro
+
+\PYG{c+c1}{\PYGZsh{} Visualise the DAG}
+dvc\PYG{+w}{ }dag
+
+\PYG{c+c1}{\PYGZsh{} Compare metrics across Git commits}
+dvc\PYG{+w}{ }metrics\PYG{+w}{ }diff
+
+\PYG{c+c1}{\PYGZsh{} Show metrics}
+dvc\PYG{+w}{ }metrics\PYG{+w}{ }show
+
+\PYG{c+c1}{\PYGZsh{} Show plots}
+dvc\PYG{+w}{ }plots\PYG{+w}{ }show
+\end{MintedVerbatim}

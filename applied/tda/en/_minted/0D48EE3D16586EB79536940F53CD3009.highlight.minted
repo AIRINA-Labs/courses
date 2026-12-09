@@ -1,0 +1,39 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{boundary\PYGZus{}matrix}\PYG{p}{(}\PYG{n}{simplices\PYGZus{}p}\PYG{p}{,} \PYG{n}{simplices\PYGZus{}pm1}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Boundary matrix over F\PYGZus{}2.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{n\PYGZus{}rows} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{simplices\PYGZus{}pm1}\PYG{p}{)}
+    \PYG{n}{n\PYGZus{}cols} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{simplices\PYGZus{}p}\PYG{p}{)}
+    \PYG{n}{D} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{n\PYGZus{}rows}\PYG{p}{,} \PYG{n}{n\PYGZus{}cols}\PYG{p}{),} \PYG{n}{dtype}\PYG{o}{=}\PYG{n+nb}{int}\PYG{p}{)}
+    \PYG{n}{idx\PYGZus{}map} \PYG{o}{=} \PYG{p}{\PYGZob{}}\PYG{n+nb}{tuple}\PYG{p}{(}\PYG{n}{s}\PYG{p}{):} \PYG{n}{i} \PYG{k}{for} \PYG{n}{i}\PYG{p}{,} \PYG{n}{s} \PYG{o+ow}{in} \PYG{n+nb}{enumerate}\PYG{p}{(}\PYG{n}{simplices\PYGZus{}pm1}\PYG{p}{)\PYGZcb{}}
+    \PYG{k}{for} \PYG{n}{j}\PYG{p}{,} \PYG{n}{sigma} \PYG{o+ow}{in} \PYG{n+nb}{enumerate}\PYG{p}{(}\PYG{n}{simplices\PYGZus{}p}\PYG{p}{):}
+        \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{sigma}\PYG{p}{)):}
+            \PYG{n}{face} \PYG{o}{=} \PYG{n+nb}{tuple}\PYG{p}{(}\PYG{n}{sigma}\PYG{p}{[:}\PYG{n}{k}\PYG{p}{]} \PYG{o}{+} \PYG{n}{sigma}\PYG{p}{[}\PYG{n}{k}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{:])}
+            \PYG{k}{if} \PYG{n}{face} \PYG{o+ow}{in} \PYG{n}{idx\PYGZus{}map}\PYG{p}{:}
+                \PYG{n}{D}\PYG{p}{[}\PYG{n}{idx\PYGZus{}map}\PYG{p}{[}\PYG{n}{face}\PYG{p}{],} \PYG{n}{j}\PYG{p}{]} \PYG{o}{=} \PYG{l+m+mi}{1}  \PYG{c+c1}{\PYGZsh{} mod 2}
+    \PYG{k}{return} \PYG{n}{D} \PYG{o}{\PYGZpc{}} \PYG{l+m+mi}{2}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{betti\PYGZus{}numbers\PYGZus{}f2}\PYG{p}{(}\PYG{n}{K}\PYG{p}{,} \PYG{n}{dim}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Compute beta\PYGZus{}0, ..., beta\PYGZus{}dim over F\PYGZus{}2.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{simplices\PYGZus{}by\PYGZus{}dim} \PYG{o}{=} \PYG{p}{\PYGZob{}\PYGZcb{}}
+    \PYG{k}{for} \PYG{n}{s} \PYG{o+ow}{in} \PYG{n}{K}\PYG{p}{:}
+        \PYG{n}{d} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{s}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}
+        \PYG{n}{simplices\PYGZus{}by\PYGZus{}dim}\PYG{o}{.}\PYG{n}{setdefault}\PYG{p}{(}\PYG{n}{d}\PYG{p}{,} \PYG{p}{[])}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n+nb}{sorted}\PYG{p}{(}\PYG{n}{s}\PYG{p}{))}
+    \PYG{n}{bettis} \PYG{o}{=} \PYG{p}{[]}
+    \PYG{k}{for} \PYG{n}{p} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{dim} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{):}
+        \PYG{n}{sp} \PYG{o}{=} \PYG{n}{simplices\PYGZus{}by\PYGZus{}dim}\PYG{o}{.}\PYG{n}{get}\PYG{p}{(}\PYG{n}{p}\PYG{p}{,} \PYG{p}{[])}
+        \PYG{k}{if} \PYG{n}{p} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+            \PYG{n}{D\PYGZus{}p} \PYG{o}{=} \PYG{n}{boundary\PYGZus{}matrix}\PYG{p}{(}\PYG{n}{sp}\PYG{p}{,} \PYG{n}{simplices\PYGZus{}by\PYGZus{}dim}\PYG{o}{.}\PYG{n}{get}\PYG{p}{(}\PYG{n}{p}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{p}{[]))}
+            \PYG{n}{rk\PYGZus{}p} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{matrix\PYGZus{}rank}\PYG{p}{(}\PYG{n}{D\PYGZus{}p}\PYG{p}{)} \PYG{k}{if} \PYG{n}{D\PYGZus{}p}\PYG{o}{.}\PYG{n}{size} \PYG{k}{else} \PYG{l+m+mi}{0}
+        \PYG{k}{else}\PYG{p}{:}
+            \PYG{n}{rk\PYGZus{}p} \PYG{o}{=} \PYG{l+m+mi}{0}
+        \PYG{n}{sp1} \PYG{o}{=} \PYG{n}{simplices\PYGZus{}by\PYGZus{}dim}\PYG{o}{.}\PYG{n}{get}\PYG{p}{(}\PYG{n}{p}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{p}{[])}
+        \PYG{k}{if} \PYG{n}{sp1}\PYG{p}{:}
+            \PYG{n}{D\PYGZus{}p1} \PYG{o}{=} \PYG{n}{boundary\PYGZus{}matrix}\PYG{p}{(}\PYG{n}{sp1}\PYG{p}{,} \PYG{n}{sp}\PYG{p}{)}
+            \PYG{n}{rk\PYGZus{}p1} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{matrix\PYGZus{}rank}\PYG{p}{(}\PYG{n}{D\PYGZus{}p1}\PYG{p}{)} \PYG{k}{if} \PYG{n}{D\PYGZus{}p1}\PYG{o}{.}\PYG{n}{size} \PYG{k}{else} \PYG{l+m+mi}{0}
+        \PYG{k}{else}\PYG{p}{:}
+            \PYG{n}{rk\PYGZus{}p1} \PYG{o}{=} \PYG{l+m+mi}{0}
+        \PYG{n}{bettis}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{sp}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{rk\PYGZus{}p} \PYG{o}{\PYGZhy{}} \PYG{n}{rk\PYGZus{}p1}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{bettis}
+\end{MintedVerbatim}

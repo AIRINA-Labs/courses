@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Cohorte tuberculose : 200 patients suivis pendant des durees variables}
+\PYG{n}{new\PYGZus{}tb\PYGZus{}cases} \PYG{o}{=} \PYG{l+m+mi}{18}
+\PYG{n}{total\PYGZus{}person\PYGZus{}years} \PYG{o}{=} \PYG{l+m+mi}{850}  \PYG{c+c1}{\PYGZsh{} somme du temps de suivi de tous les patients}
+
+\PYG{n}{incidence\PYGZus{}rate} \PYG{o}{=} \PYG{n}{new\PYGZus{}tb\PYGZus{}cases} \PYG{o}{/} \PYG{n}{total\PYGZus{}person\PYGZus{}years}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Taux d\PYGZsq{}incidence TB : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{incidence\PYGZus{}rate}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ par personne\PYGZhy{}annee\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}                    = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{incidence\PYGZus{}rate}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{l+m+mi}{1000}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ pour 1 000 personnes\PYGZhy{}annees\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} IC a 95\PYGZpc{} pour le taux d\PYGZsq{}incidence (approximation de Poisson)}
+\PYG{n}{ir\PYGZus{}se} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{new\PYGZus{}tb\PYGZus{}cases}\PYG{p}{)} \PYG{o}{/} \PYG{n}{total\PYGZus{}person\PYGZus{}years}
+\PYG{n}{ci\PYGZus{}low} \PYG{o}{=} \PYG{p}{(}\PYG{n}{incidence\PYGZus{}rate} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{ir\PYGZus{}se}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{1000}
+\PYG{n}{ci\PYGZus{}high} \PYG{o}{=} \PYG{p}{(}\PYG{n}{incidence\PYGZus{}rate} \PYG{o}{+} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{ir\PYGZus{}se}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{1000}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}IC a 95\PYGZpc{} : [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}low}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}high}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{] pour 1 000 personnes\PYGZhy{}annees\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

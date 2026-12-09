@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Iterative solvers for very large systems}
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{IterativeSolvers}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{laplacian\PYGZus{}1d}\PYG{p}{(}\PYG{l+m+mi}{100\PYGZus{}000}\PYG{p}{);}\PYG{+w}{ }\PYG{n}{b}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{100\PYGZus{}000}\PYG{p}{)}
+\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{info}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{cg}\PYG{p}{(}\PYG{n}{A}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{b}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{log}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{tol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Converged in }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{info}\PYG{o}{.}\PYG{n}{iters}\PYG{p}{)}\PYG{l+s}{ iterations\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

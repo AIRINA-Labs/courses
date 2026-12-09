@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Before}\PYG{p}{:} \PYG{n}{current} \PYG{n}{row}
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n+nb}{id}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Smith\PYGZsq{}}\PYG{p}{,} \PYG{n}{city}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}New York\PYGZsq{}}\PYG{p}{,} \PYG{n}{start\PYGZus{}date}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}2020\PYGZhy{}01\PYGZhy{}01\PYGZsq{}}\PYG{p}{,}
+\PYG{o}{\PYGZhy{}\PYGZhy{}}        \PYG{n}{end\PYGZus{}date}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}9999\PYGZhy{}12\PYGZhy{}31\PYGZsq{}}\PYG{p}{,} \PYG{n}{is\PYGZus{}current}\PYG{o}{=}\PYG{n}{TRUE}
+
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{After} \PYG{n}{relocation}\PYG{p}{:}
+\PYG{n}{UPDATE} \PYG{n}{dim\PYGZus{}customer} \PYG{n}{SET} \PYG{n}{end\PYGZus{}date} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}2025\PYGZhy{}06\PYGZhy{}15\PYGZsq{}}\PYG{p}{,} \PYG{n}{is\PYGZus{}current} \PYG{o}{=} \PYG{n}{FALSE}
+\PYG{n}{WHERE} \PYG{n+nb}{id} \PYG{o}{=} \PYG{l+m+mi}{1} \PYG{n}{AND} \PYG{n}{is\PYGZus{}current} \PYG{o}{=} \PYG{n}{TRUE}\PYG{p}{;}
+
+\PYG{n}{INSERT} \PYG{n}{INTO} \PYG{n}{dim\PYGZus{}customer} \PYG{p}{(}\PYG{n}{natural\PYGZus{}id}\PYG{p}{,} \PYG{n}{name}\PYG{p}{,} \PYG{n}{city}\PYG{p}{,} \PYG{n}{start\PYGZus{}date}\PYG{p}{,} \PYG{n}{end\PYGZus{}date}\PYG{p}{,} \PYG{n}{is\PYGZus{}current}\PYG{p}{)}
+\PYG{n}{VALUES} \PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Smith\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Boston\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}2025\PYGZhy{}06\PYGZhy{}15\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}9999\PYGZhy{}12\PYGZhy{}31\PYGZsq{}}\PYG{p}{,} \PYG{n}{TRUE}\PYG{p}{);}
+\end{MintedVerbatim}

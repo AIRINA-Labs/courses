@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Create new variables from existing ones}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}family\PYGZus{}size\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{p}{(}\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}sibsp\PYGZsq{}}\PYG{p}{]}
+                                \PYG{o}{+} \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}parch\PYGZsq{}}\PYG{p}{]} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}is\PYGZus{}child\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{]} \PYG{o}{\PYGZlt{}} \PYG{l+m+mi}{18}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZus{}per\PYGZus{}person\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{p}{(}\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{]}
+                                    \PYG{o}{/} \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}family\PYGZus{}size\PYGZsq{}}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} Discretize age into categories}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZus{}group\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{cut}\PYG{p}{(}
+    \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{],}
+    \PYG{n}{bins}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{12}\PYG{p}{,} \PYG{l+m+mi}{18}\PYG{p}{,} \PYG{l+m+mi}{35}\PYG{p}{,} \PYG{l+m+mi}{60}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{],}
+    \PYG{n}{labels}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Child\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Teen\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Young Adult\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Adult\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Senior\PYGZsq{}}\PYG{p}{])}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZus{}group\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{value\PYGZus{}counts}\PYG{p}{())}
+\end{MintedVerbatim}

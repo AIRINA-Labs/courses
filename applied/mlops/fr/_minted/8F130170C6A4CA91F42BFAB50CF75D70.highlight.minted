@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+git\PYG{+w}{ }branch\PYG{+w}{ }feature/new\PYGZhy{}model\PYG{+w}{    }\PYG{c+c1}{\PYGZsh{} Cr\PYGZbs{}\PYGZsq{}eer une branche}
+git\PYG{+w}{ }checkout\PYG{+w}{ }feature/new\PYGZhy{}model\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} Basculer sur la branche}
+git\PYG{+w}{ }checkout\PYG{+w}{ }\PYGZhy{}b\PYG{+w}{ }feature/xgboost\PYG{+w}{ }\PYG{c+c1}{\PYGZsh{} Cr\PYGZbs{}\PYGZsq{}eer et basculer}
+git\PYG{+w}{ }merge\PYG{+w}{ }feature/new\PYGZhy{}model\PYG{+w}{     }\PYG{c+c1}{\PYGZsh{} Fusionner dans la branche courante}
+git\PYG{+w}{ }branch\PYG{+w}{ }\PYGZhy{}d\PYG{+w}{ }feature/new\PYGZhy{}model\PYG{+w}{ }\PYG{c+c1}{\PYGZsh{} Supprimer la branche}
+\end{MintedVerbatim}

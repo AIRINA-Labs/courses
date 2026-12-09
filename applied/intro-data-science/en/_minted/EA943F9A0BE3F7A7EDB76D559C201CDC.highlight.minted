@@ -1,0 +1,35 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.feature\PYGZus{}extraction.text}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TfidfVectorizer}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.naive\PYGZus{}bayes}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{MultinomialNB}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{train\PYGZus{}test\PYGZus{}split}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{classification\PYGZus{}report}
+
+\PYG{c+c1}{\PYGZsh{} Sample text classification task}
+\PYG{n}{texts} \PYG{o}{=} \PYG{p}{[}
+    \PYG{l+s+s2}{\PYGZdq{}Great movie, loved the acting\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Terrible film, waste of time\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Amazing performance by the lead\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Boring and predictable plot\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Excellent cinematography\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Worst movie I have ever seen\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Highly recommended, must watch\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Disappointing storyline\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Brilliant direction and script\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Awful, do not watch\PYGZdq{}}
+\PYG{p}{]}
+\PYG{n}{labels} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{]}  \PYG{c+c1}{\PYGZsh{} 1=positive, 0=negative}
+
+\PYG{c+c1}{\PYGZsh{} TF\PYGZhy{}IDF vectorization}
+\PYG{n}{tfidf} \PYG{o}{=} \PYG{n}{TfidfVectorizer}\PYG{p}{(}\PYG{n}{stop\PYGZus{}words}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}english\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{tfidf}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{texts}\PYG{p}{)}
+
+\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{X\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}test} \PYG{o}{=} \PYG{n}{train\PYGZus{}test\PYGZus{}split}\PYG{p}{(}
+    \PYG{n}{X}\PYG{p}{,} \PYG{n}{labels}\PYG{p}{,} \PYG{n}{test\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Naive Bayes classifier}
+\PYG{n}{nb} \PYG{o}{=} \PYG{n}{MultinomialNB}\PYG{p}{()}
+\PYG{n}{nb}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}pred} \PYG{o}{=} \PYG{n}{nb}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{nb}\PYG{o}{.}\PYG{n}{score}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}test}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Predictions vs actual:\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{pred}\PYG{p}{,} \PYG{n}{true} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{y\PYGZus{}pred}\PYG{p}{,} \PYG{n}{y\PYGZus{}test}\PYG{p}{):}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Predicted: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{pred}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Actual: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{true}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

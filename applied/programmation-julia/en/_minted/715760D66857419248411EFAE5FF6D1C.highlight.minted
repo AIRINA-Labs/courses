@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} SDE: du = f(u,p,t)dt + g(u,p,t)dW}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{noise!}\PYG{p}{(}\PYG{n}{du}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{u}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{p}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{t}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.1}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{u}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}
+\PYG{k}{end}
+\PYG{n}{prob\PYGZus{}sde}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{SDEProblem}\PYG{p}{(}\PYG{n}{sir!}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{noise!}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{u0}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{tspan}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{p}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Solver selection:}
+\PYG{n}{sol}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Tsit5}\PYG{p}{())}\PYG{+w}{    }\PYG{c}{\PYGZsh{} explicit RK 5(4), non\PYGZhy{}stiff (default)}
+\PYG{n}{sol}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Vern7}\PYG{p}{())}\PYG{+w}{    }\PYG{c}{\PYGZsh{} 7th order, high accuracy}
+\PYG{n}{sol}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Rodas5}\PYG{p}{())}\PYG{+w}{   }\PYG{c}{\PYGZsh{} implicit, for stiff problems}
+\PYG{n}{sol}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{TRBDF2}\PYG{p}{())}\PYG{+w}{   }\PYG{c}{\PYGZsh{} L\PYGZhy{}stable, stiff\PYGZhy{}aware}
+
+\PYG{c}{\PYGZsh{} Controlling accuracy}
+\PYG{n}{sol}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Tsit5}\PYG{p}{();}\PYG{+w}{ }\PYG{n}{abstol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{reltol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{saveat}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{)}
+\end{MintedVerbatim}

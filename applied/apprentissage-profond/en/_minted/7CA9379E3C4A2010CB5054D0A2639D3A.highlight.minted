@@ -1,0 +1,47 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{make\PYGZus{}classification}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{train\PYGZus{}test\PYGZus{}split}
+
+\PYG{c+c1}{\PYGZsh{} Data: binary classification, small n to observe double descent}
+\PYG{n}{X}\PYG{p}{,} \PYG{n}{y} \PYG{o}{=} \PYG{n}{make\PYGZus{}classification}\PYG{p}{(}\PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{200}\PYG{p}{,} \PYG{n}{n\PYGZus{}features}\PYG{o}{=}\PYG{l+m+mi}{20}\PYG{p}{,}
+                           \PYG{n}{n\PYGZus{}informative}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{X\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}test} \PYG{o}{=} \PYG{n}{train\PYGZus{}test\PYGZus{}split}\PYG{p}{(}
+    \PYG{n}{X}\PYG{p}{,} \PYG{n}{y}\PYG{p}{,} \PYG{n}{test\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{n}{X\PYGZus{}train\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{tensor}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{float32}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}train\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{tensor}\PYG{p}{(}\PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{float32}\PYG{p}{)}\PYG{o}{.}\PYG{n}{unsqueeze}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}test\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{tensor}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{float32}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}test\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{tensor}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{float32}\PYG{p}{)}\PYG{o}{.}\PYG{n}{unsqueeze}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{make\PYGZus{}model}\PYG{p}{(}\PYG{n}{width}\PYG{p}{):}
+    \PYG{k}{return} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+        \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{l+m+mi}{20}\PYG{p}{,} \PYG{n}{width}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(),}
+        \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{width}\PYG{p}{,} \PYG{n}{width}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(),}
+        \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{width}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{))}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{train\PYGZus{}and\PYGZus{}eval}\PYG{p}{(}\PYG{n}{width}\PYG{p}{,} \PYG{n}{epochs}\PYG{o}{=}\PYG{l+m+mi}{2000}\PYG{p}{,} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{):}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{make\PYGZus{}model}\PYG{p}{(}\PYG{n}{width}\PYG{p}{)}
+    \PYG{n}{opt} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr}\PYG{p}{)}
+    \PYG{n}{loss\PYGZus{}fn} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{BCEWithLogitsLoss}\PYG{p}{()}
+    \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{epochs}\PYG{p}{):}
+        \PYG{n}{opt}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{loss\PYGZus{}fn}\PYG{p}{(}\PYG{n}{model}\PYG{p}{(}\PYG{n}{X\PYGZus{}train\PYGZus{}t}\PYG{p}{),} \PYG{n}{y\PYGZus{}train\PYGZus{}t}\PYG{p}{)}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{opt}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+    \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+        \PYG{n}{train\PYGZus{}loss} \PYG{o}{=} \PYG{n}{loss\PYGZus{}fn}\PYG{p}{(}\PYG{n}{model}\PYG{p}{(}\PYG{n}{X\PYGZus{}train\PYGZus{}t}\PYG{p}{),} \PYG{n}{y\PYGZus{}train\PYGZus{}t}\PYG{p}{)}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+        \PYG{n}{test\PYGZus{}loss} \PYG{o}{=} \PYG{n}{loss\PYGZus{}fn}\PYG{p}{(}\PYG{n}{model}\PYG{p}{(}\PYG{n}{X\PYGZus{}test\PYGZus{}t}\PYG{p}{),} \PYG{n}{y\PYGZus{}test\PYGZus{}t}\PYG{p}{)}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+    \PYG{k}{return} \PYG{n}{train\PYGZus{}loss}\PYG{p}{,} \PYG{n}{test\PYGZus{}loss}
+
+\PYG{c+c1}{\PYGZsh{} Vary the width (number of parameters)}
+\PYG{n}{widths} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{15}\PYG{p}{,} \PYG{l+m+mi}{20}\PYG{p}{,} \PYG{l+m+mi}{30}\PYG{p}{,} \PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{80}\PYG{p}{,} \PYG{l+m+mi}{120}\PYG{p}{,} \PYG{l+m+mi}{200}\PYG{p}{,} \PYG{l+m+mi}{400}\PYG{p}{,} \PYG{l+m+mi}{800}\PYG{p}{]}
+\PYG{n}{results} \PYG{o}{=} \PYG{p}{[]}
+\PYG{k}{for} \PYG{n}{w} \PYG{o+ow}{in} \PYG{n}{widths}\PYG{p}{:}
+    \PYG{n}{n\PYGZus{}params} \PYG{o}{=} \PYG{l+m+mi}{20}\PYG{o}{*}\PYG{n}{w} \PYG{o}{+} \PYG{n}{w} \PYG{o}{+} \PYG{n}{w}\PYG{o}{*}\PYG{n}{w} \PYG{o}{+} \PYG{n}{w} \PYG{o}{+} \PYG{n}{w}\PYG{o}{*}\PYG{l+m+mi}{1} \PYG{o}{+} \PYG{l+m+mi}{1}  \PYG{c+c1}{\PYGZsh{} count the parameters}
+    \PYG{n}{tr}\PYG{p}{,} \PYG{n}{te} \PYG{o}{=} \PYG{n}{train\PYGZus{}and\PYGZus{}eval}\PYG{p}{(}\PYG{n}{w}\PYG{p}{)}
+    \PYG{n}{results}\PYG{o}{.}\PYG{n}{append}\PYG{p}{((}\PYG{n}{w}\PYG{p}{,} \PYG{n}{n\PYGZus{}params}\PYG{p}{,} \PYG{n}{tr}\PYG{p}{,} \PYG{n}{te}\PYG{p}{))}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Width=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{w}\PYG{l+s+si}{:}\PYG{l+s+s2}{4d}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Params=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n\PYGZus{}params}\PYG{l+s+si}{:}\PYG{l+s+s2}{6d}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Train=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tr}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Test=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{te}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

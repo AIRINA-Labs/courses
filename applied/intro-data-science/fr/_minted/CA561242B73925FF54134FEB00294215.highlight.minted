@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+ANOVA tarif \PYGZti{} classe : F=242.34, p=2.00e\PYGZhy{}84
+Chi² survie \PYGZti{} classe : χ²=102.89, p=4.55e\PYGZhy{}23
+Pearson âge \PYGZti{} tarif : r=0.096, p=0.0101
+\end{MintedVerbatim}

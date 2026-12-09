@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{elements} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}H\PYGZdq{}}\PYG{p}{:}  \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Hydrogen\PYGZdq{}}\PYG{p}{,}  \PYG{l+s+s2}{\PYGZdq{}Z\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{,}  \PYG{l+s+s2}{\PYGZdq{}mass\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{1.008}\PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}He\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Helium\PYGZdq{}}\PYG{p}{,}    \PYG{l+s+s2}{\PYGZdq{}Z\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{2}\PYG{p}{,}  \PYG{l+s+s2}{\PYGZdq{}mass\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{4.003}\PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}C\PYGZdq{}}\PYG{p}{:}  \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Carbon\PYGZdq{}}\PYG{p}{,}    \PYG{l+s+s2}{\PYGZdq{}Z\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{6}\PYG{p}{,}  \PYG{l+s+s2}{\PYGZdq{}mass\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{12.011}\PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}N\PYGZdq{}}\PYG{p}{:}  \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Nitrogen\PYGZdq{}}\PYG{p}{,}  \PYG{l+s+s2}{\PYGZdq{}Z\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{7}\PYG{p}{,}  \PYG{l+s+s2}{\PYGZdq{}mass\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{14.007}\PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}O\PYGZdq{}}\PYG{p}{:}  \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Oxygen\PYGZdq{}}\PYG{p}{,}    \PYG{l+s+s2}{\PYGZdq{}Z\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{8}\PYG{p}{,}  \PYG{l+s+s2}{\PYGZdq{}mass\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{15.999}\PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s2}{\PYGZdq{}Fe\PYGZdq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Iron\PYGZdq{}}\PYG{p}{,}      \PYG{l+s+s2}{\PYGZdq{}Z\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{26}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}mass\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{55.845}\PYG{p}{\PYGZcb{},}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{c+c1}{\PYGZsh{} Access an element}
+\PYG{n}{carbone} \PYG{o}{=} \PYG{n}{elements}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}C\PYGZdq{}}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Carbon: Z=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{carbone}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Z\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, mass=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{carbone}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}mass\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ u\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Molar mass of water H2O}
+\PYG{n}{masse\PYGZus{}eau} \PYG{o}{=} \PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{elements}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}H\PYGZdq{}}\PYG{p}{][}\PYG{l+s+s2}{\PYGZdq{}mass\PYGZdq{}}\PYG{p}{]} \PYG{o}{+} \PYG{n}{elements}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}O\PYGZdq{}}\PYG{p}{][}\PYG{l+s+s2}{\PYGZdq{}mass\PYGZdq{}}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Molar mass H2O = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{masse\PYGZus{}eau}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ g/mol\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Shape: (20640, 9)
+
+          MedInc  HouseAge  AveRooms  AveBedrms  Population  AveOccup  \PYGZbs{}
+count  20640.000 20640.000 20640.000  20640.000   20640.000 20640.000
+mean       3.871    28.639     5.429      1.097    1425.477     3.071
+std        1.900    12.585     2.474      0.474    1132.462    10.386
+min        0.500     1.000     0.846      0.333       3.000     0.692
+max       15.000    52.000   141.909     34.067   35682.000  1243.333
+
+       Latitude  Longitude  MedHouseVal
+count 20640.000  20640.000    20640.000
+mean     35.632   \PYGZhy{}119.570        2.069
+std       2.136      2.003        1.154
+min      32.540   \PYGZhy{}124.350        0.150
+max      41.950   \PYGZhy{}114.310        5.001
+\end{MintedVerbatim}

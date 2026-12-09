@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Coefficients: [0.0932 0.1803]
+Intercept:    0.6689
+R² (test):    0.4616
+RMSE (test):  1.0459
+\end{MintedVerbatim}

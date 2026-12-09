@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Package mode — press ]}
+\PYG{p}{(}\PYG{n+nd}{@v1}\PYG{l+m+mf}{.10}\PYG{p}{)}\PYG{+w}{ }\PYG{n}{pkg}\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{n}{add}\PYG{+w}{ }\PYG{n}{DataFrames}
+
+\PYG{c}{\PYGZsh{} Help mode — press ?}
+\PYG{n}{help}\PYG{o}{?\PYGZgt{}}\PYG{+w}{ }\PYG{n}{sqrt}
+\PYG{+w}{  }\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+\PYG{+w}{  }\PYG{n}{Return}\PYG{+w}{ }\PYG{n}{the}\PYG{+w}{ }\PYG{n}{square}\PYG{+w}{ }\PYG{n}{root}\PYG{+w}{ }\PYG{n}{of}\PYG{+w}{ }\PYG{n}{x}\PYG{o}{.}
+
+\PYG{c}{\PYGZsh{} Shell mode — press ;}
+\PYG{n}{shell}\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{n}{ls}
+\end{MintedVerbatim}

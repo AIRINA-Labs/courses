@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} @allocated — returns bytes allocated}
+\PYG{n}{bytes}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@allocated}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{1000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1000}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Allocated }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{bytes}\PYG{+w}{ }\PYG{o}{/}\PYG{+w}{ }\PYG{l+m+mi}{1024}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{l+s}{ MiB\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} In\PYGZhy{}place operations to reduce allocations}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{1000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1000}\PYG{p}{)}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{.=}\PYG{+w}{ }\PYG{n}{rand}\PYG{o}{.}\PYG{p}{(}\PYG{k+kt}{Float64}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} reuse memory, near\PYGZhy{}zero new allocations}
+\end{MintedVerbatim}

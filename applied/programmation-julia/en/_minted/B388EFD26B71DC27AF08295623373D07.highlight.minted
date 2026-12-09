@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Abstract types — cannot be instantiated, used for dispatch}
+\PYG{k}{abstract}\PYG{+w}{ }\PYG{k}{type} \PYG{k+kt}{Shape}\PYG{+w}{ }\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Concrete types — can be instantiated}
+\PYG{k}{struct} \PYG{k+kt}{Circle}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Shape}
+\PYG{+w}{    }\PYG{n}{radius}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{k}{end}
+
+\PYG{k}{struct} \PYG{k+kt}{Rectangle}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Shape}
+\PYG{+w}{    }\PYG{n}{width}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{+w}{    }\PYG{n}{height}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Check type relationships}
+\PYG{k+kt}{Circle}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Shape}\PYG{+w}{       }\PYG{c}{\PYGZsh{} true}
+\PYG{k+kt}{Circle}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Any}\PYG{+w}{         }\PYG{c}{\PYGZsh{} true}
+\PYG{k+kt}{Int64}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Number}\PYG{+w}{       }\PYG{c}{\PYGZsh{} true}
+\PYG{k+kt}{String}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Number}\PYG{+w}{      }\PYG{c}{\PYGZsh{} false}
+
+\PYG{c}{\PYGZsh{} Useful introspection}
+\PYG{n}{subtypes}\PYG{p}{(}\PYG{k+kt}{Integer}\PYG{p}{)}\PYG{+w}{     }\PYG{c}{\PYGZsh{} [Bool, Signed, Unsigned]}
+\PYG{n}{supertype}\PYG{p}{(}\PYG{k+kt}{Float64}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} AbstractFloat}
+\end{MintedVerbatim}

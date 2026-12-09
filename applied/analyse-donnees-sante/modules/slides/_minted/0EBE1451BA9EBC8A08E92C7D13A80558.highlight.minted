@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/CSSEGISandData/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}COVID\PYGZhy{}19/master/csse\PYGZus{}covid\PYGZus{}19\PYGZus{}data/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}csse\PYGZus{}covid\PYGZus{}19\PYGZus{}time\PYGZus{}series/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}time\PYGZus{}series\PYGZus{}covid19\PYGZus{}confirmed\PYGZus{}global.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{confirmed} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Filter to 5 African countries}
+\PYG{n}{countries} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}South Africa\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Nigeria\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Kenya\PYGZdq{}}\PYG{p}{,}
+             \PYG{l+s+s2}{\PYGZdq{}Egypt\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Morocco\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{africa} \PYG{o}{=} \PYG{n}{confirmed}\PYG{p}{[}\PYG{n}{confirmed}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Country/Region\PYGZdq{}}\PYG{p}{]}\PYGZbs{}
+                   \PYG{o}{.}\PYG{n}{isin}\PYG{p}{(}\PYG{n}{countries}\PYG{p}{)]}
+
+\PYG{c+c1}{\PYGZsh{} Reshape wide \PYGZhy{}\PYGZgt{} long}
+\PYG{n}{africa} \PYG{o}{=} \PYG{n}{africa}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Country/Region\PYGZdq{}}\PYG{p}{)}\PYGZbs{}
+               \PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{numeric\PYGZus{}only}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{africa\PYGZus{}long} \PYG{o}{=} \PYG{n}{africa}\PYG{o}{.}\PYG{n}{T}
+\PYG{n}{africa\PYGZus{}long}\PYG{o}{.}\PYG{n}{index} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{(}\PYG{n}{africa\PYGZus{}long}\PYG{o}{.}\PYG{n}{index}\PYG{p}{)}
+\end{MintedVerbatim}

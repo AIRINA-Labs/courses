@@ -1,0 +1,155 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Pr\'eface}{2}{chapter*.1}%
+\contentsline {chapter}{Table des notations}{3}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Logique propositionnelle et pr\'edicats}{11}{chapter.1}%
+\contentsline {section}{Introduction}{11}{section*.4}%
+\contentsline {section}{\numberline {1.1}Propositions et valeurs de v\'erit\'e}{11}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Connecteurs logiques}{12}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Tables de v\'erit\'e}{13}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Tautologies, contradictions et \'equivalences}{14}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Lois de De Morgan}{15}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Portes logiques --- une perspective informatique}{15}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Logique des pr\'edicats}{16}{section.1.7}%
+\contentsline {subsection}{\numberline {1.7.1}Quantificateurs}{16}{subsection.1.7.1}%
+\contentsline {subsection}{\numberline {1.7.2}N\'egation des \'enonc\'es quantifi\'es}{17}{subsection.1.7.2}%
+\contentsline {subsection}{\numberline {1.7.3}Quantificateurs embo\^it\'es}{17}{subsection.1.7.3}%
+\contentsline {section}{\numberline {1.8}Exercices}{18}{section.1.8}%
+\contentsline {section}{R\'esum\'e du chapitre}{19}{section*.5}%
+\contentsline {chapter}{\numberline {2}Techniques de d\'emonstration}{20}{chapter.2}%
+\contentsline {section}{Introduction}{20}{section*.6}%
+\contentsline {section}{\numberline {2.1}D\'emonstration directe}{20}{section.2.1}%
+\contentsline {section}{\numberline {2.2}D\'emonstration par l'absurde}{21}{section.2.2}%
+\contentsline {section}{\numberline {2.3}D\'emonstration par contrapos\'ee}{22}{section.2.3}%
+\contentsline {section}{\numberline {2.4}R\'ecurrence math\'ematique}{23}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}R\'ecurrence simple (faible)}{23}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}R\'ecurrence forte}{25}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}R\'ecurrence structurelle (mention)}{26}{subsection.2.4.3}%
+\contentsline {section}{\numberline {2.5}Principe des tiroirs de Dirichlet}{26}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Principe du bon ordre}{28}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Exercices}{29}{section.2.7}%
+\contentsline {section}{R\'esum\'e du chapitre}{30}{section*.12}%
+\contentsline {chapter}{\numberline {3}Ensembles, Relations, Fonctions}{31}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Ensembles : notations et opérations fondamentales}{31}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Notions de base}{31}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Opérations ensemblistes}{32}{subsection.3.1.2}%
+\contentsline {section}{\numberline {3.2}Relations}{33}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Relations d'équivalence}{33}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Ordres partiels et diagrammes de Hasse}{34}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Fonctions}{36}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Cardinalité}{37}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Exercices}{38}{section.3.5}%
+\contentsline {section}{Résumé du chapitre~3}{39}{section*.16}%
+\contentsline {chapter}{\numberline {4}Combinatoire --- Dénombrement}{40}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Principes fondamentaux du dénombrement}{40}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Permutations et arrangements}{41}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Combinaisons et coefficients binomiaux}{41}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Triangle de Pascal}{42}{subsection.4.3.1}%
+\contentsline {section}{\numberline {4.4}Théorème binomial}{42}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Identité de Vandermonde}{43}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Combinaisons avec répétition}{44}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Permutations avec répétition et anagrammes}{44}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Méthode des boules et barres}{44}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Dérangements}{46}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exemples résolus}{47}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Exercices}{48}{section.4.11}%
+\contentsline {section}{Résumé du chapitre~4}{50}{section*.22}%
+\contentsline {chapter}{\numberline {5}Principe d'Inclusion-Exclusion et Dénombrement Avancé}{51}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Le principe d'inclusion-exclusion}{51}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Cas de deux ensembles}{51}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Cas de trois ensembles}{52}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.1.3}Le cas général}{53}{subsection.5.1.3}%
+\contentsline {section}{\numberline {5.2}Applications du principe d'inclusion-exclusion}{53}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Dénombrement des surjections}{53}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}L'indicatrice d'Euler via inclusion-exclusion}{54}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Les dérangements}{55}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4}Le problème des ménages (aperçu)}{56}{subsection.5.2.4}%
+\contentsline {section}{\numberline {5.3}Nombres de Stirling de seconde espèce}{56}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Nombres de Bell}{57}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Partitions d'entiers (introduction)}{58}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Exercices}{59}{section.5.6}%
+\contentsline {section}{Résumé du chapitre}{60}{section*.28}%
+\contentsline {chapter}{\numberline {6}Séries Génératrices Ordinaires et Exponentielles}{61}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Séries génératrices ordinaires}{61}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Opérations sur les SGO}{62}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Résolution de récurrences par SGO}{63}{subsection.6.1.2}%
+\contentsline {subsection}{\numberline {6.1.3}Les nombres de Catalan}{63}{subsection.6.1.3}%
+\contentsline {section}{\numberline {6.2}Séries génératrices exponentielles}{64}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Définition et motivation}{64}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}SGE des permutations}{66}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}SGE des dérangements}{66}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}SGE des nombres de Bell}{67}{subsection.6.2.4}%
+\contentsline {section}{\numberline {6.3}Séries formelles : structure d'anneau}{67}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Exemples développés}{68}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Fibonacci via SGO : méthode complète}{68}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Dérangements via SGE : vérification}{69}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Nombres de Catalan : récurrence et formule close}{69}{subsection.6.4.3}%
+\contentsline {subsection}{\numberline {6.4.4}Application : chemins dans un réseau}{69}{subsection.6.4.4}%
+\contentsline {section}{\numberline {6.5}Techniques avancées}{70}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Exercices}{70}{section.6.6}%
+\contentsline {section}{Résumé du chapitre}{71}{section*.31}%
+\contentsline {chapter}{\numberline {7}Récurrences et Équations de Récurrence}{72}{chapter.7}%
+\contentsline {section}{Introduction}{72}{section*.32}%
+\contentsline {section}{\numberline {7.1}Récurrences linéaires à coefficients constants}{73}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Définitions et cadre général}{73}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}Récurrences homogènes : l'équation caractéristique}{73}{subsection.7.1.2}%
+\contentsline {subsection}{\numberline {7.1.3}Récurrences non homogènes}{75}{subsection.7.1.3}%
+\contentsline {subsubsection}{Méthode des coefficients indéterminés}{75}{section*.33}%
+\contentsline {section}{\numberline {7.2}La suite de Fibonacci et la formule de Binet}{77}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Exemples classiques de récurrences}{78}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Les tours de Hanoï}{78}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Les nombres de Catalan}{78}{subsection.7.3.2}%
+\contentsline {section}{\numberline {7.4}Récurrences de type diviser pour régner}{79}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Résolution par fonctions génératrices}{80}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Exercices}{81}{section.7.6}%
+\contentsline {section}{Résumé du chapitre}{82}{section*.35}%
+\contentsline {chapter}{\numberline {8}Théorie des Graphes --- Notions de Base}{83}{chapter.8}%
+\contentsline {section}{Introduction}{83}{section*.36}%
+\contentsline {section}{\numberline {8.1}Perspective historique : les ponts de Königsberg}{84}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Définitions fondamentales}{84}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}Variantes de graphes}{85}{subsection.8.2.1}%
+\contentsline {section}{\numberline {8.3}Représentations d'un graphe}{85}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Matrice d'adjacence}{85}{subsection.8.3.1}%
+\contentsline {subsection}{\numberline {8.3.2}Listes d'adjacence}{86}{subsection.8.3.2}%
+\contentsline {subsection}{\numberline {8.3.3}Matrice d'incidence}{86}{subsection.8.3.3}%
+\contentsline {section}{\numberline {8.4}Degré d'un sommet}{86}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Chemins, cycles et connexité}{87}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Isomorphisme de graphes}{88}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Familles classiques de graphes}{89}{section.8.7}%
+\contentsline {subsection}{\numberline {8.7.1}Graphes complets}{89}{subsection.8.7.1}%
+\contentsline {subsection}{\numberline {8.7.2}Graphes bipartis}{89}{subsection.8.7.2}%
+\contentsline {subsection}{\numberline {8.7.3}Graphes cycles et chemins}{90}{subsection.8.7.3}%
+\contentsline {section}{\numberline {8.8}Sous-graphes}{90}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Le graphe de Petersen}{91}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Quelques illustrations supplémentaires}{92}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Exercices}{93}{section.8.11}%
+\contentsline {section}{Résumé du chapitre}{94}{section*.37}%
+\contentsline {chapter}{\numberline {9}Arbres, Graphes Eulériens et Hamiltoniens}{95}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Arbres}{95}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Arbres couvrants}{96}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Arbres couvrants de poids minimum}{97}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Circuits et chemins d'Euler}{98}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Circuits et chemins hamiltoniens}{99}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Exercices}{100}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Coloration, Planéité et Graphes Bipartis}{102}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Coloration de sommets}{102}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}Algorithme de coloration gloutonne}{102}{subsection.10.1.1}%
+\contentsline {section}{\numberline {10.2}Polynôme chromatique}{103}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Graphes planaires}{104}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Graphes bipartis}{105}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Couplages et théorèmes de König et Hall}{106}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Exercices}{107}{section.10.6}%
+\contentsline {chapter}{\numberline {11}Introduction à la Théorie des Codes}{109}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Motivation}{109}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Alphabet, mots et distance de Hamming}{109}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Codes détecteurs et correcteurs d'erreurs}{110}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Codes linéaires}{111}{section.11.4}%
+\contentsline {subsection}{\numberline {11.4.1}Décodage par syndrome}{112}{subsection.11.4.1}%
+\contentsline {section}{\numberline {11.5}Codes de Hamming}{112}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Codes de répétition et codes de parité}{113}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Codes de Reed-Solomon}{114}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Lien avec les mathématiques discrètes}{114}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Exercices}{114}{section.11.9}%
+\contentsline {chapter}{\numberline {A}Table d'identités combinatoires}{116}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Identités sur les coefficients binomiaux}{116}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Nombres de Stirling}{117}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Autres identités remarquables}{117}{section.A.3}%

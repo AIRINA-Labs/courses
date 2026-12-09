@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{missing} \PYG{o}{=} \PYG{n}{titanic}\PYG{o}{.}\PYG{n}{isnull}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\PYG{n}{missing\PYGZus{}pct} \PYG{o}{=} \PYG{p}{(}\PYG{n}{missing} \PYG{o}{/} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{titanic}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{100}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{missing\PYGZus{}df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Missing\PYGZsq{}}\PYG{p}{:} \PYG{n}{missing}\PYG{p}{,}
+                           \PYG{l+s+s1}{\PYGZsq{}Percentage\PYGZsq{}}\PYG{p}{:} \PYG{n}{missing\PYGZus{}pct}\PYG{p}{\PYGZcb{})}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{missing\PYGZus{}df}\PYG{p}{[}\PYG{n}{missing\PYGZus{}df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Missing\PYGZsq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{])}
+\end{MintedVerbatim}

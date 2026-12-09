@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+pip\PYG{+w}{ }install\PYG{+w}{ }mlflow
+
+\PYG{c+c1}{\PYGZsh{} Lancer l\PYGZsq{}interface web}
+mlflow\PYG{+w}{ }ui\PYG{+w}{ }\PYGZhy{}\PYGZhy{}port\PYG{+w}{ }\PYG{l+m}{5000}
+\PYG{c+c1}{\PYGZsh{} Accessible sur http://localhost:5000}
+\end{MintedVerbatim}

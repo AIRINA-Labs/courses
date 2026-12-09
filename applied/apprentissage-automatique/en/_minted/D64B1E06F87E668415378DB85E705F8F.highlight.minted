@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Full tree depth: 5
+Full tree leaves: 9
+Train acc: 1.000
+Test acc:  0.956
+
+Pruned tree depth: 3
+Pruned test acc:   0.956
+
+Tree rules:
+|\PYGZhy{}\PYGZhy{}\PYGZhy{} petal length (cm) \PYGZlt{}= 2.45
+|   |\PYGZhy{}\PYGZhy{}\PYGZhy{} class: 0
+|\PYGZhy{}\PYGZhy{}\PYGZhy{} petal length (cm) \PYGZgt{}  2.45
+|   |\PYGZhy{}\PYGZhy{}\PYGZhy{} petal width (cm) \PYGZlt{}= 1.75
+|   |   |\PYGZhy{}\PYGZhy{}\PYGZhy{} petal length (cm) \PYGZlt{}= 4.95
+|   |   |   |\PYGZhy{}\PYGZhy{}\PYGZhy{} class: 1
+|   |   |\PYGZhy{}\PYGZhy{}\PYGZhy{} petal length (cm) \PYGZgt{}  4.95
+|   |   |   |\PYGZhy{}\PYGZhy{}\PYGZhy{} class: 2
+|   |\PYGZhy{}\PYGZhy{}\PYGZhy{} petal width (cm) \PYGZgt{}  1.75
+|   |   |\PYGZhy{}\PYGZhy{}\PYGZhy{} class: 2
+\end{MintedVerbatim}

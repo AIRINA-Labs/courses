@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Annotate argument types}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{add}\PYG{p}{(}\PYG{n}{x}\PYG{o}{::}\PYG{k+kt}{Number}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{o}{::}\PYG{k+kt}{Number}\PYG{p}{)}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{y}
+\PYG{k}{end}
+
+\PYG{n}{add}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{4.5}\PYG{p}{)}\PYG{+w}{        }\PYG{c}{\PYGZsh{} 7.5 — works (Int64 \PYGZlt{}: Number, Float64 \PYGZlt{}: Number)}
+\PYG{n}{add}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}a\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}b\PYGZdq{}}\PYG{p}{)}\PYG{+w}{      }\PYG{c}{\PYGZsh{} MethodError — String is not a Number}
+
+\PYG{c}{\PYGZsh{} Annotate return type (mainly for documentation)}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{safe\PYGZus{}sqrt}\PYG{p}{(}\PYG{n}{x}\PYG{o}{::}\PYG{k+kt}{Real}\PYG{p}{)}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{+w}{    }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZlt{}}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{n}{error}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Cannot take sqrt of negative number\PYGZdq{}}\PYG{p}{)}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Parametric type annotations}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{first\PYGZus{}element}\PYG{p}{(}\PYG{n}{v}\PYG{o}{::}\PYG{k+kt}{Vector}\PYG{p}{\PYGZob{}}\PYG{k+kt}{T}\PYG{p}{\PYGZcb{})}\PYG{+w}{ }\PYG{k}{where}\PYG{+w}{ }\PYG{k+kt}{T}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{v}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{::}\PYG{k+kt}{T}
+\PYG{k}{end}
+\end{MintedVerbatim}

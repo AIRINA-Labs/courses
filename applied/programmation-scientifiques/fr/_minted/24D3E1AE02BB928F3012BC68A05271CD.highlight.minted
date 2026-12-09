@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{chute\PYGZus{}libre}\PYG{p}{(}\PYG{n}{t}\PYG{p}{,} \PYG{n}{g}\PYG{o}{=}\PYG{l+m+mf}{9.81}\PYG{p}{,} \PYG{n}{v0}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Position d\PYGZsq{}un objet en chute libre : y = v0*t + 0.5*g*t².\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{n}{v0} \PYG{o}{*} \PYG{n}{t} \PYG{o}{+} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{g} \PYG{o}{*} \PYG{n}{t}\PYG{o}{**}\PYG{l+m+mi}{2}
+
+\PYG{c+c1}{\PYGZsh{} Utilisation avec valeurs par défaut}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Terre : y = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{chute\PYGZus{}libre}\PYG{p}{(}\PYG{l+m+mf}{2.0}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ m\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Sur la Lune (g = 1.62 m/s²)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Lune  : y = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{chute\PYGZus{}libre}\PYG{p}{(}\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{g}\PYG{o}{=}\PYG{l+m+mf}{1.62}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ m\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Avec vitesse initiale}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Avec v0=5 : y = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{chute\PYGZus{}libre}\PYG{p}{(}\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{v0}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ m\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

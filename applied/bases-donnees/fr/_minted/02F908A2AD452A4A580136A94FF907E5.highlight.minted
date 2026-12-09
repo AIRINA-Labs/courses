@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{pymongo}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{MongoClient}
+
+\PYG{n}{client} \PYG{o}{=} \PYG{n}{MongoClient}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}mongodb://localhost:27017/\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{db} \PYG{o}{=} \PYG{n}{client}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}universite\PYGZsq{}}\PYG{p}{]}
+\PYG{n}{col} \PYG{o}{=} \PYG{n}{db}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}etudiants\PYGZsq{}}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Insertion}
+\PYG{n}{col}\PYG{o}{.}\PYG{n}{insert\PYGZus{}one}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s1}{\PYGZsq{}nom\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Dupont\PYGZsq{}}\PYG{p}{,}
+    \PYG{l+s+s1}{\PYGZsq{}prenom\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Alice\PYGZsq{}}\PYG{p}{,}
+    \PYG{l+s+s1}{\PYGZsq{}notes\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}
+        \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}matiere\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}BDD\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}note\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{16}\PYG{p}{\PYGZcb{},}
+        \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}matiere\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Algo\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}note\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{14}\PYG{p}{\PYGZcb{}}
+    \PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}adresse\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}ville\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Paris\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}cp\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}75005\PYGZsq{}}\PYG{p}{\PYGZcb{}}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Requete avec filtre et projection}
+\PYG{n}{resultats} \PYG{o}{=} \PYG{n}{col}\PYG{o}{.}\PYG{n}{find}\PYG{p}{(}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}notes.note\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}gte\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{15}\PYG{p}{\PYGZcb{}\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}nom\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}prenom\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}\PYGZus{}id\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{0}\PYG{p}{\PYGZcb{}}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Agregation (equivalent GROUP BY)}
+\PYG{n}{pipeline} \PYG{o}{=} \PYG{p}{[}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}unwind\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}notes\PYGZsq{}}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}group\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZus{}id\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}nom\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}moyenne\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}avg\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}notes.note\PYGZsq{}}\PYG{p}{\PYGZcb{}\PYGZcb{}\PYGZcb{}}
+\PYG{p}{]}
+\PYG{n}{col}\PYG{o}{.}\PYG{n}{aggregate}\PYG{p}{(}\PYG{n}{pipeline}\PYG{p}{)}
+\end{MintedVerbatim}

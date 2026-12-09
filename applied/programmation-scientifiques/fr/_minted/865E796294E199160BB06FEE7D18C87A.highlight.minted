@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Valeurs propres et vecteurs propres}
+\PYG{n}{valeurs}\PYG{p}{,} \PYG{n}{vecteurs} \PYG{o}{=} \PYG{n}{eig}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Valeurs propres :\PYGZdq{}}\PYG{p}{,} \PYG{n}{valeurs}\PYG{o}{.}\PYG{n}{real}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Vecteur propre 1 :\PYGZdq{}}\PYG{p}{,} \PYG{n}{vecteurs}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{real}\PYG{p}{)}
+\end{MintedVerbatim}

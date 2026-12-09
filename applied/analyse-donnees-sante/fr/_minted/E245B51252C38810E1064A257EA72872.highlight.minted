@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.linear\PYGZus{}model}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{LogisticRegression}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{train\PYGZus{}test\PYGZus{}split}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{classification\PYGZus{}report}\PYG{p}{,} \PYG{n}{confusion\PYGZus{}matrix}
+
+\PYG{c+c1}{\PYGZsh{} Charger le jeu de donnees Pima Indians Diabetes}
+\PYG{n}{url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/jbrownlee/Datasets/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}master/pima\PYGZhy{}indians\PYGZhy{}diabetes.data.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{columns} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}pregnancies\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}glucose\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}blood\PYGZus{}pressure\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}skin\PYGZus{}thickness\PYGZdq{}}\PYG{p}{,}
+           \PYG{l+s+s2}{\PYGZdq{}insulin\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}bmi\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}diabetes\PYGZus{}pedigree\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}outcome\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{pima} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{,} \PYG{n}{names}\PYG{o}{=}\PYG{n}{columns}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Dimensions : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{pima}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Prevalence du diabete : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{pima}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}outcome\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{pima}\PYG{o}{.}\PYG{n}{head}\PYG{p}{()}
+\end{MintedVerbatim}

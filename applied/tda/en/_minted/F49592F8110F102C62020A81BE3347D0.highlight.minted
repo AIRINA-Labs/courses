@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.pipeline}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Pipeline}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.svm}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{SVC}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{gudhi.representations}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{PersistenceImage}\PYG{p}{,} \PYG{n}{Landscape}\PYG{p}{,} \PYG{n}{DiagramSelector}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} scikit\PYGZhy{}learn pipeline with topological features}
+\PYG{n}{pipe} \PYG{o}{=} \PYG{n}{Pipeline}\PYG{p}{([}
+    \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}selector\PYGZdq{}}\PYG{p}{,} \PYG{n}{DiagramSelector}\PYG{p}{(}\PYG{n}{use}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)),}
+    \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}persistence\PYGZus{}image\PYGZdq{}}\PYG{p}{,} \PYG{n}{PersistenceImage}\PYG{p}{(}
+        \PYG{n}{bandwidth}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{n}{resolution}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{20}\PYG{p}{,} \PYG{l+m+mi}{20}\PYG{p}{]}
+    \PYG{p}{)),}
+    \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}classifier\PYGZdq{}}\PYG{p}{,} \PYG{n}{SVC}\PYG{p}{(}\PYG{n}{kernel}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}rbf\PYGZdq{}}\PYG{p}{,} \PYG{n}{C}\PYG{o}{=}\PYG{l+m+mf}{10.0}\PYG{p}{)),}
+\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} pipe.fit(X\PYGZus{}train\PYGZus{}diagrams, y\PYGZus{}train)}
+\PYG{c+c1}{\PYGZsh{} y\PYGZus{}pred = pipe.predict(X\PYGZus{}test\PYGZus{}diagrams)}
+\end{MintedVerbatim}

@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Young Adult    371
+Adult          267
+Child           89
+Teen            79
+Senior          85
+Name: age\PYGZus{}group, dtype: int64
+\end{MintedVerbatim}

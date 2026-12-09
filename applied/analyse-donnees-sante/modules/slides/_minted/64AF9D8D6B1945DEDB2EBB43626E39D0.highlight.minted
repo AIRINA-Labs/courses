@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{lifelines}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{CoxPHFitter}
+
+\PYG{n}{cph} \PYG{o}{=} \PYG{n}{CoxPHFitter}\PYG{p}{()}
+\PYG{n}{cph}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{surv\PYGZus{}df}\PYG{p}{,} \PYG{n}{duration\PYGZus{}col}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}time\PYGZdq{}}\PYG{p}{,}
+        \PYG{n}{event\PYGZus{}col}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}event\PYGZdq{}}\PYG{p}{,} \PYG{n}{formula}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}treatment\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{cph}\PYG{o}{.}\PYG{n}{print\PYGZus{}summary}\PYG{p}{()}
+
+\PYG{n}{hr} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{cph}\PYG{o}{.}\PYG{n}{params\PYGZus{}}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}treatment\PYGZdq{}}\PYG{p}{])}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Hazard ratio: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{hr}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} HR = 0.65 \PYGZhy{}\PYGZgt{} treatment reduces hazard by 35\PYGZpc{}}
+\end{MintedVerbatim}

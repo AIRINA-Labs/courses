@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Students with a grade above the average}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{grade}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{n}{e}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{grade}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{p}{(}\PYG{k}{SELECT}\PYG{+w}{ }\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{p}{);}
+\end{MintedVerbatim}

@@ -1,0 +1,30 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n+nt}{repos}\PYG{p}{:}
+\PYG{+w}{  }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{repo}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{https://github.com/psf/black}
+\PYG{+w}{    }\PYG{n+nt}{rev}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{24.4.2}
+\PYG{+w}{    }\PYG{n+nt}{hooks}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{id}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{black}
+\PYG{+w}{        }\PYG{n+nt}{language\PYGZus{}version}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{python3.11}
+
+\PYG{+w}{  }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{repo}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{https://github.com/astral\PYGZhy{}sh/ruff\PYGZhy{}pre\PYGZhy{}commit}
+\PYG{+w}{    }\PYG{n+nt}{rev}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{v0.4.4}
+\PYG{+w}{    }\PYG{n+nt}{hooks}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{id}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{ruff}
+\PYG{+w}{        }\PYG{n+nt}{args}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{[}\PYG{n+nv}{\PYGZhy{}\PYGZhy{}fix}\PYG{p+pIndicator}{,}\PYG{+w}{ }\PYG{n+nv}{\PYGZhy{}\PYGZhy{}exit\PYGZhy{}non\PYGZhy{}zero\PYGZhy{}on\PYGZhy{}fix}\PYG{p+pIndicator}{]}
+
+\PYG{+w}{  }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{repo}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{https://github.com/pre\PYGZhy{}commit/mirrors\PYGZhy{}mypy}
+\PYG{+w}{    }\PYG{n+nt}{rev}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{v1.10.0}
+\PYG{+w}{    }\PYG{n+nt}{hooks}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{id}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{mypy}
+\PYG{+w}{        }\PYG{n+nt}{additional\PYGZus{}dependencies}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{[}\PYG{n+nv}{numpy}\PYG{p+pIndicator}{,}\PYG{+w}{ }\PYG{n+nv}{pandas\PYGZhy{}stubs}\PYG{p+pIndicator}{]}
+
+\PYG{+w}{  }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{repo}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{https://github.com/pre\PYGZhy{}commit/pre\PYGZhy{}commit\PYGZhy{}hooks}
+\PYG{+w}{    }\PYG{n+nt}{rev}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{v4.6.0}
+\PYG{+w}{    }\PYG{n+nt}{hooks}\PYG{p}{:}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{id}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{check\PYGZhy{}yaml}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{id}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{check\PYGZhy{}json}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{id}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{check\PYGZhy{}added\PYGZhy{}large\PYGZhy{}files}
+\PYG{+w}{        }\PYG{n+nt}{args}\PYG{p}{:}\PYG{+w}{ }\PYG{p+pIndicator}{[}\PYG{n+nv}{\PYGZhy{}\PYGZhy{}maxkb=500}\PYG{p+pIndicator}{]}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{id}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{trailing\PYGZhy{}whitespace}
+\PYG{+w}{      }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{id}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{end\PYGZhy{}of\PYGZhy{}file\PYGZhy{}fixer}
+\end{MintedVerbatim}

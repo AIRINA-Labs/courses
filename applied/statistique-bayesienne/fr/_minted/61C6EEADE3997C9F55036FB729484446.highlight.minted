@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.mixture}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{BayesianGaussianMixture}
+
+\PYG{c+c1}{\PYGZsh{} DP\PYGZhy{}GMM via scikit\PYGZhy{}learn (approximation variationnelle)}
+\PYG{n}{dpgmm} \PYG{o}{=} \PYG{n}{BayesianGaussianMixture}\PYG{p}{(}
+    \PYG{n}{n\PYGZus{}components}\PYG{o}{=}\PYG{l+m+mi}{20}\PYG{p}{,}            \PYG{c+c1}{\PYGZsh{} borne superieure}
+    \PYG{n}{covariance\PYGZus{}type}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}full\PYGZsq{}}\PYG{p}{,}
+    \PYG{n}{weight\PYGZus{}concentration\PYGZus{}prior\PYGZus{}type}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}dirichlet\PYGZus{}process\PYGZsq{}}\PYG{p}{,}
+    \PYG{n}{weight\PYGZus{}concentration\PYGZus{}prior}\PYG{o}{=}\PYG{l+m+mf}{0.1}
+\PYG{p}{)}
+\PYG{n}{dpgmm}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\PYG{n}{labels} \PYG{o}{=} \PYG{n}{dpgmm}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}
+\end{MintedVerbatim}

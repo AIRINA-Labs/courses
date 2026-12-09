@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+sklearn Intercept: 4.215
+sklearn Slope:     2.770
+R\PYGZca{}2:               0.8901
+Poly3 MSE: 0.9102
+Poly3 R\PYGZca{}2: 0.8932
+Degree  1: CV MSE = 1.0243 (+/\PYGZhy{} 0.2148)
+Degree  2: CV MSE = 1.0067 (+/\PYGZhy{} 0.2314)
+Degree  3: CV MSE = 1.0401 (+/\PYGZhy{} 0.2589)
+Degree  5: CV MSE = 1.2315 (+/\PYGZhy{} 0.4012)
+Degree 10: CV MSE = 5.8934 (+/\PYGZhy{} 8.1247)
+\end{MintedVerbatim}

@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Best parameters: \PYGZob{}\PYGZsq{}max\PYGZus{}depth\PYGZsq{}: 20, \PYGZsq{}min\PYGZus{}samples\PYGZus{}split\PYGZsq{}: 2, \PYGZsq{}n\PYGZus{}estimators\PYGZsq{}: 200\PYGZcb{}
+Best RMSE (CV): 0.5023
+Test RMSE: 0.4876
+Test R2:   0.8186
+\end{MintedVerbatim}

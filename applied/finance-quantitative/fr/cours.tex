@@ -1,0 +1,219 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{D\'efinition}[chapter]
+\newtheorem{exemple}[definition]{Exemple}
+\newtheorem{exercice}{Exercice}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theoreme}[definition]{Th\'eor\`eme}
+\newtheorem{lemme}[definition]{Lemme}
+\newtheorem{corollaire}[definition]{Corollaire}
+
+\theoremstyle{remark}
+\newtheorem{remarque}[definition]{Remarque}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{formules}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Formules cl\'es},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bonnepratique}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Bonne pratique},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Sortie},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithme},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+% --- French guillemets ---
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+\newcommand{\indep}{\perp\!\!\!\perp}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  % Cream page base + deep-red right band
+  \fill[Ivory] (current page.south west) rectangle (current page.north east);
+  \fill[Maroon] ([xshift=-4.5cm]current page.north east) rectangle (current page.south east);
+  \fill[Goldenrod!85!white] ([xshift=-4.8cm]current page.north east) rectangle ([xshift=-4.5cm]current page.south east);
+  % Recombining binomial tree (4 steps) on the left, deep navy edges, gold nodes
+  \begin{scope}[shift={([xshift=-9.5cm,yshift=1.5cm]current page.center)},
+                every path/.style={NavyBlue!70!black, line width=0.5pt}]
+    \tikzset{
+      bnode/.style={circle, draw=NavyBlue!85!black, fill=Goldenrod!25,
+                    line width=0.6pt, inner sep=1.4pt, minimum size=5mm, font=\tiny},
+    }
+    \foreach \step in {0,1,2,3,4} {
+      \foreach \k in {0,...,\step} {
+        \node[bnode] (n\step-\k) at (\step*1.3, \k*1.0 - \step*0.5) {};
+      }
+    }
+    \foreach \step in {0,1,2,3} {
+      \foreach \k in {0,...,\step} {
+        \pgfmathtruncatemacro{\nn}{\step+1}
+        \pgfmathtruncatemacro{\kk}{\k+1}
+        \draw[->,>=Stealth] (n\step-\k) -- (n\nn-\k);
+        \draw[->,>=Stealth] (n\step-\k) -- (n\nn-\kk);
+      }
+    }
+    % Label only the root and the four terminal payoffs
+    \node[anchor=east, font=\scriptsize, text=NavyBlue!70!black]
+      at ($(n0-0.west)+(-0.15,0)$) {$S_0$};
+    \foreach \k/\lab in {0/{S d^{4}}, 1/{S u d^{3}}, 2/{S u^{2}d^{2}}, 3/{S u^{3}d}, 4/{S u^{4}}} {
+      \node[anchor=west, font=\scriptsize, text=NavyBlue!70!black]
+        at ($(n4-\k.east)+(0.15,0)$) {$\lab$};
+    }
+    \node[anchor=north, font=\scriptsize\itshape, text=NavyBlue!55!black]
+      at (2.6,-3.3) {arbre binomial recombin\'e};
+  \end{scope}
+  % Title block on the red band
+  \node[anchor=east, text=Ivory, font=\Huge\bfseries, align=right]
+    at ([xshift=-0.8cm,yshift=3cm]current page.east) {Finance\\Quantitative};
+  \node[anchor=east, text=Goldenrod!90!white, font=\large\itshape]
+    at ([xshift=-0.8cm,yshift=1.2cm]current page.east) {Notes de Cours};
+  \node[anchor=east, text=Ivory, font=\large\itshape]
+    at ([xshift=-0.8cm,yshift=-2.5cm]current page.east) {Yaé Ulrich Gaba};
+  \node[anchor=east, text=Goldenrod!70!white, font=\normalsize]
+    at ([xshift=-0.8cm,yshift=-3.2cm]current page.east) {Master M2 --- 2025--2026};
+  % Quote (Bachelier, 1900 — Théorie de la spéculation)
+  \node[anchor=south west, text=NavyBlue!60!black, font=\small\itshape,
+        text width=8cm, align=left]
+    at ([xshift=1cm,yshift=2.3cm]current page.south west)
+    {\og Les influences qui déterminent les mouvements de la Bourse sont innombrables. \fg\\[0.2em]
+     \normalfont\footnotesize --- Louis Bachelier, \emph{Théorie de la spéculation} (1900)};
+  \node[anchor=south, text=gray!70!black, font=\small]
+    at ([yshift=0.8cm]current page.south) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+
+
+\mainmatter
+
+\input{chapitres/preface}
+\input{chapitres/ch01_marches}
+\input{chapitres/ch02_black_scholes}
+\input{chapitres/ch03_pricing}
+\input{chapitres/ch04_couverture}
+\input{chapitres/ch05_calcul_stochastique}
+\input{chapitres/ch06_volatilite}
+\input{chapitres/ch07_taux}
+\input{chapitres/ch08_portefeuille}
+\input{chapitres/ch09_risque}
+\input{chapitres/ch10_exotiques}
+\input{chapitres/ch11_ml_finance}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{hull} Hull, J.C., \emph{Options, Futures, and Other Derivatives}, 11th ed., Pearson, 2022.
+\bibitem{shreve} Shreve, S.E., \emph{Stochastic Calculus for Finance II}, Springer, 2004.
+\bibitem{brigo} Brigo, D. and Mercurio, F., \emph{Interest Rate Models}, 2nd ed., Springer, 2006.
+\bibitem{bjork} Bj\"ork, T., \emph{Arbitrage Theory in Continuous Time}, 4th ed., Oxford, 2020.
+\bibitem{lamberton} Lamberton, D. and Lapeyre, B., \emph{Introduction au calcul stochastique appliqu\'e \`a la finance}, 3rd ed., Ellipses, 2012.
+\end{thebibliography}
+\printindex
+\end{document}

@@ -1,0 +1,72 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{PolicyNet}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{state\PYGZus{}dim}\PYG{p}{,} \PYG{n}{action\PYGZus{}dim}\PYG{p}{,} \PYG{n}{hidden}\PYG{o}{=}\PYG{l+m+mi}{64}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{net} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{state\PYGZus{}dim}\PYG{p}{,} \PYG{n}{hidden}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{hidden}\PYG{p}{,} \PYG{n}{action\PYGZus{}dim}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Softmax}\PYG{p}{(}\PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{):}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{net}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{ValueNet}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{state\PYGZus{}dim}\PYG{p}{,} \PYG{n}{hidden}\PYG{o}{=}\PYG{l+m+mi}{64}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{net} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{state\PYGZus{}dim}\PYG{p}{,} \PYG{n}{hidden}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{hidden}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{):}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{net}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{o}{.}\PYG{n}{squeeze}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{reinforce\PYGZus{}baseline}\PYG{p}{(}\PYG{n}{env}\PYG{p}{,} \PYG{n}{n\PYGZus{}episodes}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,}
+                       \PYG{n}{lr\PYGZus{}pi}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{,} \PYG{n}{lr\PYGZus{}v}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{):}
+    \PYG{n}{sd} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{observation\PYGZus{}space}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{n}{ad} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{n}
+    \PYG{n}{policy} \PYG{o}{=} \PYG{n}{PolicyNet}\PYG{p}{(}\PYG{n}{sd}\PYG{p}{,} \PYG{n}{ad}\PYG{p}{)}
+    \PYG{n}{value} \PYG{o}{=} \PYG{n}{ValueNet}\PYG{p}{(}\PYG{n}{sd}\PYG{p}{)}
+    \PYG{n}{opt\PYGZus{}pi} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{policy}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr\PYGZus{}pi}\PYG{p}{)}
+    \PYG{n}{opt\PYGZus{}v} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{value}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr\PYGZus{}v}\PYG{p}{)}
+
+    \PYG{k}{for} \PYG{n}{ep} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}episodes}\PYG{p}{):}
+        \PYG{n}{states}\PYG{p}{,} \PYG{n}{actions}\PYG{p}{,} \PYG{n}{rewards} \PYG{o}{=} \PYG{p}{[],} \PYG{p}{[],} \PYG{p}{[]}
+        \PYG{n}{s}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{reset}\PYG{p}{()}
+        \PYG{n}{done} \PYG{o}{=} \PYG{k+kc}{False}
+        \PYG{k}{while} \PYG{o+ow}{not} \PYG{n}{done}\PYG{p}{:}
+            \PYG{n}{probs} \PYG{o}{=} \PYG{n}{policy}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{s}\PYG{p}{))}
+            \PYG{n}{dist} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{distributions}\PYG{o}{.}\PYG{n}{Categorical}\PYG{p}{(}\PYG{n}{probs}\PYG{p}{)}
+            \PYG{n}{a} \PYG{o}{=} \PYG{n}{dist}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{()}
+            \PYG{n}{s2}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{term}\PYG{p}{,} \PYG{n}{trunc}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{step}\PYG{p}{(}\PYG{n}{a}\PYG{o}{.}\PYG{n}{item}\PYG{p}{())}
+            \PYG{n}{states}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{s}\PYG{p}{);} \PYG{n}{actions}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{a}\PYG{p}{);} \PYG{n}{rewards}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{r}\PYG{p}{)}
+            \PYG{n}{s} \PYG{o}{=} \PYG{n}{s2}\PYG{p}{;} \PYG{n}{done} \PYG{o}{=} \PYG{n}{term} \PYG{o+ow}{or} \PYG{n}{trunc}
+
+        \PYG{c+c1}{\PYGZsh{} Compute returns}
+        \PYG{n}{G}\PYG{p}{,} \PYG{n}{returns} \PYG{o}{=} \PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{p}{[]}
+        \PYG{k}{for} \PYG{n}{r} \PYG{o+ow}{in} \PYG{n+nb}{reversed}\PYG{p}{(}\PYG{n}{rewards}\PYG{p}{):}
+            \PYG{n}{G} \PYG{o}{=} \PYG{n}{r} \PYG{o}{+} \PYG{n}{gamma} \PYG{o}{*} \PYG{n}{G}
+            \PYG{n}{returns}\PYG{o}{.}\PYG{n}{insert}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{G}\PYG{p}{)}
+        \PYG{n}{returns} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{returns}\PYG{p}{)}
+        \PYG{n}{states\PYGZus{}t} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{(}\PYG{n}{states}\PYG{p}{))}
+
+        \PYG{c+c1}{\PYGZsh{} Update value function}
+        \PYG{n}{V} \PYG{o}{=} \PYG{n}{value}\PYG{p}{(}\PYG{n}{states\PYGZus{}t}\PYG{p}{)}
+        \PYG{n}{value\PYGZus{}loss} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{MSELoss}\PYG{p}{()(}\PYG{n}{V}\PYG{p}{,} \PYG{n}{returns}\PYG{p}{)}
+        \PYG{n}{opt\PYGZus{}v}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{();} \PYG{n}{value\PYGZus{}loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{();} \PYG{n}{opt\PYGZus{}v}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Update policy with advantage}
+        \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+            \PYG{n}{advantages} \PYG{o}{=} \PYG{n}{returns} \PYG{o}{\PYGZhy{}} \PYG{n}{value}\PYG{p}{(}\PYG{n}{states\PYGZus{}t}\PYG{p}{)}
+        \PYG{n}{log\PYGZus{}probs} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{stack}\PYG{p}{([}
+            \PYG{n}{torch}\PYG{o}{.}\PYG{n}{distributions}\PYG{o}{.}\PYG{n}{Categorical}\PYG{p}{(}
+                \PYG{n}{policy}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{s}\PYG{p}{)))}\PYG{o}{.}\PYG{n}{log\PYGZus{}prob}\PYG{p}{(}\PYG{n}{a}\PYG{p}{)}
+            \PYG{k}{for} \PYG{n}{s}\PYG{p}{,} \PYG{n}{a} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{states}\PYG{p}{,} \PYG{n}{actions}\PYG{p}{)])}
+        \PYG{n}{policy\PYGZus{}loss} \PYG{o}{=} \PYG{o}{\PYGZhy{}}\PYG{p}{(}\PYG{n}{log\PYGZus{}probs} \PYG{o}{*} \PYG{n}{advantages}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+        \PYG{n}{opt\PYGZus{}pi}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{();} \PYG{n}{policy\PYGZus{}loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{();} \PYG{n}{opt\PYGZus{}pi}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+    \PYG{k}{return} \PYG{n}{policy}
+\end{MintedVerbatim}

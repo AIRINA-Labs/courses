@@ -1,0 +1,41 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{LinearAlgebra}
+
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{4.0}\PYG{+w}{ }\PYG{l+m+mf}{1.0}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{+w}{ }\PYG{l+m+mf}{3.0}\PYG{p}{]}
+\PYG{n}{b}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{]}
+
+\PYG{c}{\PYGZsh{} Basic operations}
+\PYG{n}{A}\PYG{o}{\PYGZsq{}}\PYG{+w}{                      }\PYG{c}{\PYGZsh{} conjugate transpose (adjoint)}
+\PYG{n}{transpose}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{            }\PYG{c}{\PYGZsh{} transpose (no conjugation)}
+\PYG{n}{det}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                  }\PYG{c}{\PYGZsh{} determinant: 10.0}
+\PYG{n}{tr}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                   }\PYG{c}{\PYGZsh{} trace: 7.0}
+\PYG{n}{inv}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                  }\PYG{c}{\PYGZsh{} inverse (avoid — use \PYGZbs{} instead)}
+\PYG{n}{rank}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                 }\PYG{c}{\PYGZsh{} 2}
+
+\PYG{c}{\PYGZsh{} Solving linear systems: Ax = b}
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{\PYGZbs{}}\PYG{+w}{ }\PYG{n}{b}\PYG{+w}{               }\PYG{c}{\PYGZsh{} much faster and more stable than inv(A) * b}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{≈}\PYG{+w}{ }\PYG{n}{b}\PYG{+w}{               }\PYG{c}{\PYGZsh{} true (≈ is \PYGZbs{}approx + Tab)}
+
+\PYG{c}{\PYGZsh{} Eigenvalues and eigenvectors}
+\PYG{n}{vals}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{vecs}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{eigen}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+\PYG{n}{vals}\PYG{+w}{                     }\PYG{c}{\PYGZsh{} eigenvalues}
+\PYG{n}{vecs}\PYG{+w}{                     }\PYG{c}{\PYGZsh{} eigenvectors (columns)}
+
+\PYG{c}{\PYGZsh{} SVD}
+\PYG{n}{U}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{S}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{V}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{svd}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Norms}
+\PYG{n}{norm}\PYG{p}{(}\PYG{n}{b}\PYG{p}{)}\PYG{+w}{                  }\PYG{c}{\PYGZsh{} Euclidean norm (L2)}
+\PYG{n}{norm}\PYG{p}{(}\PYG{n}{b}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{+w}{               }\PYG{c}{\PYGZsh{} L1 norm}
+\PYG{n}{norm}\PYG{p}{(}\PYG{n}{b}\PYG{p}{,}\PYG{+w}{ }\PYG{n+nb}{Inf}\PYG{p}{)}\PYG{+w}{             }\PYG{c}{\PYGZsh{} infinity norm}
+\PYG{n}{norm}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{                  }\PYG{c}{\PYGZsh{} operator norm (largest singular value)}
+
+\PYG{c}{\PYGZsh{} Dot product and cross product}
+\PYG{n}{dot}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{4}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{6}\PYG{p}{])}\PYG{+w}{    }\PYG{c}{\PYGZsh{} 32}
+\PYG{n}{cross}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{p}{])}\PYG{+w}{  }\PYG{c}{\PYGZsh{} [0, 0, 1]}
+
+\PYG{c}{\PYGZsh{} Special matrix types (Julia optimizes operations for these)}
+\PYG{n}{D}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Diagonal}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{])}\PYG{+w}{      }\PYG{c}{\PYGZsh{} Diagonal matrix}
+\PYG{n}{S}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Symmetric}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{              }\PYG{c}{\PYGZsh{} Symmetric wrapper}
+\PYG{n}{U}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{UpperTriangular}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}\PYG{+w}{        }\PYG{c}{\PYGZsh{} Upper triangular}
+\end{MintedVerbatim}

@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Note superieure a TOUTES les notes du cours 101}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{n}{e}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{k}{ALL}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{note}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{id\PYGZus{}cours}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{101}
+\PYG{p}{);}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Note superieure a AU MOINS UNE note du cours 101}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{n}{e}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{k}{ANY}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{note}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{id\PYGZus{}cours}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{101}
+\PYG{p}{);}
+\end{MintedVerbatim}

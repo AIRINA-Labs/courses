@@ -1,0 +1,406 @@
+\indexentry{logic|hyperpage}{9}
+\indexentry{proposition|hyperpage}{9}
+\indexentry{proposition|hyperpage}{9}
+\indexentry{connective|hyperpage}{9}
+\indexentry{negation|hyperpage}{9}
+\indexentry{conjunction|hyperpage}{9}
+\indexentry{disjunction|hyperpage}{9}
+\indexentry{implication|hyperpage}{9}
+\indexentry{biconditional|hyperpage}{9}
+\indexentry{exclusive or|hyperpage}{9}
+\indexentry{vacuous truth|hyperpage}{10}
+\indexentry{truth table|hyperpage}{10}
+\indexentry{tautology|hyperpage}{10}
+\indexentry{contradiction|hyperpage}{10}
+\indexentry{logical equivalence|hyperpage}{10}
+\indexentry{tautology|hyperpage}{10}
+\indexentry{contradiction|hyperpage}{10}
+\indexentry{double negation|hyperpage}{11}
+\indexentry{commutativity|hyperpage}{11}
+\indexentry{associativity|hyperpage}{11}
+\indexentry{distributivity|hyperpage}{11}
+\indexentry{absorption|hyperpage}{11}
+\indexentry{implication!equivalence|hyperpage}{11}
+\indexentry{contrapositive|hyperpage}{11}
+\indexentry{De Morgan's laws|hyperpage}{11}
+\indexentry{predicate logic|hyperpage}{12}
+\indexentry{quantifier|hyperpage}{12}
+\indexentry{predicate|hyperpage}{12}
+\indexentry{domain of discourse|hyperpage}{12}
+\indexentry{universal quantifier|hyperpage}{12}
+\indexentry{existential quantifier|hyperpage}{12}
+\indexentry{negation!of quantifiers|hyperpage}{12}
+\indexentry{logic diagram|hyperpage}{13}
+\indexentry{proof techniques|hyperpage}{16}
+\indexentry{direct proof|hyperpage}{16}
+\indexentry{even integer|hyperpage}{16}
+\indexentry{odd integer|hyperpage}{16}
+\indexentry{divisibility!transitivity|hyperpage}{17}
+\indexentry{proof by contradiction|hyperpage}{17}
+\indexentry{irrationality of $\sqrt{2}$|hyperpage}{17}
+\indexentry{primes!infinitude|hyperpage}{17}
+\indexentry{proof by contrapositive|hyperpage}{18}
+\indexentry{induction!mathematical|hyperpage}{19}
+\indexentry{base case|hyperpage}{19}
+\indexentry{inductive step|hyperpage}{19}
+\indexentry{Bernoulli's inequality|hyperpage}{20}
+\indexentry{divisibility|hyperpage}{20}
+\indexentry{induction!strong|hyperpage}{21}
+\indexentry{fundamental theorem of arithmetic|hyperpage}{21}
+\indexentry{pigeonhole principle|hyperpage}{22}
+\indexentry{pigeonhole principle|hyperpage}{22}
+\indexentry{pigeonhole principle!generalized|hyperpage}{22}
+\indexentry{well-ordering principle|hyperpage}{23}
+\indexentry{well-ordering principle|hyperpage}{23}
+\indexentry{division algorithm|hyperpage}{23}
+\indexentry{proof by cases|hyperpage}{24}
+\indexentry{existence proof|hyperpage}{24}
+\indexentry{uniqueness proof|hyperpage}{25}
+\indexentry{density of rationals|hyperpage}{25}
+\indexentry{Archimedean property|hyperpage}{25}
+\indexentry{AM--GM inequality|hyperpage}{26}
+\indexentry{set|hyperpage}{28}
+\indexentry{relation|hyperpage}{28}
+\indexentry{function|hyperpage}{28}
+\indexentry{set!definition|hyperpage}{28}
+\indexentry{set!roster notation|hyperpage}{28}
+\indexentry{set!set-builder notation|hyperpage}{28}
+\indexentry{subset|hyperpage}{28}
+\indexentry{set!equality|hyperpage}{28}
+\indexentry{empty set|hyperpage}{28}
+\indexentry{power set|hyperpage}{29}
+\indexentry{power set!cardinality|hyperpage}{29}
+\indexentry{Cartesian product|hyperpage}{29}
+\indexentry{set!operations|hyperpage}{29}
+\indexentry{union|hyperpage}{29}
+\indexentry{intersection|hyperpage}{29}
+\indexentry{set difference|hyperpage}{29}
+\indexentry{complement|hyperpage}{29}
+\indexentry{symmetric difference|hyperpage}{29}
+\indexentry{De Morgan's laws|hyperpage}{29}
+\indexentry{relation|hyperpage}{30}
+\indexentry{relation!reflexive|hyperpage}{30}
+\indexentry{relation!symmetric|hyperpage}{30}
+\indexentry{relation!transitive|hyperpage}{30}
+\indexentry{relation!antisymmetric|hyperpage}{30}
+\indexentry{equivalence relation|hyperpage}{31}
+\indexentry{equivalence class|hyperpage}{31}
+\indexentry{partition|hyperpage}{31}
+\indexentry{partition theorem|hyperpage}{31}
+\indexentry{congruence|hyperpage}{32}
+\indexentry{partial order|hyperpage}{32}
+\indexentry{divisibility!partial order|hyperpage}{32}
+\indexentry{Hasse diagram|hyperpage}{32}
+\indexentry{total order|hyperpage}{32}
+\indexentry{function|hyperpage}{33}
+\indexentry{injection|hyperpage}{33}
+\indexentry{surjection|hyperpage}{33}
+\indexentry{bijection|hyperpage}{33}
+\indexentry{composition|hyperpage}{33}
+\indexentry{inverse function|hyperpage}{33}
+\indexentry{cardinality|hyperpage}{34}
+\indexentry{equinumerous|hyperpage}{34}
+\indexentry{countable set|hyperpage}{34}
+\indexentry{Cantor's diagonal argument|hyperpage}{34}
+\indexentry{uncountable|hyperpage}{34}
+\indexentry{Cantor's theorem|hyperpage}{35}
+\indexentry{Cantor--Bernstein--Schr\"oder theorem|hyperpage}{36}
+\indexentry{set|hyperpage}{36}
+\indexentry{De Morgan's laws|hyperpage}{36}
+\indexentry{relation|hyperpage}{36}
+\indexentry{Hasse diagram|hyperpage}{36}
+\indexentry{function|hyperpage}{36}
+\indexentry{Cantor's diagonal argument|hyperpage}{36}
+\indexentry{combinatorics|hyperpage}{37}
+\indexentry{addition principle|hyperpage}{37}
+\indexentry{multiplication principle|hyperpage}{37}
+\indexentry{permutation|hyperpage}{38}
+\indexentry{permutation!$k$-permutation|hyperpage}{38}
+\indexentry{combination|hyperpage}{38}
+\indexentry{binomial coefficient|hyperpage}{38}
+\indexentry{binomial coefficient!symmetry|hyperpage}{38}
+\indexentry{Pascal's identity|hyperpage}{38}
+\indexentry{lattice path|hyperpage}{39}
+\indexentry{binomial theorem|hyperpage}{39}
+\indexentry{Vandermonde's identity|hyperpage}{40}
+\indexentry{Pascal's triangle|hyperpage}{40}
+\indexentry{Pascal's triangle|hyperpage}{40}
+\indexentry{multiset coefficient|hyperpage}{41}
+\indexentry{stars and bars|hyperpage}{41}
+\indexentry{multiset|hyperpage}{41}
+\indexentry{stars and bars|hyperpage}{41}
+\indexentry{stars and bars!positive integers|hyperpage}{41}
+\indexentry{multinomial coefficient|hyperpage}{42}
+\indexentry{anagram|hyperpage}{42}
+\indexentry{derangement|hyperpage}{42}
+\indexentry{derangement!formula|hyperpage}{42}
+\indexentry{inclusion--exclusion|hyperpage}{42}
+\indexentry{derangement!recurrence|hyperpage}{43}
+\indexentry{lattice path|hyperpage}{43}
+\indexentry{hat problem|hyperpage}{44}
+\indexentry{binary string|hyperpage}{44}
+\indexentry{addition principle|hyperpage}{45}
+\indexentry{multiplication principle|hyperpage}{45}
+\indexentry{permutation|hyperpage}{45}
+\indexentry{combination|hyperpage}{45}
+\indexentry{binomial theorem|hyperpage}{45}
+\indexentry{Vandermonde's identity|hyperpage}{45}
+\indexentry{stars and bars|hyperpage}{45}
+\indexentry{derangement|hyperpage}{45}
+\indexentry{inclusion-exclusion|hyperpage}{46}
+\indexentry{Stirling numbers|hyperpage}{46}
+\indexentry{integer partition|hyperpage}{46}
+\indexentry{inclusion-exclusion!two sets|hyperpage}{46}
+\indexentry{inclusion-exclusion!three sets|hyperpage}{47}
+\indexentry{inclusion-exclusion!general principle|hyperpage}{48}
+\indexentry{surjection!counting|hyperpage}{48}
+\indexentry{Euler's totient function|hyperpage}{49}
+\indexentry{phi@$\varphi(n)$|hyperpage}{49}
+\indexentry{derangement|hyperpage}{50}
+\indexentry{D@$D_n$|hyperpage}{50}
+\indexentry{derangement!formula|hyperpage}{50}
+\indexentry{hat-check problem|hyperpage}{50}
+\indexentry{Stirling number!second kind|hyperpage}{51}
+\indexentry{S(n,k)@$S(n,k)$|hyperpage}{51}
+\indexentry{Stirling number!recurrence|hyperpage}{51}
+\indexentry{Bell number|hyperpage}{51}
+\indexentry{B@$B_n$ (Bell number)|hyperpage}{51}
+\indexentry{integer partition|hyperpage}{52}
+\indexentry{part|hyperpage}{52}
+\indexentry{p(n)@$p(n)$|hyperpage}{52}
+\indexentry{partition!length|hyperpage}{52}
+\indexentry{integer partition!generating function|hyperpage}{52}
+\indexentry{Euler's distinct--odd theorem|hyperpage}{52}
+\indexentry{Bell triangle|hyperpage}{53}
+\indexentry{probl\`eme des m\'enages|hyperpage}{53}
+\indexentry{generating function|hyperpage}{54}
+\indexentry{P\'olya, George|hyperpage}{54}
+\indexentry{Wilf, Herbert|hyperpage}{54}
+\indexentry{formal power series|hyperpage}{54}
+\indexentry{R[[x]]@$R[[x]]$|hyperpage}{54}
+\indexentry{formal power series!addition|hyperpage}{55}
+\indexentry{formal power series!multiplication|hyperpage}{55}
+\indexentry{Cauchy product|hyperpage}{55}
+\indexentry{formal power series!inverse|hyperpage}{55}
+\indexentry{ordinary generating function|hyperpage}{55}
+\indexentry{OGF|hyperxindexformat{\see{ordinary generating function}}}{55}
+\indexentry{ordinary generating function!catalogue|hyperpage}{55}
+\indexentry{ordinary generating function!operations|hyperpage}{56}
+\indexentry{Fibonacci numbers!OGF|hyperpage}{57}
+\indexentry{Binet's formula|hyperpage}{57}
+\indexentry{Catalan numbers|hyperpage}{57}
+\indexentry{C@$C_n$ (Catalan)|hyperpage}{57}
+\indexentry{Catalan numbers!generating function|hyperpage}{57}
+\indexentry{Catalan numbers!interpretations|hyperpage}{58}
+\indexentry{ballot path|hyperpage}{58}
+\indexentry{triangulation|hyperpage}{58}
+\indexentry{parenthesisation|hyperpage}{58}
+\indexentry{binary tree|hyperpage}{58}
+\indexentry{exponential generating function|hyperpage}{59}
+\indexentry{EGF|hyperxindexformat{\see{exponential generating function}}}{59}
+\indexentry{exponential generating function!catalogue|hyperpage}{59}
+\indexentry{exponential generating function!product|hyperpage}{59}
+\indexentry{permutation!EGF|hyperpage}{59}
+\indexentry{derangement!EGF|hyperpage}{59}
+\indexentry{Bell number!EGF|hyperpage}{60}
+\indexentry{exponential formula|hyperpage}{60}
+\indexentry{Dobi\'nski's formula|hyperpage}{60}
+\indexentry{derangement!OGF approach|hyperpage}{61}
+\indexentry{exponential formula|hyperpage}{62}
+\indexentry{involution|hyperpage}{62}
+\indexentry{composition!restricted parts|hyperpage}{62}
+\indexentry{composition|hyperpage}{62}
+\indexentry{snake oil method|hyperpage}{63}
+\indexentry{Vandermonde identity|hyperpage}{63}
+\indexentry{reflection principle|hyperpage}{63}
+\indexentry{permutation!with $k$ fixed points|hyperpage}{63}
+\indexentry{connected graph|hyperpage}{63}
+\indexentry{involution!recurrence|hyperpage}{63}
+\indexentry{recurrence|hyperpage}{65}
+\indexentry{recurrence!relation|hyperpage}{65}
+\indexentry{recurrence!relation|hyperpage}{65}
+\indexentry{recurrence!order|hyperpage}{65}
+\indexentry{recurrence!linear homogeneous|hyperpage}{65}
+\indexentry{characteristic equation|hyperpage}{66}
+\indexentry{recurrence!second-order solution|hyperpage}{66}
+\indexentry{recurrence!general LHCC|hyperpage}{66}
+\indexentry{recurrence!non-homogeneous|hyperpage}{67}
+\indexentry{undetermined coefficients|hyperpage}{67}
+\indexentry{Fibonacci sequence|hyperpage}{68}
+\indexentry{Binet's formula|hyperpage}{68}
+\indexentry{Binet's formula|hyperpage}{68}
+\indexentry{golden ratio|hyperpage}{68}
+\indexentry{Tower of Hanoi|hyperpage}{68}
+\indexentry{Catalan numbers|hyperpage}{69}
+\indexentry{Dyck path|hyperpage}{70}
+\indexentry{master theorem|hyperpage}{70}
+\indexentry{merge sort|hyperpage}{70}
+\indexentry{binary search|hyperpage}{70}
+\indexentry{Strassen's algorithm|hyperpage}{70}
+\indexentry{generating function!solving recurrences|hyperpage}{70}
+\indexentry{generating function!ordinary|hyperpage}{70}
+\indexentry{Fibonacci sequence!generating function|hyperpage}{71}
+\indexentry{Catalan numbers!generating function|hyperpage}{71}
+\indexentry{Tribonacci numbers|hyperpage}{72}
+\indexentry{graph theory|hyperpage}{73}
+\indexentry{K\"onigsberg bridges|hyperpage}{73}
+\indexentry{Euler, Leonhard|hyperpage}{73}
+\indexentry{graph!definition|hyperpage}{73}
+\indexentry{vertex|hyperpage}{73}
+\indexentry{edge|hyperpage}{73}
+\indexentry{adjacency|hyperpage}{73}
+\indexentry{incidence|hyperpage}{73}
+\indexentry{loop|hyperpage}{74}
+\indexentry{multi-edge|hyperpage}{74}
+\indexentry{graph!types|hyperpage}{74}
+\indexentry{graph!simple|hyperpage}{74}
+\indexentry{multigraph|hyperpage}{74}
+\indexentry{directed graph|hyperpage}{74}
+\indexentry{digraph|hyperpage}{74}
+\indexentry{arc|hyperpage}{74}
+\indexentry{graph!weighted|hyperpage}{74}
+\indexentry{graph!representation|hyperpage}{75}
+\indexentry{adjacency matrix|hyperpage}{75}
+\indexentry{incidence matrix|hyperpage}{75}
+\indexentry{adjacency list|hyperpage}{75}
+\indexentry{degree (of a vertex)|hyperpage}{76}
+\indexentry{isolated vertex|hyperpage}{76}
+\indexentry{handshaking lemma|hyperpage}{76}
+\indexentry{in-degree|hyperpage}{76}
+\indexentry{out-degree|hyperpage}{76}
+\indexentry{walk|hyperpage}{76}
+\indexentry{trail|hyperpage}{77}
+\indexentry{path|hyperpage}{77}
+\indexentry{cycle|hyperpage}{77}
+\indexentry{connectivity|hyperpage}{77}
+\indexentry{connected graph|hyperpage}{77}
+\indexentry{connected component|hyperpage}{77}
+\indexentry{graph!families|hyperpage}{77}
+\indexentry{complete graph|hyperpage}{77}
+\indexentry{$K_n$|hyperpage}{77}
+\indexentry{bipartite graph|hyperpage}{78}
+\indexentry{complete bipartite graph|hyperpage}{78}
+\indexentry{$K_{m,n}$|hyperpage}{78}
+\indexentry{cycle graph|hyperpage}{78}
+\indexentry{$C_n$|hyperpage}{78}
+\indexentry{path graph|hyperpage}{78}
+\indexentry{$P_n$|hyperpage}{78}
+\indexentry{Petersen graph|hyperpage}{79}
+\indexentry{Hamiltonian|hyperpage}{79}
+\indexentry{complement (of a graph)|hyperpage}{79}
+\indexentry{regular graph|hyperpage}{80}
+\indexentry{cube graph|hyperpage}{80}
+\indexentry{$Q_3$|hyperpage}{80}
+\indexentry{tree|hyperpage}{80}
+\indexentry{subgraph|hyperpage}{80}
+\indexentry{spanning subgraph|hyperpage}{80}
+\indexentry{induced subgraph|hyperpage}{80}
+\indexentry{graph!isomorphism|hyperpage}{81}
+\indexentry{isomorphism invariant|hyperpage}{81}
+\indexentry{self-complementary graph|hyperpage}{81}
+\indexentry{hypercube graph|hyperpage}{81}
+\indexentry{Eulerian trail|hyperpage}{81}
+\indexentry{tree|(hyperpage}{83}
+\indexentry{tree!definition|hyperpage}{83}
+\indexentry{leaf|hyperpage}{83}
+\indexentry{tree!characterization|hyperpage}{83}
+\indexentry{spanning tree|hyperpage}{85}
+\indexentry{Cayley's formula|hyperpage}{85}
+\indexentry{Prufer sequence@Pr\"ufer sequence|hyperpage}{85}
+\indexentry{minimum spanning tree|hyperpage}{85}
+\indexentry{Kruskal's algorithm|hyperpage}{85}
+\indexentry{Prim's algorithm|hyperpage}{86}
+\indexentry{Eulerian graph|(hyperpage}{86}
+\indexentry{Euler circuit|hyperpage}{86}
+\indexentry{Euler path|hyperpage}{86}
+\indexentry{Eulerian graph!characterization|hyperpage}{86}
+\indexentry{Fleury's algorithm|hyperpage}{87}
+\indexentry{Konigsberg bridges@K\"onigsberg bridges|hyperpage}{87}
+\indexentry{Eulerian graph|)hyperpage}{87}
+\indexentry{Hamiltonian graph|(hyperpage}{87}
+\indexentry{Hamilton cycle|hyperpage}{87}
+\indexentry{Hamilton path|hyperpage}{87}
+\indexentry{NP-complete|hyperpage}{87}
+\indexentry{Dirac's theorem|hyperpage}{87}
+\indexentry{Ore's theorem|hyperpage}{88}
+\indexentry{Hamiltonian graph|)hyperpage}{88}
+\indexentry{Prufer sequence@Pr\"ufer sequence|hyperpage}{89}
+\indexentry{tree|)hyperpage}{89}
+\indexentry{graph coloring|(hyperpage}{90}
+\indexentry{vertex coloring|hyperpage}{90}
+\indexentry{chromatic number|hyperpage}{90}
+\indexentry{greedy coloring|hyperpage}{90}
+\indexentry{Brooks' theorem|hyperpage}{91}
+\indexentry{Four Color Theorem|hyperpage}{91}
+\indexentry{chromatic polynomial|(hyperpage}{91}
+\indexentry{deletion-contraction|hyperpage}{91}
+\indexentry{chromatic polynomial|)hyperpage}{91}
+\indexentry{planar graph|(hyperpage}{92}
+\indexentry{face!of planar graph|hyperpage}{92}
+\indexentry{Euler's formula!planar graphs|hyperpage}{92}
+\indexentry{planar graph!edge bound|hyperpage}{92}
+\indexentry{K5 non-planar@$K_5$ non-planar|hyperpage}{92}
+\indexentry{K33 non-planar@$K_{3,3}$ non-planar|hyperpage}{92}
+\indexentry{Kuratowski's theorem|hyperpage}{93}
+\indexentry{planar graph|)hyperpage}{93}
+\indexentry{bipartite graph|(hyperpage}{93}
+\indexentry{bipartite graph!odd cycle characterization|hyperpage}{93}
+\indexentry{matching|(hyperpage}{93}
+\indexentry{Konig's theorem@K\"onig's theorem|hyperpage}{94}
+\indexentry{Hall's marriage theorem|hyperpage}{94}
+\indexentry{matching|)hyperpage}{94}
+\indexentry{bipartite graph|)hyperpage}{94}
+\indexentry{graph coloring|)hyperpage}{94}
+\indexentry{Petersen graph|hyperpage}{94}
+\indexentry{coding theory|(hyperpage}{96}
+\indexentry{codeword|hyperpage}{96}
+\indexentry{binary code|hyperpage}{96}
+\indexentry{Hamming distance|hyperpage}{96}
+\indexentry{Hamming weight|hyperpage}{96}
+\indexentry{minimum distance|hyperpage}{96}
+\indexentry{error detection|hyperpage}{96}
+\indexentry{error correction|hyperpage}{96}
+\indexentry{repetition code|hyperpage}{97}
+\indexentry{linear code|(hyperpage}{97}
+\indexentry{generator matrix|hyperpage}{97}
+\indexentry{parity-check matrix|hyperpage}{97}
+\indexentry{systematic form|hyperpage}{97}
+\indexentry{minimum distance!from parity-check matrix|hyperpage}{98}
+\indexentry{syndrome decoding|hyperpage}{98}
+\indexentry{syndrome|hyperpage}{98}
+\indexentry{linear code|)hyperpage}{99}
+\indexentry{Hamming code|(hyperpage}{99}
+\indexentry{perfect code|hyperpage}{99}
+\indexentry{Hamming code!Ham(7,4)@$\operatorname{Ham}(7,4)$|hyperpage}{99}
+\indexentry{Hamming code|)hyperpage}{100}
+\indexentry{Singleton bound|hyperpage}{100}
+\indexentry{Hamming bound|hyperpage}{100}
+\indexentry{Reed--Solomon code|hyperpage}{101}
+\indexentry{MDS code|hyperpage}{101}
+\indexentry{Berlekamp--Massey algorithm|hyperpage}{101}
+\indexentry{dual code|hyperpage}{101}
+\indexentry{weight enumerator|hyperpage}{101}
+\indexentry{coding theory|)hyperpage}{101}
+\indexentry{combinatorial identities|hyperpage}{102}
+\indexentry{binomial coefficient!symmetry|hyperpage}{102}
+\indexentry{Pascal's identity|hyperpage}{102}
+\indexentry{binomial theorem|hyperpage}{102}
+\indexentry{Vandermonde's identity|hyperpage}{102}
+\indexentry{absorption identity|hyperpage}{102}
+\indexentry{hockey-stick identity|hyperpage}{102}
+\indexentry{stars and bars|hyperpage}{103}
+\indexentry{negative binomial series|hyperpage}{103}
+\indexentry{derangement|hyperpage}{103}
+\indexentry{inclusion-exclusion|hyperpage}{103}
+\indexentry{Euler totient function|hyperpage}{103}
+\indexentry{Stirling number!second kind|hyperpage}{103}
+\indexentry{partition!pentagonal recurrence|hyperpage}{103}
+\indexentry{Rosen, K.|hyperpage}{104}
+\indexentry{Graham, R.|hyperpage}{104}
+\indexentry{Knuth, D.|hyperpage}{104}
+\indexentry{Patashnik, O.|hyperpage}{104}
+\indexentry{Lovasz, L.@Lov\'asz, L.|hyperpage}{104}
+\indexentry{Diestel, R.|hyperpage}{104}
+\indexentry{Cameron, P.|hyperpage}{104}
+\indexentry{van Lint, J.|hyperpage}{104}
+\indexentry{Wilson, R.|hyperpage}{104}

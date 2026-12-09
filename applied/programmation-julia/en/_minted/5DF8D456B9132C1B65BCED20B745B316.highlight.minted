@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{Standardizer}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@load}\PYG{+w}{ }\PYG{n}{Standardizer}\PYG{+w}{ }\PYG{n}{pkg}\PYG{o}{=}\PYG{n}{MLJModels}
+\PYG{n}{PCA}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@load}\PYG{+w}{ }\PYG{n}{PCA}\PYG{+w}{ }\PYG{n}{pkg}\PYG{o}{=}\PYG{n}{MultivariateStats}
+\PYG{n}{KNN}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@load}\PYG{+w}{ }\PYG{n}{KNNClassifier}\PYG{+w}{ }\PYG{n}{pkg}\PYG{o}{=}\PYG{n}{NearestNeighborModels}
+
+\PYG{n}{pipe}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Standardizer}\PYG{p}{()}\PYG{+w}{ }\PYG{o}{|\PYGZgt{}}\PYG{+w}{ }\PYG{n}{PCA}\PYG{p}{(}\PYG{n}{maxoutdim}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{|\PYGZgt{}}\PYG{+w}{ }\PYG{n}{KNN}\PYG{p}{(}\PYG{n}{K}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+
+\PYG{n}{evaluate}\PYG{p}{(}\PYG{n}{pipe}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{resampling}\PYG{o}{=}\PYG{n}{CV}\PYG{p}{(}\PYG{n}{nfolds}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{measures}\PYG{o}{=}\PYG{p}{[}\PYG{n}{accuracy}\PYG{p}{])}
+
+\PYG{c}{\PYGZsh{} Tune within a pipeline}
+\PYG{n}{r\PYGZus{}K}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{range}\PYG{p}{(}\PYG{n}{pipe}\PYG{p}{,}\PYG{+w}{ }\PYG{o}{:}\PYG{p}{(}\PYG{n}{knn\PYGZus{}classifier}\PYG{o}{.}\PYG{n}{K}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{lower}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{upper}\PYG{o}{=}\PYG{l+m+mi}{30}\PYG{p}{)}
+\PYG{n}{tuned\PYGZus{}pipe}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{TunedModel}\PYG{p}{(}\PYG{n}{model}\PYG{o}{=}\PYG{n}{pipe}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{ranges}\PYG{o}{=}\PYG{p}{[}\PYG{n}{r\PYGZus{}K}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{tuning}\PYG{o}{=}\PYG{n}{Grid}\PYG{p}{(}\PYG{n}{resolution}\PYG{o}{=}\PYG{l+m+mi}{15}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{resampling}\PYG{o}{=}\PYG{n}{CV}\PYG{p}{(}\PYG{n}{nfolds}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{measure}\PYG{o}{=}\PYG{n}{accuracy}\PYG{p}{)}
+\end{MintedVerbatim}

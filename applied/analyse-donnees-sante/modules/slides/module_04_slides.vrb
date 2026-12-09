@@ -1,0 +1,16 @@
+\frametitle{Age-standardized rates}
+Crude rates mislead when populations have different age structures.
+
+\begin{minted}{python}
+# Direct standardization
+std_weight = [0.26, 0.42, 0.22, 0.10]  # WHO World Std
+
+# Age-specific rates x standard weights
+asr_a = (data_a["rate"] * std_weight).sum()
+asr_b = (data_b["rate"] * std_weight).sum()
+\end{minted}
+
+\vspace{4pt}
+\begin{alertblock}{Always report your standard}
+Different standards (WHO, European, US 2000) give different results. You must use the \textbf{same} standard to compare with published rates.
+\end{alertblock}

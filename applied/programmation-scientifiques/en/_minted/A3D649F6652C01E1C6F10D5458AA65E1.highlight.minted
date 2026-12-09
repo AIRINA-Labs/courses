@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Essential Git commands (in the terminal)}
+\PYG{c+c1}{\PYGZsh{} These commands are run in a shell, not in Python}
+
+\PYG{c+c1}{\PYGZsh{} 1. Initialize a repository}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git init}
+
+\PYG{c+c1}{\PYGZsh{} 2. Check status}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git status}
+
+\PYG{c+c1}{\PYGZsh{} 3. Add files}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git add analysis.py}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git add .              \PYGZsh{} Add everything}
+
+\PYG{c+c1}{\PYGZsh{} 4. Commit}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git commit \PYGZhy{}m \PYGZdq{}Add initial analysis\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} 5. View history}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git log \PYGZhy{}\PYGZhy{}oneline}
+\end{MintedVerbatim}

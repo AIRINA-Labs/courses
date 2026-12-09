@@ -1,0 +1,68 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} IC pour la moyenne (variance inconnue) \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{data} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mf}{12.1}\PYG{p}{,} \PYG{l+m+mf}{11.8}\PYG{p}{,} \PYG{l+m+mf}{12.5}\PYG{p}{,} \PYG{l+m+mf}{12.3}\PYG{p}{,} \PYG{l+m+mf}{11.9}\PYG{p}{,} \PYG{l+m+mf}{12.7}\PYG{p}{,} \PYG{l+m+mf}{12.0}\PYG{p}{,} \PYG{l+m+mf}{12.4}\PYG{p}{,} \PYG{l+m+mf}{11.7}\PYG{p}{,} \PYG{l+m+mf}{12.2}\PYG{p}{])}
+\PYG{n}{n} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+\PYG{n}{xbar} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+\PYG{n}{s} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{std}\PYG{p}{(}\PYG{n}{data}\PYG{p}{,} \PYG{n}{ddof}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{alpha} \PYG{o}{=} \PYG{l+m+mf}{0.05}
+\PYG{n}{t\PYGZus{}crit} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{t}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{alpha}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+
+\PYG{n}{ic\PYGZus{}lower} \PYG{o}{=} \PYG{n}{xbar} \PYG{o}{\PYGZhy{}} \PYG{n}{t\PYGZus{}crit} \PYG{o}{*} \PYG{n}{s} \PYG{o}{/} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{ic\PYGZus{}upper} \PYG{o}{=} \PYG{n}{xbar} \PYG{o}{+} \PYG{n}{t\PYGZus{}crit} \PYG{o}{*} \PYG{n}{s} \PYG{o}{/} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}IC 95\PYGZpc{} pour mu: [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ic\PYGZus{}lower}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ic\PYGZus{}upper}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Avec scipy directement}
+\PYG{n}{ci} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{t}\PYG{o}{.}\PYG{n}{interval}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{\PYGZhy{}}\PYG{n}{alpha}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{loc}\PYG{o}{=}\PYG{n}{xbar}\PYG{p}{,} \PYG{n}{scale}\PYG{o}{=}\PYG{n}{s}\PYG{o}{/}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{n}\PYG{p}{))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}scipy:          [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} IC pour la variance \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{chi2\PYGZus{}lower} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{chi2}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{n}{alpha}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{chi2\PYGZus{}upper} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{chi2}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{\PYGZhy{}}\PYG{n}{alpha}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{ic\PYGZus{}var} \PYG{o}{=} \PYG{p}{((}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{*}\PYG{n}{s}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{o}{/}\PYG{n}{chi2\PYGZus{}upper}\PYG{p}{,} \PYG{p}{(}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{*}\PYG{n}{s}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{o}{/}\PYG{n}{chi2\PYGZus{}lower}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}IC 95\PYGZpc{} pour sigma\PYGZca{}2: [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ic\PYGZus{}var}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ic\PYGZus{}var}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} IC pour une proportion \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{n\PYGZus{}sondage}\PYG{p}{,} \PYG{n}{x\PYGZus{}fav} \PYG{o}{=} \PYG{l+m+mi}{1000}\PYG{p}{,} \PYG{l+m+mi}{520}
+\PYG{n}{p\PYGZus{}hat} \PYG{o}{=} \PYG{n}{x\PYGZus{}fav} \PYG{o}{/} \PYG{n}{n\PYGZus{}sondage}
+\PYG{n}{z\PYGZus{}crit} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{norm}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{alpha}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n}{margin} \PYG{o}{=} \PYG{n}{z\PYGZus{}crit} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{p\PYGZus{}hat} \PYG{o}{*} \PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{\PYGZhy{}}\PYG{n}{p\PYGZus{}hat}\PYG{p}{)} \PYG{o}{/} \PYG{n}{n\PYGZus{}sondage}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}IC 95\PYGZpc{} pour p (Wald):   [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}hat}\PYG{o}{\PYGZhy{}}\PYG{n}{margin}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}hat}\PYG{o}{+}\PYG{n}{margin}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} IC de Wilson}
+\PYG{n}{p\PYGZus{}tilde} \PYG{o}{=} \PYG{p}{(}\PYG{n}{x\PYGZus{}fav} \PYG{o}{+} \PYG{n}{z\PYGZus{}crit}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{n\PYGZus{}sondage} \PYG{o}{+} \PYG{n}{z\PYGZus{}crit}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n}{margin\PYGZus{}w} \PYG{o}{=} \PYG{n}{z\PYGZus{}crit} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{p\PYGZus{}tilde}\PYG{o}{*}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{\PYGZhy{}}\PYG{n}{p\PYGZus{}tilde}\PYG{p}{)}\PYG{o}{/}\PYG{p}{(}\PYG{n}{n\PYGZus{}sondage}\PYG{o}{+}\PYG{n}{z\PYGZus{}crit}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}IC 95\PYGZpc{} pour p (Wilson): [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}tilde}\PYG{o}{\PYGZhy{}}\PYG{n}{margin\PYGZus{}w}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}tilde}\PYG{o}{+}\PYG{n}{margin\PYGZus{}w}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Taille d\PYGZsq{}echantillon \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{E} \PYG{o}{=} \PYG{l+m+mf}{0.03}  \PYG{c+c1}{\PYGZsh{} marge d\PYGZsq{}erreur souhaitee}
+\PYG{n}{n\PYGZus{}needed} \PYG{o}{=} \PYG{p}{(}\PYG{n}{z\PYGZus{}crit}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{o}{*} \PYG{l+m+mf}{0.25}\PYG{p}{)} \PYG{o}{/} \PYG{n}{E}\PYG{o}{**}\PYG{l+m+mi}{2}  \PYG{c+c1}{\PYGZsh{} p(1\PYGZhy{}p) \PYGZlt{}= 0.25}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Taille minimale pour marge }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{E}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ sur proportion: n \PYGZgt{}= }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{int}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{ceil}\PYG{p}{(}\PYG{n}{n\PYGZus{}needed}\PYG{p}{))}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Visualisation : couverture de l\PYGZsq{}IC \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{n}{mu\PYGZus{}true} \PYG{o}{=} \PYG{l+m+mf}{12.0}
+\PYG{n}{sigma\PYGZus{}true} \PYG{o}{=} \PYG{l+m+mf}{0.3}
+\PYG{n}{n\PYGZus{}ic} \PYG{o}{=} \PYG{l+m+mi}{10}
+\PYG{n}{n\PYGZus{}rep} \PYG{o}{=} \PYG{l+m+mi}{50}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}rep}\PYG{p}{):}
+    \PYG{n}{sample} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{n}{mu\PYGZus{}true}\PYG{p}{,} \PYG{n}{sigma\PYGZus{}true}\PYG{p}{,} \PYG{n}{n\PYGZus{}ic}\PYG{p}{)}
+    \PYG{n}{m}\PYG{p}{,} \PYG{n}{se} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{sample}\PYG{p}{),} \PYG{n}{np}\PYG{o}{.}\PYG{n}{std}\PYG{p}{(}\PYG{n}{sample}\PYG{p}{,} \PYG{n}{ddof}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{/}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{n\PYGZus{}ic}\PYG{p}{)}
+    \PYG{n}{t\PYGZus{}c} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{t}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mf}{0.975}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{n}{n\PYGZus{}ic}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{n}{lo}\PYG{p}{,} \PYG{n}{hi} \PYG{o}{=} \PYG{n}{m} \PYG{o}{\PYGZhy{}} \PYG{n}{t\PYGZus{}c}\PYG{o}{*}\PYG{n}{se}\PYG{p}{,} \PYG{n}{m} \PYG{o}{+} \PYG{n}{t\PYGZus{}c}\PYG{o}{*}\PYG{n}{se}
+    \PYG{n}{color} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}blue\PYGZsq{}} \PYG{k}{if} \PYG{n}{lo} \PYG{o}{\PYGZlt{}=} \PYG{n}{mu\PYGZus{}true} \PYG{o}{\PYGZlt{}=} \PYG{n}{hi} \PYG{k}{else} \PYG{l+s+s1}{\PYGZsq{}red\PYGZsq{}}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{([}\PYG{n}{lo}\PYG{p}{,} \PYG{n}{hi}\PYG{p}{],} \PYG{p}{[}\PYG{n}{i}\PYG{p}{,} \PYG{n}{i}\PYG{p}{],} \PYG{n}{color}\PYG{o}{=}\PYG{n}{color}\PYG{p}{,} \PYG{n}{lw}\PYG{o}{=}\PYG{l+m+mf}{1.5}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{m}\PYG{p}{,} \PYG{n}{i}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}o\PYGZsq{}}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{n}{color}\PYG{p}{,} \PYG{n}{markersize}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{axvline}\PYG{p}{(}\PYG{n}{mu\PYGZus{}true}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}green\PYGZsq{}}\PYG{p}{,} \PYG{n}{lw}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{linestyle}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}\PYGZhy{}\PYGZhy{}\PYGZsq{}}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}}\PYG{l+s+se}{\PYGZbs{}\PYGZbs{}}\PYG{l+s+s1}{mu=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mu\PYGZus{}true}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{\PYGZdl{}\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xlabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Valeur\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}ylabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Repetition\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}50 IC a 95\PYGZpc{} : les rouges ne contiennent pas \PYGZdl{}}\PYG{l+s+se}{\PYGZbs{}\PYGZbs{}}\PYG{l+s+s1}{mu\PYGZdl{}\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ch05\PYGZus{}couverture\PYGZus{}ic.pdf\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

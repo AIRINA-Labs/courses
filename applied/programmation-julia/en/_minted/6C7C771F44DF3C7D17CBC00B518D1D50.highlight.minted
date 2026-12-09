@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{Pkg}
+
+\PYG{c}{\PYGZsh{} Install a package}
+\PYG{n}{Pkg}\PYG{o}{.}\PYG{n}{add}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}DataFrames\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Install multiple packages at once}
+\PYG{n}{Pkg}\PYG{o}{.}\PYG{n}{add}\PYG{p}{([}\PYG{l+s}{\PYGZdq{}CSV\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Plots\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}BenchmarkTools\PYGZdq{}}\PYG{p}{])}
+
+\PYG{c}{\PYGZsh{} Update all packages}
+\PYG{n}{Pkg}\PYG{o}{.}\PYG{n}{update}\PYG{p}{()}
+
+\PYG{c}{\PYGZsh{} Check installed packages}
+\PYG{n}{Pkg}\PYG{o}{.}\PYG{n}{status}\PYG{p}{()}
+
+\PYG{c}{\PYGZsh{} Create a project environment (recommended for reproducibility)}
+\PYG{n}{Pkg}\PYG{o}{.}\PYG{n}{activate}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}MyProject\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{Pkg}\PYG{o}{.}\PYG{n}{add}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}DataFrames\PYGZdq{}}\PYG{p}{)}
+\PYG{c}{\PYGZsh{} This creates Project.toml and Manifest.toml}
+\end{MintedVerbatim}

@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch.amp}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{autocast}\PYG{p}{,} \PYG{n}{GradScaler}
+
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{SimpleCNN}\PYG{p}{()}\PYG{o}{.}\PYG{n}{cuda}\PYG{p}{()}
+\PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{)}
+\PYG{n}{scaler} \PYG{o}{=} \PYG{n}{GradScaler}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}cuda\PYGZdq{}}\PYG{p}{)}
+
+\PYG{k}{for} \PYG{n}{data}\PYG{p}{,} \PYG{n}{target} \PYG{o+ow}{in} \PYG{n}{train\PYGZus{}loader}\PYG{p}{:}
+    \PYG{n}{data}\PYG{p}{,} \PYG{n}{target} \PYG{o}{=} \PYG{n}{data}\PYG{o}{.}\PYG{n}{cuda}\PYG{p}{(),} \PYG{n}{target}\PYG{o}{.}\PYG{n}{cuda}\PYG{p}{()}
+
+    \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+
+    \PYG{c+c1}{\PYGZsh{} Forward pass in FP16}
+    \PYG{k}{with} \PYG{n}{autocast}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}cuda\PYGZdq{}}\PYG{p}{):}
+        \PYG{n}{output} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+        \PYG{n}{loss} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{output}\PYG{p}{,} \PYG{n}{target}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Backward pass with loss scaling}
+    \PYG{n}{scaler}\PYG{o}{.}\PYG{n}{scale}\PYG{p}{(}\PYG{n}{loss}\PYG{p}{)}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+    \PYG{n}{scaler}\PYG{o}{.}\PYG{n}{step}\PYG{p}{(}\PYG{n}{optimizer}\PYG{p}{)}
+    \PYG{n}{scaler}\PYG{o}{.}\PYG{n}{update}\PYG{p}{()}
+\end{MintedVerbatim}

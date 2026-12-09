@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{geoopt}
+
+\PYG{c+c1}{\PYGZsh{} Variable sur la sphere S\PYGZca{}\PYGZob{}n\PYGZhy{}1\PYGZcb{}}
+\PYG{n}{sphere} \PYG{o}{=} \PYG{n}{geoopt}\PYG{o}{.}\PYG{n}{Sphere}\PYG{p}{()}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{sphere}\PYG{o}{.}\PYG{n}{random}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{Size}\PYG{p}{([}\PYG{l+m+mi}{10}\PYG{p}{]),} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{float}\PYG{p}{)}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{geoopt}\PYG{o}{.}\PYG{n}{ManifoldParameter}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{manifold}\PYG{o}{=}\PYG{n}{sphere}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Fonction objectif : minimiser la distance a un point cible}
+\PYG{n}{target} \PYG{o}{=} \PYG{n}{sphere}\PYG{o}{.}\PYG{n}{random}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{Size}\PYG{p}{([}\PYG{l+m+mi}{10}\PYG{p}{]),} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{float}\PYG{p}{)}
+\PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{geoopt}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{RiemannianAdam}\PYG{p}{([}\PYG{n}{x}\PYG{p}{],} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{)}
+
+\PYG{k}{for} \PYG{n}{step} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{100}\PYG{p}{):}
+    \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+    \PYG{n}{loss} \PYG{o}{=} \PYG{p}{(}\PYG{n}{x} \PYG{o}{\PYGZhy{}} \PYG{n}{target}\PYG{p}{)}\PYG{o}{.}\PYG{n}{norm}\PYG{p}{()} \PYG{o}{**} \PYG{l+m+mi}{2}
+    \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+    \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Distance finale: }\PYG{l+s+si}{\PYGZob{}}\PYG{p}{(}\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{target}\PYG{p}{)}\PYG{o}{.}\PYG{n}{norm}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Sur la sphere: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{x}\PYG{o}{.}\PYG{n}{norm}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} doit etre \PYGZti{}1}
+\end{MintedVerbatim}

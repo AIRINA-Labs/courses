@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DataFrames}
+
+\PYG{c}{\PYGZsh{} Wide format}
+\PYG{n}{wide}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{country}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s}{\PYGZdq{}France\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Germany\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Italy\PYGZdq{}}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{pop\PYGZus{}2020}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{67.39}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{83.24}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{59.55}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{pop\PYGZus{}2021}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{67.75}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{83.16}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{59.24}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{pop\PYGZus{}2022}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{67.97}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{84.08}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{58.86}\PYG{p}{]}
+\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Wide → Long (stack / melt)}
+\PYG{n}{long}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{stack}\PYG{p}{(}\PYG{n}{wide}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+sa}{r}\PYG{l+s+sr}{\PYGZdq{}pop\PYGZus{}\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:country}\PYG{p}{;}
+\PYG{+w}{    }\PYG{n}{variable\PYGZus{}name}\PYG{o}{=}\PYG{l+s+ss}{:year}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{value\PYGZus{}name}\PYG{o}{=}\PYG{l+s+ss}{:population}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Clean the year column}
+\PYG{n}{transform!}\PYG{p}{(}\PYG{n}{long}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:year}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{ByRow}\PYG{p}{(}\PYG{n}{y}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{parse}\PYG{p}{(}\PYG{k+kt}{Int}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{last}\PYG{p}{(}\PYG{n}{string}\PYG{p}{(}\PYG{n}{y}\PYG{p}{),}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{)))}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:year}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Long → Wide (unstack)}
+\PYG{n}{unstack}\PYG{p}{(}\PYG{n}{long}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:country}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:year}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:population}\PYG{p}{)}
+\end{MintedVerbatim}

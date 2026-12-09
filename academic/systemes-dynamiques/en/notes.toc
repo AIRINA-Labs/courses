@@ -1,0 +1,135 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {paragraph}{The Origins (1880--1920).}{3}{section*.8}%
+\contentsline {paragraph}{Stability Theory (1892--1950).}{3}{section*.9}%
+\contentsline {paragraph}{The Topological School (1920--1960).}{3}{section*.10}%
+\contentsline {paragraph}{The Chaos Revolution (1963--present).}{3}{section*.11}%
+\contentsline {chapter}{\numberline {1}Dynamical Systems --- Definitions and Examples}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Continuous Dynamical Systems}{5}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Existence and Uniqueness of Solutions}{6}{subsection.1.2.1}%
+\contentsline {section}{\numberline {1.3}Flows and Semi-flows}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Orbits, Trajectories, and Limit Sets}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Phase Space and Phase Portrait}{7}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Discrete Dynamical Systems}{9}{section.1.6}%
+\contentsline {section}{\numberline {1.7}First Integrals and Conservative Systems}{9}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Dissipative Systems and Liouville's Volume}{10}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Famous Dynamical Systems}{10}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Topological Equivalence and Conjugacy}{11}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Exercises}{11}{section.1.11}%
+\contentsline {chapter}{\numberline {2}Lyapunov Stability}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction}{13}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Definitions of Stability}{14}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Basin of Attraction}{14}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Indirect Method: Linearization}{15}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Lyapunov's Direct Method}{15}{section.2.5}%
+\contentsline {section}{\numberline {2.6}LaSalle's Invariance Principle}{16}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Instability Theorems}{17}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Construction of Lyapunov Functions}{17}{section.2.8}%
+\contentsline {subsection}{\numberline {2.8.1}Quadratic Functions}{17}{subsection.2.8.1}%
+\contentsline {subsection}{\numberline {2.8.2}Energy Functions}{17}{subsection.2.8.2}%
+\contentsline {subsection}{\numberline {2.8.3}Combinations and Estimates}{17}{subsection.2.8.3}%
+\contentsline {section}{\numberline {2.9}Stability of Periodic Orbits}{18}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Lyapunov Functions and Control}{18}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercises}{18}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Linear Systems and Phase Portrait Classification}{19}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{19}{section.3.1}%
+\contentsline {section}{\numberline {3.2}General Solution and Matrix Exponential}{20}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Classification in $\mathbb {R}^2$}{20}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Stable Node ($\lambda _1 < \lambda _2 < 0$)}{21}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Unstable Node ($0 < \lambda _1 < \lambda _2$)}{21}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Saddle Point ($\lambda _1 < 0 < \lambda _2$)}{21}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Stable Focus ($\lambda = \alpha \pm i\beta $, $\alpha < 0$)}{22}{subsection.3.3.4}%
+\contentsline {subsection}{\numberline {3.3.5}Unstable Focus ($\alpha > 0$)}{22}{subsection.3.3.5}%
+\contentsline {subsection}{\numberline {3.3.6}Center ($\lambda = \pm i\beta $, $\alpha = 0$)}{22}{subsection.3.3.6}%
+\contentsline {subsection}{\numberline {3.3.7}Degenerate Node and Star Node}{22}{subsection.3.3.7}%
+\contentsline {section}{\numberline {3.4}The $(\tau , \delta )$ Diagram}{22}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Linear Systems in Higher Dimensions}{23}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Decomposition into Invariant Subspaces}{23}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Jordan Form and Exponential}{24}{subsection.3.5.2}%
+\contentsline {section}{\numberline {3.6}Non-autonomous Linear Systems}{24}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Applications}{24}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercises}{25}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Nonlinear Systems --- Linearization and Center Manifold}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction}{27}{section.4.1}%
+\contentsline {section}{\numberline {4.2}The Hartman-Grobman Theorem}{27}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Local Invariant Manifolds}{28}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Center Manifold Theory}{28}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Practical Computation of the Center Manifold}{29}{subsection.4.4.1}%
+\contentsline {section}{\numberline {4.5}Normal Forms}{29}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Smooth Linearization}{30}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Application: Population Dynamics}{30}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Exercises}{31}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Limit Cycles and the Poincar\'e-Bendixson Theorem}{33}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Introduction}{33}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Definitions}{33}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Non-existence Criterion: Bendixson-Dulac}{34}{section.5.3}%
+\contentsline {section}{\numberline {5.4}The Poincar\'e-Bendixson Theorem}{34}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Poincar\'e Map and Multipliers}{35}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Index Theory}{35}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Detailed Examples}{36}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Li\'enard's Theorem}{37}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercises}{37}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Bifurcations}{39}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Introduction}{39}{section.6.1}%
+\contentsline {section}{\numberline {6.2}General Framework}{39}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Saddle-Node Bifurcation}{39}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Transcritical Bifurcation}{40}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Pitchfork Bifurcation}{41}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Hopf Bifurcation}{41}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Bifurcation Diagrams}{43}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Global Bifurcations}{43}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Bifurcations in Higher Dimensions}{43}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Physical Applications}{43}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Exercises}{44}{section.6.11}%
+\contentsline {chapter}{\numberline {7}Chaos --- Definitions and Examples}{45}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Introduction}{45}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Sensitivity to Initial Conditions}{45}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Devaney Chaos}{46}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Li-Yorke Chaos}{46}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Sharkovskii's Theorem}{47}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Fundamental Examples}{47}{section.7.6}%
+\contentsline {subsection}{\numberline {7.6.1}The shift map}{47}{subsection.7.6.1}%
+\contentsline {subsection}{\numberline {7.6.2}The tent map}{47}{subsection.7.6.2}%
+\contentsline {subsection}{\numberline {7.6.3}The logistic map at $r=4$}{47}{subsection.7.6.3}%
+\contentsline {section}{\numberline {7.7}Smale's Horseshoe}{48}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Routes to Chaos}{48}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Chaos in Continuous Systems}{48}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Exercises}{49}{section.7.10}%
+\contentsline {chapter}{\numberline {8}Lyapunov Exponents}{51}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Introduction}{51}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Definition for Discrete Systems}{52}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Higher-Dimensional Lyapunov Exponents}{52}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Oseledets Multiplicative Ergodic Theorem}{53}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Fundamental Properties}{53}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Numerical Computation}{54}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Applications to Chaos Detection}{55}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Conditional Exponents and Synchronisation}{55}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Exercises}{55}{section.8.9}%
+\contentsline {chapter}{\numberline {9}Strange Attractors}{57}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Introduction}{57}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Formal Definitions}{58}{section.9.2}%
+\contentsline {section}{\numberline {9.3}The Lorenz Attractor}{58}{section.9.3}%
+\contentsline {section}{\numberline {9.4}The R\"ossler System}{59}{section.9.4}%
+\contentsline {section}{\numberline {9.5}The H\'enon Map}{59}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Fractal Dimension}{60}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Strange Attractors in Physical Systems}{60}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercises}{61}{section.9.8}%
+\contentsline {chapter}{\numberline {10}Discrete Dynamical Systems}{63}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Introduction}{63}{section.10.1}%
+\contentsline {section}{\numberline {10.2}The Logistic Map}{63}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Sharkovskii's Theorem}{64}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Symbolic Dynamics}{65}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Topological Entropy}{65}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Advanced Examples}{66}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercises}{66}{section.10.7}%
+\contentsline {chapter}{\numberline {11}Introduction to Ergodic Theory}{67}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Introduction}{67}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Measure-Preserving Transformations}{67}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Ergodicity}{68}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Birkhoff's Ergodic Theorem}{68}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Mixing}{69}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Ergodic Decomposition}{69}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Metric Entropy}{70}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Applications to Number Theory}{70}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Exercises}{70}{section.11.9}%

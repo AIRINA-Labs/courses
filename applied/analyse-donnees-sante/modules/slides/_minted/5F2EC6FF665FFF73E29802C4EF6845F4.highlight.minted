@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{lifelines}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KaplanMeierFitter}
+
+\PYG{n}{kmf} \PYG{o}{=} \PYG{n}{KaplanMeierFitter}\PYG{p}{()}
+\PYG{n}{kmf}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{treatment\PYGZus{}time}\PYG{p}{,} \PYG{n}{event\PYGZus{}observed}\PYG{o}{=}\PYG{n}{treatment\PYGZus{}event}\PYG{p}{,}
+        \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Treatment (n=100)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{kmf}\PYG{o}{.}\PYG{n}{plot\PYGZus{}survival\PYGZus{}function}\PYG{p}{(}\PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{,} \PYG{n}{ci\PYGZus{}show}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\end{MintedVerbatim}

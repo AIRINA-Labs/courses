@@ -1,0 +1,136 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{ix}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Statistique Descriptive --- R\'esum\'e et Visualisation}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Exemple motivant}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Population, \'echantillon, variables}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Mesures de tendance centrale}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Mesures de dispersion}{2}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Mesures de forme}{2}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Repr\'esentations graphiques}{3}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Histogramme}{3}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Bo\^ite \`a moustaches (boxplot)}{3}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}Diagramme en b\^atons et diagramme circulaire}{3}{subsection.1.6.3}%
+\contentsline {subsection}{\numberline {1.6.4}Fonction de r\'epartition empirique}{4}{subsection.1.6.4}%
+\contentsline {section}{\numberline {1.7}Donn\'ees bivari\'ees}{4}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Impl\'ementation Python}{5}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercices}{6}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Mod\`ele Statistique et \'Echantillonnage}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Exemple motivant}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Mod\`ele statistique}{7}{section.2.2}%
+\contentsline {section}{\numberline {2.3}\'Echantillon al\'eatoire}{8}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Statistiques et distributions d'\'echantillonnage}{8}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Loi des grandes statistiques d'\'echantillonnage}{9}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Moyenne empirique}{9}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Loi des grands nombres}{9}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Th\'eor\`eme central limite}{9}{subsection.2.5.3}%
+\contentsline {section}{\numberline {2.6}Distribution de la variance empirique}{10}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Th\'eor\`eme de Glivenko--Cantelli}{10}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Impl\'ementation Python}{10}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercices}{12}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Estimation Ponctuelle --- EMV et M\'ethode des Moments}{13}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Exemple motivant}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Cadre g\'en\'eral}{13}{section.3.2}%
+\contentsline {section}{\numberline {3.3}M\'ethode des moments}{14}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Maximum de vraisemblance}{14}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Exemples fondamentaux}{15}{subsection.3.4.1}%
+\contentsline {section}{\numberline {3.5}Propri\'et\'es de l'EMV}{15}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Information de Fisher}{16}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Impl\'ementation Python}{16}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercices}{17}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Propri\'et\'es des Estimateurs --- Biais, Convergence, Efficacit\'e}{19}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Exemple motivant}{19}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Biais d'un estimateur}{19}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Erreur quadratique moyenne}{20}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Convergence (consistance)}{21}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Efficacit\'e et borne de Cram\'er--Rao}{21}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Estimateur UMVUE et th\'eor\`eme de Rao--Blackwell}{22}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Impl\'ementation Python}{22}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Exercices}{24}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Intervalles de Confiance}{25}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Exemple motivant}{25}{section.5.1}%
+\contentsline {section}{\numberline {5.2}D\'efinition et interpr\'etation}{25}{section.5.2}%
+\contentsline {section}{\numberline {5.3}IC pour la moyenne}{26}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Variance connue}{26}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Variance inconnue}{26}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}IC pour la variance}{26}{section.5.4}%
+\contentsline {section}{\numberline {5.5}IC pour une proportion}{27}{section.5.5}%
+\contentsline {section}{\numberline {5.6}IC pour la diff\'erence de deux moyennes}{27}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Taille d'\'echantillon}{27}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Impl\'ementation Python}{28}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercices}{29}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Tests d'Hypoth\`eses --- Cadre G\'en\'eral}{31}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Exemple motivant}{31}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Formulation des hypoth\`eses}{31}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Erreurs de premi\`ere et deuxi\`eme esp\`ece}{32}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Structure d'un test}{32}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Puissance d'un test}{33}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Lemme de Neyman--Pearson}{33}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Test du rapport de vraisemblance g\'en\'eralis\'e}{34}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Impl\'ementation Python}{34}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercices}{35}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Tests Classiques : $z$, $t$, $\chi ^2$, $F$}{37}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Exemple motivant}{37}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Test $z$ (variance connue)}{37}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Test $z$ pour deux moyennes}{38}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Test $z$ pour une proportion}{38}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}Test $z$ pour deux proportions}{38}{subsection.7.2.3}%
+\contentsline {section}{\numberline {7.3}Test $t$ de Student}{38}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Test $t$ pour deux \'echantillons ind\'ependants}{38}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Test $t$ appari\'e}{39}{subsection.7.3.2}%
+\contentsline {section}{\numberline {7.4}Test du $\chi ^2$}{39}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}Test sur la variance}{39}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}Test d'ad\'equation du $\chi ^2$}{39}{subsection.7.4.2}%
+\contentsline {subsection}{\numberline {7.4.3}Test d'ind\'ependance du $\chi ^2$}{39}{subsection.7.4.3}%
+\contentsline {section}{\numberline {7.5}Test $F$ de Fisher}{39}{section.7.5}%
+\contentsline {section}{\numberline {7.6}R\'esum\'e : choix du test}{40}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Impl\'ementation Python}{40}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Exercices}{41}{section.7.8}%
+\contentsline {chapter}{\numberline {8}R\'egression Lin\'eaire Simple}{43}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Exemple motivant}{43}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Le mod\`ele}{43}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Estimation par moindres carr\'es ordinaires (MCO)}{44}{section.8.3}%
+\contentsline {section}{\numberline {8.4}D\'ecomposition de la variance}{44}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Inf\'erence sous normalit\'e}{45}{section.8.5}%
+\contentsline {subsection}{\numberline {8.5.1}Pr\'ediction}{45}{subsection.8.5.1}%
+\contentsline {section}{\numberline {8.6}Diagnostic des r\'esidus}{45}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Impl\'ementation Python}{46}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercices}{47}{section.8.8}%
+\contentsline {chapter}{\numberline {9}R\'egression Lin\'eaire Multiple et ANOVA}{49}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Exemple motivant}{49}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Le mod\`ele matriciel}{49}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Estimation MCO}{50}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Inf\'erence}{50}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Test individuel}{50}{subsection.9.4.1}%
+\contentsline {subsection}{\numberline {9.4.2}Test global de Fisher}{50}{subsection.9.4.2}%
+\contentsline {subsection}{\numberline {9.4.3}Test de sous-mod\`ele}{50}{subsection.9.4.3}%
+\contentsline {section}{\numberline {9.5}ANOVA \`a un facteur}{51}{section.9.5}%
+\contentsline {subsection}{\numberline {9.5.1}Comparaisons multiples}{51}{subsection.9.5.1}%
+\contentsline {section}{\numberline {9.6}Impl\'ementation Python}{51}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercices}{53}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Introduction \`a la Statistique Bay\'esienne}{55}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Exemple motivant}{55}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Le paradigme bay\'esien}{55}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Choix de la loi a priori}{56}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Exemples fondamentaux}{56}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Estimateurs bay\'esiens}{57}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Impl\'ementation Python}{57}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercices}{59}{section.10.7}%
+\contentsline {chapter}{\numberline {11}M\'ethodes Non-Param\'etriques}{61}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Exemple motivant}{61}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Pourquoi le non param\'etrique ?}{61}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Test des signes}{62}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Test de Wilcoxon pour un \'echantillon (rangs sign\'es)}{62}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Test de Mann--Whitney / Wilcoxon pour deux \'echantillons}{62}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Test de Kruskal--Wallis}{63}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Test de Kolmogorov--Smirnov}{63}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Test du $\chi ^2$ d'ad\'equation}{63}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Estimation non param\'etrique de la densit\'e}{63}{section.11.9}%
+\contentsline {section}{\numberline {11.10}Corr\'elation de Spearman}{64}{section.11.10}%
+\contentsline {section}{\numberline {11.11}Impl\'ementation Python}{64}{section.11.11}%
+\contentsline {section}{\numberline {11.12}Exercices}{65}{section.11.12}%
+\contentsline {chapter}{Formulaire r\'ecapitulatif}{67}{appendix*.4}%
+\contentsline {section}{\numberline {.1}Lois de probabilit\'e usuelles}{67}{section.Alph0.1}%
+\contentsline {section}{\numberline {.2}Formules d'estimation}{67}{section.Alph0.2}%
+\contentsline {section}{\numberline {.3}Intervalles de confiance}{67}{section.Alph0.3}%
+\contentsline {section}{\numberline {.4}Statistiques de test}{68}{section.Alph0.4}%
+\contentsline {chapter}{Tables statistiques}{69}{appendix*.5}%

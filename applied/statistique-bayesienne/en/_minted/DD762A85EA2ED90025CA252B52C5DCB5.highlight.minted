@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.stats}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{beta}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{prob\PYGZus{}superiority}\PYG{p}{(}\PYG{n}{s\PYGZus{}T}\PYG{p}{,} \PYG{n}{n\PYGZus{}T}\PYG{p}{,} \PYG{n}{s\PYGZus{}C}\PYG{p}{,} \PYG{n}{n\PYGZus{}C}\PYG{p}{,} \PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{100000}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}P(theta\PYGZus{}T \PYGZgt{} theta\PYGZus{}C | data) via Monte Carlo.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{theta\PYGZus{}T} \PYG{o}{=} \PYG{n}{beta}\PYG{o}{.}\PYG{n}{rvs}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{+} \PYG{n}{s\PYGZus{}T}\PYG{p}{,} \PYG{l+m+mi}{1} \PYG{o}{+} \PYG{n}{n\PYGZus{}T} \PYG{o}{\PYGZhy{}} \PYG{n}{s\PYGZus{}T}\PYG{p}{,} \PYG{n}{size}\PYG{o}{=}\PYG{n}{n\PYGZus{}samples}\PYG{p}{)}
+    \PYG{n}{theta\PYGZus{}C} \PYG{o}{=} \PYG{n}{beta}\PYG{o}{.}\PYG{n}{rvs}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{+} \PYG{n}{s\PYGZus{}C}\PYG{p}{,} \PYG{l+m+mi}{1} \PYG{o}{+} \PYG{n}{n\PYGZus{}C} \PYG{o}{\PYGZhy{}} \PYG{n}{s\PYGZus{}C}\PYG{p}{,} \PYG{n}{size}\PYG{o}{=}\PYG{n}{n\PYGZus{}samples}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{theta\PYGZus{}T} \PYG{o}{\PYGZgt{}} \PYG{n}{theta\PYGZus{}C}\PYG{p}{)}
+\end{MintedVerbatim}

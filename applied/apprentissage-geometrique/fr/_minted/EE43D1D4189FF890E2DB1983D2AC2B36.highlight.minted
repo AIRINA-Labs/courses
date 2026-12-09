@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{functional\PYGZus{}map}\PYG{p}{(}\PYG{n}{phi\PYGZus{}1}\PYG{p}{,} \PYG{n}{phi\PYGZus{}2}\PYG{p}{,} \PYG{n}{descriptors\PYGZus{}1}\PYG{p}{,} \PYG{n}{descriptors\PYGZus{}2}\PYG{p}{,} \PYG{n}{k}\PYG{o}{=}\PYG{l+m+mi}{30}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Calcul d\PYGZsq{}une carte fonctionnelle.}
+
+\PYG{l+s+sd}{    Args:}
+\PYG{l+s+sd}{        phi\PYGZus{}1, phi\PYGZus{}2: (N, k) fonctions propres tronquees}
+\PYG{l+s+sd}{        descriptors\PYGZus{}1, descriptors\PYGZus{}2: (N, d) descripteurs (HKS, etc.)}
+\PYG{l+s+sd}{        k: nombre de fonctions propres}
+\PYG{l+s+sd}{    Returns:}
+\PYG{l+s+sd}{        C: (k, k) matrice de carte fonctionnelle}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{c+c1}{\PYGZsh{} Projection des descripteurs dans la base spectrale}
+    \PYG{n}{A1} \PYG{o}{=} \PYG{n}{phi\PYGZus{}1}\PYG{p}{[:,} \PYG{p}{:}\PYG{n}{k}\PYG{p}{]}\PYG{o}{.}\PYG{n}{T} \PYG{o}{@} \PYG{n}{descriptors\PYGZus{}1}  \PYG{c+c1}{\PYGZsh{} (k, d)}
+    \PYG{n}{A2} \PYG{o}{=} \PYG{n}{phi\PYGZus{}2}\PYG{p}{[:,} \PYG{p}{:}\PYG{n}{k}\PYG{p}{]}\PYG{o}{.}\PYG{n}{T} \PYG{o}{@} \PYG{n}{descriptors\PYGZus{}2}  \PYG{c+c1}{\PYGZsh{} (k, d)}
+
+    \PYG{c+c1}{\PYGZsh{} Resolution au sens des moindres carres : C * A1 = A2}
+    \PYG{n}{C}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{lstsq}\PYG{p}{(}\PYG{n}{A1}\PYG{o}{.}\PYG{n}{T}\PYG{p}{,} \PYG{n}{A2}\PYG{o}{.}\PYG{n}{T}\PYG{p}{)}
+    \PYG{n}{C} \PYG{o}{=} \PYG{n}{C}\PYG{o}{.}\PYG{n}{T}  \PYG{c+c1}{\PYGZsh{} (k, k)}
+    \PYG{k}{return} \PYG{n}{C}
+
+\PYG{c+c1}{\PYGZsh{} Exemple}
+\PYG{n}{N} \PYG{o}{=} \PYG{l+m+mi}{1000}  \PYG{c+c1}{\PYGZsh{} nombre de sommets}
+\PYG{n}{k} \PYG{o}{=} \PYG{l+m+mi}{30}    \PYG{c+c1}{\PYGZsh{} taille de la base}
+\PYG{n}{phi\PYGZus{}1} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{N}\PYG{p}{,} \PYG{n}{k}\PYG{p}{)}
+\PYG{n}{phi\PYGZus{}2} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{N}\PYG{p}{,} \PYG{n}{k}\PYG{p}{)}
+\PYG{n}{desc\PYGZus{}1} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{N}\PYG{p}{,} \PYG{l+m+mi}{16}\PYG{p}{)}
+\PYG{n}{desc\PYGZus{}2} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{N}\PYG{p}{,} \PYG{l+m+mi}{16}\PYG{p}{)}
+\PYG{n}{C} \PYG{o}{=} \PYG{n}{functional\PYGZus{}map}\PYG{p}{(}\PYG{n}{phi\PYGZus{}1}\PYG{p}{,} \PYG{n}{phi\PYGZus{}2}\PYG{p}{,} \PYG{n}{desc\PYGZus{}1}\PYG{p}{,} \PYG{n}{desc\PYGZus{}2}\PYG{p}{,} \PYG{n}{k}\PYG{o}{=}\PYG{n}{k}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Carte fonctionnelle: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{C}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} (30, 30)}
+\end{MintedVerbatim}

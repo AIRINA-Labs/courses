@@ -1,0 +1,59 @@
+\begin{theindex}
+
+  \item A/B testing, \hyperpage{80}
+
+  \indexspace
+
+  \item Bayesian clinical trial, \hyperpage{79}
+  \item Bayesian neural network, \hyperpage{81}
+  \item Bayesian optimization, \hyperpage{80}
+
+  \indexspace
+
+  \item CAVI, \hyperpage{69}
+  \item Chinese restaurant process, \hyperpage{74}
+
+  \indexspace
+
+  \item Dirichlet process, \hyperpage{73}
+  \item DP-GMM, \hyperpage{75}
+
+  \indexspace
+
+  \item ELBO, \hyperpage{68}
+  \item expected loss, \hyperpage{80}
+
+  \indexspace
+
+  \item Gaussian process, \hyperpage{76}
+
+  \indexspace
+
+  \item hierarchical model, \hyperpage{82}
+
+  \indexspace
+
+  \item Indian buffet process, \hyperpage{76}
+
+  \indexspace
+
+  \item KL divergence, \hyperpage{68}
+
+  \indexspace
+
+  \item mean-field, \hyperpage{68}
+
+  \indexspace
+
+  \item Pitman--Yor process, \hyperpage{76}
+
+  \indexspace
+
+  \item reparameterization, \hyperpage{70}
+
+  \indexspace
+
+  \item stick-breaking, \hyperpage{74}
+  \item SVI, \hyperpage{69}
+
+\end{theindex}

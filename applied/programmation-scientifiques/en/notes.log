@@ -1,0 +1,2289 @@
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.2.26)  8 DEC 2026 14:01
+entering extended mode
+ \write18 enabled.
+ %&-line parsing enabled.
+**./notes.tex
+(notes.tex
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-29>
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\book.cls
+Document Class: book 2025/01/22 v1.4n Standard LaTeX document class
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\bk12.clo
+File: bk12.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
+)
+\c@part=\count271
+\c@chapter=\count272
+\c@section=\count273
+\c@subsection=\count274
+\c@subsubsection=\count275
+\c@paragraph=\count276
+\c@subparagraph=\count277
+\c@figure=\count278
+\c@table=\count279
+\abovecaptionskip=\skip49
+\belowcaptionskip=\skip50
+\bibindent=\dimen148
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.sty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xparse
+.sty (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+Package: expl3 2025-12-29 L3 programming layer (loader) 
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-xete
+x.def
+File: l3backend-xetex.def 2025-10-09 L3 backend support: XeTeX
+\g__graphics_track_int=\count280
+\g__pdfannot_backend_int=\count281
+\g__pdfannot_backend_link_int=\count282
+))
+Package: xparse 2025-10-09 L3 Experimental document command parser
+)
+Package: fontspec 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTeX
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec-xetex.
+sty
+Package: fontspec-xetex 2025/09/29 v2.9g Font selection for XeLaTeX and LuaLaTe
+X
+\l__fontspec_script_int=\count283
+\l__fontspec_language_int=\count284
+\l__fontspec_strnum_int=\count285
+\l__fontspec_tmp_int=\count286
+\l__fontspec_tmpa_int=\count287
+\l__fontspec_tmpb_int=\count288
+\l__fontspec_tmpc_int=\count289
+\l__fontspec_em_int=\count290
+\l__fontspec_emdef_int=\count291
+\l__fontspec_strong_int=\count292
+\l__fontspec_strongdef_int=\count293
+\l__fontspec_tmpa_dim=\dimen149
+\l__fontspec_tmpb_dim=\dimen150
+\l__fontspec_tmpc_dim=\dimen151
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/fontspec\fontspec.cfg)))
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\polyglossia.
+sty
+Package: polyglossia 2025/12/01 v2.9 Modern multilingual typesetting with XeLaT
+eX and LuaLaTeX
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
+\etb@tempcnta=\count294
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+Package: iftex 2024/12/12 v1.0g TeX engine tests
+)
+\l_xpg_alias_keyvals_int=\count295
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-latex.
+ldf
+File: gloss-latex.ldf polyglossia: module for default language
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/polyglossia\gloss-englis
+h.ldf
+File: gloss-english.ldf polyglossia: module for English
+)
+
+Package polyglossia Info: Default language is english
+
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+Package: geometry 2020/01/02 v5.9 Page Geometry
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
+\KV@toks@=\toks17
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
+)
+\Gm@cnth=\count296
+\Gm@cntv=\count297
+\c@Gm@tempcnt=\count298
+\Gm@bindingoffset=\dimen152
+\Gm@wd@mp=\dimen153
+\Gm@odd@mp=\dimen154
+\Gm@even@mp=\dimen155
+\Gm@layoutwidth=\dimen156
+\Gm@layoutheight=\dimen157
+\Gm@layouthoffset=\dimen158
+\Gm@layoutvoffset=\dimen159
+\Gm@dimlist=\toks18
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/fancyhdr\fancyhdr.sty
+Package: fancyhdr 2025/02/07 v5.2 Extensive control of page headers and footers
+
+\f@nch@headwidth=\skip51
+\f@nch@offset@elh=\skip52
+\f@nch@offset@erh=\skip53
+\f@nch@offset@olh=\skip54
+\f@nch@offset@orh=\skip55
+\f@nch@offset@elf=\skip56
+\f@nch@offset@erf=\skip57
+\f@nch@offset@olf=\skip58
+\f@nch@offset@orf=\skip59
+\f@nch@height=\skip60
+\f@nch@footalignment=\skip61
+\f@nch@widthL=\skip62
+\f@nch@widthC=\skip63
+\f@nch@widthR=\skip64
+\@temptokenb=\toks19
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+Package: amsmath 2025/07/09 v2.17z AMS math features
+\@mathmargin=\skip65
+
+For additional information on amsmath, use the `?' option.
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+Package: amstext 2024/11/17 v2.01 AMS text
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+File: amsgen.sty 1999/11/30 v2.0 generic functions
+\@emptytoks=\toks20
+\ex@=\dimen160
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+Package: amsbsy 1999/11/29 v1.2d Bold Symbols
+\pmbraise@=\dimen161
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+Package: amsopn 2022/04/08 v2.04 operator names
+)
+\inf@bad=\count299
+LaTeX Info: Redefining \frac on input line 233.
+\uproot@=\count300
+\leftroot@=\count301
+LaTeX Info: Redefining \overline on input line 398.
+LaTeX Info: Redefining \colon on input line 409.
+\classnum@=\count302
+\DOTSCASE@=\count303
+LaTeX Info: Redefining \ldots on input line 495.
+LaTeX Info: Redefining \dots on input line 498.
+LaTeX Info: Redefining \cdots on input line 619.
+\Mathstrutbox@=\box53
+\strutbox@=\box54
+LaTeX Info: Redefining \big on input line 721.
+LaTeX Info: Redefining \Big on input line 722.
+LaTeX Info: Redefining \bigg on input line 723.
+LaTeX Info: Redefining \Bigg on input line 724.
+\big@size=\dimen162
+LaTeX Font Info:    Redeclaring font encoding OML on input line 742.
+LaTeX Font Info:    Redeclaring font encoding OMS on input line 743.
+\macc@depth=\count304
+LaTeX Info: Redefining \bmod on input line 904.
+LaTeX Info: Redefining \pmod on input line 909.
+LaTeX Info: Redefining \smash on input line 939.
+LaTeX Info: Redefining \relbar on input line 969.
+LaTeX Info: Redefining \Relbar on input line 970.
+\c@MaxMatrixCols=\count305
+\dotsspace@=\muskip17
+\c@parentequation=\count306
+\dspbrk@lvl=\count307
+\tag@help=\toks21
+\row@=\count308
+\column@=\count309
+\maxfields@=\count310
+\andhelp@=\toks22
+\eqnshift@=\dimen163
+\alignsep@=\dimen164
+\tagshift@=\dimen165
+\tagwidth@=\dimen166
+\totwidth@=\dimen167
+\lineht@=\dimen168
+\@envbody=\toks23
+\multlinegap=\skip66
+\multlinetaggap=\skip67
+\mathdisplay@stack=\toks24
+LaTeX Info: Redefining \[ on input line 2950.
+LaTeX Info: Redefining \] on input line 2951.
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+Package: amssymb 2013/01/14 v3.01 AMS font symbols
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
+\symAMSa=\mathgroup4
+\symAMSb=\mathgroup5
+LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
+LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
+(Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
+Package: amsthm 2020/05/29 v2.20.6
+\thm@style=\toks25
+\thm@bodyfont=\toks26
+\thm@headfont=\toks27
+\thm@notefont=\toks28
+\thm@headpunct=\toks29
+\thm@preskip=\skip68
+\thm@postskip=\skip69
+\thm@headsep=\skip70
+\dth@everypar=\toks30
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/mathtools\mathtools.sty
+Package: mathtools 2024/10/04 v1.31 mathematical typesetting tools
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
+\calc@Acount=\count311
+\calc@Bcount=\count312
+\calc@Adimen=\dimen169
+\calc@Bdimen=\dimen170
+\calc@Askip=\skip71
+\calc@Bskip=\skip72
+LaTeX Info: Redefining \setlength on input line 86.
+LaTeX Info: Redefining \addtolength on input line 87.
+\calc@Ccount=\count313
+\calc@Cskip=\skip73
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/mathtools\mhsetup.sty
+Package: mhsetup 2021/03/18 v1.4 programming setup (MH)
+)
+\g_MT_multlinerow_int=\count314
+\l_MT_multwidth_dim=\dimen171
+\origjot=\skip74
+\l_MT_shortvdotswithinadjustabove_dim=\dimen172
+\l_MT_shortvdotswithinadjustbelow_dim=\dimen173
+\l_MT_above_intertext_sep=\dimen174
+\l_MT_below_intertext_sep=\dimen175
+\l_MT_above_shortintertext_sep=\dimen176
+\l_MT_below_shortintertext_sep=\dimen177
+\xmathstrut@box=\box55
+\xmathstrut@dim=\dimen178
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\bm.sty
+Package: bm 2025/10/21 v1.2g Bold Symbol Support (DPC/FMi)
+\symboldoperators=\mathgroup6
+\symboldletters=\mathgroup7
+\symboldsymbols=\mathgroup8
+Package bm Info: No bold for \OMX/cmex/m/n, using \pmb.
+Package bm Info: No bold for \U/msa/m/n, using \pmb.
+Package bm Info: No bold for \U/msb/m/n, using \pmb.
+LaTeX Font Info:    Redeclaring math alphabet \mathbf on input line 149.
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.s
+ty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.sty
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-
+common.tex
+\pgfutil@everybye=\toks31
+\pgfutil@tempdima=\dimen179
+\pgfutil@tempdimb=\dimen180
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil-
+latex.def
+\pgfutil@abb=\box56
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.c
+ode.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
+))
+Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.s
+ty (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.cf
+g
+File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
+)
+Package graphics Info: Driver file: xetex.def on input line 106.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\xetex.def
+File: xetex.def 2025/11/01 v5.0p Graphics/color driver for xetex
+))
+\Gin@req@height=\dimen181
+\Gin@req@width=\dimen182
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.s
+ty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+.code.tex
+Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.
+code.tex
+\pgfkeys@pathtoks=\toks32
+\pgfkeys@temptoks=\toks33
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeysl
+ibraryfiltered.code.tex
+\pgfkeys@tmptoks=\toks34
+))
+\pgf@x=\dimen183
+\pgf@y=\dimen184
+\pgf@xa=\dimen185
+\pgf@ya=\dimen186
+\pgf@xb=\dimen187
+\pgf@yb=\dimen188
+\pgf@xc=\dimen189
+\pgf@yc=\dimen190
+\pgf@xd=\dimen191
+\pgf@yd=\dimen192
+\w@pgf@writea=\write3
+\r@pgf@reada=\read2
+\c@pgf@counta=\count315
+\c@pgf@countb=\count316
+\c@pgf@countc=\count317
+\c@pgf@countd=\count318
+\t@pgf@toka=\toks35
+\t@pgf@tokb=\toks36
+\t@pgf@tokc=\toks37
+\pgf@sys@id@count=\count319
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.cf
+g
+File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
+)
+Driver file for pgf: pgfsys-xetex.def
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+-xetex.def
+File: pgfsys-xetex.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+-dvipdfmx.def
+File: pgfsys-dvipdfmx.def 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+-common-pdf.def
+File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
+)
+\pgfsys@objnum=\count320
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+softpath.code.tex
+File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfsyssoftpath@smallbuffer@items=\count321
+\pgfsyssoftpath@bigbuffer@items=\count322
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsys
+protocol.code.tex
+File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+File: color.cfg 2016/01/02 v1.6 sample color configuration
+)
+Package xcolor Info: Driver file: xetex.def on input line 274.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
+Package xcolor Info: Model `RGB' extended on input line 1365.
+Package xcolor Info: Model `HTML' substituted by `rgb' on input line 1367.
+Package xcolor Info: Model `Hsb' substituted by `hsb' on input line 1368.
+Package xcolor Info: Model `tHsb' substituted by `hsb' on input line 1369.
+Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
+Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
+Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+.code.tex
+Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.
+tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.c
+ode.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparser
+.code.tex
+\pgfmath@dimen=\dimen193
+\pgfmath@count=\count323
+\pgfmath@box=\box57
+\pgfmath@toks=\toks38
+\pgfmath@stack@operand=\toks39
+\pgfmath@stack@operation=\toks40
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.basic.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.trigonometric.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.random.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.comparison.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.base.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.round.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.misc.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfuncti
+ons.integerarithmetics.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.c
+ode.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat.
+code.tex
+\c@pgfmathroundto@lastzeros=\count324
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.t
+ex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+points.code.tex
+File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@picminx=\dimen194
+\pgf@picmaxx=\dimen195
+\pgf@picminy=\dimen196
+\pgf@picmaxy=\dimen197
+\pgf@pathminx=\dimen198
+\pgf@pathmaxx=\dimen199
+\pgf@pathminy=\dimen256
+\pgf@pathmaxy=\dimen257
+\pgf@xx=\dimen258
+\pgf@xy=\dimen259
+\pgf@yx=\dimen260
+\pgf@yy=\dimen261
+\pgf@zx=\dimen262
+\pgf@zy=\dimen263
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathconstruct.code.tex
+File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@path@lastx=\dimen264
+\pgf@path@lasty=\dimen265
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathusage.code.tex
+File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@shorten@end@additional=\dimen266
+\pgf@shorten@start@additional=\dimen267
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+scopes.code.tex
+File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfpic=\box58
+\pgf@hbox=\box59
+\pgf@layerbox@main=\box60
+\pgf@picture@serial@count=\count325
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+graphicstate.code.tex
+File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgflinewidth=\dimen268
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+transformations.code.tex
+File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@pt@x=\dimen269
+\pgf@pt@y=\dimen270
+\pgf@pt@temp=\dimen271
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+quick.code.tex
+File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+objects.code.tex
+File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+pathprocessing.code.tex
+File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+arrows.code.tex
+File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowsep=\dimen272
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+shade.code.tex
+File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@max=\dimen273
+\pgf@sys@shading@range@num=\count326
+\pgf@shadingcount=\count327
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+image.code.tex
+File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+external.code.tex
+File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfexternal@startupbox=\box61
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+layers.code.tex
+File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+transparency.code.tex
+File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+patterns.code.tex
+File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcore
+rdf.code.tex
+File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodules
+hapes.code.tex
+File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodeparttextbox=\box62
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulep
+lot.code.tex
+File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcom
+p-version-0-65.sty
+Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@nodesepstart=\dimen274
+\pgf@nodesepend=\dimen275
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfcom
+p-version-1-18.sty
+Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.sty
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.st
+y
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys.
+code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code.
+tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.c
+ode.tex
+Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
+\pgffor@iter=\dimen276
+\pgffor@skip=\dimen277
+\pgffor@stack=\toks41
+\pgffor@toks=\toks42
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+\tikz.code.tex
+Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryplothandlers.code.tex
+File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@plot@mark@count=\count328
+\pgfplotmarksize=\dimen278
+)
+\tikz@lastx=\dimen279
+\tikz@lasty=\dimen280
+\tikz@lastxsaved=\dimen281
+\tikz@lastysaved=\dimen282
+\tikz@lastmovetox=\dimen283
+\tikz@lastmovetoy=\dimen284
+\tikzleveldistance=\dimen285
+\tikzsiblingdistance=\dimen286
+\tikz@figbox=\box63
+\tikz@figbox@bg=\box64
+\tikz@tempbox=\box65
+\tikz@tempbox@bg=\box66
+\tikztreelevel=\count329
+\tikznumberofchildren=\count330
+\tikznumberofcurrentchild=\count331
+\tikz@fig@count=\count332
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodulem
+atrix.code.tex
+File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfmatrixcurrentrow=\count333
+\pgfmatrixcurrentcolumn=\count334
+\pgf@matrix@numberofcolumns=\count335
+)
+\tikz@expandcount=\count336
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarytopaths.code.tex
+File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.revi
+sion.tex)
+Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.code
+.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscore.
+code.tex
+\t@pgfplots@toka=\toks43
+\t@pgfplots@tokb=\toks44
+\t@pgfplots@tokc=\toks45
+\pgfplots@tmpa=\dimen287
+\c@pgfplots@coordindex=\count337
+\c@pgfplots@scanlineindex=\count338
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfplotss
+ysgeneric.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfplots
+library.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompati
+b\pgfplotsoldpgfsupp_loader.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryfpu.code.tex)
+Package pgfplots: loading complementary utilities for your pgf version...
+\t@pgf@toka=\toks46
+\t@pgf@tokb=\toks47
+\t@pgf@tokc=\toks48
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompati
+b\pgfplotsoldpgfsupp_pgfutil-common-lists.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+util.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsliststructure.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsliststructureext.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsarray.code.tex
+\c@pgfplotsarray@tmp=\count339
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsmatrix.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\pgfp
+lotstableshared.code.tex
+\c@pgfplotstable@counta=\count340
+\t@pgfplotstable@a=\toks49
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructure
+\pgfplotsdeque.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+binary.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+binary.data.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+util.verb.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgflibra
+rypgfplots.surfshading.code.tex
+\c@pgfplotslibrarysurf@no=\count341
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibrar
+ypgfplots.surfshading.pgfsys-xetex.def
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibrar
+ypgfplots.surfshading.pgfsys-dvipdfmx.def
+\c@pgfplotslibrarysurf@streamlen=\count342
+))))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+colormap.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplots
+color.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstack
+edplots.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsploth
+andlers.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshp
+lothandler.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmeshp
+lotimage.code.tex)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.scal
+ing.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoord
+processing.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.erro
+rbars.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.mark
+ers.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsticks
+.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.path
+s.code.tex)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarydecorations.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmoduled
+ecorations.code.tex
+\pgfdecoratedcompleteddistance=\dimen288
+\pgfdecoratedremainingdistance=\dimen289
+\pgfdecoratedinputsegmentcompleteddistance=\dimen290
+\pgfdecoratedinputsegmentremainingdistance=\dimen291
+\pgf@decorate@distancetomove=\dimen292
+\pgf@decorate@repeatstate=\count343
+\pgfdecorationsegmentamplitude=\dimen293
+\pgfdecorationsegmentlength=\dimen294
+)
+\tikz@lib@dec@box=\box67
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarydecorations.pathmorphing.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorati
+ons\pgflibrarydecorations.pathmorphing.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarydecorations.pathreplacing.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorati
+ons\pgflibrarydecorations.pathreplacing.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlibr
+arypgfplots.contourlua.code.tex)
+\pgfplots@numplots=\count344
+\pgfplots@xmin@reg=\dimen295
+\pgfplots@xmax@reg=\dimen296
+\pgfplots@ymin@reg=\dimen297
+\pgfplots@ymax@reg=\dimen298
+\pgfplots@zmin@reg=\dimen299
+\pgfplots@zmax@reg=\dimen300
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryplotmarks.code.tex
+File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryplotmarks.code.tex
+File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarypatterns.code.tex
+File: tikzlibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+rypatterns.code.tex
+File: pgflibrarypatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibra
+ryarrows.meta.code.tex
+File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfarrowinset=\dimen301
+\pgfarrowlength=\dimen302
+\pgfarrowwidth=\dimen303
+\pgfarrowlinewidth=\dimen304
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarycalc.code.tex
+File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarypositioning.code.tex
+File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryshapes.code.tex
+File: tikzlibraryshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryshapes.geometric.code.tex
+File: tikzlibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\p
+gflibraryshapes.geometric.code.tex
+File: pgflibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryshapes.misc.code.tex
+File: tikzlibraryshapes.misc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\p
+gflibraryshapes.misc.code.tex
+File: pgflibraryshapes.misc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryshapes.symbols.code.tex
+File: tikzlibraryshapes.symbols.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\p
+gflibraryshapes.symbols.code.tex
+File: pgflibraryshapes.symbols.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryshapes.arrows.code.tex
+File: tikzlibraryshapes.arrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\p
+gflibraryshapes.arrows.code.tex
+File: pgflibraryshapes.arrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryshapes.callouts.code.tex
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\p
+gflibraryshapes.callouts.code.tex))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryshapes.multipart.code.tex
+File: tikzlibraryshapes.multipart.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\p
+gflibraryshapes.multipart.code.tex
+File: pgflibraryshapes.multipart.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgfnodepartlowerbox=\box68
+\pgfnodeparttwobox=\box69
+\pgfnodepartthreebox=\box70
+\pgfnodepartfourbox=\box71
+\pgfnodeparttwentybox=\box72
+\pgfnodepartnineteenbox=\box73
+\pgfnodeparteighteenbox=\box74
+\pgfnodepartseventeenbox=\box75
+\pgfnodepartsixteenbox=\box76
+\pgfnodepartfifteenbox=\box77
+\pgfnodepartfourteenbox=\box78
+\pgfnodepartthirteenbox=\box79
+\pgfnodeparttwelvebox=\box80
+\pgfnodepartelevenbox=\box81
+\pgfnodeparttenbox=\box82
+\pgfnodepartninebox=\box83
+\pgfnodeparteightbox=\box84
+\pgfnodepartsevenbox=\box85
+\pgfnodepartsixbox=\box86
+\pgfnodepartfivebox=\box87
+)))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibraryfit.code.tex
+File: tikzlibraryfit.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tikz
+/libraries\tikzlibrarybackgrounds.code.tex
+File: tikzlibrarybackgrounds.code.tex 2025-08-29 v3.1.11a (3.1.11a)
+\pgf@layerbox@background=\box88
+\pgf@layerboxsaved@background=\box89
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/minted\minted.sty
+Package: minted 2025/05/14 v3.7.0 Yet another Pygments shim for LaTeX
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/catchfile\catchfile.st
+y
+Package: catchfile 2019/12/09 v1.8 Catch the contents of a file (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.st
+y
+Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/etexcmds\etexcmds.sty
+Package: etexcmds 2019/12/15 v1.7 Avoid name clashes with e-TeX commands (HO)
+)) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/fvextra\fvextra.sty
+Package: fvextra 2025/05/29 v1.13.2 fvextra - extensions and patches for fancyv
+rb
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/fancyvrb\fancyvrb.sty
+Package: fancyvrb 2025/07/28 4.6 verbatim text (tvz,hv)
+\FV@CodeLineNo=\count345
+\FV@InFile=\read3
+\FV@TabBox=\box90
+\c@FancyVerbLine=\count346
+\FV@StepNumber=\count347
+\FV@OutFile=\write4
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds.
+sty
+Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
+)
+Package pdftexcmds Info: \pdf@primitive is available.
+Package pdftexcmds Info: \pdf@ifprimitive is available.
+Package pdftexcmds Info: \pdfdraftmode not found.
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/upquote\upquote.sty
+Package: upquote 2012/04/19 v1.3 upright-quote and grave-accent glyphs in verba
+tim
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
+Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/lineno\lineno.sty
+Package: lineno 2025/05/13 line numbers on paragraphs v5.5
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
+))
+\linenopenalty=\count348
+\output=\toks50
+\linenoprevgraf=\count349
+\linenumbersep=\dimen305
+\linenumberwidth=\dimen306
+\c@linenumber=\count350
+\c@pagewiselinenumber=\count351
+\c@LN@truepage=\count352
+\c@internallinenumber=\count353
+\c@internallinenumbers=\count354
+\quotelinenumbersep=\dimen307
+\bframerule=\dimen308
+\bframesep=\dimen309
+\bframebox=\box91
+\@LN@amsmath@ams@eqpen=\count355
+)
+\c@FancyVerbWriteLine=\count356
+\c@FancyVerbBufferLine=\count357
+\c@FV@TrueTabGroupLevel=\count358
+\c@FV@TrueTabCounter=\count359
+\FV@TabBox@Group=\box92
+\FV@bgcolorstructbox=\box93
+\FV@TmpLength=\skip75
+\c@FV@HighlightLinesStart=\count360
+\c@FV@HighlightLinesStop=\count361
+\FV@LoopCount=\count362
+\FV@NCharsBox=\box94
+\FV@BreakIndent=\dimen310
+\FV@BreakIndentNChars=\count363
+\FV@BreakSymbolSepLeft=\dimen311
+\FV@BreakSymbolSepLeftNChars=\count364
+\FV@BreakSymbolSepRight=\dimen312
+\FV@BreakSymbolSepRightNChars=\count365
+\FV@BreakSymbolIndentLeft=\dimen313
+\FV@BreakSymbolIndentLeftNChars=\count366
+\FV@BreakSymbolIndentRight=\dimen314
+\FV@BreakSymbolIndentRightNChars=\count367
+\c@FancyVerbLineBreakLast=\count368
+\FV@LineBox=\box95
+\FV@LineIndentBox=\box96
+\c@FV@BreakBufferDepth=\count369
+\FV@LineWidth=\dimen315
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/latex2pydata\latex2pydat
+a.sty
+Package: latex2pydata 2025/03/26 v0.6.0 latex2pydata - write data to file in Py
+thon literal format
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pgfopts\pgfopts.sty
+Package: pgfopts 2014/07/10 v2.1a LaTeX package options with pgfkeys
+\pgfopts@list@add@a@toks=\toks51
+\pgfopts@list@add@b@toks=\toks52
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\shellesc.sty
+Package: shellesc 2023/07/08 v1.0d unified shell escape interface for LaTeX
+Package shellesc Info: Unrestricted shell escape enabled on input line 75.
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/float\float.sty
+Package: float 2001/11/08 v1.3d Float enhancements (AL)
+\c@float@type=\count370
+\float@exts=\toks53
+\float@box=\box97
+\@float@everytoks=\toks54
+\@floatcapt=\box98
+)
+\c@minted@FancyVerbLineTemp=\count371
+\@float@every@listing=\toks55
+\c@listing=\count372
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
+\heavyrulewidth=\dimen316
+\lightrulewidth=\dimen317
+\cmidrulewidth=\dimen318
+\belowrulesep=\dimen319
+\belowbottomsep=\dimen320
+\aboverulesep=\dimen321
+\abovetopsep=\dimen322
+\cmidrulesep=\dimen323
+\cmidrulekern=\dimen324
+\defaultaddspace=\dimen325
+\@cmidla=\count373
+\@cmidlb=\count374
+\@aboverulesep=\dimen326
+\@belowrulesep=\dimen327
+\@thisruleclass=\count375
+\@lastruleclass=\count376
+\@thisrulewidth=\dimen328
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
+\col@sep=\dimen329
+\ar@mcellbox=\box99
+\extrarowheight=\dimen330
+\NC@list=\toks56
+\extratabsurround=\skip76
+\backup@length=\skip77
+\ar@cellbox=\box100
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
+\multirow@colwidth=\skip78
+\multirow@cntb=\count377
+\multirow@dima=\skip79
+\bigstrutjot=\dimen331
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\longtable.sty
+Package: longtable 2025-10-13 v4.24 Multi-page Table package (DPC)
+\LTleft=\skip80
+\LTright=\skip81
+\LTpre=\skip82
+\LTpost=\skip83
+\LTchunksize=\count378
+\LTcapwidth=\dimen332
+\LT@head=\box101
+\LT@firsthead=\box102
+\LT@foot=\box103
+\LT@lastfoot=\box104
+\LT@gbox=\box105
+\LT@cols=\count379
+\LT@rows=\count380
+\c@LT@tables=\count381
+\c@LT@chunks=\count382
+\LT@p@ftn=\toks57
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/graphics\dvipsnam.def
+File: dvipsnam.def 2016/06/17 v3.0m Driver-dependent file (DPC,SPQR)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\svgnam.def
+File: svgnam.def 2024/09/29 v3.02 Predefined colors according to SVG 1.1 (UK)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcolorbox.sty
+Package: tcolorbox 2025/11/28 version 6.9.0 text color boxes
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tools\verbatim.sty
+Package: verbatim 2024-01-22 v1.5x LaTeX2e package for verbatim enhancements
+\every@verbatim=\toks58
+\verbatim@line=\toks59
+\verbatim@in@stream=\read4
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/environ\environ.sty
+Package: environ 2014/05/04 v0.3 A new way to define environments
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/trimspaces\trimspaces.st
+y
+Package: trimspaces 2009/09/17 v1.1 Trim spaces around a token list
+))
+\tcb@titlebox=\box106
+\tcb@upperbox=\box107
+\tcb@lowerbox=\box108
+\tcb@phantombox=\box109
+\c@tcbbreakpart=\count383
+\c@tcblayer=\count384
+\c@tcolorbox@number=\count385
+\l__tcobox_tmpa_box=\box110
+\l__tcobox_tmpa_dim=\dimen333
+\tcb@temp=\box111
+\tcb@temp=\box112
+\tcb@temp=\box113
+\tcb@temp=\box114
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbtheorems.co
+de.tex
+Library (tcolorbox): 'tcbtheorems.code.tex' version '6.9.0'
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbbreakable.c
+ode.tex
+Library (tcolorbox): 'tcbbreakable.code.tex' version '6.9.0'
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/pdfcol\pdfcol.sty
+Package: pdfcol 2022-09-21 v1.7 Handle new color stacks for pdfTeX (HO)
+Package pdfcol Info: Interface disabled because of missing PDF mode of pdfTeX.
+)
+Package pdfcol Info: pdfTeX's color stacks are not available.
+\tcb@testbox=\box115
+\tcb@totalupperbox=\box116
+\tcb@totallowerbox=\box117
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskins.code.
+tex
+Library (tcolorbox): 'tcbskins.code.tex' version '6.9.0'
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzfill.image.
+sty
+Package: tikzfill.image 2023/08/08 v1.0.1 Image filling library for TikZ
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzfill-common
+.sty
+Package: tikzfill-common 2023/08/08 v1.0.1 Auxiliary code for tikzfill
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tikzfill\tikzlibraryfill
+.image.code.tex
+File: tikzlibraryfill.image.code.tex 2023/08/08 v1.0.1 Image filling library
+\l__tikzfill_img_box=\box118
+))
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/tcolorbox\tcbskinsjigsaw
+.code.tex
+Library (tcolorbox): 'tcbskinsjigsaw.code.tex' version '6.9.0'
+)) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefinek
+eys.sty
+Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.st
+y
+Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
+) (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettitl
+estring.sty
+Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
+)
+\c@section@level=\count386
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.st
+y
+Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
+)
+)
+\@linkdim=\dimen334
+\Hy@linkcounter=\count387
+\Hy@pagecounter=\count388
+ (C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
+)
+\Hy@SavedSpaceFactor=\count389
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
+)
+Package hyperref Info: Hyper figures OFF on input line 4195.
+Package hyperref Info: Link nesting OFF on input line 4200.
+Package hyperref Info: Hyper index ON on input line 4203.
+Package hyperref Info: Plain pages OFF on input line 4210.
+Package hyperref Info: Backreferencing OFF on input line 4215.
+Package hyperref Info: Implicit mode ON; LaTeX internals redefined.
+Package hyperref Info: Bookmarks ON on input line 4462.
+\c@Hy@tempcnt=\count390
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+\Urlmuskip=\muskip18
+Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
+)
+LaTeX Info: Redefining \url on input line 4801.
+\XeTeXLinkMargin=\dimen335
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc.
+sty
+Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
+)
+))
+\Fld@menulength=\count391
+\Field@Width=\dimen336
+\Fld@charsize=\dimen337
+Package hyperref Info: Hyper figures OFF on input line 6078.
+Package hyperref Info: Link nesting OFF on input line 6083.
+Package hyperref Info: Hyper index ON on input line 6086.
+Package hyperref Info: backreferencing OFF on input line 6093.
+Package hyperref Info: Link coloring OFF on input line 6098.
+Package hyperref Info: Link coloring with OCG OFF on input line 6103.
+Package hyperref Info: PDF/A mode OFF on input line 6108.
+\Hy@abspage=\count392
+\c@Item=\count393
+\c@Hfootnote=\count394
+)
+Package hyperref Info: Driver (autodetected): hxetex.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hxetex.def
+File: hxetex.def 2025-07-12 v7.01o Hyperref driver for XeTeX
+\pdfm@box=\box119
+\c@Hy@AnnotLevel=\count395
+\HyField@AnnotCount=\count396
+\Fld@listcount=\count397
+\c@bookmark@seq@number=\count398
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfile
+check.sty
+Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniqueco
+unter.sty
+Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
+)
+Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
+84.
+)
+\Hy@SectionHShift=\skip84
+)
+Package hyperref Info: Option `colorlinks' set `true' on input line 46.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/natbib\natbib.sty
+Package: natbib 2010/09/13 8.31b (PWD, AO)
+\bibhang=\skip85
+\bibsep=\skip86
+LaTeX Info: Redefining \cite on input line 694.
+\c@NAT@ctr=\count399
+)
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/base\makeidx.sty
+Package: makeidx 2021/10/04 v1.0m Standard LaTeX package
+)
+\@indexfile=\write5
+\openout5 = `notes.idx'.
+
+
+Writing index file notes.idx
+\c@definition=\count400
+\c@exercise=\count401
+(notes.aux)
+\openout1 = `notes.aux'.
+
+LaTeX Font Info:    Checking defaults for OML/cmm/m/it on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for U/cmr/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 99.
+LaTeX Font Info:    ... okay on input line 99.
+
+Package fontspec Info: 
+(fontspec)             Adjusting the maths setup (use [no-math] to avoid
+(fontspec)             this).
+
+\symlegacymaths=\mathgroup9
+LaTeX Font Info:    Overwriting symbol font `legacymaths' in version `bold'
+(Font)                  OT1/cmr/m/n --> OT1/cmr/bx/n on input line 99.
+LaTeX Font Info:    Redeclaring math accent \acute on input line 99.
+LaTeX Font Info:    Redeclaring math accent \grave on input line 99.
+LaTeX Font Info:    Redeclaring math accent \ddot on input line 99.
+LaTeX Font Info:    Redeclaring math accent \tilde on input line 99.
+LaTeX Font Info:    Redeclaring math accent \bar on input line 99.
+LaTeX Font Info:    Redeclaring math accent \breve on input line 99.
+LaTeX Font Info:    Redeclaring math accent \check on input line 99.
+LaTeX Font Info:    Redeclaring math accent \hat on input line 99.
+LaTeX Font Info:    Redeclaring math accent \dot on input line 99.
+LaTeX Font Info:    Redeclaring math accent \mathring on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Gamma on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Delta on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Theta on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Lambda on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Xi on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Pi on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Sigma on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Upsilon on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Phi on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Psi on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \Omega on input line 99.
+LaTeX Font Info:    Redeclaring math symbol \mathdollar on input line 99.
+LaTeX Font Info:    Redeclaring symbol font `operators' on input line 99.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `normal' on input line 99.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  OT1/cmr/m/n --> TU/lmr/m/n on input line 99.
+LaTeX Font Info:    Encoding `OT1' has changed to `TU' for symbol font
+(Font)              `operators' in the math version `bold' on input line 99.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/m/n on input line 99.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
+(Font)                  TU/lmr/m/n --> TU/lmr/m/n on input line 99.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `normal'
+(Font)                  OT1/cmr/m/it --> TU/lmr/m/it on input line 99.
+LaTeX Font Info:    Overwriting math alphabet `\mathbf' in version `normal'
+(Font)                  OT1/cmr/bx/n --> TU/lmr/b/n on input line 99.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `normal'
+(Font)                  OT1/cmss/m/n --> TU/lmss/m/n on input line 99.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `normal'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/m/n on input line 99.
+LaTeX Font Info:    Overwriting symbol font `operators' in version `bold'
+(Font)                  TU/lmr/m/n --> TU/lmr/b/n on input line 99.
+LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
+(Font)                  OT1/cmr/bx/it --> TU/lmr/b/it on input line 99.
+LaTeX Font Info:    Overwriting math alphabet `\mathsf' in version `bold'
+(Font)                  OT1/cmss/bx/n --> TU/lmss/b/n on input line 99.
+LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
+(Font)                  OT1/cmtt/m/n --> TU/lmtt/b/n on input line 99.
+
+*geometry* driver: auto-detecting
+*geometry* detected driver: xetex
+*geometry* verbose mode - [ preamble ] result:
+* driver: xetex
+* paper: a4paper
+* layout: <same size as paper>
+* layoutoffset:(h,v)=(0.0pt,0.0pt)
+* modes: twoside 
+* h-part:(L,W,R)=(71.13188pt, 455.24411pt, 71.13188pt)
+* v-part:(T,H,B)=(71.13188pt, 702.78308pt, 71.13188pt)
+* \paperwidth=597.50787pt
+* \paperheight=845.04684pt
+* \textwidth=455.24411pt
+* \textheight=702.78308pt
+* \oddsidemargin=-1.1381pt
+* \evensidemargin=-1.1381pt
+* \topmargin=-33.0119pt
+* \headheight=14.5pt
+* \headsep=19.8738pt
+* \topskip=12.0pt
+* \footskip=30.0pt
+* \marginparwidth=88.0pt
+* \marginparsep=7.0pt
+* \columnsep=10.0pt
+* \skip\footins=10.8pt plus 4.0pt minus 2.0pt
+* \hoffset=0.0pt
+* \voffset=0.0pt
+* \mag=1000
+* \@twocolumnfalse
+* \@twosidetrue
+* \@mparswitchtrue
+* \@reversemarginfalse
+* (1in=72.27pt=25.4mm, 1cm=28.453pt)
+
+Package pgfplots notification 'compat/show suggested version=true': document ha
+s been generated with the most recent feature set (\pgfplotsset{compat=1.18}).
+
+Package hyperref Info: Link coloring ON on input line 99.
+(notes.out) (notes.out)
+\@outlinefile=\write6
+\openout6 = `notes.out'.
+
+ [1
+
+
+
+] [2
+
+] (notes.toc
+LaTeX Font Info:    Trying to load font information for U+msa on input line 4.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+File: umsa.fd 2013/01/14 v3.01 AMS symbols A
+)
+LaTeX Font Info:    Trying to load font information for U+msb on input line 4.
+
+(C:\Users\User\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+File: umsb.fd 2013/01/14 v3.01 AMS symbols B
+)
+[3]
+\pydata@fh@0=\write7
+\openout7 = `_4358B5009C67D0E31D7FBF1663FCD3BF.data.minted'.
+
+runsystem(latexminted config  --timestamp 20261208140143 4358B5009C67D0E31D7FBF
+1663FCD3BF)...executed.
+
+ (_4358B5009C67D0E31D7FBF1663FCD3BF.config.minted)
+runsystem(latexminted cleanconfig  --timestamp 20261208140143 4358B5009C67D0E31
+D7FBF1663FCD3BF)...executed.
+
+
+(_minted/default.style.minted)
+(_minted/390C2926E8FCCB87809971925FCAB875.highlight.minted
+LaTeX Font Info:    Font shape `TU/lmtt/bx/n' in size <10.95> not available
+(Font)              Font shape `TU/lmtt/b/n' tried instead on input line 3.
+)
+(_minted/1B17768AE8B8BB824660B17B81D1518A.highlight.minted)
+(_minted/6EBF709D7C635A36BDF174C15DC16E98.highlight.minted)
+(_minted/8F8518AE0DC084454E53973DF3148C5E.highlight.minted)
+(_minted/15676343BCAAE040D44846AABB1DEE9C.highlight.minted)
+(_minted/928C4FFFC8C8F578E741805A4EC881FC.highlight.minted)
+(_minted/CAE1D2010176CE07A3E1AC108B4D782D.highlight.minted)
+(_minted/EAE3A78D32B202AE1E7EAE628D52A688.highlight.minted) [4]
+(_minted/3AEBF57311C66D1AC508684A2F992A7C.highlight.minted)
+(_minted/74D2AAF9AD9C52950F6CEDE0AE938707.highlight.minted)
+(_minted/C23B824FF64FAD34F97A9EBA9C769B14.highlight.minted)
+(_minted/87290D5DBF97558D8B327EAEA291F48D.highlight.minted)
+(_minted/3EA4BDE4244BC55D2701384209027484.highlight.minted)
+(_minted/93B45210FEB8E36459315065DF493891.highlight.minted) [5]
+(_minted/8D3AD046F29A48610B68B86A7DD8CDB7.highlight.minted)
+(_minted/05EA567B156263B2416A5BF0555BC74A.highlight.minted)
+(_minted/AFBC8674B1AB003E3F337F0014058827.highlight.minted)
+(_minted/EFACD374A1393061F123AE384C44AECD.highlight.minted)
+(_minted/AC49142C3908C0DD04DE6D0EC8C02B82.highlight.minted)
+(_minted/9CA5BB54053B6A7E93DE588C785190A3.highlight.minted)
+(_minted/62D7AB75D3529EC6F0248EB526386A7B.highlight.minted)
+(_minted/92DD878C92E6B6143F406043AF7AAD61.highlight.minted)
+(_minted/8501A7F2BF901D5385A3CD1F245CFA6D.highlight.minted)
+(_minted/0925AB8A03E424C844E308EF43D6EACE.highlight.minted) [6]
+(_minted/AF99B63E44829938972B3B9DC5AE0420.highlight.minted))
+\tf@toc=\write8
+\openout8 = `notes.toc'.
+
+ [7] [8
+
+] [9]
+[10
+
+] (chapters/ch00_installation.tex
+(_minted/4567546DDFF8FE7DFE47261CB19A809D.highlight.minted) [1
+
+]
+(_minted/8C300E79442A6900F0CA06E06F4ACB56.highlight.minted)
+(_minted/E22AC5F3F1352E2C1D14AEA4F1B29285.highlight.minted) [2]
+(_minted/197D6535B3646E40D36C89770BF2CCED.highlight.minted)
+(_minted/5E90B569DDD1122EE010A5C4344C0787.highlight.minted) [3]
+Underfull \hbox (badness 7238) in paragraph at lines 155--156
+[]\TU/lmr/bx/n/12 Permission denied\TU/lmr/m/n/12 : on macOS/Linux, try \TU/lmt
+t/m/n/12 pip install --user
+ []
+
+) (chapters/ch01_introduction.tex [4]
+Chapter 1.
+
+Underfull \vbox (badness 1286) has occurred while \output is active []
+
+ [5
+
+]
+(_minted/65412C73649CDFD52949D1DFE19639D6.highlight.minted)
+(_minted/0EC9968C6FADEBB0894322343EDB8893.highlight.minted)
+(_minted/2256669D049F78B17BD88D278B87866B.highlight.minted) [6]
+(_minted/37A1CA9B34EB646444E5D57E30125921.highlight.minted)
+(_minted/D79BEC5CAA5F298990B620162B660DD2.highlight.minted)
+(_minted/26C60AA6CEDFD99965A3BDA91DDB23CC.highlight.minted)
+(_minted/6CE2835AAE559BADB951F8F7448C96CD.highlight.minted)
+(_minted/43B7BCCB9F288DC21B0ADA253BF8A6E0.highlight.minted)
+(_minted/E9E1F02AD2A6B9F188E5456B5D29285D.highlight.minted)
+(_minted/81FA53B5801234720B38CF4809783025.highlight.minted)
+(_minted/DFD0C41D40513C5F296904A6D90F40C0.highlight.minted)
+(_minted/45960A27D1017A98F1F07869FBAE9DF7.highlight.minted)
+(_minted/7AD96B5A13F7662F4346D5250346D22B.highlight.minted)
+(_minted/D83C95F64C907C65008624D4FB67B9FC.highlight.minted)
+(_minted/7E98A9F09927DABA1D34F882192F4AD4.highlight.minted)
+(_minted/F482BDD88CF3A5CAB16311C5084CC346.highlight.minted)
+(_minted/A99963C358819A1587AFF097A8A11C61.highlight.minted)
+(_minted/6771ABFED91FFCB2EE5605189979F75E.highlight.minted)
+(_minted/D13C2B2F00B0F10A2D78F26DFD64F84F.highlight.minted) [7]
+(_minted/A497BFA344FF5A89BEB45F4F0DFB0B3A.highlight.minted) [8]
+(_minted/1D9EE4AB21D746023A22437EB570CA36.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [9]
+(_minted/F3A4E9279B2F154F678DA3CCFCEB8E47.highlight.minted)
+(_minted/0EC9968C6FADEBB0894322343EDB8893.highlight.minted)
+(_minted/37A1CA9B34EB646444E5D57E30125921.highlight.minted)
+(_minted/26C60AA6CEDFD99965A3BDA91DDB23CC.highlight.minted)
+(_minted/43B7BCCB9F288DC21B0ADA253BF8A6E0.highlight.minted)
+(_minted/81FA53B5801234720B38CF4809783025.highlight.minted)
+(_minted/45960A27D1017A98F1F07869FBAE9DF7.highlight.minted)
+(_minted/D83C95F64C907C65008624D4FB67B9FC.highlight.minted)
+(_minted/F482BDD88CF3A5CAB16311C5084CC346.highlight.minted)
+(_minted/8E743CC5CCC8AA3403EE588EDB1F4C79.highlight.minted)
+(_minted/80CE9BD801778B20228C0013D273F258.highlight.minted))
+(chapters/ch02_variables.tex [10]
+Chapter 2.
+(_minted/DFD9919564D1CB6368E5FE93FC9BB63B.highlight.minted) [11
+
+]
+(_minted/E66ECE2CE09944F65FDE6DD103AD9CF1.highlight.minted)
+(_minted/A1AA2C7ADD3E915AAD653B85C6E9D907.highlight.minted)
+(_minted/7638D442CB4F42E748028636F03F75F7.highlight.minted)
+(_minted/A1C85486E3E3A50059154EC8D5148CE0.highlight.minted)
+(_minted/D8B207006002810289634D38C596B78A.highlight.minted)
+(_minted/2E03F71B11041A86D9EC984B8258AC99.highlight.minted)
+(_minted/D44A1C39DD7116E3D979EF3A6AA246CC.highlight.minted)
+(_minted/8CDD8E91ACA264C9A1FD0A0E96DDE492.highlight.minted)
+(_minted/17AB060BC1B9AF3FFB83AC92CD07F22E.highlight.minted)
+(_minted/5455C95B040CB37BED1B7AEEC67BC405.highlight.minted)
+(_minted/16DB05E15370BCACEC32D7BF32823E5C.highlight.minted)
+(_minted/AE9B716D7965109E4A2BAB69C0A6AF0C.highlight.minted)
+(_minted/0C4CE1959A225D5A7C759902B7B05482.highlight.minted)
+(_minted/3FC3CFC7AFCBF07A2E3055E0115C3776.highlight.minted)
+(_minted/C72EF458F03EA559E5CCE27A176CA6A1.highlight.minted)
+(_minted/FBF5F8855696B10E97260263B4C5FA01.highlight.minted
+Missing character: There is no ⁻ in font [lmmono10-italic]:!
+Missing character: There is no ⁻ in font [lmmono10-italic]:!
+) [12] (_minted/D9317266B34E3B739F05CE1E8EDB6C1A.highlight.minted)
+Underfull \vbox (badness 3557) has occurred while \output is active []
+
+ [13]
+(_minted/EB90D6008D7DBD9BD085AA42C1D27CDB.highlight.minted)
+(_minted/89E4A757EFE6DD659AAEA8F5A7B751ED.highlight.minted) [14]
+(_minted/A6414B367433BD3A1C2A7FC7C4E9DD92.highlight.minted) [15]
+(_minted/831BF93F9753974297BB4C0BD7E9BBD8.highlight.minted)
+(_minted/2B9708CA2A1F60EBD36CB13F6B7F3A94.highlight.minted)
+(_minted/0C4CE1959A225D5A7C759902B7B05482.highlight.minted)
+(_minted/CB8FBE24DD4C0535A357FC1E399512C0.highlight.minted)
+(_minted/D2956A99EBC8D9B273A22CAB5FCD5EC8.highlight.minted)
+(_minted/0C4CE1959A225D5A7C759902B7B05482.highlight.minted)
+(_minted/919F1CDC1435FB1364246C60BD955894.highlight.minted)
+(_minted/31B53BCE744669F04E3FA21849675D8F.highlight.minted)
+(_minted/9CC18DD9B41B2559AFCB1B1AB6C1A2AC.highlight.minted)
+(_minted/0C4CE1959A225D5A7C759902B7B05482.highlight.minted)
+(_minted/F33D11BF72E44459AB6A8E4FBA1B908E.highlight.minted)
+(_minted/0917CBB36AA50A294E84BEB2136CA684.highlight.minted)
+(_minted/3F85C8252666FD368903A4252029241F.highlight.minted)
+(_minted/0C4CE1959A225D5A7C759902B7B05482.highlight.minted)
+(_minted/DB47D9D0368652BFCA6C89925DE7A064.highlight.minted)
+(_minted/2F89659045636761A2EB28BCCA1558DD.highlight.minted)
+(_minted/3FC3CFC7AFCBF07A2E3055E0115C3776.highlight.minted)
+(_minted/7D0E75919E60E62212946D48B36177BE.highlight.minted)
+(_minted/982FF1128DA66FA3757BBD4504539A1A.highlight.minted)
+(_minted/0C4CE1959A225D5A7C759902B7B05482.highlight.minted)
+(_minted/BBF8EFEE00D080ACBC069DD51D3FD33D.highlight.minted)
+(_minted/C46DDAA6DBD37964115228CAD88BFA7B.highlight.minted)
+(_minted/3FC3CFC7AFCBF07A2E3055E0115C3776.highlight.minted)
+(_minted/9415018FE0B4FCBFC4A386F062F6CEB0.highlight.minted)
+(_minted/4F172E24FEF17D2EC3ADB07BC2CE9856.highlight.minted)
+Underfull \vbox (badness 3657) has occurred while \output is active []
+
+ [16]
+(_minted/D1CEF819B2A7A5B0DAE18B9B0438545F.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [17]
+(_minted/3F81F034D984897EC9E9A82AF98FF199.highlight.minted) [18]
+(_minted/D9B67097C9DE80C6575414D3FFF4C310.highlight.minted)
+(_minted/E66ECE2CE09944F65FDE6DD103AD9CF1.highlight.minted)
+(_minted/D8B207006002810289634D38C596B78A.highlight.minted)
+(_minted/17AB060BC1B9AF3FFB83AC92CD07F22E.highlight.minted)
+(_minted/AE9B716D7965109E4A2BAB69C0A6AF0C.highlight.minted)
+(_minted/FB7C7A1320B63EDEB1041AAA05EB9A21.highlight.minted)
+(_minted/F9F9344717BAF0421B3119C2633A3E4E.highlight.minted)
+(_minted/B59D540EBE4E5E0ADBC226A1AC3EF765.highlight.minted)
+(_minted/D8720FBDC9E79253B9C69B9C784F21BB.highlight.minted)
+(_minted/8CDD8E91ACA264C9A1FD0A0E96DDE492.highlight.minted)
+(_minted/417547120E7662E1CFB4911C23DCD5AF.highlight.minted)
+(_minted/831BF93F9753974297BB4C0BD7E9BBD8.highlight.minted)
+(_minted/CB8FBE24DD4C0535A357FC1E399512C0.highlight.minted)
+(_minted/919F1CDC1435FB1364246C60BD955894.highlight.minted)
+(_minted/31B53BCE744669F04E3FA21849675D8F.highlight.minted)
+(_minted/DB47D9D0368652BFCA6C89925DE7A064.highlight.minted)
+(_minted/7D0E75919E60E62212946D48B36177BE.highlight.minted))
+(chapters/ch03_control.tex [19] [20
+
+]
+Chapter 3.
+(_minted/390C2926E8FCCB87809971925FCAB875.highlight.minted)
+(_minted/1B17768AE8B8BB824660B17B81D1518A.highlight.minted)
+(_minted/6EBF709D7C635A36BDF174C15DC16E98.highlight.minted)
+(_minted/F5B25D5A9A0EEBC8F92F598766A5AED5.highlight.minted)
+(_minted/A8298181B44B91759C6AE5FC14063055.highlight.minted)
+(_minted/831BF93F9753974297BB4C0BD7E9BBD8.highlight.minted)
+(_minted/CB8FBE24DD4C0535A357FC1E399512C0.highlight.minted)
+(_minted/919F1CDC1435FB1364246C60BD955894.highlight.minted)
+(_minted/31B53BCE744669F04E3FA21849675D8F.highlight.minted)
+(_minted/F33D11BF72E44459AB6A8E4FBA1B908E.highlight.minted)
+(_minted/0917CBB36AA50A294E84BEB2136CA684.highlight.minted)
+(_minted/0C4CE1959A225D5A7C759902B7B05482.highlight.minted)
+(_minted/3FC3CFC7AFCBF07A2E3055E0115C3776.highlight.minted)
+(_minted/DB47D9D0368652BFCA6C89925DE7A064.highlight.minted)
+(_minted/7D0E75919E60E62212946D48B36177BE.highlight.minted)
+(_minted/BBF8EFEE00D080ACBC069DD51D3FD33D.highlight.minted) [21]
+(_minted/38ECF976FA0079F41990AAADEC718A22.highlight.minted) [22]
+(_minted/8F8518AE0DC084454E53973DF3148C5E.highlight.minted)
+(_minted/8F8518AE0DC084454E53973DF3148C5E.highlight.minted)
+(_minted/A67840F7E1456A26DD1D7B94342F8B54.highlight.minted)
+(_minted/8F8518AE0DC084454E53973DF3148C5E.highlight.minted)
+(_minted/AEB7E34F9B391CF7F192AF3B4BBFA592.highlight.minted)
+(_minted/15676343BCAAE040D44846AABB1DEE9C.highlight.minted)
+(_minted/928C4FFFC8C8F578E741805A4EC881FC.highlight.minted)
+(_minted/15676343BCAAE040D44846AABB1DEE9C.highlight.minted)
+(_minted/B3E93B2A01F7123AE9B420008F3453CD.highlight.minted)
+(_minted/7FFBC7759933EE8F6F6581D198933E25.highlight.minted)
+(_minted/8C3547CA10114EF68228A6FA4BB7F3B4.highlight.minted) [23]
+(_minted/D0E0E083AD3F04DA1C3355A85F1CDE5E.highlight.minted)
+(_minted/C034C5408C9B893DA5E3343B7BB150BE.highlight.minted)
+(_minted/9B92B530B0AE4BED49B4B92C50BB3781.highlight.minted)
+(_minted/A354753CF378835E06130EEDBC7050BC.highlight.minted)
+(_minted/FC8D1CCD02CD523980B982D550E43DC2.highlight.minted)
+(_minted/E62AC21D5400FB517E97E6B297146DCF.highlight.minted)
+(_minted/7954A78F50893F939FD0E280CE4C3881.highlight.minted)
+(_minted/4C56BE8DA730CDE9C412B15FA422FBFD.highlight.minted)
+(_minted/CAE1D2010176CE07A3E1AC108B4D782D.highlight.minted)
+(_minted/EAE3A78D32B202AE1E7EAE628D52A688.highlight.minted)
+(_minted/FD3E6C960935ED3C9E99256FDC0DA559.highlight.minted) [24]
+(_minted/7E5A1CE410E49490EE079E7EBC59D233.highlight.minted)
+(_minted/C326F5810031F9BE4CE4408F12CACDB3.highlight.minted)
+(_minted/8F8518AE0DC084454E53973DF3148C5E.highlight.minted)
+(_minted/DAF02BF803642FD78F06AA65BB360491.highlight.minted)
+(_minted/68D37EABED31E231F527C606F24E84F3.highlight.minted)
+(_minted/6B40150463038954583BA6A1750ED3EB.highlight.minted)
+(_minted/A9B5B18B8233D8AC51E00BB5B6A71EF5.highlight.minted)
+(_minted/831BF93F9753974297BB4C0BD7E9BBD8.highlight.minted)
+(_minted/A9B5B18B8233D8AC51E00BB5B6A71EF5.highlight.minted)
+(_minted/831BF93F9753974297BB4C0BD7E9BBD8.highlight.minted)
+(_minted/6DE0BB57BFAA7CC2EE9DB3F38C9C89C8.highlight.minted)
+(_minted/6A5B3D3C7E9CBAAE8F067CD775726FBD.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+(_minted/BC09C8B1F8A08A696A9427E141CDE71C.highlight.minted)
+(_minted/3FC4614912DB515965694D35BA432FEB.highlight.minted) [25]
+(_minted/804ECFF045E3078FA2F975DC771530D7.highlight.minted) [26]
+(_minted/8F8518AE0DC084454E53973DF3148C5E.highlight.minted)
+(_minted/15676343BCAAE040D44846AABB1DEE9C.highlight.minted)
+(_minted/60E0353E1DB825EB942CE865C6A844EE.highlight.minted)
+(_minted/1BA0D0EF7DC5803CE20CA943B403C794.highlight.minted)
+(_minted/DDC4342AA91C47054FD2CAACC39C5D6F.highlight.minted)
+(_minted/3AD0C7A8EBFEE209C5CC86E0AA98E24B.highlight.minted)
+(_minted/A1454F1E7018521A3434212B2A0CD661.highlight.minted)
+(_minted/8F8518AE0DC084454E53973DF3148C5E.highlight.minted)
+(_minted/15676343BCAAE040D44846AABB1DEE9C.highlight.minted)
+(_minted/928C4FFFC8C8F578E741805A4EC881FC.highlight.minted)
+(_minted/C034C5408C9B893DA5E3343B7BB150BE.highlight.minted)
+(_minted/9B92B530B0AE4BED49B4B92C50BB3781.highlight.minted)
+(_minted/A354753CF378835E06130EEDBC7050BC.highlight.minted)
+(_minted/FC8D1CCD02CD523980B982D550E43DC2.highlight.minted)
+(_minted/CAE1D2010176CE07A3E1AC108B4D782D.highlight.minted)
+(_minted/EAE3A78D32B202AE1E7EAE628D52A688.highlight.minted)
+(_minted/8F8518AE0DC084454E53973DF3148C5E.highlight.minted) [27])
+(chapters/ch04_functions.tex [28]
+Chapter 4.
+(_minted/D9D92F4A9694C94AD3A8FF573A37AB5C.highlight.minted)
+(_minted/DFD3873E99B08E60B787064A8694422E.highlight.minted)
+(_minted/88297BD64BC89C8D89E41626F668196A.highlight.minted) [29
+
+]
+(_minted/D426C25732A70A5A5EFD8327B6B015B7.highlight.minted)
+(_minted/E11490ED91116E4CD1FD1533B251E0CC.highlight.minted)
+Overfull \hbox (53.35245pt too wide) in paragraph at lines 79--81
+\TU/lmr/m/n/12 A \TU/lmr/m/it/12 docstring \TU/lmr/m/n/12 is a documentation st
+ring placed right after []\TU/lmtt/b/n/10.95 def[]\TU/lmr/m/n/12 . It is access
+ible via \TU/lmtt/m/n/10.95 help(function_name)\TU/lmr/m/n/12 . 
+ []
+
+(_minted/542168DE95EE462680F0D61EBED982A3.highlight.minted)
+(_minted/E0598E8628891688B1B568063A996D3E.highlight.minted)
+Underfull \vbox (badness 3108) has occurred while \output is active []
+
+ [30]
+(_minted/D5D771F8D658DF43562A7F5F0B010368.highlight.minted)
+(_minted/62D3998FD4AD88F235ED2565D166DC89.highlight.minted)
+(_minted/BC99911225F3FA86993413503C9D4729.highlight.minted) [31]
+(_minted/75522A586111776BE707189BD5BCB8CA.highlight.minted)
+(_minted/9410769C621DB4E61FEC203F9F75953C.highlight.minted)
+(_minted/D9D92F4A9694C94AD3A8FF573A37AB5C.highlight.minted)
+(_minted/83300D175A05D9F88A3CD128604F2DEC.highlight.minted)
+(_minted/98C00407D8462501D9B2AD2808124704.highlight.minted) [32]
+(_minted/D9D92F4A9694C94AD3A8FF573A37AB5C.highlight.minted)
+(_minted/D9D92F4A9694C94AD3A8FF573A37AB5C.highlight.minted)
+(_minted/291C37C3704B7EBB70F48F73496CC13C.highlight.minted)
+(_minted/708B9B7EED292AE6FF02B75A424E4791.highlight.minted)
+(_minted/525F07A237BD5A9E518673D5248FF270.highlight.minted)
+(_minted/1DD2A81C0586FCE412788E786F2E4F78.highlight.minted)
+(_minted/D9D92F4A9694C94AD3A8FF573A37AB5C.highlight.minted)
+(_minted/1DD2A81C0586FCE412788E786F2E4F78.highlight.minted)
+(_minted/75FC3E1EC15742B3A3C6D9B0013C4650.highlight.minted)
+(_minted/A5F127E3EA3835279E0981994481F872.highlight.minted)
+(_minted/58A7AF224BCC27797AFDA387B3D347E0.highlight.minted)
+(_minted/DD9B869CBA62987BD1D941E5F73115B0.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [33]
+(_minted/EE7AAE5FB2F487E92A6E9240592C6FFB.highlight.minted)
+(_minted/97901B77FFA87D19156E8B5B1A76D472.highlight.minted)
+(_minted/0A6CC2E02EB4DA90A8442E92564D4C0E.highlight.minted)
+Overfull \hbox (32.77832pt too wide) in paragraph at lines 327--329
+[][]\TU/lmr/bx/n/12 Exercise 4.1 \TU/lmr/m/n/12 ($\OML/cmm/m/it/12 ?$ \TU/lmr/m
+/n/12 — Temperature Conversion)\TU/lmr/bx/n/12 . []\TU/lmr/m/n/12 Write two fun
+ctions \TU/lmtt/m/n/10.95 celsius\_to\_fahrenheit(T)
+ []
+
+
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [34]
+(_minted/79E209BF1C2C372A59A4A599CDC74114.highlight.minted)
+(_minted/2D9E9F7930FD23221D6B256FF66CA7AF.highlight.minted)
+(_minted/C0D1A04CDA9767111A6C36473FC9A887.highlight.minted)
+(_minted/967B9D08DC960F8C42D89846568616F7.highlight.minted)
+(_minted/6298ABC9F11569F4DB7CD730AE586F55.highlight.minted)
+(_minted/7EA397C375BF8B14198078DA24C0B599.highlight.minted)
+(_minted/8D2ED02EB044D1179EF3E5DFFCF280DD.highlight.minted)
+(_minted/31C88418D2DFE4DD6C24FB9850CAB601.highlight.minted)
+(_minted/57F72A2C2FDB2591FACCBA4CF7C3E250.highlight.minted)
+(_minted/B00D30C7138FBB31EC98CAC1AE041238.highlight.minted)
+(_minted/ADCB8F69F8A80D078477E1BC6C3438F8.highlight.minted)
+(_minted/DC5B85E897F8E97568F4E00474DEB10C.highlight.minted)
+(_minted/04F22524100268C321A342308006062D.highlight.minted))
+(chapters/ch05_structures.tex [35] [36
+
+]
+Chapter 5.
+(_minted/6BCED3E20E6C011810E233D78E0CE202.highlight.minted)
+(_minted/20AB74E1B5C3B8765EE8B6A7EF753017.highlight.minted)
+(_minted/F44F788E7059BB4FF7FBAB1755048EA9.highlight.minted) [37]
+(_minted/FF0BD6F93F61711D6E0EDCB9460BF105.highlight.minted)
+(_minted/45A43E7754090DB1F488493FD4D385BE.highlight.minted)
+Underfull \vbox (badness 1655) has occurred while \output is active []
+
+ [38]
+(_minted/84E326144BC685682D566C65917AFBDB.highlight.minted)
+(_minted/CD768E9F9CE5CA476F9E357987927ACD.highlight.minted) [39]
+(_minted/D3D33DF02A909F7608D6D4E169D71A6D.highlight.minted)
+(_minted/A00A04646F93466FFB0767EA57BD3690.highlight.minted)
+(_minted/C763AD6AE42EF74933E0E1479AA914A5.highlight.minted) [40]
+(_minted/1BBA5C52D30F5416CE03CF7449296DDC.highlight.minted)
+(_minted/863C74E3193B13930373397FBE1F329E.highlight.minted)
+(_minted/96E9057A3BE87786BA4345B284820816.highlight.minted)
+(_minted/E377CB8EF06F419117B1E3A8E7FF5090.highlight.minted)
+(_minted/7AD7E831679D2ABDC2058FD75AAE695B.highlight.minted)
+(_minted/6080349D74575C2759726C847D011571.highlight.minted)
+(_minted/14D0A1E705EC54368424E91B49201293.highlight.minted)
+(_minted/37DD392B9691D3B009DFE377939E9FE9.highlight.minted)
+(_minted/4C872EA8ABB3888A1CD32205A3270A50.highlight.minted)
+(_minted/FFC8F91C77969BE692B56880EDF01585.highlight.minted)
+(_minted/F5EDA2BF2AECCBA4596ACF7ACE069073.highlight.minted)
+(_minted/5CCB4E863AE76E7DE8FF886C56897D7E.highlight.minted) [41]
+(_minted/3E1EDD607396392EF1F148746266DD02.highlight.minted) [42]
+(_minted/0A640F0E06DE419477AEFD22E770D557.highlight.minted)
+(_minted/A6DFE9A91AEFDFFEB4DDC4148AD9823B.highlight.minted)
+(_minted/974ECF0CF6E4F0ACD0D762CA96AD0C1D.highlight.minted) [43]
+(_minted/32A71642EEEB06A89E383F9E60FF19D8.highlight.minted)
+(_minted/2B0FCE9324AE21A27CC83967A53AEAEB.highlight.minted)
+(_minted/7F24345EFFC39D40CCF05BF5AD8C38C2.highlight.minted)
+(_minted/74D71C47BDB67CD98AB130653C33021C.highlight.minted)
+(_minted/2AB709B314DE5AF9B6620734CF7F0E8A.highlight.minted)
+(_minted/B6FA845F5C82D43659A9E3F03623449E.highlight.minted)
+(_minted/E0F01426CDEE419124F950CE59A5FB92.highlight.minted)
+(_minted/B028FEA7B82787601375541F5EEDB277.highlight.minted)
+(_minted/FDF117BCDBD7AD5AAC5DDB4B18525C43.highlight.minted)
+(_minted/2FAA154CB05A6FFC147D525A500867EA.highlight.minted)
+(_minted/3826D83A567805C3D754F525A70817B9.highlight.minted)
+(_minted/CEF6095654B3373F648C0E92ED140E7B.highlight.minted))
+(chapters/ch06_numpy.tex [44]
+Chapter 6.
+(_minted/931104C46A92BFB380A8D16B3A0D002B.highlight.minted) [45
+
+]
+(_minted/ABCB7F412A6D4731D51FD223E705B3D2.highlight.minted)
+(_minted/C423B818A52C477809565025C2D2B958.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [46]
+(_minted/4B41DDC8EFB2053DF536D2837ACB8C34.highlight.minted) [47]
+(_minted/F06F5690BDB9CC81EFD0151F702112EF.highlight.minted)
+(_minted/FC3A5192E9EB1C65B1189A38CE17070C.highlight.minted) [48]
+(_minted/48BB9739FD1B7E79681E5BA54AD29512.highlight.minted) [49]
+(_minted/7C516BB8F3B30022D8F6B50B15FE6C2F.highlight.minted)
+(_minted/3C546D9212AEFC62F5DB1EE1791FFA5A.highlight.minted)
+(_minted/54B2E28A1A97F7B1B5E9C366AB4FB9A6.highlight.minted)
+(_minted/EC3A6A549DAFCB222B2F6A4885178AC4.highlight.minted)
+(_minted/43B7BCCB9F288DC21B0ADA253BF8A6E0.highlight.minted)
+(_minted/5B23B36F7A4653CDB33B4648FF4A9AF2.highlight.minted)
+(_minted/2F2E401F2F2A46473B40B4455DD89639.highlight.minted)
+(_minted/85869D41ED43D5265C996D11B98775B9.highlight.minted)
+(_minted/5310B2D05646D112201E01FDB5960E37.highlight.minted)
+(_minted/53B29969C32373B8FF6F91C0A25FB684.highlight.minted)
+(_minted/A99739E65355DD6A89038F13D1789FF1.highlight.minted)
+(_minted/F78A8003FB8E8E77C0B6023A2C08D54F.highlight.minted) [50]
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 345.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\pi' on input line 345.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `math shift' on input line 345.
+
+(_minted/59EB274FEF9DA6826E80F0E6C7A7442D.highlight.minted) [51]
+(_minted/7B1A2C6F03E59B796FCEF8E501217618.highlight.minted)
+(_minted/1C4293F44E808C18DADB98284341674C.highlight.minted)
+(_minted/24C6767C566B4DDDF5F9D9BA457B6859.highlight.minted)
+(_minted/F04FF9DA4381F28E86FD1EC0F754B3A4.highlight.minted)
+(_minted/5310B2D05646D112201E01FDB5960E37.highlight.minted)
+(_minted/85869D41ED43D5265C996D11B98775B9.highlight.minted)
+(_minted/37A1CA9B34EB646444E5D57E30125921.highlight.minted)
+(_minted/26C60AA6CEDFD99965A3BDA91DDB23CC.highlight.minted)
+(_minted/43B7BCCB9F288DC21B0ADA253BF8A6E0.highlight.minted)
+(_minted/81FA53B5801234720B38CF4809783025.highlight.minted)
+(_minted/F482BDD88CF3A5CAB16311C5084CC346.highlight.minted)
+(_minted/E86C0CAD2C817984450F34F767F7D088.highlight.minted)
+(_minted/2758384A2D4683D421A1F87C5C1F109C.highlight.minted)
+(_minted/E83173832C2DF63009DE79AE762F7FA4.highlight.minted)
+(_minted/0280ABA2043885A388375D47EDE9E7B4.highlight.minted)
+(_minted/97DA9FBAE823D698CD6BAFC28442A56A.highlight.minted)
+(_minted/96621FE2D8737EF6C950BC959B70E124.highlight.minted)
+(_minted/86752D3CE13080B9C641A7E985BF2617.highlight.minted)
+(_minted/F40AC4FABE4DD6A5C647183068AFFFB0.highlight.minted)
+(_minted/0533ACE066B213C3854E306A89C49493.highlight.minted)
+(_minted/88D15DBFAFF2AE5A1015863862DDB7CA.highlight.minted)
+(_minted/977C4ECD79810C389E9FF198CAFF22E0.highlight.minted)
+(_minted/9F1EB13AE4E793E32A749C94EB6DBA75.highlight.minted)
+(_minted/C78EDA10BAE9B0540AD63CCD4EC5DAE3.highlight.minted)
+(_minted/7B1A2C6F03E59B796FCEF8E501217618.highlight.minted)
+Underfull \hbox (badness 6741) in paragraph at lines 440--442
+[]\TU/lmr/bx/n/12 Algebra\TU/lmr/m/n/12 : \TU/lmtt/m/n/10.95 A []@[] B \TU/lmr/
+m/n/12 (matrix product), \TU/lmtt/m/n/10.95 np[].[]linalg[].[]det\TU/lmr/m/n/12
+ , \TU/lmtt/m/n/10.95 np[].[]linalg[].[]inv\TU/lmr/m/n/12 ,
+ []
+
+(_minted/59C437822B48C4882B53C46C3FE3A4A7.highlight.minted)
+(_minted/62ABD7DF3BB2942EF7CBC6B312851F91.highlight.minted) [52])
+(chapters/ch07_matplotlib.tex [53] [54
+
+]
+Chapter 7.
+(_minted/3AEBF57311C66D1AC508684A2F992A7C.highlight.minted)
+(_minted/38B57DE90ACE5C64EE486D265F91B266.highlight.minted)
+(_minted/5CDA4248100A7205A65CF3AB7CD6FE55.highlight.minted)
+(_minted/3D2C1DD1DCE5BE295753E5C7A1F7A05F.highlight.minted)
+(_minted/2B733EC11E71FA616E44E11E8204F030.highlight.minted)
+(_minted/AB9DCDDD6EC79BFC9100A7153EB2E6F8.highlight.minted)
+(_minted/66B73B21BD7D92029E0B595DB8F16389.highlight.minted)
+(_minted/A3AC422A854C70CED521BD576F3D0885.highlight.minted)
+(_minted/74D2AAF9AD9C52950F6CEDE0AE938707.highlight.minted)
+(_minted/F2F43E3E2CB854DA077F77D4BEC61F68.highlight.minted) [55]
+Underfull \vbox (badness 7273) has occurred while \output is active []
+
+ [56]
+(_minted/C23B824FF64FAD34F97A9EBA9C769B14.highlight.minted)
+(_minted/313C445862D234B5B8D1F676C23706E0.highlight.minted)
+(_minted/87290D5DBF97558D8B327EAEA291F48D.highlight.minted)
+(_minted/D603DD89737AE06D69875D57F35CED54.highlight.minted)
+(_minted/68E4C44187560078D77AB3CE3D9B2009.highlight.minted) [57]
+(_minted/3EA4BDE4244BC55D2701384209027484.highlight.minted)
+(_minted/21AB78C7CD016CF4E3008A9D6938835B.highlight.minted)
+Underfull \vbox (badness 2547) has occurred while \output is active []
+
+ [58]
+(_minted/2A80BE38FD48EAE8CBF1853BF9E47165.highlight.minted)
+(_minted/FAE3BFD57647CF74784CFEFE1B1A5137.highlight.minted)
+(_minted/2EAD1BB3F0D119CD6C19E9BF2238B87B.highlight.minted)
+(_minted/93B45210FEB8E36459315065DF493891.highlight.minted)
+(_minted/DAB5B4084D604D7610A0D934BC19A40A.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [59]
+(_minted/93B45210FEB8E36459315065DF493891.highlight.minted)
+(_minted/C2BB2A21044673C2F85ED5A275559B41.highlight.minted)
+(_minted/EBE43912E7D7E9A6311A26506058B69E.highlight.minted)
+(_minted/96E3242CA345149BF75B7A1A3BA9F977.highlight.minted) [60]
+(_minted/C2BB2A21044673C2F85ED5A275559B41.highlight.minted)
+(_minted/C2BB2A21044673C2F85ED5A275559B41.highlight.minted)
+(_minted/96DE45051BD23AB212CC0774668A67BC.highlight.minted)
+Underfull \hbox (badness 10000) in paragraph at lines 366--369
+[]\TU/lmr/bx/n/12 Wrong figure size\TU/lmr/m/n/12 : by default, figures are sma
+ll. Use
+ []
+
+(_minted/C2BB2A21044673C2F85ED5A275559B41.highlight.minted)
+(_minted/C2BB2A21044673C2F85ED5A275559B41.highlight.minted)
+(_minted/93B45210FEB8E36459315065DF493891.highlight.minted)
+(_minted/748D51F51672F10AAFD7AAF160CA0D5E.highlight.minted)
+(_minted/2B9B95E416C236FC4826D843C394049A.highlight.minted)
+(_minted/3AEBF57311C66D1AC508684A2F992A7C.highlight.minted)
+(_minted/2EDB0C02F0FBF53E8CE9EF4FA5866DCF.highlight.minted)
+(_minted/306FFA79BBCFC788D800A4B191A280AB.highlight.minted)
+(_minted/602ED55366B96DBC7D2B78521F8ED4DE.highlight.minted) [61]
+(_minted/94EC4887E52F70B8D887E47DFA6BBC7E.highlight.minted)
+Underfull \vbox (badness 4429) has occurred while \output is active []
+
+ [62]
+(_minted/D6296738020955A727DE9C9CB515A209.highlight.minted)
+(_minted/91563F462517F006CEEFA97DE8A714E2.highlight.minted)
+(_minted/0E898AE43136663B3CE6FC57B6CEF276.highlight.minted)
+(_minted/7E58E1CE28F250ECD2574653B77BF9E3.highlight.minted)
+(_minted/0098095F0DD0A76536099D160A9617B5.highlight.minted)
+(_minted/A8F11C64031B476E6B217099F3A9E46C.highlight.minted)
+(_minted/EF1BECF5D727EC33A931863E6C1AD68D.highlight.minted)
+(_minted/AB9DCDDD6EC79BFC9100A7153EB2E6F8.highlight.minted)
+(_minted/66B73B21BD7D92029E0B595DB8F16389.highlight.minted)
+(_minted/2B733EC11E71FA616E44E11E8204F030.highlight.minted)
+(_minted/4B6C3766C536A4804A1771683A1D9CB7.highlight.minted)
+(_minted/69CB581623D9F2EE05A6AF1AB36C19E7.highlight.minted)
+(_minted/A1678E8C5B27DED54290A5573DF031BA.highlight.minted)
+(_minted/FC2B072FB6ECB997C308EE872936A800.highlight.minted)
+(_minted/B60EDEB42D12C94C5F0D480F9D58844C.highlight.minted)
+(_minted/16424C33AEFB383EA51C36B56A63441F.highlight.minted))
+(chapters/ch08_pandas.tex [63] [64
+
+]
+Chapter 8.
+(_minted/4A0FEE7962DABF74018985391AACEE64.highlight.minted) [65]
+(_minted/8D3AD046F29A48610B68B86A7DD8CDB7.highlight.minted)
+(_minted/498DA0F0959DF3CB24EB5603346CDBC6.highlight.minted)
+(_minted/E6F92C49E0BF324B90AB1752F174E0A6.highlight.minted)
+(_minted/20AC0F5EA171D553C2FA6699A0BEC322.highlight.minted)
+(_minted/F3AF3DA96C885A55AD84AB9CCBBD1E63.highlight.minted) [66]
+(_minted/1D9E8A1BAAF7726E1336401EBC827FFC.highlight.minted)
+(_minted/442A94A92EF50C1A23B132F661855300.highlight.minted)
+(_minted/5A407A3A5BC0A7C82F2CFD17DDB08D69.highlight.minted)
+(_minted/40817311FAA76AF46BB17E657E16D1A9.highlight.minted) [67]
+(_minted/F03377A1AE78EFFC2106F127F4D58FE3.highlight.minted)
+(_minted/ACE58878F32A3C3A15C1677133070131.highlight.minted) [68]
+(_minted/17A26966864CD9B81C71983D3B12B587.highlight.minted)
+(_minted/D22DEEE42F8226507A2A1CA71B87E1CF.highlight.minted)
+(_minted/25DDAB6F910C4B2073414A510115995C.highlight.minted) [69]
+(_minted/05EA567B156263B2416A5BF0555BC74A.highlight.minted)
+(_minted/2322416A851082DD3EA33E969FDBD8FF.highlight.minted)
+(_minted/30C8E63F07CA7EEA7FD9D7CC52B6B162.highlight.minted)
+(_minted/05EA567B156263B2416A5BF0555BC74A.highlight.minted)
+(_minted/9A8A40352EFFF9CD6A223B4DAFB41B37.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [70]
+(_minted/F913C565C9DFE5D99AE18D3EF0A6469D.highlight.minted)
+(_minted/2E2924C8FAF05E7F2ED8C81AB779B8EE.highlight.minted)
+(_minted/CAD140E52F6AD4A3E11BE992CB79519F.highlight.minted)
+(_minted/442A94A92EF50C1A23B132F661855300.highlight.minted)
+(_minted/5A407A3A5BC0A7C82F2CFD17DDB08D69.highlight.minted)
+(_minted/83A3462C776D186C052D56AD9EB37844.highlight.minted)
+(_minted/744868D215B821B599EC2A5FB8B176AF.highlight.minted)
+(_minted/250572AC1AEF97E2E1E7D9C2FAEAF305.highlight.minted)
+(_minted/A68ECA37181F180F79EEAA051C2AA2BF.highlight.minted)
+(_minted/0F34C9964B0C92F7D3C8CAFAA1F465D8.highlight.minted)
+(_minted/FFBBE4DD6E0AA70754F52A5796E4C9CC.highlight.minted)
+(_minted/2AFD40C951F882886B0CF322B8815D5B.highlight.minted)
+(_minted/568AD2CECED1D560D81C896F4907D2A7.highlight.minted)
+(_minted/2AFD40C951F882886B0CF322B8815D5B.highlight.minted) [71]
+(_minted/F339895A979D9EFC341D9DE4D5843021.highlight.minted)
+(_minted/BDF490C3A3EF70C538143BC70D45EB58.highlight.minted)
+(_minted/17A26966864CD9B81C71983D3B12B587.highlight.minted)
+(_minted/8CF0AC9FFAE47920912A90BFE8BF55FE.highlight.minted)
+(_minted/FE53C40CAC82A94B5E96C1763CBCE8DE.highlight.minted)
+(_minted/6D178521C132BBDFF70BCF6A15DD0385.highlight.minted)
+(_minted/B686C52EA7291880B65756F10176AD3A.highlight.minted)
+(_minted/EF00452B266D43B48EA544ED2764C7A6.highlight.minted)
+(_minted/377B85197769BE5415174C2F43D561B1.highlight.minted)
+(_minted/55F5A4B62A344DDE8BD7201399706698.highlight.minted)
+Overfull \hbox (4.66103pt too wide) in paragraph at lines 423--427
+[][]\TU/lmr/bx/n/12 Exercise 8.4 \TU/lmr/m/n/12 ($\OML/cmm/m/it/12 ??$\TU/lmr/m
+/n/12 )\TU/lmr/bx/n/12 . []\TU/lmr/m/n/12 Create a new column \TU/lmtt/m/n/10.9
+5 tip\_category \TU/lmr/m/n/12 that equals []\TU/lmtt/m/n/10.95 "generous"[] \T
+U/lmr/m/n/12 if \TU/lmtt/m/n/10.95 tip\_pct
+ []
+
+(_minted/B4E8F82E207BB2097C0BE307B1A839F0.highlight.minted)
+(_minted/18B198D0ED31AEF9E9ACD063FE3317CA.highlight.minted)
+(_minted/6150E5E262F86EFE400FD6810F5F49FC.highlight.minted)
+(_minted/4D25F1FF3D7EFF9096AD0656C5481190.highlight.minted)
+(_minted/F861DD316D79434B84DADF58CA9E86F9.highlight.minted)
+(_minted/3DFF943EF06013E5DEE75ABCBCC344AE.highlight.minted)
+(_minted/21497942AE1564A9187DC5A85A270222.highlight.minted)
+(_minted/E714A1DF7D69568BB36D02B4C0B70AF6.highlight.minted)
+(_minted/340C94CFF7E9AC4D21D5E9F0A5AEAC0E.highlight.minted)
+(_minted/8507E50123BA94B596CDC1F440443BFB.highlight.minted)
+(_minted/35A111320864282E84F87E192EA0B262.highlight.minted)
+(_minted/3C379EFB10C2E0107B2DF1970E883C7D.highlight.minted)
+(_minted/69625348EA197AB2BC4B6273E13D742F.highlight.minted)
+(_minted/D7E5AD31D1E8FD0923ED06065FECE84B.highlight.minted)
+(_minted/EE573BB1F6963937393E076335AE6FDA.highlight.minted)
+Overfull \hbox (167.62845pt too wide) in paragraph at lines 437--455
+[]\TU/lmr/m/n/12 Chapter 8 — Pandas: the essentials [] 
+ []
+
+) (chapters/ch09_r_intro.tex [72]
+Chapter 9.
+(_minted/467853F6410EE1158DF96DE6BFC6B649.highlight.minted)
+(_minted/6B1543E3EFB5745E50B5E5FEC3166C2C.highlight.minted)
+(_minted/38A3A08B4122C296BC82914E18523F51.highlight.minted) [73
+
+]
+(_minted/FE7340EA5D9EF3DF1ACAE63C3524B2AC.highlight.minted)
+(_minted/B95519548CF2357221149D896740D193.highlight.minted)
+(_minted/9082859805414BCB6ED5A810A211FF39.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [74]
+(_minted/1FCA991BAA93DB173796E56C35083F0A.highlight.minted)
+Underfull \vbox (badness 3009) has occurred while \output is active []
+
+ [75]
+(_minted/932C77DDAE2A85409057EF024815F4AA.highlight.minted)
+(_minted/2C0123D832EE8BF67B02F0F6ED1BE0B1.highlight.minted) [76]
+(_minted/AFBC8674B1AB003E3F337F0014058827.highlight.minted)
+(_minted/C4B8DBA50AE3CD0831DB2BC014B5D56C.highlight.minted)
+(_minted/627048ED878694F91F671E188C4B5119.highlight.minted)
+(_minted/EF86AA43E4A498D109C0D4D8986B882A.highlight.minted) [77]
+(_minted/B6BB6506641D4C6B29140AEAD00F18ED.highlight.minted)
+(_minted/02A68F7A2BF09159994871F0F8510EEE.highlight.minted)
+(_minted/D7682F0D2E5E29F410E490FAF5C1BAC3.highlight.minted)
+(_minted/5DFF17F5B5CF6B7AF7CFE096D85C9A59.highlight.minted)
+(_minted/A0F9FABAD46A9B65CC638479DB928A39.highlight.minted)
+(_minted/8140FFE7B454E50C771AB73AE81BFFFB.highlight.minted)
+(_minted/FDEDB48C5C3B174D6438117AEBE6630E.highlight.minted)
+(_minted/2944BB9D5E7D50ADD0351AC161AD948F.highlight.minted)
+(_minted/467853F6410EE1158DF96DE6BFC6B649.highlight.minted)
+(_minted/4E76C0D0F94CB1EA48C85CCF6384FA58.highlight.minted)
+(_minted/467853F6410EE1158DF96DE6BFC6B649.highlight.minted)
+(_minted/4E76C0D0F94CB1EA48C85CCF6384FA58.highlight.minted)
+(_minted/467853F6410EE1158DF96DE6BFC6B649.highlight.minted)
+(_minted/38EA68622FD8DB028790E429EE318A17.highlight.minted)
+(_minted/05A950441504F68592AA10629FB20E21.highlight.minted)
+(_minted/FC9D5694158D8F8A3B2A188E05B6BCF3.highlight.minted)
+(_minted/5D43063E28AF1A38D22AD01D427EA6F3.highlight.minted)
+(_minted/F421448D66E037C89EF45F1B66ABC8E9.highlight.minted)
+(_minted/B3D4FDA4478ED865846E3C1725BAECEC.highlight.minted)
+(_minted/ACCEA69C84DDE1B7EA38DB38177CF021.highlight.minted)
+(_minted/F421448D66E037C89EF45F1B66ABC8E9.highlight.minted) [78]
+(_minted/E33E5E7706F40E1A41B64CABB89E9FE9.highlight.minted)
+(_minted/156B3F9010AE4BD0450CD74846CE5192.highlight.minted)
+(_minted/335EAF42E18952F9BB86AFE9ABD0911C.highlight.minted)
+(_minted/81635DA792931A8DE69CC1C79BCE3869.highlight.minted)
+(_minted/AFBC8674B1AB003E3F337F0014058827.highlight.minted)
+(_minted/E81ADCD53BD70542C171F00057561E6D.highlight.minted)
+(_minted/F3AE50FF7B51AA0328D81B675CDFAA63.highlight.minted)
+(_minted/1FB67F627CE01EE9D47004B473605720.highlight.minted)
+(_minted/8699D81DF829E10B1872E94145E53BC6.highlight.minted)
+(_minted/A2A2E399FE7C4725CB4C6C8E3249E0AD.highlight.minted)
+(_minted/8699D81DF829E10B1872E94145E53BC6.highlight.minted)
+(_minted/DF07387D965DF3A886093294D2D9C66C.highlight.minted)
+Overfull \hbox (8.23524pt too wide) in paragraph at lines 372--375
+[][]\TU/lmr/bx/n/12 Exercise 9.2 \TU/lmr/m/n/12 ($\OML/cmm/m/it/12 ?$\TU/lmr/m/
+n/12 )\TU/lmr/bx/n/12 . []\TU/lmr/m/n/12 Create a data frame with the columns \
+TU/lmtt/m/n/10.95 element\TU/lmr/m/n/12 , \TU/lmtt/m/n/10.95 symbol\TU/lmr/m/n/
+12 , and \TU/lmtt/m/n/10.95 atomic\_mass
+ []
+
+
+Overfull \hbox (1.373pt too wide) in paragraph at lines 372--375
+\TU/lmr/m/n/12 for 5 chemical elements. Display the summary with []\TU/lmtt/m/n
+/10.95 summary[]() \TU/lmr/m/n/12 and access the \TU/lmtt/m/n/10.95 atomic\_mas
+s
+ []
+
+(_minted/B8535B7F1CB8D5AD9CDF73B4326AA73C.highlight.minted)
+(_minted/497791208D38AC48A12A3A794288B6AB.highlight.minted)
+(_minted/FA2740F4ABC1082627CAAE2FD284F9A2.highlight.minted)
+(_minted/1E6C3BBED90415BC208A396431B7BBBC.highlight.minted) [79]
+(_minted/18A0BAED5D632C6F785E5D47C1206F20.highlight.minted)
+(_minted/2F145E846D7DC106E0E616C6A87DE2C0.highlight.minted)
+(_minted/CDC41156AD5BB81B05FEAA4EAC3037E0.highlight.minted)
+(_minted/71E26272FF15C2ED4C9831C17306E0A5.highlight.minted)
+(_minted/C2527FAD3A189A0E949A73911C57F463.highlight.minted)
+(_minted/B5162900B084BC7E14F6F07519E2F3FB.highlight.minted)
+(_minted/AB1032E40D57FF08F5590BD5E85CC682.highlight.minted)
+(_minted/A2D093E3CA4B49263F6A4B385FCFD022.highlight.minted)
+(_minted/88F8B3A4EA9682557A2D2F745251E673.highlight.minted)
+(_minted/A2CAFBE149229C5567F86DD6122B7676.highlight.minted)
+(_minted/92068B7377A842DC1D4530349D95B260.highlight.minted)
+(_minted/B9F9B134A657A26CC1922E2CD31A6025.highlight.minted)
+(_minted/DE7E1AA27562E96C47D99D3D64526AEC.highlight.minted)
+(_minted/7DC68ECBF347FC132FCB58F8FEE5A3C7.highlight.minted)
+Overfull \hbox (137.20844pt too wide) in paragraph at lines 398--416
+[]\TU/lmr/m/n/12 Chapter 9 — R: the essentials [] 
+ []
+
+) (chapters/ch10_scipy.tex [80]
+Chapter 10.
+(_minted/EFACD374A1393061F123AE384C44AECD.highlight.minted)
+(_minted/AC49142C3908C0DD04DE6D0EC8C02B82.highlight.minted)
+(_minted/4A2DA3DE5CD7F7A39D9A02494C4A51CC.highlight.minted) [81
+
+]
+(_minted/0960D1DF6CB18EF27848C1F57770ADF4.highlight.minted)
+(_minted/9CA5BB54053B6A7E93DE588C785190A3.highlight.minted)
+(_minted/D2DD71323ADFA92C6AB9E8FBFE1C8D7E.highlight.minted) [82]
+(_minted/62D7AB75D3529EC6F0248EB526386A7B.highlight.minted)
+(_minted/99B7BFAFE1CF46F396EE6C59B4FB4337.highlight.minted)
+(_minted/0B33FA8A2A1B3A25FE150C41CC5AC931.highlight.minted)
+(_minted/92DD878C92E6B6143F406043AF7AAD61.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+
+(_minted/59FEDB3AE3FC60AFAAB529623A39E2E1.highlight.minted) [83]
+(_minted/3B0A2C85D89A15FB46DC1BA85B6612FA.highlight.minted)
+(_minted/0582BBCB384A964D71457A14A9C9CFE0.highlight.minted)
+(_minted/8501A7F2BF901D5385A3CD1F245CFA6D.highlight.minted)
+(_minted/72EF65C18D3C6E91D0B2F36E0CBADB30.highlight.minted)
+Underfull \vbox (badness 7203) has occurred while \output is active []
+
+ [84]
+(_minted/7BC8D44E76B15048F3C573BA0D43E8FC.highlight.minted)
+(_minted/0925AB8A03E424C844E308EF43D6EACE.highlight.minted)
+(_minted/D16F6F024C70A09A8662512FF6BE517E.highlight.minted)
+(_minted/2BCA4D3851EF637544C6FD9AAA03D1C0.highlight.minted) [85]
+(_minted/E5CA1DBC0BBA50ABA1A77CE7B51EB20B.highlight.minted)
+(_minted/2780A6E819E6C0259965C7F95805624E.highlight.minted)
+(_minted/92DD878C92E6B6143F406043AF7AAD61.highlight.minted)
+(_minted/92DD878C92E6B6143F406043AF7AAD61.highlight.minted)
+(_minted/92DD878C92E6B6143F406043AF7AAD61.highlight.minted)
+(_minted/9CA5BB54053B6A7E93DE588C785190A3.highlight.minted)
+(_minted/9CA5BB54053B6A7E93DE588C785190A3.highlight.minted)
+(_minted/7EA397C375BF8B14198078DA24C0B599.highlight.minted)
+(_minted/AC49142C3908C0DD04DE6D0EC8C02B82.highlight.minted)
+(_minted/AC49142C3908C0DD04DE6D0EC8C02B82.highlight.minted)
+(_minted/36250E3C06F27B9695F9C679CE17E46C.highlight.minted)
+(_minted/9DC582BA5B7B988E720E2AAB70B4E074.highlight.minted)
+Underfull \hbox (badness 1448) in paragraph at lines 329--332
+[]\TU/lmr/bx/n/12 Ignoring the covariance matrix \TU/lmr/m/n/12 — \TU/lmtt/m/n/
+10.95 curve\_fit \TU/lmr/m/n/12 also returns \TU/lmtt/m/n/10.95 pcov\TU/lmr/m/n
+/12 ,
+ []
+
+
+Underfull \hbox (badness 3138) in paragraph at lines 329--332
+\TU/lmr/m/n/12 which allows computing the uncertainties on the fitted parameter
+s:
+ []
+
+[86] (_minted/AC49142C3908C0DD04DE6D0EC8C02B82.highlight.minted)
+(_minted/99B7BFAFE1CF46F396EE6C59B4FB4337.highlight.minted)
+(_minted/7500A6231750B3CC6B6759E83041C691.highlight.minted)
+(_minted/AC49142C3908C0DD04DE6D0EC8C02B82.highlight.minted)
+(_minted/97CB25360F167A677B688E7142C3A66B.highlight.minted)
+(_minted/EFACD374A1393061F123AE384C44AECD.highlight.minted)
+(_minted/87B362CA9BC5B91071EC24CB9ECA16A8.highlight.minted)
+(_minted/5205352A3B07B857824461C7243FA0D0.highlight.minted)
+(_minted/62D7AB75D3529EC6F0248EB526386A7B.highlight.minted)
+(_minted/DDA7331F30A1D63D5BEB78E52D00BD86.highlight.minted)
+(_minted/92DD878C92E6B6143F406043AF7AAD61.highlight.minted)
+(_minted/25812A594D27462E63B9C7D9C1F0A55E.highlight.minted)
+(_minted/9E0B0B525B7E1B756F5BC21020854B51.highlight.minted)
+(_minted/8501A7F2BF901D5385A3CD1F245CFA6D.highlight.minted)
+(_minted/94B5C636DD93E9EB5DFD34BB9420CB3D.highlight.minted)
+(_minted/6BD554D713FC743BF45BAE1B1FE8A212.highlight.minted)
+(_minted/0925AB8A03E424C844E308EF43D6EACE.highlight.minted)
+(_minted/24BBCC0F0D586A8AD9FF2654E21DAE3D.highlight.minted)
+(_minted/9DC582BA5B7B988E720E2AAB70B4E074.highlight.minted)
+(_minted/ECDED2E5F3C242A4A28D22C24F565301.highlight.minted)
+(_minted/64B5EAD93FCDEB44FC9650AFAD4EA3FE.highlight.minted)
+Overfull \hbox (165.60043pt too wide) in paragraph at lines 387--405
+[]\TU/lmr/m/n/12 Chapter 10 — SciPy: the essentials [] 
+ []
+
+
+Underfull \vbox (badness 2359) has occurred while \output is active []
+
+ [87])
+(chapters/ch11_best_practices.tex [88]
+Chapter 11.
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                removing `\leavevmode@ifvmode' on input line 14.
+
+
+Package hyperref Warning: Token not allowed in a PDF string (Unicode):
+(hyperref)                \kern 2.00043pt
+(hyperref)                removed on input line 14.
+
+(_minted/04E4CA152C92AADB2D467C5BCA66FAF8.highlight.minted) [89
+
+]
+(_minted/73775FF1E660426E4B0D74C5B03C9DF9.highlight.minted)
+(_minted/04AE25D77076F8AD8CFE06A03D3FD9E0.highlight.minted)
+(_minted/4F52D124985758FE5524CA5523BACB7B.highlight.minted)
+(_minted/BC4209BFD797B700636E35A5CFCBB3FD.highlight.minted)
+(_minted/56F91D6965EFA2AA531E7E74DC10D4D0.highlight.minted)
+(_minted/6859B0EA4A80D9C0E7441B96376BA4E1.highlight.minted)
+(_minted/9ABC0529EE670539BE762705234C78DA.highlight.minted)
+(_minted/54373D70373947F7AD88A1867108EDCE.highlight.minted)
+(_minted/9425B3915628B7C4CCE6D6735AC23943.highlight.minted)
+(_minted/8C96CEB1077B0ABB0A3E755BEC032512.highlight.minted) [90]
+(_minted/AB4C589B4D849C6FB1622327AE29842F.highlight.minted)
+(_minted/AF99B63E44829938972B3B9DC5AE0420.highlight.minted)
+(_minted/EB63F4856F626143B17261DA74A98D9D.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [91]
+(_minted/EEE45D124681A3665E921D06F986065F.highlight.minted)
+(_minted/47E20A903205978384BCB2CC1C4D2AB1.highlight.minted)
+(_minted/DD3C9E3DCCFD0A1BD669F92319A809F7.highlight.minted) [92]
+(_minted/A3D649F6652C01E1C6F10D5458AA65E1.highlight.minted)
+(_minted/C287CB30C875896AD027291F38D38697.highlight.minted) [93]
+(_minted/A2F967305E2A18B2CB2E107C54926922.highlight.minted)
+(_minted/5B6C033A55A6F1118A2681ABFE583FBA.highlight.minted)
+Underfull \vbox (badness 6927) has occurred while \output is active []
+
+ [94]
+(_minted/547D5EBFBEA7D20EECC1246E40AF1042.highlight.minted)
+(_minted/AF99B63E44829938972B3B9DC5AE0420.highlight.minted)
+(_minted/D169FA9416EDDC5FCC0076F0F7B4433C.highlight.minted)
+(_minted/DCFEDC77D88FB7BDA9D802B159F7502D.highlight.minted)
+(_minted/822ED06C58E0F202BD573145CBEDA0CF.highlight.minted)
+(_minted/46971DCEFADEDED636DD1403B433784A.highlight.minted)
+(_minted/04AE25D77076F8AD8CFE06A03D3FD9E0.highlight.minted)
+(_minted/6307A10BB83A2E2394E6FD40D2A2B61B.highlight.minted)
+Underfull \vbox (badness 2096) has occurred while \output is active []
+
+ [95]
+(_minted/AF99B63E44829938972B3B9DC5AE0420.highlight.minted)
+(_minted/FC66CE1084894BFC1C9CF183E99E2CE4.highlight.minted)
+(_minted/1F4DDBFAD1E5CA2F8C41B71F5B416291.highlight.minted)
+(_minted/AF99B63E44829938972B3B9DC5AE0420.highlight.minted)
+(_minted/07D57680998361C5BBD64EB9A61CB8EE.highlight.minted)
+(_minted/C2B95D7ED1DC3A3C4E39DD916AE9E3F6.highlight.minted)
+(_minted/D21BCF7A897B8CAF9D00AFA9565B9678.highlight.minted)
+Overfull \hbox (34.1922pt too wide) in paragraph at lines 412--416
+\TU/lmr/m/n/12 tions: \TU/lmtt/m/n/10.95 gravitational\_force(m1, m2, d)\TU/lmr
+/m/n/12 , \TU/lmtt/m/n/10.95 potential\_energy(m, h)\TU/lmr/m/n/12 , and \TU/lm
+tt/m/n/10.95 pendulum\_period(L)\TU/lmr/m/n/12 .
+ []
+
+
+Overfull \hbox (37.50316pt too wide) in paragraph at lines 419--423
+[][]\TU/lmr/bx/n/12 Exercise 11.4 \TU/lmr/m/n/12 ($\OML/cmm/m/it/12 ??$\TU/lmr/
+m/n/12 )\TU/lmr/bx/n/12 . []\TU/lmr/m/n/12 Initialize a Git repository in a new
+ directory. Create a file \TU/lmtt/m/n/12 calculations.py\TU/lmr/m/n/12 ,
+ []
+
+[96] (_minted/73775FF1E660426E4B0D74C5B03C9DF9.highlight.minted)
+(_minted/AF99B63E44829938972B3B9DC5AE0420.highlight.minted)
+(_minted/26D6F862415CE36572843A07EE4CC5FE.highlight.minted)
+(_minted/8EFDE59E6D7B9EFF46E101153477C09C.highlight.minted)
+Underfull \hbox (badness 10000) in paragraph at lines 434--451
+[]\TU/lmr/m/n/12 Chapter 11 — Best practices: the essentials
+ []
+
+) [97] [98
+
+] (_minted/E66ECE2CE09944F65FDE6DD103AD9CF1.highlight.minted)
+(_minted/D8B207006002810289634D38C596B78A.highlight.minted)
+(_minted/17AB060BC1B9AF3FFB83AC92CD07F22E.highlight.minted)
+(_minted/AE9B716D7965109E4A2BAB69C0A6AF0C.highlight.minted)
+(_minted/0C4CE1959A225D5A7C759902B7B05482.highlight.minted)
+(_minted/3FC3CFC7AFCBF07A2E3055E0115C3776.highlight.minted)
+(_minted/272EE01BBCD3337C0BF71CA50616AEA0.highlight.minted)
+(_minted/C4012099C716FB5B2611B010CB48B2D2.highlight.minted)
+(_minted/3F6E0B500C60F6CB89AEF8677EF376B2.highlight.minted)
+(_minted/9298B743366C74EB8FE0B0D0367EA256.highlight.minted)
+(_minted/0EC9968C6FADEBB0894322343EDB8893.highlight.minted)
+(_minted/AACD763D62A19D23F335F47E20B0E966.highlight.minted)
+(_minted/A6DFE8597FE3F6D32AE37D4A38445A52.highlight.minted)
+(_minted/928C4FFFC8C8F578E741805A4EC881FC.highlight.minted)
+(_minted/AFFF1528BAB58BAC8AA6B3D01E76A300.highlight.minted)
+(_minted/F9F9344717BAF0421B3119C2633A3E4E.highlight.minted)
+(_minted/B59D540EBE4E5E0ADBC226A1AC3EF765.highlight.minted)
+(_minted/D8720FBDC9E79253B9C69B9C784F21BB.highlight.minted)
+(_minted/2A2C4604BC74E507761C565B9B43B47B.highlight.minted)
+(_minted/19EFF9EE8437677559AD8685B268FF44.highlight.minted)
+(_minted/3337FA5DB5F3A45A03BDD7755AEB1D89.highlight.minted)
+(_minted/E2398097074ED8C493E91DCA284997F4.highlight.minted)
+(_minted/59B98CECF355312E7BA6AB78BA8D4961.highlight.minted)
+(_minted/A251C5D1973A52350A41941514FE1D9D.highlight.minted)
+(_minted/C56CB2BC3E479008EEE63DFF3246D027.highlight.minted)
+(_minted/2F81AE00207A74A13E0717E2D592A816.highlight.minted)
+(_minted/759EFF1E9B5885C9718A20DC8BB0465B.highlight.minted)
+(_minted/6B7F0CA4A747F3E9AA9BACEE35BEF86A.highlight.minted)
+(_minted/6882D98D470308F7848DCF4F01CDB0D9.highlight.minted)
+(_minted/825D8D4182221DBDC7B7C75179A6166B.highlight.minted)
+(_minted/037D43D39F87AF4BF05511F6131A946D.highlight.minted)
+(_minted/28B378BFE41CE2F122D8BE5FC59667C4.highlight.minted)
+(_minted/D0C6C5D0FA0CFDF97AD94F52E71036B5.highlight.minted)
+(_minted/EFB93B8B5DDCC725A17A5DB5F16F021D.highlight.minted)
+(_minted/9C4257A5CF2F88912003307C700A7577.highlight.minted)
+(_minted/A0F9FABAD46A9B65CC638479DB928A39.highlight.minted)
+(_minted/F42CF5288F93FED84541AD6BC4FC0FEE.highlight.minted)
+(_minted/0A2AEA5ED85D54B355A66C1E8E2D37BC.highlight.minted)
+Underfull \vbox (badness 10000) has occurred while \output is active []
+
+ [99
+
+]
+(_minted/6B1543E3EFB5745E50B5E5FEC3166C2C.highlight.minted)
+(_minted/B3D4FDA4478ED865846E3C1725BAECEC.highlight.minted)
+(_minted/D7682F0D2E5E29F410E490FAF5C1BAC3.highlight.minted)
+(_minted/26678433DB2D51A058AA863C3C2CC8ED.highlight.minted)
+(_minted/0CC50B74A34FD73F25E8F45F5253880C.highlight.minted)
+(_minted/9C271A6572727F885D97A5FE8D333AE3.highlight.minted)
+(_minted/AFBC8674B1AB003E3F337F0014058827.highlight.minted)
+(_minted/B9280C7962AB0361D65BD382D6B2D47D.highlight.minted)
+(_minted/8829CE0BF6E8878083DB526CFABEC949.highlight.minted)
+(_minted/CF4A6F942A09F772D108A0AB3DE6F15D.highlight.minted)
+(_minted/C7DAB17C0C6B7A81EDDFA62BD22F4E60.highlight.minted)
+(_minted/5D43063E28AF1A38D22AD01D427EA6F3.highlight.minted) [100] (notes.ind
+[101
+
+] [102
+
+] [103]) (notes.aux)
+ ***********
+LaTeX2e <2025-11-01>
+L3 programming layer <2025-12-29>
+ ***********
+Package rerunfilecheck Info: File `notes.out' has not changed.
+(rerunfilecheck)             Checksum: B45ADCA85FDFF7FA5A1A1FF96B165DE2;22719.
+ ) 
+Here is how much of TeX's memory you used:
+ 50810 strings out of 402987
+ 1356199 string characters out of 5448731
+ 1906792 words of memory out of 5000000
+ 77021 multiletter control sequences out of 15000+600000
+ 645094 words of font info for 129 fonts, out of 8000000 for 9000
+ 1348 hyphenation exceptions out of 8191
+ 102i,13n,107p,960b,1423s stack positions out of 10000i,1000n,20000p,200000b,200000s
+
+Output written on notes.pdf (113 pages).

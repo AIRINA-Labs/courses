@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Check out a previous data version}
+git\PYG{+w}{ }checkout\PYG{+w}{ }v1.0\PYG{+w}{ }\PYGZhy{}\PYGZhy{}\PYG{+w}{ }data/train.csv.dvc
+dvc\PYG{+w}{ }checkout
+
+\PYG{c+c1}{\PYGZsh{} Compare data versions}
+dvc\PYG{+w}{ }diff\PYG{+w}{ }HEAD\PYGZti{}1
+
+\PYG{c+c1}{\PYGZsh{} List tracked files}
+dvc\PYG{+w}{ }list\PYG{+w}{ }.\PYG{+w}{ }\PYGZhy{}\PYGZhy{}dvc\PYGZhy{}only
+\end{MintedVerbatim}

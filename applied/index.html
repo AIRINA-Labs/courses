@@ -1,94 +1,225 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="fr" data-theme="light">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Piste appliquée — Cours AIRINA Labs</title>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='78' font-size='88'%3E%F0%9F%93%9A%3C/text%3E%3C/svg%3E">
-  <style>
-    :root { --ink:#1a1a1a; --paper:#fafaf7; --rule:#d9d6cd; --accent:#8b2500; --muted:#666; }
-    * { box-sizing:border-box; margin:0; padding:0 }
-    body { font-family:ui-serif, Georgia, "Times New Roman", serif; background:var(--paper); color:var(--ink); line-height:1.6; }
-    header, main, footer { max-width:860px; margin:0 auto; padding:0 1.5rem; }
-    header { padding-top:4rem; padding-bottom:2.5rem; border-bottom:1px solid var(--rule); }
-    .breadcrumb { font-family:ui-sans-serif, system-ui, sans-serif; font-size:0.85rem; color:var(--muted); margin-bottom:0.75rem; }
-    .breadcrumb a { color:var(--muted); text-decoration:none; }
-    .breadcrumb a:hover { color:var(--accent); }
-    h1 { font-size:2.25rem; font-weight:500; letter-spacing:-0.02em; margin-bottom:1rem; }
-    .lede { font-size:1.1rem; color:var(--muted); max-width:650px; }
-    main { padding-top:2.5rem; padding-bottom:5rem; }
-    .group { margin-bottom:2.5rem; }
-    .group h2 { font-size:0.85rem; font-family:ui-sans-serif, system-ui, sans-serif; text-transform:uppercase; letter-spacing:0.12em; color:var(--muted); margin-bottom:1rem; padding-bottom:0.5rem; border-bottom:1px solid var(--rule); }
-    .courses { list-style:none; }
-    .courses li { padding:0.75rem 0; border-bottom:1px dotted var(--rule); }
-    .courses a { color:var(--ink); text-decoration:none; }
-    .courses a:hover { color:var(--accent); }
-    footer { padding:2rem 1.5rem 3rem; border-top:1px solid var(--rule); font-family:ui-sans-serif, system-ui, sans-serif; font-size:0.85rem; color:var(--muted); }
-    footer a { color:var(--muted); }
-  </style>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Piste appliquée — Cours AIRINA Labs</title>
+<meta name="description" content="Piste appliquée : 21 cours — apprentissage automatique, apprentissage profond, apprentissage par renforcement, NLP, TDA, statistique bayésienne, optimisation convexe, MLOps, finance quantitative.">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<script>(function(){var t=localStorage.getItem('airina-theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
+<link rel="stylesheet" href="../styles.css"/>
 </head>
-<body>
-  <header>
-    <div class="breadcrumb"><a href="../">Cours</a> &nbsp;/&nbsp; Piste appliquée</div>
-    <h1>Piste appliquée</h1>
-    <p class="lede">Intelligence artificielle, science des données, et mathématiques utiles aux praticiens.</p>
-  </header>
-  <main>
+<body class="scope-applied">
+<nav class="site-nav">
+  <a class="brand" href="../">
+    <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1 0-4h14"/></svg>
+    <span>AIRINA Labs <em>— Cours</em></span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="../">Catalogue</a></li>
+    <li><a href="../academic/">Académique</a></li>
+    <li><a href="./" class="active">Appliquée</a></li>
+  </ul>
+  <div class="nav-controls">
+    <a href="../" class="lang-link active">FR</a><span class="lang-sep">/</span><a href="../en/applied/" class="lang-link">EN</a>
+    <button class="theme-btn" id="theme-toggle" title="Thème sombre / clair" aria-label="Bascule thème">☾</button>
+  </div>
+</nav>
 
-    <section class="group">
-      <h2>Apprentissage</h2>
-      <ul class="courses">
-        <li><a href="apprentissage-automatique/">Apprentissage automatique</a></li>
-        <li><a href="apprentissage-profond/">Apprentissage profond</a></li>
-        <li><a href="apprentissage-geometrique/">Apprentissage géométrique</a></li>
-        <li><a href="apprentissage-renforcement/">Apprentissage par renforcement</a></li>
-        <li><a href="ia-generative/">IA générative</a></li>
-        <li><a href="tal-nlp/">TAL / NLP</a></li>
-      </ul>
-    </section>
+<div class="titlebar">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="../">Catalogue</a> &nbsp;/&nbsp; Piste appliquée</div>
+    <span class="count-tag">21 cours</span>
+    <h1>Piste <em>appliquée</em></h1>
+    <p class="tagline">Intelligence artificielle, science des données, statistique et mathématiques utiles aux praticiens.</p>
+  </div>
+</div>
 
-    <section class="group">
-      <h2>Science des données</h2>
-      <ul class="courses">
-        <li><a href="intro-data-science/">Introduction à la science des données</a></li>
-        <li><a href="pretraitement-donnees/">Prétraitement des données</a></li>
-        <li><a href="analyse-donnees-sante/">Analyse de données en santé</a></li>
-        <li><a href="series-temporelles/">Séries temporelles</a></li>
-        <li><a href="tda/">Analyse topologique des données (TDA)</a></li>
-        <li><a href="bases-donnees/">Bases de données</a></li>
-      </ul>
-    </section>
+<section class="groups">
+  <div class="wrap">
 
-    <section class="group">
-      <h2>Statistiques et optimisation</h2>
-      <ul class="courses">
-        <li><a href="statistique/">Statistique</a></li>
-        <li><a href="statistique-bayesienne/">Statistique bayésienne</a></li>
-        <li><a href="optimisation-convexe/">Optimisation convexe</a></li>
-        <li><a href="recherche-operationnelle/">Recherche opérationnelle</a></li>
-      </ul>
-    </section>
+    <div class="group">
+      <div class="group-header">
+        <span class="group-label">01</span>
+        <h2>Apprentissage</h2>
+      </div>
+      <div class="courses-grid">
+        <a class="course-card" href="apprentissage-automatique/">
+          <div class="code">apprentissage-automatique</div>
+          <h3>Apprentissage automatique</h3>
+          <div class="blurb">Régression, classification, modèles linéaires, arbres, SVM, boosting, évaluation.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="apprentissage-profond/">
+          <div class="code">apprentissage-profond</div>
+          <h3>Apprentissage profond</h3>
+          <div class="blurb">Réseaux de neurones, convolutions, attention, transformers, entraînement.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="apprentissage-geometrique/">
+          <div class="code">apprentissage-geometrique</div>
+          <h3>Apprentissage géométrique</h3>
+          <div class="blurb">GNN, équivariance, apprentissage sur graphes et variétés, applications physiques.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="apprentissage-renforcement/">
+          <div class="code">apprentissage-renforcement</div>
+          <h3>Apprentissage par renforcement</h3>
+          <div class="blurb">MDP, Bellman, Q-learning, policy gradient, actor-critic, PPO.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="ia-generative/">
+          <div class="code">ia-generative</div>
+          <h3>IA générative</h3>
+          <div class="blurb">VAE, GAN, modèles de diffusion, LLM, génération conditionnelle.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+      </div>
+    </div>
 
-    <section class="group">
-      <h2>Ingénierie et modélisation</h2>
-      <ul class="courses">
-        <li><a href="mlops/">MLOps</a></li>
-        <li><a href="modelisation/">Modélisation</a></li>
-        <li><a href="programmation-julia/">Programmation Julia</a></li>
-        <li><a href="programmation-scientifiques/">Programmation scientifique</a></li>
-      </ul>
-    </section>
+    <div class="group">
+      <div class="group-header">
+        <span class="group-label">02</span>
+        <h2>Science des données et langage</h2>
+      </div>
+      <div class="courses-grid">
+        <a class="course-card" href="intro-data-science/">
+          <div class="code">intro-data-science</div>
+          <h3>Introduction à la science des données</h3>
+          <div class="blurb">Pipeline, exploration, visualisation, modèles de base, communication.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="pretraitement-donnees/">
+          <div class="code">pretraitement-donnees</div>
+          <h3>Prétraitement des données</h3>
+          <div class="blurb">Nettoyage, imputation, encodage, mise à l'échelle, sélection de features.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="analyse-donnees-sante/">
+          <div class="code">analyse-donnees-sante</div>
+          <h3>Analyse de données en santé</h3>
+          <div class="blurb">Épidémiologie, essais cliniques, données longitudinales, risque, survie.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="series-temporelles/">
+          <div class="code">series-temporelles</div>
+          <h3>Séries temporelles</h3>
+          <div class="blurb">ARIMA, GARCH, décomposition, prévision, méthodes modernes.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="tda/">
+          <div class="code">tda</div>
+          <h3>Analyse topologique des données (TDA)</h3>
+          <div class="blurb">Homologie persistante, Mapper, stabilité, intégration ML.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="bases-donnees/">
+          <div class="code">bases-donnees</div>
+          <h3>Bases de données</h3>
+          <div class="blurb">Relationnel, SQL, NoSQL, transactions, indexation, entrepôts de données.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="tal-nlp/">
+          <div class="code">tal-nlp</div>
+          <h3>TAL / NLP</h3>
+          <div class="blurb">Tokenisation, embeddings, transformers, LLM, applications métier.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+      </div>
+    </div>
 
-    <section class="group">
-      <h2>Finance</h2>
-      <ul class="courses">
-        <li><a href="finance-quantitative/">Finance quantitative</a></li>
-      </ul>
-    </section>
+    <div class="group">
+      <div class="group-header">
+        <span class="group-label">03</span>
+        <h2>Statistique et optimisation</h2>
+      </div>
+      <div class="courses-grid">
+        <a class="course-card" href="statistique/">
+          <div class="code">statistique</div>
+          <h3>Statistique</h3>
+          <div class="blurb">Estimation, tests, régression, analyse de variance, intervalles de confiance.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="statistique-bayesienne/">
+          <div class="code">statistique-bayesienne</div>
+          <h3>Statistique bayésienne</h3>
+          <div class="blurb">Prior, posterior, conjugaison, MCMC, modèles hiérarchiques.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="optimisation-convexe/">
+          <div class="code">optimisation-convexe</div>
+          <h3>Optimisation convexe</h3>
+          <div class="blurb">Convexité, dualité, méthodes primales-duales, applications ML.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="recherche-operationnelle/">
+          <div class="code">recherche-operationnelle</div>
+          <h3>Recherche opérationnelle</h3>
+          <div class="blurb">Programmation linéaire, flots, graphes, programmation dynamique.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+      </div>
+    </div>
 
-  </main>
-  <footer>
-    <p><a href="../">← Retour au catalogue</a></p>
-  </footer>
+    <div class="group">
+      <div class="group-header">
+        <span class="group-label">04</span>
+        <h2>Ingénierie, modélisation et finance</h2>
+      </div>
+      <div class="courses-grid">
+        <a class="course-card" href="mlops/">
+          <div class="code">mlops</div>
+          <h3>MLOps</h3>
+          <div class="blurb">Pipelines, suivi d'expériences, versionnement, déploiement, monitoring.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="programmation-julia/">
+          <div class="code">programmation-julia</div>
+          <h3>Programmation Julia</h3>
+          <div class="blurb">Julia pour la science : multiple dispatch, performance, packages scientifiques.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="programmation-scientifiques/">
+          <div class="code">programmation-scientifiques</div>
+          <h3>Programmation scientifique</h3>
+          <div class="blurb">Python scientifique, NumPy, SciPy, performance, reproductibilité.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="modelisation/">
+          <div class="code">modelisation</div>
+          <h3>Modélisation</h3>
+          <div class="blurb">Modèles mécanistes, modèles de données, validation, incertitude.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+        <a class="course-card" href="finance-quantitative/">
+          <div class="code">finance-quantitative</div>
+          <h3>Finance quantitative</h3>
+          <div class="blurb">Pricing, modèles de marché, Black-Scholes, portefeuille, ML en finance.</div>
+          <div class="meta"><span class="lang-flag">FR</span><span class="lang-flag">EN</span></div>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="meta-line">Enseigné par <a href="https://gabayae.github.io/">Prof. Yaé Ulrich Gaba</a>. Hébergé par <a href="https://airina-labs.github.io/AIRINA-Labs/">AIRINA Labs</a>.</div>
+    <div class="meta-line"><a href="../">← Retour au catalogue</a> · <a href="../en/applied/">English version</a></div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var btn=document.getElementById('theme-toggle');
+  function set(t){document.documentElement.setAttribute('data-theme',t);localStorage.setItem('airina-theme',t);btn.textContent=t==='dark'?'☀':'☾';}
+  btn.textContent=(document.documentElement.getAttribute('data-theme')==='dark')?'☀':'☾';
+  btn.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');});
+})();
+</script>
 </body>
 </html>

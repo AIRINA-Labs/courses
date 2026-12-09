@@ -1,0 +1,35 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} feature\PYGZus{}repo/features.py}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{feast}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Entity}\PYG{p}{,} \PYG{n}{FeatureView}\PYG{p}{,} \PYG{n}{Field}\PYG{p}{,} \PYG{n}{FileSource}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{feast.types}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Float32}\PYG{p}{,} \PYG{n}{Int64}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{datetime}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{timedelta}
+
+\PYG{c+c1}{\PYGZsh{} Define the entity (the business object)}
+\PYG{n}{customer} \PYG{o}{=} \PYG{n}{Entity}\PYG{p}{(}
+    \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}id\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{join\PYGZus{}keys}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}id\PYGZdq{}}\PYG{p}{],}
+    \PYG{n}{description}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Unique customer identifier\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Define the data source}
+\PYG{n}{customer\PYGZus{}source} \PYG{o}{=} \PYG{n}{FileSource}\PYG{p}{(}
+    \PYG{n}{path}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}data/customer\PYGZus{}features.parquet\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{timestamp\PYGZus{}field}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}event\PYGZus{}timestamp\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Define features}
+\PYG{n}{customer\PYGZus{}features} \PYG{o}{=} \PYG{n}{FeatureView}\PYG{p}{(}
+    \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}customer\PYGZus{}features\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{entities}\PYG{o}{=}\PYG{p}{[}\PYG{n}{customer}\PYG{p}{],}
+    \PYG{n}{ttl}\PYG{o}{=}\PYG{n}{timedelta}\PYG{p}{(}\PYG{n}{days}\PYG{o}{=}\PYG{l+m+mi}{90}\PYG{p}{),}
+    \PYG{n}{schema}\PYG{o}{=}\PYG{p}{[}
+        \PYG{n}{Field}\PYG{p}{(}\PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}purchases\PYGZdq{}}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{Int64}\PYG{p}{),}
+        \PYG{n}{Field}\PYG{p}{(}\PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}avg\PYGZus{}order\PYGZus{}value\PYGZdq{}}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{Float32}\PYG{p}{),}
+        \PYG{n}{Field}\PYG{p}{(}\PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}days\PYGZus{}since\PYGZus{}last\PYGZus{}order\PYGZdq{}}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{Int64}\PYG{p}{),}
+        \PYG{n}{Field}\PYG{p}{(}\PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}purchase\PYGZus{}frequency\PYGZdq{}}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{Float32}\PYG{p}{),}
+    \PYG{p}{],}
+    \PYG{n}{source}\PYG{o}{=}\PYG{n}{customer\PYGZus{}source}\PYG{p}{,}
+    \PYG{n}{online}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,}
+    \PYG{n}{tags}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}team\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}ml\PYGZhy{}platform\PYGZdq{}}\PYG{p}{\PYGZcb{},}
+\PYG{p}{)}
+\end{MintedVerbatim}

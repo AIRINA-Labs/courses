@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Predictions: [1 0 2 1 1 0 1 2 1 1]
+True values: [1 0 2 1 1 0 1 2 1 1]
+Accuracy:    1.0000
+\end{MintedVerbatim}

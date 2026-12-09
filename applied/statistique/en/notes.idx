@@ -1,0 +1,79 @@
+\indexentry{population|hyperpage}{1}
+\indexentry{sample|hyperpage}{1}
+\indexentry{variable!qualitative|hyperpage}{2}
+\indexentry{variable!quantitative|hyperpage}{2}
+\indexentry{mean|hyperpage}{2}
+\indexentry{median|hyperpage}{2}
+\indexentry{mode|hyperpage}{2}
+\indexentry{variance|hyperpage}{2}
+\indexentry{standard deviation|hyperpage}{2}
+\indexentry{range|hyperpage}{2}
+\indexentry{interquartile range|hyperpage}{2}
+\indexentry{coefficient of variation|hyperpage}{2}
+\indexentry{skewness|hyperpage}{3}
+\indexentry{kurtosis|hyperpage}{3}
+\indexentry{histogram|hyperpage}{3}
+\indexentry{boxplot|hyperpage}{3}
+\indexentry{empirical distribution function|hyperpage}{4}
+\indexentry{covariance|hyperpage}{4}
+\indexentry{correlation|hyperpage}{4}
+\indexentry{statistical model|hyperpage}{7}
+\indexentry{parametric model|hyperpage}{7}
+\indexentry{identifiability|hyperpage}{8}
+\indexentry{random sample|hyperpage}{8}
+\indexentry{statistic|hyperpage}{8}
+\indexentry{sufficient statistic|hyperpage}{8}
+\indexentry{Fisher--Neyman|hyperpage}{8}
+\indexentry{law of large numbers|hyperpage}{8}
+\indexentry{central limit theorem|hyperpage}{8}
+\indexentry{Glivenko--Cantelli|hyperpage}{9}
+\indexentry{estimator|hyperpage}{11}
+\indexentry{method of moments|hyperpage}{12}
+\indexentry{MLE|hyperpage}{12}
+\indexentry{maximum likelihood|hyperpage}{12}
+\indexentry{invariance|hyperpage}{12}
+\indexentry{Fisher information|hyperpage}{13}
+\indexentry{bias|hyperpage}{15}
+\indexentry{MSE|hyperpage}{16}
+\indexentry{mean squared error|hyperpage}{16}
+\indexentry{consistency|hyperpage}{16}
+\indexentry{Cramer-Rao@Cram\'er--Rao|hyperpage}{16}
+\indexentry{efficiency|hyperpage}{16}
+\indexentry{Rao--Blackwell|hyperpage}{17}
+\indexentry{Lehmann--Scheffe@Lehmann--Scheff\'e|hyperpage}{17}
+\indexentry{confidence interval|hyperpage}{19}
+\indexentry{pivotal quantity|hyperpage}{19}
+\indexentry{null hypothesis|hyperpage}{23}
+\indexentry{alternative hypothesis|hyperpage}{23}
+\indexentry{Type I error|hyperpage}{24}
+\indexentry{Type II error|hyperpage}{24}
+\indexentry{p-value@$p$-value|hyperpage}{24}
+\indexentry{power|hyperpage}{24}
+\indexentry{Neyman--Pearson|hyperpage}{24}
+\indexentry{likelihood ratio test|hyperpage}{24}
+\indexentry{Wilks|hyperpage}{24}
+\indexentry{z-test@$z$-test|hyperpage}{27}
+\indexentry{t-test@$t$-test|hyperpage}{27}
+\indexentry{chi-squared test|hyperpage}{28}
+\indexentry{F-test@$F$-test|hyperpage}{28}
+\indexentry{linear regression!simple|hyperpage}{31}
+\indexentry{OLS|hyperpage}{31}
+\indexentry{Gauss--Markov|hyperpage}{32}
+\indexentry{R-squared@$R^2$|hyperpage}{32}
+\indexentry{residuals|hyperpage}{32}
+\indexentry{linear regression!multiple|hyperpage}{35}
+\indexentry{hat matrix|hyperpage}{35}
+\indexentry{adjusted R-squared|hyperpage}{36}
+\indexentry{ANOVA|hyperpage}{36}
+\indexentry{Bayesian statistics|hyperpage}{39}
+\indexentry{Bayes' theorem|hyperpage}{39}
+\indexentry{conjugate prior|hyperpage}{40}
+\indexentry{noninformative prior|hyperpage}{40}
+\indexentry{sign test|hyperpage}{44}
+\indexentry{Wilcoxon!signed-rank|hyperpage}{44}
+\indexentry{Mann--Whitney|hyperpage}{44}
+\indexentry{Kruskal--Wallis|hyperpage}{44}
+\indexentry{Kolmogorov--Smirnov|hyperpage}{44}
+\indexentry{KDE|hyperpage}{44}
+\indexentry{kernel density estimation|hyperpage}{44}
+\indexentry{Spearman correlation|hyperpage}{45}

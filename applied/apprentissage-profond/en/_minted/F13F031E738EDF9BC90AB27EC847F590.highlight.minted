@@ -1,0 +1,33 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torchvision.models}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{models}
+
+\PYG{c+c1}{\PYGZsh{} Load ResNet\PYGZhy{}18 pre\PYGZhy{}trained on ImageNet}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{models}\PYG{o}{.}\PYG{n}{resnet18}\PYG{p}{(}\PYG{n}{weights}\PYG{o}{=}\PYG{n}{models}\PYG{o}{.}\PYG{n}{ResNet18\PYGZus{}Weights}\PYG{o}{.}\PYG{n}{DEFAULT}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Freeze convolutional layers}
+\PYG{k}{for} \PYG{n}{param} \PYG{o+ow}{in} \PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{():}
+    \PYG{n}{param}\PYG{o}{.}\PYG{n}{requires\PYGZus{}grad} \PYG{o}{=} \PYG{k+kc}{False}
+
+\PYG{c+c1}{\PYGZsh{} Replace the last FC layer}
+\PYG{n}{num\PYGZus{}features} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{fc}\PYG{o}{.}\PYG{n}{in\PYGZus{}features}
+\PYG{n}{model}\PYG{o}{.}\PYG{n}{fc} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+    \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Dropout}\PYG{p}{(}\PYG{l+m+mf}{0.3}\PYG{p}{),}
+    \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{num\PYGZus{}features}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{)}
+\PYG{p}{)}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{device}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Only the last layer is trained}
+\PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{fc}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Phase 2: unfreeze the last 2 blocks for fine\PYGZhy{}tuning}
+\PYG{k}{for} \PYG{n}{param} \PYG{o+ow}{in} \PYG{n}{model}\PYG{o}{.}\PYG{n}{layer3}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{():}
+    \PYG{n}{param}\PYG{o}{.}\PYG{n}{requires\PYGZus{}grad} \PYG{o}{=} \PYG{k+kc}{True}
+\PYG{k}{for} \PYG{n}{param} \PYG{o+ow}{in} \PYG{n}{model}\PYG{o}{.}\PYG{n}{layer4}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{():}
+    \PYG{n}{param}\PYG{o}{.}\PYG{n}{requires\PYGZus{}grad} \PYG{o}{=} \PYG{k+kc}{True}
+
+\PYG{n}{optimizer} \PYG{o}{=} \PYG{n}{optim}\PYG{o}{.}\PYG{n}{AdamW}\PYG{p}{([}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}params\PYGZsq{}}\PYG{p}{:} \PYG{n}{model}\PYG{o}{.}\PYG{n}{layer3}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{l+s+s1}{\PYGZsq{}lr\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mf}{1e\PYGZhy{}5}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}params\PYGZsq{}}\PYG{p}{:} \PYG{n}{model}\PYG{o}{.}\PYG{n}{layer4}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{l+s+s1}{\PYGZsq{}lr\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mf}{1e\PYGZhy{}4}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}params\PYGZsq{}}\PYG{p}{:} \PYG{n}{model}\PYG{o}{.}\PYG{n}{fc}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{l+s+s1}{\PYGZsq{}lr\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{\PYGZcb{},}
+\PYG{p}{],} \PYG{n}{weight\PYGZus{}decay}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}4}\PYG{p}{)}
+\end{MintedVerbatim}

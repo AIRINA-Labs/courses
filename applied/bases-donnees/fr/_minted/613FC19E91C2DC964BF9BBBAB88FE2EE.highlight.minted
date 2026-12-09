@@ -1,0 +1,28 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{sqlite3}
+
+\PYG{n}{schema} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s1}{\PYGZsq{}Auteurs\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s1}{\PYGZsq{}id\PYGZus{}auteur\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}INTEGER PRIMARY KEY\PYGZsq{}}\PYG{p}{,}
+        \PYG{l+s+s1}{\PYGZsq{}nom\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}TEXT NOT NULL\PYGZsq{}}\PYG{p}{,}
+        \PYG{l+s+s1}{\PYGZsq{}nationalite\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}TEXT\PYGZsq{}}
+    \PYG{p}{\PYGZcb{},}
+    \PYG{l+s+s1}{\PYGZsq{}Livres\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}
+        \PYG{l+s+s1}{\PYGZsq{}isbn\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}TEXT PRIMARY KEY\PYGZsq{}}\PYG{p}{,}
+        \PYG{l+s+s1}{\PYGZsq{}titre\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}TEXT NOT NULL\PYGZsq{}}\PYG{p}{,}
+        \PYG{l+s+s1}{\PYGZsq{}annee\PYGZus{}pub\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}INTEGER\PYGZsq{}}
+    \PYG{p}{\PYGZcb{}}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{n}{conn} \PYG{o}{=} \PYG{n}{sqlite3}\PYG{o}{.}\PYG{n}{connect}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}bibliotheque.db\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{cur} \PYG{o}{=} \PYG{n}{conn}\PYG{o}{.}\PYG{n}{cursor}\PYG{p}{()}
+
+\PYG{k}{for} \PYG{n}{table}\PYG{p}{,} \PYG{n}{colonnes} \PYG{o+ow}{in} \PYG{n}{schema}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n}{cols} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}, \PYGZsq{}}\PYG{o}{.}\PYG{n}{join}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{col}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{typ}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{\PYGZsq{}} \PYG{k}{for} \PYG{n}{col}\PYG{p}{,} \PYG{n}{typ} \PYG{o+ow}{in} \PYG{n}{colonnes}\PYG{o}{.}\PYG{n}{items}\PYG{p}{())}
+    \PYG{n}{sql} \PYG{o}{=} \PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}CREATE TABLE IF NOT EXISTS }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{table}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{ (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{cols}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{)\PYGZsq{}}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}Execution : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sql}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{\PYGZsq{}}\PYG{p}{)}
+    \PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{n}{sql}\PYG{p}{)}
+
+\PYG{n}{conn}\PYG{o}{.}\PYG{n}{commit}\PYG{p}{()}
+\PYG{n}{conn}\PYG{o}{.}\PYG{n}{close}\PYG{p}{()}
+\end{MintedVerbatim}

@@ -1,0 +1,16 @@
+\frametitle{Survival analysis: Cox model}
+\begin{minted}{python}
+from lifelines import CoxPHFitter
+
+cph = CoxPHFitter()
+cph.fit(surv_df, duration_col="time",
+        event_col="event", formula="treatment")
+cph.print_summary()
+
+hr = np.exp(cph.params_["treatment"])
+print(f"Hazard ratio: {hr:.3f}")
+# HR = 0.65 -> treatment reduces hazard by 35%
+\end{minted}
+
+\vspace{4pt}
+Hazard ratios are the standard in oncology trials, cardiovascular studies, and any time-to-event endpoint.

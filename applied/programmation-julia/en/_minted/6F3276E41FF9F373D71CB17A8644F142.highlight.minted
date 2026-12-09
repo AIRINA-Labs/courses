@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Statistical profiler}
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{Profile}
+
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{heavy\PYGZus{}work}\PYG{p}{()}
+\PYG{+w}{    }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{1000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1000}\PYG{p}{);}\PYG{+w}{ }\PYG{n}{B}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{A}\PYG{o}{\PYGZsq{}}\PYG{p}{;}\PYG{+w}{ }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{(}\PYG{n}{eigen}\PYG{p}{(}\PYG{n}{B}\PYG{p}{)}\PYG{o}{.}\PYG{n}{values}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{n}{heavy\PYGZus{}work}\PYG{p}{()}\PYG{+w}{               }\PYG{c}{\PYGZsh{} warm up}
+\PYG{n+nd}{@profile}\PYG{+w}{ }\PYG{n}{heavy\PYGZus{}work}\PYG{p}{()}
+\PYG{n}{Profile}\PYG{o}{.}\PYG{n}{print}\PYG{p}{(}\PYG{n}{format}\PYG{o}{=}\PYG{l+s+ss}{:flat}\PYG{p}{)}
+\PYG{n}{Profile}\PYG{o}{.}\PYG{n}{clear}\PYG{p}{()}
+
+\PYG{c}{\PYGZsh{} Visual flame graph}
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{ProfileView}
+\PYG{n+nd}{@profview}\PYG{+w}{ }\PYG{n}{heavy\PYGZus{}work}\PYG{p}{()}\PYG{+w}{     }\PYG{c}{\PYGZsh{} wide bars = bottlenecks}
+\end{MintedVerbatim}

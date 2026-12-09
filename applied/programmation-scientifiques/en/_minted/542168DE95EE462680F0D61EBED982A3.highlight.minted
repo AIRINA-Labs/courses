@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{force\PYGZus{}gravitationnelle}\PYG{p}{(}\PYG{n}{m1}\PYG{p}{,} \PYG{n}{m2}\PYG{p}{,} \PYG{n}{r}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{l+s+sd}{    Compute the gravitational force between two masses.}
+
+\PYG{l+s+sd}{    Parameters}
+\PYG{l+s+sd}{    \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{l+s+sd}{    m1 : float \PYGZhy{}\PYGZhy{} mass 1 (kg)}
+\PYG{l+s+sd}{    m2 : float \PYGZhy{}\PYGZhy{} mass 2 (kg)}
+\PYG{l+s+sd}{    r  : float \PYGZhy{}\PYGZhy{} distance between centers (m)}
+
+\PYG{l+s+sd}{    Returns}
+\PYG{l+s+sd}{    \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{l+s+sd}{    float \PYGZhy{}\PYGZhy{} force in Newtons}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{G} \PYG{o}{=} \PYG{l+m+mf}{6.674e\PYGZhy{}11}  \PYG{c+c1}{\PYGZsh{} gravitational constant}
+    \PYG{k}{return} \PYG{n}{G} \PYG{o}{*} \PYG{n}{m1} \PYG{o}{*} \PYG{n}{m2} \PYG{o}{/} \PYG{n}{r}\PYG{o}{**}\PYG{l+m+mi}{2}
+
+\PYG{c+c1}{\PYGZsh{} Earth\PYGZhy{}Moon force}
+\PYG{n}{F} \PYG{o}{=} \PYG{n}{force\PYGZus{}gravitationnelle}\PYG{p}{(}\PYG{l+m+mf}{5.972e24}\PYG{p}{,} \PYG{l+m+mf}{7.342e22}\PYG{p}{,} \PYG{l+m+mf}{3.844e8}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Earth\PYGZhy{}Moon force: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{F}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ N\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.manifold}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TSNE}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{gensim.models}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KeyedVectors}
+
+\PYG{c+c1}{\PYGZsh{} Load pre\PYGZhy{}trained embeddings}
+\PYG{n}{wv} \PYG{o}{=} \PYG{n}{KeyedVectors}\PYG{o}{.}\PYG{n}{load\PYGZus{}word2vec\PYGZus{}format}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}GoogleNews\PYGZhy{}vectors.bin\PYGZsq{}}\PYG{p}{,} \PYG{n}{binary}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{words} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}king\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}queen\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}man\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}woman\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}prince\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}princess\PYGZsq{}}\PYG{p}{,}
+         \PYG{l+s+s1}{\PYGZsq{}paris\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}france\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}berlin\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}germany\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}rome\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}italy\PYGZsq{}}\PYG{p}{]}
+\PYG{n}{vectors} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{n}{wv}\PYG{p}{[}\PYG{n}{w}\PYG{p}{]} \PYG{k}{for} \PYG{n}{w} \PYG{o+ow}{in} \PYG{n}{words}\PYG{p}{])}
+
+\PYG{n}{tsne} \PYG{o}{=} \PYG{n}{TSNE}\PYG{p}{(}\PYG{n}{n\PYGZus{}components}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{,} \PYG{n}{perplexity}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{coords} \PYG{o}{=} \PYG{n}{tsne}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{vectors}\PYG{p}{)}
+
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{figure}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{i}\PYG{p}{,} \PYG{n}{word} \PYG{o+ow}{in} \PYG{n+nb}{enumerate}\PYG{p}{(}\PYG{n}{words}\PYG{p}{):}
+    \PYG{n}{plt}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{coords}\PYG{p}{[}\PYG{n}{i}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{coords}\PYG{p}{[}\PYG{n}{i}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{])}
+    \PYG{n}{plt}\PYG{o}{.}\PYG{n}{annotate}\PYG{p}{(}\PYG{n}{word}\PYG{p}{,} \PYG{p}{(}\PYG{n}{coords}\PYG{p}{[}\PYG{n}{i}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{+}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{n}{coords}\PYG{p}{[}\PYG{n}{i}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{+}\PYG{l+m+mf}{0.5}\PYG{p}{))}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}t\PYGZhy{}SNE Visualization of Word2Vec Embeddings\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

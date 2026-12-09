@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gudhi}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} Nuage de points en 2D}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Le complexe de Čech n\PYGZsq{}a pas de classe dédiée dans GUDHI}
+\PYG{c+c1}{\PYGZsh{} mais on peut utiliser le complexe de Rips comme approximation}
+\PYG{c+c1}{\PYGZsh{} ou utiliser miniball pour vérifier le critère de Čech}
+
+\PYG{c+c1}{\PYGZsh{} Alternative: utiliser la filtration Alpha qui est}
+\PYG{c+c1}{\PYGZsh{} homotopiquement équivalente au Čech}
+\PYG{n}{alpha} \PYG{o}{=} \PYG{n}{gudhi}\PYG{o}{.}\PYG{n}{AlphaComplex}\PYG{p}{(}\PYG{n}{points}\PYG{o}{=}\PYG{n}{X}\PYG{p}{)}
+\PYG{n}{st} \PYG{o}{=} \PYG{n}{alpha}\PYG{o}{.}\PYG{n}{create\PYGZus{}simplex\PYGZus{}tree}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Les valeurs de filtration Alpha sont les carrés des rayons}
+\PYG{c+c1}{\PYGZsh{} de la plus petite boule englobante de chaque simplexe}
+\PYG{k}{for} \PYG{n}{simplex}\PYG{p}{,} \PYG{n}{filt} \PYG{o+ow}{in} \PYG{n}{st}\PYG{o}{.}\PYG{n}{get\PYGZus{}filtration}\PYG{p}{():}
+    \PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{simplex}\PYG{p}{)} \PYG{o}{\PYGZlt{}=} \PYG{l+m+mi}{3}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{simplex}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: rayon\PYGZca{}2 = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{filt}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{if} \PYG{n}{filt} \PYG{o}{\PYGZgt{}} \PYG{l+m+mf}{0.5}\PYG{p}{:}
+        \PYG{k}{break}
+\end{MintedVerbatim}

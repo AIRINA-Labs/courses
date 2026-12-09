@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Creer un environnement virtuel}
+python\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }venv\PYG{+w}{ }.venv
+
+\PYG{c+c1}{\PYGZsh{} Activer (Linux/macOS)}
+\PYG{n+nb}{source}\PYG{+w}{ }.venv/bin/activate
+
+\PYG{c+c1}{\PYGZsh{} Activer (Windows)}
+.venv\PYG{l+s+se}{\PYGZbs{}S}cripts\PYG{l+s+se}{\PYGZbs{}a}ctivate
+
+\PYG{c+c1}{\PYGZsh{} Installer des packages}
+pip\PYG{+w}{ }install\PYG{+w}{ }numpy\PYG{+w}{ }pandas\PYG{+w}{ }scikit\PYGZhy{}learn
+
+\PYG{c+c1}{\PYGZsh{} Sauvegarder les dependances}
+pip\PYG{+w}{ }freeze\PYG{+w}{ }\PYGZgt{}\PYG{+w}{ }requirements.txt
+
+\PYG{c+c1}{\PYGZsh{} Recreer l\PYGZsq{}environnement}
+pip\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}r\PYG{+w}{ }requirements.txt
+
+\PYG{c+c1}{\PYGZsh{} Desactiver}
+deactivate
+\end{MintedVerbatim}

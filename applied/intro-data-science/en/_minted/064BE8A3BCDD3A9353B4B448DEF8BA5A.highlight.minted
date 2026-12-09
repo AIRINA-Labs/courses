@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+AUC: 0.8575
+Number of thresholds: 18
+FPR (first 5): [0.    0.    0.008 0.016 0.041]
+TPR (first 5): [0.    0.011 0.065 0.13  0.239]
+\end{MintedVerbatim}

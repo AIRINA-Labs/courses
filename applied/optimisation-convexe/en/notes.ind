@@ -1,0 +1,65 @@
+\begin{theindex}
+
+  \item $\ell_1$ recovery, \hyperpage{65}
+
+  \indexspace
+
+  \item ADMM, \hyperpage{57}
+
+  \indexspace
+
+  \item barrier method, \hyperpage{62}
+
+  \indexspace
+
+  \item central path, \hyperpage{62}
+  \item compressed sensing, \hyperpage{65}
+
+  \indexspace
+
+  \item Douglas-Rachford, \hyperpage{58}
+
+  \indexspace
+
+  \item entropic regularization, \hyperpage{67}
+
+  \indexspace
+
+  \item FISTA, \hyperpage{57}
+
+  \indexspace
+
+  \item ISTA, \hyperpage{57}
+
+  \indexspace
+
+  \item Kantorovich problem, \hyperpage{67}
+
+  \indexspace
+
+  \item LASSO, \hyperpage{58}, \hyperpage{66}
+  \item logarithmic barrier, \hyperpage{62}
+  \item logistic regression, \hyperpage{68}
+  \item long-step method, \hyperpage{63}
+
+  \indexspace
+
+  \item Markowitz model, \hyperpage{66}
+  \item Moreau decomposition, \hyperpage{56}
+
+  \indexspace
+
+  \item optimal transport, \hyperpage{67}
+
+  \indexspace
+
+  \item polynomial complexity, \hyperpage{63}
+  \item portfolio optimization, \hyperpage{66}
+  \item proximal operator, \hyperpage{56}
+
+  \indexspace
+
+  \item short-step method, \hyperpage{63}
+  \item SVM, \hyperpage{67}
+
+\end{theindex}

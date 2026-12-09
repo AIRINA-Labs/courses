@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Executer le pipeline complet}
+dvc\PYG{+w}{ }repro
+
+\PYG{c+c1}{\PYGZsh{} Visualiser le graphe du pipeline}
+dvc\PYG{+w}{ }dag
+
+\PYG{c+c1}{\PYGZsh{} Voir les metriques}
+dvc\PYG{+w}{ }metrics\PYG{+w}{ }show
+
+\PYG{c+c1}{\PYGZsh{} Comparer avec une autre branche}
+dvc\PYG{+w}{ }metrics\PYG{+w}{ }diff\PYG{+w}{ }main
+\end{MintedVerbatim}

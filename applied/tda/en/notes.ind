@@ -1,0 +1,68 @@
+\begin{theindex}
+
+  \item algebraic stability, \hyperpage{50}
+
+  \indexspace
+
+  \item bottleneck distance, \hyperpage{47, 48}
+
+  \indexspace
+
+  \item De Silva--Ghrist, \hyperpage{60}
+  \item differentiability of persistence, \hyperpage{61}
+  \item differentiable persistence, \hyperpage{61}
+
+  \indexspace
+
+  \item expressiveness, \hyperpage{64}
+
+  \indexspace
+
+  \item Fisher kernel, \hyperpage{54}
+
+  \indexspace
+
+  \item interleaving, \hyperpage{49}
+  \item interleaving distance, \hyperpage{49}
+  \item isometry theorem, \hyperpage{49}
+
+  \indexspace
+
+  \item learned filtration, \hyperpage{64}
+
+  \indexspace
+
+  \item persistence diagram, \hyperpage{47}
+  \item persistence image, \hyperpage{54}
+  \item persistence kernel, \hyperpage{54}
+  \item persistence landscape, \hyperpage{53}
+  \item persistence module, \hyperpage{49}
+  \item persistence silhouette, \hyperpage{54}
+  \item PersLay, \hyperpage{62}
+  \item porous materials, \hyperpage{60}
+  \item protein, \hyperpage{58}
+
+  \indexspace
+
+  \item scikit-TDA, \hyperpage{55}
+  \item sensor network, \hyperpage{59}
+  \item shape analysis, \hyperpage{57}
+  \item stability theorem, \hyperpage{49}
+  \item sublevel set filtration, \hyperpage{59}
+
+  \indexspace
+
+  \item Takens, \hyperpage{58}
+  \item Takens embedding, \hyperpage{58}
+  \item topological autoencoder, \hyperpage{63}
+  \item topological regularization, \hyperpage{62}
+
+  \indexspace
+
+  \item vectorization, \hyperpage{53}
+
+  \indexspace
+
+  \item Wasserstein distance, \hyperpage{47}
+
+\end{theindex}

@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Une seule colonne (retourne une Series)}
+\PYG{n}{ages} \PYG{o}{=} \PYG{n}{gapminder}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}lifeExp\PYGZdq{}}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Plusieurs colonnes (retourne un DataFrame)}
+\PYG{n}{subset} \PYG{o}{=} \PYG{n}{gapminder}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}year\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}lifeExp\PYGZdq{}}\PYG{p}{]]}
+\end{MintedVerbatim}

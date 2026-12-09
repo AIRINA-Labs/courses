@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} 1D arrays (vectors)}
+\PYG{n}{v}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{p}{]}\PYG{+w}{          }\PYG{c}{\PYGZsh{} Vector\PYGZob{}Int64\PYGZcb{}}
+\PYG{n}{w}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{3.0}\PYG{p}{]}\PYG{+w}{          }\PYG{c}{\PYGZsh{} Vector\PYGZob{}Float64\PYGZcb{}}
+\PYG{n}{mixed}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{k+kt}{Any}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}two\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{3.0}\PYG{p}{]}\PYG{+w}{   }\PYG{c}{\PYGZsh{} Vector\PYGZob{}Any\PYGZcb{} — avoid for performance}
+
+\PYG{c}{\PYGZsh{} Ranges (lazy, no memory allocation)}
+\PYG{n}{r}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{10}\PYG{+w}{                     }\PYG{c}{\PYGZsh{} UnitRange}
+\PYG{n}{r2}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.0}\PYG{o}{:}\PYG{l+m+mf}{0.1}\PYG{o}{:}\PYG{l+m+mf}{1.0}\PYG{+w}{             }\PYG{c}{\PYGZsh{} StepRangeLen}
+\PYG{n}{collect}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{5}\PYG{p}{)}\PYG{+w}{                  }\PYG{c}{\PYGZsh{} [1, 2, 3, 4, 5]}
+
+\PYG{c}{\PYGZsh{} Constructor functions}
+\PYG{n}{zeros}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{)}\PYG{+w}{                      }\PYG{c}{\PYGZsh{} [0.0, 0.0, 0.0, 0.0, 0.0]}
+\PYG{n}{ones}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{)}\PYG{+w}{                       }\PYG{c}{\PYGZsh{} [1.0, 1.0, 1.0]}
+\PYG{n}{fill}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{p}{)}\PYG{+w}{                   }\PYG{c}{\PYGZsh{} [42, 42, 42, 42, 42]}
+\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{)}\PYG{+w}{                       }\PYG{c}{\PYGZsh{} 5 uniform random numbers in [0,1)}
+\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{)}\PYG{+w}{                      }\PYG{c}{\PYGZsh{} 5 standard normal random numbers}
+\PYG{n}{collect}\PYG{p}{(}\PYG{n}{range}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{length}\PYG{o}{=}\PYG{l+m+mi}{11}\PYG{p}{))}\PYG{+w}{  }\PYG{c}{\PYGZsh{} 11 equally spaced points}
+\end{MintedVerbatim}

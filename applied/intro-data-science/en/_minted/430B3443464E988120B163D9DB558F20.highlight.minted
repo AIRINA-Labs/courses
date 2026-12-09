@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+First 5 entries:
+2023\PYGZhy{}01\PYGZhy{}01    100.496714
+2023\PYGZhy{}01\PYGZhy{}02    100.358450
+2023\PYGZhy{}01\PYGZhy{}03    101.006139
+2023\PYGZhy{}01\PYGZhy{}04    102.529168
+2023\PYGZhy{}01\PYGZhy{}05    102.295015
+Freq: D, Name: value, dtype: float64
+
+Date range: 2023\PYGZhy{}01\PYGZhy{}01 00:00:00 to 2023\PYGZhy{}12\PYGZhy{}31 00:00:00
+Number of observations: 365
+\end{MintedVerbatim}

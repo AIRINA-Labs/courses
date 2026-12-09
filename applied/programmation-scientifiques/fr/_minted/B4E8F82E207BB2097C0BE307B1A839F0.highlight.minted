@@ -1,0 +1,3 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{sns}\PYG{o}{.}\PYG{n}{load}\PYGZbs{}\PYG{n}{\PYGZus{}dataset}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}planets\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

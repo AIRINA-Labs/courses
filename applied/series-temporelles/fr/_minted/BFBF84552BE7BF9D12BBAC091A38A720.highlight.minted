@@ -1,0 +1,58 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.arima.model}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{ARIMA}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.stats.diagnostic}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{acorr\PYGZus{}ljungbox}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.graphics.tsaplots}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{plot\PYGZus{}acf}
+
+\PYG{c+c1}{\PYGZsh{} Simuler un ARMA(1,1) connu}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.arima\PYGZus{}process}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{ArmaProcess}
+\PYG{n}{true\PYGZus{}ar} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{0.7}\PYG{p}{])}
+\PYG{n}{true\PYGZus{}ma} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mf}{0.3}\PYG{p}{])}
+\PYG{n}{process} \PYG{o}{=} \PYG{n}{ArmaProcess}\PYG{p}{(}\PYG{n}{true\PYGZus{}ar}\PYG{p}{,} \PYG{n}{true\PYGZus{}ma}\PYG{p}{)}
+\PYG{n}{data} \PYG{o}{=} \PYG{n}{process}\PYG{o}{.}\PYG{n}{generate\PYGZus{}sample}\PYG{p}{(}\PYG{n}{nsample}\PYG{o}{=}\PYG{l+m+mi}{500}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Étape 1 : Identification (ACF/PACF déjà examinée)}
+
+\PYG{c+c1}{\PYGZsh{} Étape 2 : Estimation par MLE}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{ARIMA}\PYG{p}{(}\PYG{n}{data}\PYG{p}{,} \PYG{n}{order}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{))}
+\PYG{n}{results} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{results}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{phi\PYGZus{}1 = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{results}\PYG{o}{.}\PYG{n}{arparams}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ (vrai: 0.7)\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}theta\PYGZus{}1 = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{results}\PYG{o}{.}\PYG{n}{maparams}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ (vrai: 0.3)\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Étape 3 : Diagnostic}
+\PYG{n}{residuals} \PYG{o}{=} \PYG{n}{results}\PYG{o}{.}\PYG{n}{resid}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{12}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{))}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{residuals}\PYG{p}{,} \PYG{n}{lw}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{)}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Résidus\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plot\PYGZus{}acf}\PYG{p}{(}\PYG{n}{residuals}\PYG{p}{,} \PYG{n}{lags}\PYG{o}{=}\PYG{l+m+mi}{25}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{title}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}ACF des résidus\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{hist}\PYG{p}{(}\PYG{n}{residuals}\PYG{p}{,} \PYG{n}{bins}\PYG{o}{=}\PYG{l+m+mi}{30}\PYG{p}{,} \PYG{n}{density}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.7}\PYG{p}{)}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Distribution des résidus\PYGZsq{}}\PYG{p}{)}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+\PYG{n}{stats}\PYG{o}{.}\PYG{n}{probplot}\PYG{p}{(}\PYG{n}{residuals}\PYG{p}{,} \PYG{n}{dist}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}norm\PYGZsq{}}\PYG{p}{,} \PYG{n}{plot}\PYG{o}{=}\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{])}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}QQ\PYGZhy{}plot\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}ch04\PYGZus{}diagnostic.pdf\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Test de Ljung\PYGZhy{}Box}
+\PYG{n}{lb\PYGZus{}test} \PYG{o}{=} \PYG{n}{acorr\PYGZus{}ljungbox}\PYG{p}{(}\PYG{n}{residuals}\PYG{p}{,} \PYG{n}{lags}\PYG{o}{=}\PYG{l+m+mi}{20}\PYG{p}{,} \PYG{n}{return\PYGZus{}df}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{lb\PYGZus{}test}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Sélection par AIC/BIC}
+\PYG{n}{results\PYGZus{}table} \PYG{o}{=} \PYG{p}{[]}
+\PYG{k}{for} \PYG{n}{p} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{):}
+    \PYG{k}{for} \PYG{n}{q} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{):}
+        \PYG{k}{try}\PYG{p}{:}
+            \PYG{n}{m} \PYG{o}{=} \PYG{n}{ARIMA}\PYG{p}{(}\PYG{n}{data}\PYG{p}{,} \PYG{n}{order}\PYG{o}{=}\PYG{p}{(}\PYG{n}{p}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{q}\PYG{p}{))}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{()}
+            \PYG{n}{results\PYGZus{}table}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}p\PYGZsq{}}\PYG{p}{:} \PYG{n}{p}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}q\PYGZsq{}}\PYG{p}{:} \PYG{n}{q}\PYG{p}{,}
+                                  \PYG{l+s+s1}{\PYGZsq{}AIC\PYGZsq{}}\PYG{p}{:} \PYG{n}{m}\PYG{o}{.}\PYG{n}{aic}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}BIC\PYGZsq{}}\PYG{p}{:} \PYG{n}{m}\PYG{o}{.}\PYG{n}{bic}\PYG{p}{\PYGZcb{})}
+        \PYG{k}{except}\PYG{p}{:}
+            \PYG{k}{pass}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{results\PYGZus{}table}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sort\PYGZus{}values}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}BIC\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{df}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{))}
+\end{MintedVerbatim}

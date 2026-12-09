@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.calibration}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{calibration\PYGZus{}curve}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{brier\PYGZus{}score\PYGZus{}loss}
+
+\PYG{n}{prob\PYGZus{}true}\PYG{p}{,} \PYG{n}{prob\PYGZus{}pred} \PYG{o}{=} \PYG{n}{calibration\PYGZus{}curve}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}prob}\PYG{p}{,}
+                                         \PYG{n}{n\PYGZus{}bins}\PYG{o}{=}\PYG{l+m+mi}{8}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{prob\PYGZus{}pred}\PYG{p}{,} \PYG{n}{prob\PYGZus{}true}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}o\PYGZhy{}\PYGZdq{}}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Random Forest\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{([}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{],} \PYG{l+s+s2}{\PYGZdq{}k\PYGZhy{}\PYGZhy{}\PYGZdq{}}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Perfect\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{brier} \PYG{o}{=} \PYG{n}{brier\PYGZus{}score\PYGZus{}loss}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}prob}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Brier score: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{brier}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} lower = better}
+\end{MintedVerbatim}

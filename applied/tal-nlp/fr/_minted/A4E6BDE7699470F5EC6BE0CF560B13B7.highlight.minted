@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{transformers}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{AutoTokenizer}\PYG{p}{,} \PYG{n}{AutoModelForSequenceClassification}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{transformers}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{pipeline}
+
+\PYG{c+c1}{\PYGZsh{} Pipeline de sentiment}
+\PYG{n}{clf} \PYG{o}{=} \PYG{n}{pipeline}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}sentiment\PYGZhy{}analysis\PYGZdq{}}\PYG{p}{,} \PYG{n}{model}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}nlptown/bert\PYGZhy{}base\PYGZhy{}multilingual\PYGZhy{}uncased\PYGZhy{}sentiment\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{clf}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Ce cours de NLP est vraiment excellent !\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{result}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} [\PYGZob{}\PYGZsq{}label\PYGZsq{}: \PYGZsq{}5 stars\PYGZsq{}, \PYGZsq{}score\PYGZsq{}: 0.73\PYGZcb{}]}
+
+\PYG{c+c1}{\PYGZsh{} Utilisation directe}
+\PYG{n}{tokenizer} \PYG{o}{=} \PYG{n}{AutoTokenizer}\PYG{o}{.}\PYG{n}{from\PYGZus{}pretrained}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}bert\PYGZhy{}base\PYGZhy{}uncased\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{AutoModelForSequenceClassification}\PYG{o}{.}\PYG{n}{from\PYGZus{}pretrained}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}bert\PYGZhy{}base\PYGZhy{}uncased\PYGZdq{}}\PYG{p}{,} \PYG{n}{num\PYGZus{}labels}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n}{inputs} \PYG{o}{=} \PYG{n}{tokenizer}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}This is a great course!\PYGZdq{}}\PYG{p}{,} \PYG{n}{return\PYGZus{}tensors}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}pt\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{outputs} \PYG{o}{=} \PYG{n}{model}\PYG{p}{(}\PYG{o}{**}\PYG{n}{inputs}\PYG{p}{)}
+\PYG{n}{logits} \PYG{o}{=} \PYG{n}{outputs}\PYG{o}{.}\PYG{n}{logits}  \PYG{c+c1}{\PYGZsh{} (1, 2)}
+\end{MintedVerbatim}

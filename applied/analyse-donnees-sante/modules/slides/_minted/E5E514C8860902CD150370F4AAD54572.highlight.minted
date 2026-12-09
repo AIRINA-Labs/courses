@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Mode imputation}
+\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{fillna}\PYG{p}{(}
+    \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{mode}\PYG{p}{()[}\PYG{l+m+mi}{0}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} KNN imputation (multivariate)}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.impute}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KNNImputer}
+\PYG{n}{imputer} \PYG{o}{=} \PYG{n}{KNNImputer}\PYG{p}{(}\PYG{n}{n\PYGZus{}neighbors}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{df}\PYG{p}{[}\PYG{n}{num\PYGZus{}cols}\PYG{p}{]} \PYG{o}{=} \PYG{n}{imputer}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}
+    \PYG{n}{df}\PYG{p}{[}\PYG{n}{num\PYGZus{}cols}\PYG{p}{])}
+\end{MintedVerbatim}

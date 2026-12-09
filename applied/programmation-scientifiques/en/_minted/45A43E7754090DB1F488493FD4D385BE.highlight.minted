@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Squares of integers from 1 to 10}
+\PYG{n}{carres} \PYG{o}{=} \PYG{p}{[}\PYG{n}{x}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{k}{for} \PYG{n}{x} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{11}\PYG{p}{)]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Squares: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{carres}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Filter temperatures \PYGZgt{} 20 deg C}
+\PYG{n}{temperatures} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mf}{18.2}\PYG{p}{,} \PYG{l+m+mf}{19.5}\PYG{p}{,} \PYG{l+m+mf}{17.8}\PYG{p}{,} \PYG{l+m+mf}{21.0}\PYG{p}{,} \PYG{l+m+mf}{22.3}\PYG{p}{,} \PYG{l+m+mf}{20.1}\PYG{p}{,} \PYG{l+m+mf}{19.7}\PYG{p}{]}
+\PYG{n}{chaudes} \PYG{o}{=} \PYG{p}{[}\PYG{n}{t} \PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n}{temperatures} \PYG{k}{if} \PYG{n}{t} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{20}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Hot days: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{chaudes}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Convert to Fahrenheit}
+\PYG{n}{fahrenheit} \PYG{o}{=} \PYG{p}{[}\PYG{n}{t} \PYG{o}{*} \PYG{l+m+mi}{9}\PYG{o}{/}\PYG{l+m+mi}{5} \PYG{o}{+} \PYG{l+m+mi}{32} \PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n}{temperatures}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Fahrenheit: }\PYG{l+s+si}{\PYGZob{}}\PYG{p}{[}\PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f}\PYG{l+s+si}{:}\PYG{l+s+s1}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{\PYGZsq{}}\PYG{+w}{ }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{f}\PYG{+w}{ }\PYG{o+ow}{in}\PYG{+w}{ }\PYG{n}{fahrenheit}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

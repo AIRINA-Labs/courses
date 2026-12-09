@@ -1,0 +1,75 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{prometheus\PYGZus{}client}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{Counter}\PYG{p}{,} \PYG{n}{Histogram}\PYG{p}{,} \PYG{n}{Gauge}\PYG{p}{,} \PYG{n}{Summary}\PYG{p}{,}
+    \PYG{n}{start\PYGZus{}http\PYGZus{}server}\PYG{p}{,}
+\PYG{p}{)}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{time}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} Definir les metriques}
+\PYG{n}{PREDICTION\PYGZus{}COUNT} \PYG{o}{=} \PYG{n}{Counter}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}predictions\PYGZus{}total\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Nombre total de predictions\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}version\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}outcome\PYGZdq{}}\PYG{p}{],}
+\PYG{p}{)}
+
+\PYG{n}{PREDICTION\PYGZus{}LATENCY} \PYG{o}{=} \PYG{n}{Histogram}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}prediction\PYGZus{}latency\PYGZus{}seconds\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Latence des predictions en secondes\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{buckets}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{l+m+mf}{0.025}\PYG{p}{,} \PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{l+m+mf}{0.25}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{],}
+\PYG{p}{)}
+
+\PYG{n}{FEATURE\PYGZus{}DRIFT\PYGZus{}SCORE} \PYG{o}{=} \PYG{n}{Gauge}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}feature\PYGZus{}drift\PYGZus{}psi\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Score PSI de drift par feature\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}name\PYGZdq{}}\PYG{p}{],}
+\PYG{p}{)}
+
+\PYG{n}{PREDICTION\PYGZus{}CONFIDENCE} \PYG{o}{=} \PYG{n}{Summary}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}prediction\PYGZus{}confidence\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Distribution de la confiance des predictions\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{)}
+
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{MonitoredModel}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Wrapper qui ajoute le monitoring a un modele.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{model}\PYG{p}{,} \PYG{n}{version}\PYG{p}{:} \PYG{n+nb}{str} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}v1\PYGZdq{}}\PYG{p}{):}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{model} \PYG{o}{=} \PYG{n}{model}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{version} \PYG{o}{=} \PYG{n}{version}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{predict}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{features}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ndarray}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ndarray}\PYG{p}{:}
+        \PYG{n}{start} \PYG{o}{=} \PYG{n}{time}\PYG{o}{.}\PYG{n}{perf\PYGZus{}counter}\PYG{p}{()}
+
+        \PYG{n}{predictions} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{features}\PYG{p}{)}
+        \PYG{n}{probabilities} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{model}\PYG{o}{.}\PYG{n}{predict\PYGZus{}proba}\PYG{p}{(}\PYG{n}{features}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} Enregistrer la latence}
+        \PYG{n}{latency} \PYG{o}{=} \PYG{n}{time}\PYG{o}{.}\PYG{n}{perf\PYGZus{}counter}\PYG{p}{()} \PYG{o}{\PYGZhy{}} \PYG{n}{start}
+        \PYG{n}{PREDICTION\PYGZus{}LATENCY}\PYG{o}{.}\PYG{n}{observe}\PYG{p}{(}\PYG{n}{latency}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} Enregistrer les predictions}
+        \PYG{k}{for} \PYG{n}{pred} \PYG{o+ow}{in} \PYG{n}{predictions}\PYG{p}{:}
+            \PYG{n}{PREDICTION\PYGZus{}COUNT}\PYG{o}{.}\PYG{n}{labels}\PYG{p}{(}
+                \PYG{n}{model\PYGZus{}version}\PYG{o}{=}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{version}\PYG{p}{,}
+                \PYG{n}{outcome}\PYG{o}{=}\PYG{n+nb}{str}\PYG{p}{(}\PYG{n}{pred}\PYG{p}{),}
+            \PYG{p}{)}\PYG{o}{.}\PYG{n}{inc}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Enregistrer la confiance}
+        \PYG{k}{for} \PYG{n}{prob} \PYG{o+ow}{in} \PYG{n}{probabilities}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(}\PYG{n}{axis}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{):}
+            \PYG{n}{PREDICTION\PYGZus{}CONFIDENCE}\PYG{o}{.}\PYG{n}{observe}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{)}
+
+        \PYG{k}{return} \PYG{n}{predictions}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{update\PYGZus{}drift\PYGZus{}metrics}\PYG{p}{(}
+        \PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{feature\PYGZus{}name}\PYG{p}{:} \PYG{n+nb}{str}\PYG{p}{,} \PYG{n}{psi\PYGZus{}value}\PYG{p}{:} \PYG{n+nb}{float}
+    \PYG{p}{):}
+\PYG{+w}{        }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Met a jour le score de drift pour une feature.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+        \PYG{n}{FEATURE\PYGZus{}DRIFT\PYGZus{}SCORE}\PYG{o}{.}\PYG{n}{labels}\PYG{p}{(}
+            \PYG{n}{feature\PYGZus{}name}\PYG{o}{=}\PYG{n}{feature\PYGZus{}name}
+        \PYG{p}{)}\PYG{o}{.}\PYG{n}{set}\PYG{p}{(}\PYG{n}{psi\PYGZus{}value}\PYG{p}{)}
+
+
+\PYG{c+c1}{\PYGZsh{} Demarrer le serveur de metriques sur le port 8000}
+\PYG{n}{start\PYGZus{}http\PYGZus{}server}\PYG{p}{(}\PYG{l+m+mi}{8000}\PYG{p}{)}
+\end{MintedVerbatim}

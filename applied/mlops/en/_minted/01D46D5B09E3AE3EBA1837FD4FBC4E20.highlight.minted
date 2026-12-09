@@ -1,0 +1,66 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{optuna}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{accuracy\PYGZus{}score}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{objective}\PYG{p}{(}\PYG{n}{trial}\PYG{p}{):}
+    \PYG{c+c1}{\PYGZsh{} Suggest hyperparameters}
+    \PYG{n}{lr} \PYG{o}{=} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}float}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}lr\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{1e\PYGZhy{}5}\PYG{p}{,} \PYG{l+m+mf}{1e\PYGZhy{}1}\PYG{p}{,} \PYG{n}{log}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+    \PYG{n}{n\PYGZus{}layers} \PYG{o}{=} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}int}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}layers\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{)}
+    \PYG{n}{hidden\PYGZus{}size} \PYG{o}{=} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}categorical}\PYG{p}{(}
+        \PYG{l+s+s2}{\PYGZdq{}hidden\PYGZus{}size\PYGZdq{}}\PYG{p}{,} \PYG{p}{[}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+m+mi}{256}\PYG{p}{,} \PYG{l+m+mi}{512}\PYG{p}{]}
+    \PYG{p}{)}
+    \PYG{n}{dropout} \PYG{o}{=} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}float}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}dropout\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{)}
+    \PYG{n}{optimizer\PYGZus{}name} \PYG{o}{=} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{suggest\PYGZus{}categorical}\PYG{p}{(}
+        \PYG{l+s+s2}{\PYGZdq{}optimizer\PYGZdq{}}\PYG{p}{,} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Adam\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}SGD\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}AdamW\PYGZdq{}}\PYG{p}{]}
+    \PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Build model dynamically}
+    \PYG{n}{layers} \PYG{o}{=} \PYG{p}{[]}
+    \PYG{n}{in\PYGZus{}features} \PYG{o}{=} \PYG{l+m+mi}{784}
+    \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}layers}\PYG{p}{):}
+        \PYG{n}{layers}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{in\PYGZus{}features}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}size}\PYG{p}{))}
+        \PYG{n}{layers}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{ReLU}\PYG{p}{())}
+        \PYG{n}{layers}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Dropout}\PYG{p}{(}\PYG{n}{dropout}\PYG{p}{))}
+        \PYG{n}{in\PYGZus{}features} \PYG{o}{=} \PYG{n}{hidden\PYGZus{}size}
+    \PYG{n}{layers}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{in\PYGZus{}features}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{))}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}\PYG{o}{*}\PYG{n}{layers}\PYG{p}{)}\PYG{o}{.}\PYG{n}{cuda}\PYG{p}{()}
+
+    \PYG{n}{optimizer} \PYG{o}{=} \PYG{n+nb}{getattr}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{p}{,} \PYG{n}{optimizer\PYGZus{}name}\PYG{p}{)(}
+        \PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr}
+    \PYG{p}{)}
+    \PYG{n}{criterion} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{CrossEntropyLoss}\PYG{p}{()}
+
+    \PYG{c+c1}{\PYGZsh{} Train}
+    \PYG{k}{for} \PYG{n}{epoch} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{):}
+        \PYG{n}{model}\PYG{o}{.}\PYG{n}{train}\PYG{p}{()}
+        \PYG{k}{for} \PYG{n}{data}\PYG{p}{,} \PYG{n}{target} \PYG{o+ow}{in} \PYG{n}{train\PYGZus{}loader}\PYG{p}{:}
+            \PYG{n}{data}\PYG{p}{,} \PYG{n}{target} \PYG{o}{=} \PYG{n}{data}\PYG{o}{.}\PYG{n}{cuda}\PYG{p}{(),} \PYG{n}{target}\PYG{o}{.}\PYG{n}{cuda}\PYG{p}{()}
+            \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+            \PYG{n}{loss} \PYG{o}{=} \PYG{n}{criterion}\PYG{p}{(}\PYG{n}{model}\PYG{p}{(}\PYG{n}{data}\PYG{o}{.}\PYG{n}{view}\PYG{p}{(}\PYG{n}{data}\PYG{o}{.}\PYG{n}{size}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{),} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)),}
+                             \PYG{n}{target}\PYG{p}{)}
+            \PYG{n}{loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+            \PYG{n}{optimizer}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Pruning: report intermediate value}
+        \PYG{n}{val\PYGZus{}acc} \PYG{o}{=} \PYG{n}{evaluate}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{n}{val\PYGZus{}loader}\PYG{p}{)}
+        \PYG{n}{trial}\PYG{o}{.}\PYG{n}{report}\PYG{p}{(}\PYG{n}{val\PYGZus{}acc}\PYG{p}{,} \PYG{n}{epoch}\PYG{p}{)}
+        \PYG{k}{if} \PYG{n}{trial}\PYG{o}{.}\PYG{n}{should\PYGZus{}prune}\PYG{p}{():}
+            \PYG{k}{raise} \PYG{n}{optuna}\PYG{o}{.}\PYG{n}{TrialPruned}\PYG{p}{()}
+
+    \PYG{k}{return} \PYG{n}{val\PYGZus{}acc}
+
+\PYG{c+c1}{\PYGZsh{} Run the study}
+\PYG{n}{study} \PYG{o}{=} \PYG{n}{optuna}\PYG{o}{.}\PYG{n}{create\PYGZus{}study}\PYG{p}{(}
+    \PYG{n}{direction}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}maximize\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{pruner}\PYG{o}{=}\PYG{n}{optuna}\PYG{o}{.}\PYG{n}{pruners}\PYG{o}{.}\PYG{n}{MedianPruner}\PYG{p}{(),}
+    \PYG{n}{storage}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}sqlite:///optuna.db\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{study\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}mnist\PYGZhy{}hpo\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{)}
+\PYG{n}{study}\PYG{o}{.}\PYG{n}{optimize}\PYG{p}{(}\PYG{n}{objective}\PYG{p}{,} \PYG{n}{n\PYGZus{}trials}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{,} \PYG{n}{timeout}\PYG{o}{=}\PYG{l+m+mi}{3600}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Best result}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Best accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{study}\PYG{o}{.}\PYG{n}{best\PYGZus{}value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Best params: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{study}\PYG{o}{.}\PYG{n}{best\PYGZus{}params}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

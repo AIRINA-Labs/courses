@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Naming conventions}
+\PYG{n}{BOLTZMANN\PYGZus{}CONSTANT} \PYG{o}{=} \PYG{l+m+mf}{1.380649e\PYGZhy{}23}    \PYG{c+c1}{\PYGZsh{} Constant (UPPER\PYGZus{}CASE)}
+\PYG{n}{temperature\PYGZus{}kelvin} \PYG{o}{=} \PYG{l+m+mf}{300.0}            \PYG{c+c1}{\PYGZsh{} Variable (snake\PYGZus{}case)}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{GasMolecule}\PYG{p}{:}                    \PYG{c+c1}{\PYGZsh{} Class (CamelCase)}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{mass}\PYG{p}{,} \PYG{n}{velocity}\PYG{p}{):}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{mass} \PYG{o}{=} \PYG{n}{mass}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{velocity} \PYG{o}{=} \PYG{n}{velocity}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{kinetic\PYGZus{}energy}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{):}         \PYG{c+c1}{\PYGZsh{} Method (snake\PYGZus{}case)}
+        \PYG{k}{return} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{mass} \PYG{o}{*} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{velocity}\PYG{o}{**}\PYG{l+m+mi}{2}
+\end{MintedVerbatim}

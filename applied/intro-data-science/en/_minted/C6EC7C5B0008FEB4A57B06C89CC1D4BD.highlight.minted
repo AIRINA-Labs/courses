@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Accuracy: 0.6667
+
+Predictions vs actual:
+  Predicted: 1, Actual: 1
+  Predicted: 0, Actual: 0
+  Predicted: 1, Actual: 0
+\end{MintedVerbatim}

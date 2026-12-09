@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{pca\PYGZus{}from\PYGZus{}scratch}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{n\PYGZus{}components}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}PCA via eigendecomposition of the covariance matrix.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{c+c1}{\PYGZsh{} Centre the data}
+    \PYG{n}{X\PYGZus{}centered} \PYG{o}{=} \PYG{n}{X} \PYG{o}{\PYGZhy{}} \PYG{n}{X}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{axis}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} Covariance matrix}
+    \PYG{n}{n} \PYG{o}{=} \PYG{n}{X\PYGZus{}centered}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{n}{S} \PYG{o}{=} \PYG{n}{X\PYGZus{}centered}\PYG{o}{.}\PYG{n}{T} \PYG{o}{@} \PYG{n}{X\PYGZus{}centered} \PYG{o}{/} \PYG{p}{(}\PYG{n}{n} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} Eigendecomposition}
+    \PYG{n}{eigenvalues}\PYG{p}{,} \PYG{n}{eigenvectors} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{eigh}\PYG{p}{(}\PYG{n}{S}\PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} Sort in descending order}
+    \PYG{n}{idx} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argsort}\PYG{p}{(}\PYG{n}{eigenvalues}\PYG{p}{)[::}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}
+    \PYG{n}{eigenvalues} \PYG{o}{=} \PYG{n}{eigenvalues}\PYG{p}{[}\PYG{n}{idx}\PYG{p}{]}
+    \PYG{n}{eigenvectors} \PYG{o}{=} \PYG{n}{eigenvectors}\PYG{p}{[:,} \PYG{n}{idx}\PYG{p}{]}
+    \PYG{c+c1}{\PYGZsh{} Project}
+    \PYG{n}{W} \PYG{o}{=} \PYG{n}{eigenvectors}\PYG{p}{[:,} \PYG{p}{:}\PYG{n}{n\PYGZus{}components}\PYG{p}{]}
+    \PYG{n}{Z} \PYG{o}{=} \PYG{n}{X\PYGZus{}centered} \PYG{o}{@} \PYG{n}{W}
+    \PYG{n}{explained\PYGZus{}var\PYGZus{}ratio} \PYG{o}{=} \PYG{n}{eigenvalues}\PYG{p}{[:}\PYG{n}{n\PYGZus{}components}\PYG{p}{]} \PYG{o}{/} \PYG{n}{eigenvalues}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+    \PYG{k}{return} \PYG{n}{Z}\PYG{p}{,} \PYG{n}{eigenvalues}\PYG{p}{,} \PYG{n}{explained\PYGZus{}var\PYGZus{}ratio}
+
+\PYG{c+c1}{\PYGZsh{} Test on Iris}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{load\PYGZus{}iris}
+\PYG{n}{X\PYGZus{}iris} \PYG{o}{=} \PYG{n}{load\PYGZus{}iris}\PYG{p}{()}\PYG{o}{.}\PYG{n}{data}
+\PYG{n}{Z}\PYG{p}{,} \PYG{n}{eigenvals}\PYG{p}{,} \PYG{n}{ratios} \PYG{o}{=} \PYG{n}{pca\PYGZus{}from\PYGZus{}scratch}\PYG{p}{(}\PYG{n}{X\PYGZus{}iris}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Explained variance ratios: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ratios}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Total: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ratios}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

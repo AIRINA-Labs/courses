@@ -1,0 +1,338 @@
+\indexentry{open set!in a metric space|hyperpage}{1}
+\indexentry{open ball|hyperpage}{1}
+\indexentry{topology|hyperpage}{2}
+\indexentry{topological space|hyperpage}{2}
+\indexentry{open set|hyperpage}{2}
+\indexentry{topology!discrete|hyperpage}{2}
+\indexentry{discrete topology|hyperpage}{2}
+\indexentry{topology!indiscrete|hyperpage}{2}
+\indexentry{indiscrete topology|hyperpage}{2}
+\indexentry{topology!cofinite|hyperpage}{2}
+\indexentry{cofinite topology|hyperpage}{2}
+\indexentry{topology!cocountable|hyperpage}{3}
+\indexentry{cocountable topology|hyperpage}{3}
+\indexentry{topology!metric|hyperpage}{3}
+\indexentry{metric topology|hyperpage}{3}
+\indexentry{standard topology on $\R$|hyperpage}{3}
+\indexentry{Zariski topology|hyperpage}{3}
+\indexentry{finer topology|hyperpage}{3}
+\indexentry{coarser topology|hyperpage}{3}
+\indexentry{intersection of topologies|hyperpage}{4}
+\indexentry{neighborhood|hyperpage}{4}
+\indexentry{neighborhood system|hyperpage}{4}
+\indexentry{open set!characterization via neighborhoods|hyperpage}{5}
+\indexentry{intersection!infinite, of open sets|hyperpage}{5}
+\indexentry{particular point topology|hyperpage}{6}
+\indexentry{closed set|hyperpage}{9}
+\indexentry{clopen set|hyperpage}{9}
+\indexentry{interior|hyperpage}{10}
+\indexentry{closure|hyperpage}{10}
+\indexentry{closure!characterization via neighborhoods|hyperpage}{11}
+\indexentry{boundary|hyperpage}{11}
+\indexentry{limit point|hyperpage}{12}
+\indexentry{derived set|hyperpage}{12}
+\indexentry{accumulation point|hyperxindexformat{\see{limit point}}}{12}
+\indexentry{isolated point|hyperpage}{12}
+\indexentry{dense set|hyperpage}{13}
+\indexentry{nowhere dense set|hyperpage}{13}
+\indexentry{meager set|hyperpage}{13}
+\indexentry{first category|hyperxindexformat{\see{meager set}}}{13}
+\indexentry{Baire category|hyperpage}{13}
+\indexentry{Baire category theorem|hyperpage}{13}
+\indexentry{Kuratowski closure axioms|hyperpage}{13}
+\indexentry{Kuratowski's 14-set theorem|hyperpage}{14}
+\indexentry{sequential closure|hyperpage}{16}
+\indexentry{Sorgenfrey line|hyperpage}{16}
+\indexentry{regular open set|hyperpage}{18}
+\indexentry{base|(hyperpage}{21}
+\indexentry{sub-base|(hyperpage}{21}
+\indexentry{base!for a topology|hyperpage}{21}
+\indexentry{base!criterion|hyperpage}{21}
+\indexentry{sub-base!definition|hyperpage}{22}
+\indexentry{sub-base!generates a base|hyperpage}{22}
+\indexentry{generated topology|hyperpage}{22}
+\indexentry{first countable|hyperpage}{23}
+\indexentry{second countable|hyperpage}{23}
+\indexentry{separable|hyperpage}{23}
+\indexentry{second countable!implies separable|hyperpage}{23}
+\indexentry{Lindelof space@Lindel\"{o}f space|hyperpage}{23}
+\indexentry{second countable!implies Lindel\"{o}f|hyperpage}{23}
+\indexentry{base!for $\mathbb{R}$|hyperpage}{24}
+\indexentry{base!for $\mathbb{R}^n$|hyperpage}{24}
+\indexentry{Sorgenfrey line!base|hyperpage}{24}
+\indexentry{lower limit topology|hyperpage}{24}
+\indexentry{order topology!base|hyperpage}{24}
+\indexentry{Sorgenfrey line!first countable|hyperpage}{24}
+\indexentry{Sorgenfrey line!separable|hyperpage}{24}
+\indexentry{Sorgenfrey line!not second countable|hyperpage}{25}
+\indexentry{base!comparison|hyperpage}{25}
+\indexentry{sub-base!product topology|hyperpage}{25}
+\indexentry{base|)hyperpage}{26}
+\indexentry{sub-base|)hyperpage}{26}
+\indexentry{continuity|(hyperpage}{27}
+\indexentry{homeomorphism|(hyperpage}{27}
+\indexentry{continuity!definition|hyperpage}{27}
+\indexentry{continuity!equivalent characterizations|hyperpage}{27}
+\indexentry{continuity!composition|hyperpage}{28}
+\indexentry{homeomorphism!definition|hyperpage}{28}
+\indexentry{topological invariant|hyperpage}{28}
+\indexentry{open map|hyperpage}{28}
+\indexentry{closed map|hyperpage}{28}
+\indexentry{open map!not continuous|hyperpage}{29}
+\indexentry{closed map!not continuous|hyperpage}{29}
+\indexentry{homeomorphism!characterization|hyperpage}{29}
+\indexentry{homeomorphism!compact to Hausdorff|hyperpage}{29}
+\indexentry{compact!continuous bijection to Hausdorff|hyperpage}{29}
+\indexentry{embedding!topological|hyperpage}{29}
+\indexentry{pasting lemma|hyperpage}{30}
+\indexentry{homeomorphism!$(0,1)\cong\mathbb{R}$|hyperpage}{30}
+\indexentry{stereographic projection|hyperpage}{30}
+\indexentry{homeomorphism!continuous bijection that is not|hyperpage}{31}
+\indexentry{invariance of domain|hyperpage}{31}
+\indexentry{continuity!via sub-base|hyperpage}{32}
+\indexentry{projection!continuous and open|hyperpage}{32}
+\indexentry{continuity!constant map|hyperpage}{32}
+\indexentry{continuity!restriction|hyperpage}{32}
+\indexentry{closed graph|hyperpage}{32}
+\indexentry{space-filling curve|hyperpage}{33}
+\indexentry{continuity|)hyperpage}{33}
+\indexentry{homeomorphism|)hyperpage}{33}
+\indexentry{separation axioms|(hyperpage}{35}
+\indexentry{T0 space@$T_0$ space|hyperpage}{35}
+\indexentry{Kolmogorov space|hyperxindexformat{\see{$T_0$ space}}}{35}
+\indexentry{Kolmogorov space|hyperpage}{35}
+\indexentry{Sierpinski space@Sierpi\'nski space|hyperpage}{35}
+\indexentry{indiscrete topology|hyperpage}{35}
+\indexentry{T1 space@$T_1$ space|hyperpage}{35}
+\indexentry{T1 space@$T_1$ space!characterisation|hyperpage}{35}
+\indexentry{cofinite topology|hyperpage}{36}
+\indexentry{T2 space@$T_2$ space|hyperpage}{36}
+\indexentry{Hausdorff space|hyperxindexformat{\see{$T_2$ space}}}{36}
+\indexentry{Hausdorff space!uniqueness of limits|hyperpage}{36}
+\indexentry{Hausdorff space!compact subsets closed|hyperpage}{36}
+\indexentry{T3 space@$T_3$ space|hyperpage}{36}
+\indexentry{regular space|hyperpage}{36}
+\indexentry{T4 space@$T_4$ space|hyperpage}{37}
+\indexentry{normal space|hyperpage}{37}
+\indexentry{separation axioms!hierarchy|hyperpage}{37}
+\indexentry{compact Hausdorff space!normality|hyperpage}{38}
+\indexentry{metric space!normality|hyperpage}{38}
+\indexentry{particular point topology|hyperpage}{39}
+\indexentry{cofinite topology!not Hausdorff|hyperpage}{39}
+\indexentry{Hausdorff space!not regular|hyperpage}{39}
+\indexentry{K-topology@$K$-topology|hyperpage}{39}
+\indexentry{Sorgenfrey line|hyperpage}{39}
+\indexentry{Sorgenfrey plane|hyperpage}{39}
+\indexentry{Hausdorff space!diagonal characterisation|hyperpage}{39}
+\indexentry{Tychonoff plank|hyperpage}{40}
+\indexentry{Jones' lemma|hyperpage}{40}
+\indexentry{separation axioms|)hyperpage}{40}
+\indexentry{compactness|(hyperpage}{41}
+\indexentry{compact space|hyperpage}{41}
+\indexentry{finite intersection property|hyperpage}{41}
+\indexentry{compactness!FIP characterisation|hyperpage}{41}
+\indexentry{compactness!closed subset|hyperpage}{42}
+\indexentry{compactness!in Hausdorff space|hyperpage}{42}
+\indexentry{compactness!continuous image|hyperpage}{42}
+\indexentry{extreme value theorem|hyperpage}{42}
+\indexentry{compactness!of $[a,b]$|hyperpage}{42}
+\indexentry{Heine--Borel theorem|hyperpage}{43}
+\indexentry{sequential compactness|hyperpage}{43}
+\indexentry{limit point compactness|hyperpage}{43}
+\indexentry{compactness!in metric spaces|hyperpage}{43}
+\indexentry{Alexander's sub-base theorem|hyperpage}{44}
+\indexentry{Tychonoff's theorem|hyperpage}{45}
+\indexentry{Alexandroff compactification|hyperpage}{45}
+\indexentry{one-point compactification|hyperpage}{45}
+\indexentry{Alexandroff compactification!of $\mathbb{R}$|hyperpage}{46}
+\indexentry{Alexandroff compactification!of $\mathbb{C}$|hyperpage}{46}
+\indexentry{Riemann sphere|hyperpage}{46}
+\indexentry{Stone--Cech compactification@Stone--\v{C}ech compactification|hyperpage}{46}
+\indexentry{compactness!counterexamples|hyperpage}{47}
+\indexentry{sequential compactness!vs compactness|hyperpage}{47}
+\indexentry{homeomorphism!compact to Hausdorff|hyperpage}{47}
+\indexentry{Cantor set!compactness|hyperpage}{48}
+\indexentry{Tychonoff's theorem!application|hyperpage}{48}
+\indexentry{Hilbert cube|hyperpage}{48}
+\indexentry{tube lemma|hyperpage}{48}
+\indexentry{Lebesgue number lemma|hyperpage}{48}
+\indexentry{Baire category theorem|hyperpage}{48}
+\indexentry{compactness|)hyperpage}{49}
+\indexentry{connectedness|(hyperpage}{51}
+\indexentry{connected space|hyperpage}{51}
+\indexentry{separation|hyperpage}{51}
+\indexentry{disconnected space|hyperpage}{51}
+\indexentry{connected space|hyperpage}{51}
+\indexentry{clopen set|hyperpage}{51}
+\indexentry{connected component|hyperpage}{52}
+\indexentry{connectedness!preserved by continuous maps|hyperpage}{52}
+\indexentry{Intermediate Value Theorem|hyperpage}{52}
+\indexentry{connectedness!and closure|hyperpage}{52}
+\indexentry{connectedness!union of connected sets|hyperpage}{53}
+\indexentry{path-connectedness|(hyperpage}{53}
+\indexentry{path|hyperpage}{53}
+\indexentry{path-connected space|hyperpage}{53}
+\indexentry{path-connectedness!implies connectedness|hyperpage}{53}
+\indexentry{topologist's sine curve|(hyperpage}{53}
+\indexentry{topologist's sine curve|)hyperpage}{54}
+\indexentry{locally connected|(hyperpage}{54}
+\indexentry{locally path-connected|(hyperpage}{54}
+\indexentry{locally connected|hyperpage}{54}
+\indexentry{locally path-connected|hyperpage}{54}
+\indexentry{connectedness!and local path-connectedness|hyperpage}{54}
+\indexentry{locally connected|)hyperpage}{55}
+\indexentry{locally path-connected|)hyperpage}{55}
+\indexentry{totally disconnected|(hyperpage}{55}
+\indexentry{rationals!totally disconnected|hyperpage}{55}
+\indexentry{Cantor set!totally disconnected|hyperpage}{55}
+\indexentry{totally disconnected|)hyperpage}{55}
+\indexentry{connectedness!product|hyperpage}{55}
+\indexentry{interval!connected|hyperpage}{56}
+\indexentry{Euclidean space!connected|hyperpage}{56}
+\indexentry{sphere!connected|hyperpage}{56}
+\indexentry{general linear group!disconnected|hyperpage}{56}
+\indexentry{Warsaw circle|hyperpage}{57}
+\indexentry{connectedness|)hyperpage}{57}
+\indexentry{path-connectedness|)hyperpage}{57}
+\indexentry{product topology|(hyperpage}{59}
+\indexentry{quotient topology|(hyperpage}{59}
+\indexentry{product topology!finite|hyperpage}{59}
+\indexentry{product topology!infinite|hyperpage}{59}
+\indexentry{box topology|(hyperpage}{59}
+\indexentry{box topology|hyperpage}{59}
+\indexentry{product topology!coarsest for projections|hyperpage}{60}
+\indexentry{product topology!universal property|hyperpage}{60}
+\indexentry{projection!open map|hyperpage}{60}
+\indexentry{tube lemma|hyperpage}{60}
+\indexentry{Hausdorff!product|hyperpage}{61}
+\indexentry{quotient topology|hyperpage}{61}
+\indexentry{quotient map|hyperpage}{61}
+\indexentry{saturated set|hyperpage}{61}
+\indexentry{quotient topology!universal property|hyperpage}{61}
+\indexentry{circle!as quotient|hyperpage}{62}
+\indexentry{torus!as quotient|hyperpage}{62}
+\indexentry{Mobius band@M\"obius band|hyperpage}{62}
+\indexentry{Mobius band@M\"obius band!as quotient|hyperpage}{62}
+\indexentry{Klein bottle|hyperpage}{62}
+\indexentry{real projective plane|hyperpage}{62}
+\indexentry{disjoint union topology|hyperpage}{63}
+\indexentry{coproduct topology|hyperpage}{63}
+\indexentry{coproduct topology!universal property|hyperpage}{63}
+\indexentry{box topology!pathologies|hyperpage}{64}
+\indexentry{box topology|)hyperpage}{65}
+\indexentry{product topology!convergence|hyperpage}{65}
+\indexentry{quotient topology!non-Hausdorff example|hyperpage}{65}
+\indexentry{cone on a space|hyperpage}{65}
+\indexentry{suspension|hyperpage}{65}
+\indexentry{attaching spaces|hyperpage}{66}
+\indexentry{product topology|)hyperpage}{66}
+\indexentry{quotient topology|)hyperpage}{66}
+\indexentry{Urysohn's lemma|(hyperpage}{67}
+\indexentry{Tietze extension theorem|(hyperpage}{67}
+\indexentry{completely regular space|hyperpage}{67}
+\indexentry{Tychonoff space|hyperxindexformat{\see{completely regular space}}}{67}
+\indexentry{separation axiom!$T_{3\frac{1}{2}}$|hyperpage}{67}
+\indexentry{completely regular space!definition|hyperpage}{67}
+\indexentry{Urysohn's lemma!statement and proof|hyperpage}{68}
+\indexentry{normal space|hyperpage}{68}
+\indexentry{dyadic rationals|hyperpage}{68}
+\indexentry{normal space!is completely regular|hyperpage}{69}
+\indexentry{Tietze extension theorem!statement and proof|hyperpage}{69}
+\indexentry{Urysohn metrization theorem|hyperpage}{71}
+\indexentry{metrization!Urysohn theorem|hyperpage}{71}
+\indexentry{regular space|hyperpage}{71}
+\indexentry{second countable|hyperpage}{71}
+\indexentry{embedding!in $\mathbb{R}^\omega$|hyperpage}{71}
+\indexentry{partition of unity|hyperpage}{71}
+\indexentry{paracompact space!partition of unity|hyperpage}{71}
+\indexentry{Sorgenfrey plane!non-normality|hyperpage}{72}
+\indexentry{Sorgenfrey plane|hyperpage}{72}
+\indexentry{Urysohn's lemma!exercises|hyperpage}{73}
+\indexentry{Sorgenfrey plane!exercises|hyperpage}{73}
+\indexentry{partition of unity!construction|hyperpage}{73}
+\indexentry{Urysohn's lemma|)hyperpage}{73}
+\indexentry{Tietze extension theorem|)hyperpage}{73}
+\indexentry{algebraic topology|(hyperpage}{75}
+\indexentry{Poincar\'e, Henri|hyperpage}{75}
+\indexentry{homotopy|(hyperpage}{75}
+\indexentry{homotopy!of maps|hyperpage}{75}
+\indexentry{homotopy!equivalence|hyperpage}{76}
+\indexentry{deformation retract|hyperpage}{76}
+\indexentry{homotopy|)hyperpage}{76}
+\indexentry{fundamental group|(hyperpage}{76}
+\indexentry{basepoint|hyperpage}{76}
+\indexentry{loop|hyperpage}{76}
+\indexentry{path homotopy|hyperpage}{76}
+\indexentry{fundamental group!definition|hyperpage}{76}
+\indexentry{fundamental group!topological invariant|hyperpage}{77}
+\indexentry{simply connected|hyperpage}{77}
+\indexentry{fundamental group!of $S^1$|hyperpage}{77}
+\indexentry{winding number|hyperpage}{77}
+\indexentry{covering map|hyperpage}{77}
+\indexentry{path lifting|hyperpage}{77}
+\indexentry{homotopy lifting|hyperpage}{77}
+\indexentry{covering space|(hyperpage}{77}
+\indexentry{covering space!definition|hyperpage}{78}
+\indexentry{evenly covered|hyperpage}{78}
+\indexentry{path lifting|hyperpage}{78}
+\indexentry{homotopy lifting|hyperpage}{78}
+\indexentry{covering space|)hyperpage}{78}
+\indexentry{Brouwer fixed point theorem|(hyperpage}{78}
+\indexentry{retraction|hyperpage}{79}
+\indexentry{Brouwer fixed point theorem|)hyperpage}{79}
+\indexentry{Borsuk--Ulam theorem|hyperpage}{79}
+\indexentry{ham sandwich theorem|hyperpage}{79}
+\indexentry{higher homotopy groups|hyperpage}{79}
+\indexentry{singular homology|hyperpage}{79}
+\indexentry{Euler characteristic|hyperpage}{79}
+\indexentry{homotopy group!higher|hyperpage}{79}
+\indexentry{homology!singular|hyperpage}{79}
+\indexentry{Euler characteristic|hyperpage}{79}
+\indexentry{Noether, Emmy|hyperpage}{79}
+\indexentry{Poincar\'e, Henri|hyperpage}{79}
+\indexentry{Brouwer, L.~E.~J.|hyperpage}{79}
+\indexentry{Noether, Emmy|hyperpage}{80}
+\indexentry{Eilenberg--Steenrod axioms|hyperpage}{80}
+\indexentry{contractible space|hyperpage}{80}
+\indexentry{fundamental theorem of algebra|hyperpage}{80}
+\indexentry{algebraic topology|)hyperpage}{81}
+\indexentry{counterexamples|(hyperpage}{83}
+\indexentry{Sorgenfrey line|(hyperpage}{83}
+\indexentry{Sorgenfrey line|)hyperpage}{83}
+\indexentry{Sorgenfrey plane|(hyperpage}{84}
+\indexentry{Sorgenfrey plane|)hyperpage}{84}
+\indexentry{cofinite topology|(hyperpage}{84}
+\indexentry{cofinite topology|)hyperpage}{84}
+\indexentry{cocountable topology|(hyperpage}{85}
+\indexentry{cocountable topology|)hyperpage}{85}
+\indexentry{Sierpinski space@Sierpi\'nski space|(hyperpage}{85}
+\indexentry{Sierpinski space@Sierpi\'nski space|)hyperpage}{85}
+\indexentry{Cantor set|(hyperpage}{86}
+\indexentry{Cantor set|)hyperpage}{86}
+\indexentry{topologist's sine curve|(hyperpage}{86}
+\indexentry{topologist's sine curve|)hyperpage}{86}
+\indexentry{long line|(hyperpage}{87}
+\indexentry{long line|)hyperpage}{87}
+\indexentry{double origin line|(hyperpage}{87}
+\indexentry{bug-eyed line|hyperxindexformat{\see{double origin line}}}{87}
+\indexentry{double origin line|)hyperpage}{88}
+\indexentry{particular point topology|(hyperpage}{88}
+\indexentry{particular point topology|)hyperpage}{88}
+\indexentry{Fort space|(hyperpage}{88}
+\indexentry{Fort space|)hyperpage}{89}
+\indexentry{Moore plane|(hyperpage}{89}
+\indexentry{Niemytzki plane|hyperxindexformat{\see{Moore plane}}}{89}
+\indexentry{Moore plane|)hyperpage}{89}
+\indexentry{Tychonoff plank|(hyperpage}{89}
+\indexentry{Tychonoff plank|)hyperpage}{90}
+\indexentry{counterexamples|)hyperpage}{90}
+\indexentry{Munkres, James|hyperpage}{91}
+\indexentry{Bourbaki, Nicolas|hyperpage}{91}
+\indexentry{Willard, Stephen|hyperpage}{91}
+\indexentry{Kelley, John L.|hyperpage}{91}
+\indexentry{Dugundji, James|hyperpage}{91}
+\indexentry{Dixmier, Jacques|hyperpage}{91}
+\indexentry{Steen, Lynn Arthur|hyperpage}{91}
+\indexentry{Seebach, J. Arthur|hyperpage}{91}
+\indexentry{Hatcher, Allen|hyperpage}{91}
+\indexentry{Engelking, Ryszard|hyperpage}{91}

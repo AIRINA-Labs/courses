@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{Flux}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{MLDatasets}
+\PYG{n}{train\PYGZus{}x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{train\PYGZus{}y}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{MLDatasets}\PYG{o}{.}\PYG{n}{FashionMNIST}\PYG{p}{(}\PYG{n}{split}\PYG{o}{=}\PYG{l+s+ss}{:train}\PYG{p}{)[}\PYG{o}{:}\PYG{p}{]}
+
+\PYG{n}{cnn}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Chain}\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{Conv}\PYG{p}{((}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{l+m+mi}{3}\PYG{p}{),}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mi}{16}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{relu}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{pad}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{MaxPool}\PYG{p}{((}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{l+m+mi}{2}\PYG{p}{)),}
+\PYG{+w}{    }\PYG{n}{Conv}\PYG{p}{((}\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{l+m+mi}{3}\PYG{p}{),}\PYG{+w}{ }\PYG{l+m+mi}{16}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mi}{32}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{relu}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{pad}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{MaxPool}\PYG{p}{((}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{l+m+mi}{2}\PYG{p}{)),}
+\PYG{+w}{    }\PYG{n}{Flux}\PYG{o}{.}\PYG{n}{flatten}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Dense}\PYG{p}{(}\PYG{l+m+mi}{32}\PYG{o}{*}\PYG{l+m+mi}{7}\PYG{o}{*}\PYG{l+m+mi}{7}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mi}{128}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{relu}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{Dropout}\PYG{p}{(}\PYG{l+m+mf}{0.3}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{Dense}\PYG{p}{(}\PYG{l+m+mi}{128}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mi}{10}\PYG{p}{))}
+\PYG{c}{\PYGZsh{} Your work: train both models, compare, build confusion matrix}
+\end{MintedVerbatim}

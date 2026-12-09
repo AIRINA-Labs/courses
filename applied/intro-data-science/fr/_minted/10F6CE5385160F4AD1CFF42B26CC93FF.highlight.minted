@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Matrice de confusion :
+[[103  19]
+ [ 25  67]]
+
+Rapport de classification :
+              precision    recall  f1\PYGZhy{}score   support
+
+     Décédé       0.80      0.84      0.82       122
+     Survécu       0.78      0.73      0.75        92
+
+    accuracy                           0.79       214
+   macro avg       0.79      0.79      0.79       214
+weighted avg       0.79      0.79      0.79       214
+\end{MintedVerbatim}

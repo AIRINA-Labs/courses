@@ -1,0 +1,125 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Markov Decision Processes}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction}{7}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Formal Definition}{7}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Policy}{8}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Value Functions}{8}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Bellman Equations}{9}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Optimal Policy and Bellman Optimality Equations}{9}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Bellman Operator and Contraction}{10}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Advantage Function}{11}{section.1.8}%
+\contentsline {section}{\numberline {1.9}MDP Examples}{11}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Python Implementation}{11}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Direct Algebraic Solution}{13}{section.1.11}%
+\contentsline {section}{\numberline {1.12}Extensions of the MDP Model}{13}{section.1.12}%
+\contentsline {section}{\numberline {1.13}Exercises}{13}{section.1.13}%
+\contentsline {chapter}{\numberline {2}Dynamic Programming}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Principle of Dynamic Programming}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Policy Evaluation}{16}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Policy Improvement}{16}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Policy Iteration}{17}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Value Iteration}{17}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Comparison of Methods}{18}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Generalized Policy Iteration (GPI)}{18}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Python Implementation}{18}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercises}{21}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Monte Carlo and TD Methods}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Model-Free Learning}{23}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Monte Carlo Methods}{24}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}MC Value Estimation}{24}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}MC Estimation of the Q-Function}{24}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}MC with $\epsilon $-Greedy Policy}{25}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Off-Policy MC with Importance Sampling}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Temporal Differences --- TD(0)}{25}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Comparison: MC vs TD}{26}{section.3.5}%
+\contentsline {section}{\numberline {3.6}TD($\lambda $) and Eligibility Traces}{26}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Python Implementation}{27}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercises}{29}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Q-Learning and Temporal Difference Methods}{31}{chapter.4}%
+\contentsline {section}{\numberline {4.1}TD Control Framework}{31}{section.4.1}%
+\contentsline {section}{\numberline {4.2}SARSA --- On-Policy Control}{32}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Q-Learning --- Off-Policy Control}{32}{section.4.3}%
+\contentsline {section}{\numberline {4.4}SARSA vs Q-Learning: The Cliff Walking Example}{33}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Expected SARSA}{33}{section.4.5}%
+\contentsline {section}{\numberline {4.6}$n$-Step Methods}{34}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Exploration Strategies}{34}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Maximization Bias and Double Q-Learning}{35}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Python Implementation}{35}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercises}{36}{section.4.10}%
+\contentsline {chapter}{\numberline {5}Deep Q-Networks and Variants}{39}{chapter.5}%
+\contentsline {section}{\numberline {5.1}From Tabular Q to Function Approximation}{39}{section.5.1}%
+\contentsline {section}{\numberline {5.2}DQN Architecture}{40}{section.5.2}%
+\contentsline {section}{\numberline {5.3}DQN for Atari}{41}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Double DQN}{41}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Dueling DQN}{41}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Prioritized Experience Replay}{41}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Rainbow DQN}{42}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Soft Target Updates}{42}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Python Implementation}{43}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Exercises}{44}{section.5.10}%
+\contentsline {chapter}{\numberline {6}Policy Gradient Methods}{45}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation}{45}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Performance Objective}{46}{section.6.2}%
+\contentsline {section}{\numberline {6.3}The Policy Gradient Theorem}{46}{section.6.3}%
+\contentsline {section}{\numberline {6.4}REINFORCE Algorithm}{46}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Baselines for Variance Reduction}{47}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Generalized Advantage Estimation (GAE)}{48}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Natural Policy Gradient}{48}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Trust Region Concepts}{48}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Python Implementation}{49}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercises}{50}{section.6.10}%
+\contentsline {chapter}{\numberline {7}Actor-Critic Methods}{51}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Actor-Critic Framework}{51}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Advantage Actor-Critic (A2C)}{52}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Proximal Policy Optimization (PPO)}{52}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Continuous Action Spaces: DDPG}{53}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Twin Delayed DDPG (TD3)}{53}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Soft Actor-Critic (SAC)}{54}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Entropy Regularization}{54}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Python Implementation}{54}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Exercises}{55}{section.7.9}%
+\contentsline {chapter}{\numberline {8}State-of-the-Art Algorithms}{57}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Model-Based Reinforcement Learning}{57}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Dyna Architecture}{58}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Dreamer}{58}{subsection.8.1.2}%
+\contentsline {subsection}{\numberline {8.1.3}MuZero}{58}{subsection.8.1.3}%
+\contentsline {section}{\numberline {8.2}Distributional Reinforcement Learning}{59}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}C51}{59}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}QR-DQN}{59}{subsection.8.2.2}%
+\contentsline {section}{\numberline {8.3}Offline Reinforcement Learning}{60}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Decision Transformers}{60}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Comparison of Approaches}{61}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Python Example: Offline RL with CQL}{61}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercises}{61}{section.8.7}%
+\contentsline {chapter}{\numberline {9}Multi-Agent Reinforcement Learning}{63}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Problem Formulation}{63}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Cooperative vs Competitive Settings}{64}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Independent Learners}{64}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Centralized Training, Decentralized Execution (CTDE)}{64}{section.9.4}%
+\contentsline {section}{\numberline {9.5}QMIX}{65}{section.9.5}%
+\contentsline {section}{\numberline {9.6}MAPPO}{65}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Communication Protocols}{66}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Emergent Behaviors}{66}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Python Example}{66}{section.9.9}%
+\contentsline {section}{\numberline {9.10}Exercises}{67}{section.9.10}%
+\contentsline {chapter}{\numberline {10}Constrained and Safe RL}{69}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Constrained Markov Decision Processes}{69}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Lagrangian Methods}{70}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Safe Exploration}{70}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Reward Shaping}{71}{section.10.4}%
+\contentsline {section}{\numberline {10.5}RLHF: Reinforcement Learning from Human Feedback}{71}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Direct Preference Optimization (DPO)}{72}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Python Example}{72}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Exercises}{73}{section.10.8}%
+\contentsline {chapter}{\numberline {11}Applications}{75}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Game Playing}{75}{section.11.1}%
+\contentsline {subsection}{\numberline {11.1.1}Board Games: Go, Chess, and Shogi}{75}{subsection.11.1.1}%
+\contentsline {subsection}{\numberline {11.1.2}Video Games: Atari and StarCraft}{76}{subsection.11.1.2}%
+\contentsline {section}{\numberline {11.2}Robotics}{76}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Autonomous Driving}{77}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Recommendation Systems}{77}{section.11.4}%
+\contentsline {section}{\numberline {11.5}LLM Alignment: RLHF and Beyond}{78}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Other Applications}{79}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Challenges and Open Problems}{79}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Exercises}{79}{section.11.8}%

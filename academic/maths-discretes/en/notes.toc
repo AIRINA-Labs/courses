@@ -1,0 +1,140 @@
+\contentsline {chapter}{Preface}{2}{chapter*.1}%
+\contentsline {chapter}{Notation and Conventions}{3}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Propositional and Predicate Logic}{9}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Propositions and Logical Connectives}{9}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Truth Tables}{10}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Tautologies, Contradictions, and Logical Equivalence}{10}{section.1.3}%
+\contentsline {section}{\numberline {1.4}De Morgan's Laws}{11}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Predicate Logic and Quantifiers}{12}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Negation of Quantified Statements}{12}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Logic Diagrams}{13}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exercises}{13}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Chapter Summary}{15}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Proof Techniques}{16}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Direct Proof}{16}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Proof by Contradiction}{17}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Proof by Contrapositive}{18}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Proof by Mathematical Induction}{19}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Strong Induction}{21}{section.2.5}%
+\contentsline {section}{\numberline {2.6}The Pigeonhole Principle}{22}{section.2.6}%
+\contentsline {section}{\numberline {2.7}The Well-Ordering Principle}{23}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Additional Examples and Techniques}{24}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercises}{25}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Chapter Summary}{26}{section.2.10}%
+\contentsline {chapter}{\numberline {3}Sets, Relations, and Functions}{28}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Sets and subsets}{28}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Power set and Cartesian product}{29}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Set operations}{29}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Relations}{30}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Equivalence relations and partitions}{31}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Partial orders and Hasse diagrams}{32}{subsection.3.4.2}%
+\contentsline {section}{\numberline {3.5}Functions}{33}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Cardinality}{34}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Exercises}{35}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Chapter summary}{36}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Combinatorics --- Counting}{37}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Basic counting principles}{37}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Permutations}{38}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Combinations}{38}{section.4.3}%
+\contentsline {section}{\numberline {4.4}The binomial theorem}{39}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Vandermonde's identity}{40}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Pascal's triangle}{40}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Multiset coefficients and stars and bars}{41}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Derangements}{42}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Worked examples}{43}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercises}{44}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Chapter summary}{45}{section.4.11}%
+\contentsline {chapter}{\numberline {5}Inclusion-Exclusion and Advanced Counting}{46}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Inclusion-Exclusion for Two and Three Sets}{46}{section.5.1}%
+\contentsline {section}{\numberline {5.2}The General Principle}{47}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Counting Surjections}{48}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Euler's Totient Function}{49}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Derangements}{50}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Stirling Numbers of the Second Kind}{51}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Bell Numbers}{51}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Integer Partitions}{52}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercises}{53}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Chapter Summary}{53}{section.5.10}%
+\contentsline {chapter}{\numberline {6}Ordinary and Exponential Generating Functions}{54}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Formal Power Series}{54}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Ordinary Generating Functions}{55}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Basic OGFs}{55}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Operations on OGFs}{56}{subsection.6.2.2}%
+\contentsline {section}{\numberline {6.3}Solving Recurrences with OGFs}{56}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Worked Example: Fibonacci Numbers}{57}{subsection.6.3.1}%
+\contentsline {section}{\numberline {6.4}Catalan Numbers}{57}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Exponential Generating Functions}{58}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}The Exponential Formula}{59}{subsection.6.5.1}%
+\contentsline {section}{\numberline {6.6}Permutations and Derangements via EGF}{59}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Bell Numbers via EGF}{60}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Worked Example: A General Recurrence}{60}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Worked Example: Derangements Revisited}{61}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Composition and the Exponential Formula}{62}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Further Applications}{62}{section.6.11}%
+\contentsline {subsection}{\numberline {6.11.1}Counting with Restrictions}{62}{subsection.6.11.1}%
+\contentsline {subsection}{\numberline {6.11.2}The Snake Oil Method}{63}{subsection.6.11.2}%
+\contentsline {section}{\numberline {6.12}Exercises}{63}{section.6.12}%
+\contentsline {section}{\numberline {6.13}Chapter Summary}{64}{section.6.13}%
+\contentsline {chapter}{\numberline {7}Recurrences}{65}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Basic Notions}{65}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Linear Homogeneous Recurrences}{65}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}The characteristic equation}{66}{subsection.7.2.1}%
+\contentsline {section}{\numberline {7.3}Non-Homogeneous Linear Recurrences}{67}{section.7.3}%
+\contentsline {section}{\numberline {7.4}The Fibonacci Sequence and Binet's Formula}{68}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Classic Recurrences}{68}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}The Tower of Hanoi}{68}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Catalan numbers}{69}{subsection.7.5.2}%
+\contentsline {section}{\numberline {7.6}The Master Theorem}{70}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Solving Recurrences via Generating Functions}{70}{section.7.7}%
+\contentsline {paragraph}{Strategy.}{71}{section*.13}%
+\contentsline {section}{\numberline {7.8}Exercises}{71}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Chapter Summary}{72}{section.7.9}%
+\contentsline {chapter}{\numberline {8}Graph Theory --- Basics}{73}{chapter.8}%
+\contentsline {section}{\numberline {8.1}The K\"onigsberg Bridge Problem}{73}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Fundamental Definitions}{73}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Types of Graphs}{74}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Graph Representations}{75}{section.8.4}%
+\contentsline {subsection}{\numberline {8.4.1}Adjacency matrix}{75}{subsection.8.4.1}%
+\contentsline {subsection}{\numberline {8.4.2}Incidence matrix}{75}{subsection.8.4.2}%
+\contentsline {subsection}{\numberline {8.4.3}Adjacency list}{75}{subsection.8.4.3}%
+\contentsline {section}{\numberline {8.5}Vertex Degree and the Handshaking Lemma}{76}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Walks, Paths, and Cycles}{76}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Important Families of Graphs}{77}{section.8.7}%
+\contentsline {subsection}{\numberline {8.7.1}Complete graphs $K_n$}{77}{subsection.8.7.1}%
+\contentsline {subsection}{\numberline {8.7.2}Complete bipartite graphs $K_{m,n}$}{78}{subsection.8.7.2}%
+\contentsline {subsection}{\numberline {8.7.3}Cycle graphs $C_n$ and path graphs $P_n$}{78}{subsection.8.7.3}%
+\contentsline {subsection}{\numberline {8.7.4}The Petersen graph}{79}{subsection.8.7.4}%
+\contentsline {section}{\numberline {8.8}More Graph Illustrations}{79}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Subgraphs and Graph Isomorphism}{80}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Exercises}{81}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Chapter Summary}{82}{section.8.11}%
+\contentsline {chapter}{\numberline {9}Trees, Eulerian and Hamiltonian Graphs}{83}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Trees: Definitions and Characterization}{83}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Spanning Trees}{85}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Cayley's Formula}{85}{subsection.9.2.1}%
+\contentsline {section}{\numberline {9.3}Minimum Spanning Trees}{85}{section.9.3}%
+\contentsline {subsection}{\numberline {9.3.1}Kruskal's Algorithm}{85}{subsection.9.3.1}%
+\contentsline {subsection}{\numberline {9.3.2}Prim's Algorithm}{86}{subsection.9.3.2}%
+\contentsline {section}{\numberline {9.4}Eulerian Graphs}{86}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Fleury's Algorithm}{87}{subsection.9.4.1}%
+\contentsline {section}{\numberline {9.5}Hamiltonian Graphs}{87}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Exercises}{89}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Coloring, Planarity, and Bipartite Graphs}{90}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Vertex Coloring}{90}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}Greedy Coloring}{90}{subsection.10.1.1}%
+\contentsline {section}{\numberline {10.2}Chromatic Polynomial}{91}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Deletion--Contraction}{91}{subsection.10.2.1}%
+\contentsline {section}{\numberline {10.3}Planar Graphs}{92}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Bipartite Graphs}{93}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Matchings}{93}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Exercises}{94}{section.10.6}%
+\contentsline {chapter}{\numberline {11}Introduction to Coding Theory}{96}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Basic Concepts}{96}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Linear Codes}{97}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}Generator and Parity-Check Matrices}{97}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}Syndrome Decoding}{98}{subsection.11.2.2}%
+\contentsline {section}{\numberline {11.3}Hamming Codes}{99}{section.11.3}%
+\contentsline {section}{\numberline {11.4}The Singleton and Hamming Bounds}{100}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Reed--Solomon Codes: A Brief Mention}{101}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Exercises}{101}{section.11.6}%
+\contentsline {chapter}{\numberline {A}Combinatorial Identities}{102}{appendix.A}%

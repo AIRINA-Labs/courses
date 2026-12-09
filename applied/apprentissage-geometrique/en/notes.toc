@@ -1,0 +1,127 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Motivations --- Why Geometry in DL}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Limitations of Classical Architectures}{7}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Geometry as an Organizing Principle}{8}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}The Erlangen Programme}{8}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}From CNNs to GNNs: From Grids to Graphs}{8}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}The Unifying Framework: Geometric Deep Learning}{9}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}The Five Gs}{9}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}The General Equivariance Principle}{9}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}The Importance of Permutation Invariance}{10}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Formalization}{10}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Deep Sets: The Simplest Case}{10}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Motivating Examples}{11}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Molecular Property Prediction}{11}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Weather on the Sphere}{11}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}Particle Dynamics}{12}{subsection.1.5.3}%
+\contentsline {section}{\numberline {1.6}Panorama of Geometric Architectures}{12}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Why Symmetries Improve Learning}{12}{section.1.7}%
+\contentsline {section}{\numberline {1.8}From Theory to Practice}{13}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Course Outline and Dependencies}{14}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Group Theory for Deep Learning}{17}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Introduction to Group Theory}{17}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Subgroups and Homomorphisms}{18}{subsection.2.1.1}%
+\contentsline {section}{\numberline {2.2}Group Actions}{18}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Group Representations}{19}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Irreducible Representations}{19}{subsection.2.3.1}%
+\contentsline {section}{\numberline {2.4}Equivariance and Invariance}{20}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Tensor Products of Representations}{20}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Lie Groups}{21}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}Lie Algebra}{21}{subsection.2.6.1}%
+\contentsline {section}{\numberline {2.7}Group Convolution}{22}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Group Equivariant CNNs (G-CNNs)}{22}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Linear Invariants and Equivariants}{23}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Graph Neural Networks}{25}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Graph Representation}{25}{section.3.1}%
+\contentsline {section}{\numberline {3.2}The Message Passing Paradigm}{26}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}General Formalization}{26}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Message Passing Illustration}{27}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}Graph Convolutional Network (GCN)}{27}{section.3.3}%
+\contentsline {section}{\numberline {3.4}The Over-Smoothing Problem}{29}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Readout and Graph-Level Prediction}{29}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Expressive Power of GNNs}{30}{section.3.6}%
+\contentsline {section}{\numberline {3.7}GCN from Scratch}{30}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Types of Graph Tasks}{31}{section.3.8}%
+\contentsline {chapter}{\numberline {4}GNN Variants (GAT, GIN, GraphSAGE)}{35}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Beyond GCN: Motivations}{35}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Graph Attention Networks (GAT)}{35}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Attention on Graphs}{35}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}GATv2: Dynamic Attention}{37}{subsection.4.2.2}%
+\contentsline {section}{\numberline {4.3}Graph Isomorphism Network (GIN)}{37}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Maximizing Expressive Power}{37}{subsection.4.3.1}%
+\contentsline {section}{\numberline {4.4}GraphSAGE: Inductive Learning}{39}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Motivation: Scalability}{39}{subsection.4.4.1}%
+\contentsline {section}{\numberline {4.5}Variant Comparison}{40}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Advanced Architectures}{40}{section.4.6}%
+\contentsline {subsection}{\numberline {4.6.1}PNA --- Principal Neighbourhood Aggregation}{40}{subsection.4.6.1}%
+\contentsline {subsection}{\numberline {4.6.2}Residual Connections for Deep GNNs}{41}{subsection.4.6.2}%
+\contentsline {chapter}{\numberline {5}Spectral Graph Learning}{43}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Spectral Graph Theory}{43}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}The Graph Laplacian}{43}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Spectral Decomposition}{44}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}Spectral Convolution on Graphs}{45}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Definition}{45}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}ChebNet: Chebyshev Polynomials}{45}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}From ChebNet to GCN}{46}{subsection.5.2.3}%
+\contentsline {section}{\numberline {5.3}Advanced Spectral Analysis}{46}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Spectral Cuts and Fiedler}{46}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Spectral Positional Encodings}{47}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Graph Transformers}{47}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Wavelets on Graphs}{48}{section.5.5}%
+\contentsline {chapter}{\numberline {6}Learning on Manifolds}{51}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Differential Geometry: Review}{51}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Differentiable Manifolds}{51}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Tangent Space and Riemannian Metric}{51}{subsection.6.1.2}%
+\contentsline {section}{\numberline {6.2}Differential Operators on Manifolds}{52}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Convolutions on Manifolds}{53}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Challenges}{53}{subsection.6.3.1}%
+\contentsline {subsection}{\numberline {6.3.2}Spectral Approach: MoNet and Variants}{53}{subsection.6.3.2}%
+\contentsline {subsection}{\numberline {6.3.3}Convolution via Spectral Descriptors}{53}{subsection.6.3.3}%
+\contentsline {section}{\numberline {6.4}Convolution via Parallel Transport}{54}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Learning on Specific Manifolds}{55}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}Convolutions on the Sphere}{55}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}Learning on Lie Groups}{55}{subsection.6.5.2}%
+\contentsline {section}{\numberline {6.6}Applications: 3D Shape Analysis}{55}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Optimization on Manifolds}{56}{section.6.7}%
+\contentsline {chapter}{\numberline {7}Equivariant and Invariant Networks}{59}{chapter.7}%
+\contentsline {section}{\numberline {7.1}General Formalism}{59}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Equivariance Review}{59}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}Constructing Equivariant Layers}{59}{subsection.7.1.2}%
+\contentsline {section}{\numberline {7.2}$\mathrm {SE}(3)$-Equivariant Networks}{60}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Motivation: Physics and Chemistry}{60}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Type-$\ell $ Representations}{60}{subsection.7.2.2}%
+\contentsline {subsection}{\numberline {7.2.3}Tensor Field Networks (TFN)}{60}{subsection.7.2.3}%
+\contentsline {section}{\numberline {7.3}EGNN: Simplified Equivariance}{62}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Invariant Networks}{63}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Hierarchy of Equivariant Models}{64}{section.7.5}%
+\contentsline {chapter}{\numberline {8}Point Cloud Representations}{67}{chapter.8}%
+\contentsline {section}{\numberline {8.1}The permutation invariance problem}{67}{section.8.1}%
+\contentsline {section}{\numberline {8.2}PointNet}{68}{section.8.2}%
+\contentsline {section}{\numberline {8.3}PointNet++}{68}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Point cloud convolutions}{69}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Rotation equivariance}{69}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Applications}{70}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercises}{70}{section.8.7}%
+\contentsline {chapter}{\numberline {9}Applications}{73}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Drug discovery}{73}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Molecular property prediction}{74}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Social network analysis}{74}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Recommender systems}{75}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Physics simulation}{75}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Weather prediction}{76}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercises}{76}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Connections to TDA}{77}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Review of persistent homology}{77}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Topological features in GNNs}{77}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Topological message passing}{78}{section.10.3}%
+\contentsline {section}{\numberline {10.4}The Weisfeiler-Leman hierarchy and topology}{79}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Expressiveness and topology}{79}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Exercises}{80}{section.10.6}%
+\contentsline {chapter}{\numberline {11}Current Research Directions}{81}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Geometric foundation models}{81}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Equivariant transformers}{82}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Diffusion models on manifolds}{82}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Geometric self-supervised learning}{83}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Open problems}{84}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Exercises}{84}{section.11.6}%

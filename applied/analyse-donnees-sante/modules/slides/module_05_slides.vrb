@@ -1,0 +1,13 @@
+\frametitle{Multi-panel figures: the health dashboard}
+\begin{minted}{python}
+fig, axes = plt.subplots(2, 2, figsize=(14, 10))
+# Panel A: Box plot by continent
+# Panel B: GDP vs Life Expectancy scatter
+# Panel C: Life expectancy trends over time
+# Panel D: Bottom 10 countries bar chart
+plt.tight_layout()
+plt.savefig("dashboard.png", dpi=150, bbox_inches="tight")
+\end{minted}
+
+\vspace{4pt}
+Combine related plots into a single figure for reports and publications. Save with \texttt{dpi=300} for print quality.

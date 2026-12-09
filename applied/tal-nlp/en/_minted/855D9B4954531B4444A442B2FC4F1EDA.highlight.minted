@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{nltk.translate.bleu\PYGZus{}score}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{sentence\PYGZus{}bleu}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{rouge\PYGZus{}score}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{rouge\PYGZus{}scorer}
+
+\PYG{c+c1}{\PYGZsh{} BLEU}
+\PYG{n}{reference} \PYG{o}{=} \PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}the\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}cat\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}is\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}on\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}the\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}mat\PYGZdq{}}\PYG{p}{]]}
+\PYG{n}{candidate} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}the\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}cat\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}is\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}sitting\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}on\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}the\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}mat\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{bleu} \PYG{o}{=} \PYG{n}{sentence\PYGZus{}bleu}\PYG{p}{(}\PYG{n}{reference}\PYG{p}{,} \PYG{n}{candidate}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}BLEU: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{bleu}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} ROUGE}
+\PYG{n}{scorer} \PYG{o}{=} \PYG{n}{rouge\PYGZus{}scorer}\PYG{o}{.}\PYG{n}{RougeScorer}\PYG{p}{(}
+    \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}rouge1\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}rouge2\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}rougeL\PYGZsq{}}\PYG{p}{],} \PYG{n}{use\PYGZus{}stemmer}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{ref} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}the cat is on the mat\PYGZdq{}}
+\PYG{n}{hyp} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}the cat is sitting on the mat\PYGZdq{}}
+\PYG{n}{scores} \PYG{o}{=} \PYG{n}{scorer}\PYG{o}{.}\PYG{n}{score}\PYG{p}{(}\PYG{n}{ref}\PYG{p}{,} \PYG{n}{hyp}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{key}\PYG{p}{,} \PYG{n}{val} \PYG{o+ow}{in} \PYG{n}{scores}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{key}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: P=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{val}\PYG{o}{.}\PYG{n}{precision}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ R=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{val}\PYG{o}{.}\PYG{n}{recall}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}F=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{val}\PYG{o}{.}\PYG{n}{fmeasure}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

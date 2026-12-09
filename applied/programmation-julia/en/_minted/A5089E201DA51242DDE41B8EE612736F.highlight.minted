@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{sol}\PYG{o}{.}\PYG{n}{t}\PYG{+w}{              }\PYG{c}{\PYGZsh{} time points}
+\PYG{n}{sol}\PYG{o}{.}\PYG{n}{u}\PYG{+w}{              }\PYG{c}{\PYGZsh{} solution vectors at each time point}
+\PYG{n}{sol}\PYG{p}{(}\PYG{l+m+mf}{10.5}\PYG{p}{)}\PYG{+w}{          }\PYG{c}{\PYGZsh{} interpolate at any time (continuous output)}
+\PYG{n}{sol}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{o}{:}\PYG{p}{]}\PYG{+w}{          }\PYG{c}{\PYGZsh{} second component over all time steps}
+\PYG{k+kt}{Array}\PYG{p}{(}\PYG{n}{sol}\PYG{p}{)}\PYG{+w}{         }\PYG{c}{\PYGZsh{} convert to matrix (n\PYGZus{}vars × n\PYGZus{}times)}
+\end{MintedVerbatim}

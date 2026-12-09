@@ -1,0 +1,33 @@
+\indexentry{transaction|hyperpage}{69}
+\indexentry{ACID|hyperpage}{70}
+\indexentry{concurrency anomalies|hyperpage}{70}
+\indexentry{isolation levels|hyperpage}{70}
+\indexentry{schedule|hyperpage}{71}
+\indexentry{serializability|hyperpage}{71}
+\indexentry{precedence graph|hyperpage}{71}
+\indexentry{two-phase locking|hyperpage}{71}
+\indexentry{deadlock|hyperpage}{72}
+\indexentry{MVCC|hyperpage}{72}
+\indexentry{WAL|hyperpage}{73}
+\indexentry{B-tree|hyperpage}{75}
+\indexentry{B+-tree|hyperpage}{75}
+\indexentry{hash index|hyperpage}{76}
+\indexentry{extendible hashing|hyperpage}{76}
+\indexentry{bitmap index|hyperpage}{76}
+\indexentry{R-tree|hyperpage}{77}
+\indexentry{inverted index|hyperpage}{77}
+\indexentry{index selection|hyperpage}{78}
+\indexentry{data warehouse|hyperpage}{81}
+\indexentry{star schema|hyperpage}{82}
+\indexentry{snowflake schema|hyperpage}{82}
+\indexentry{ETL|hyperpage}{82}
+\indexentry{ELT|hyperpage}{83}
+\indexentry{SCD|hyperpage}{83}
+\indexentry{OLAP|hyperpage}{84}
+\indexentry{materialized view|hyperpage}{84}
+\indexentry{CAP theorem|hyperpage}{87}
+\indexentry{eventual consistency|hyperpage}{88}
+\indexentry{key-value store|hyperpage}{88}
+\indexentry{document store|hyperpage}{88}
+\indexentry{column-family store|hyperpage}{89}
+\indexentry{graph database|hyperpage}{90}

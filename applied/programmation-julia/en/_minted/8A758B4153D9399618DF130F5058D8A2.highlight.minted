@@ -1,0 +1,36 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DataFrames}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Statistics}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{RDatasets}
+
+\PYG{n}{iris}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dataset}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}datasets\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}iris\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Group by species}
+\PYG{n}{gdf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{groupby}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:Species}\PYG{p}{)}
+\PYG{n}{length}\PYG{p}{(}\PYG{n}{gdf}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} 3 groups}
+
+\PYG{c}{\PYGZsh{} Apply aggregation}
+\PYG{n}{combine}\PYG{p}{(}\PYG{n}{gdf}\PYG{p}{,}
+\PYG{+w}{    }\PYG{l+s+ss}{:SepalLength}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{mean}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:mean\PYGZus{}sepal\PYGZus{}length}\PYG{p}{,}
+\PYG{+w}{    }\PYG{l+s+ss}{:SepalLength}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{std}\PYG{+w}{  }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:std\PYGZus{}sepal\PYGZus{}length}\PYG{p}{,}
+\PYG{+w}{    }\PYG{l+s+ss}{:PetalLength}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{mean}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:mean\PYGZus{}petal\PYGZus{}length}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nrow}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:count}
+\PYG{p}{)}
+\PYG{c}{\PYGZsh{} 3×5 DataFrame: one row per species}
+
+\PYG{c}{\PYGZsh{} Multiple grouping columns}
+\PYG{n}{mtcars}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dataset}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}datasets\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}mtcars\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{combine}\PYG{p}{(}\PYG{n}{groupby}\PYG{p}{(}\PYG{n}{mtcars}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s+ss}{:Cyl}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:Gear}\PYG{p}{]),}
+\PYG{+w}{    }\PYG{l+s+ss}{:MPG}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{mean}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:avg\PYGZus{}mpg}\PYG{p}{,}
+\PYG{+w}{    }\PYG{l+s+ss}{:HP}\PYG{+w}{  }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{mean}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:avg\PYGZus{}hp}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nrow}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:count}
+\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Transform within groups (keeps all rows)}
+\PYG{n}{transform}\PYG{p}{(}\PYG{n}{groupby}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:Species}\PYG{p}{),}
+\PYG{+w}{    }\PYG{l+s+ss}{:SepalLength}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{x}\PYG{+w}{ }\PYG{o}{.\PYGZhy{}}\PYG{+w}{ }\PYG{n}{mean}\PYG{p}{(}\PYG{n}{x}\PYG{p}{))}\PYG{+w}{ }\PYG{o}{./}\PYG{+w}{ }\PYG{n}{std}\PYG{p}{(}\PYG{n}{x}\PYG{p}{))}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:SepalLength\PYGZus{}zscore}
+\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Filter groups}
+\PYG{n}{subset}\PYG{p}{(}\PYG{n}{groupby}\PYG{p}{(}\PYG{n}{mtcars}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:Cyl}\PYG{p}{),}
+\PYG{+w}{    }\PYG{l+s+ss}{:MPG}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{.\PYGZgt{}}\PYG{+w}{ }\PYG{n}{median}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} keep above\PYGZhy{}median MPG within each Cyl group}
+\PYG{p}{)}
+\end{MintedVerbatim}

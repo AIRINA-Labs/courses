@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow}
+
+\PYG{c+c1}{\PYGZsh{} Enregistrer un mod\PYGZbs{}`ele dans le registry}
+\PYG{n}{model\PYGZus{}uri} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}runs:/\PYGZlt{}run\PYGZus{}id\PYGZgt{}/random\PYGZhy{}forest\PYGZhy{}model\PYGZdq{}}
+\PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{register\PYGZus{}model}\PYG{p}{(}\PYG{n}{model\PYGZus{}uri}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}WineClassifier\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Charger un mod\PYGZbs{}`ele depuis le registry}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{mlflow}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{MlflowClient}
+
+\PYG{n}{client} \PYG{o}{=} \PYG{n}{MlflowClient}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Promouvoir en staging}
+\PYG{n}{client}\PYG{o}{.}\PYG{n}{transition\PYGZus{}model\PYGZus{}version\PYGZus{}stage}\PYG{p}{(}
+    \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}WineClassifier\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{version}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,}
+    \PYG{n}{stage}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Staging\PYGZdq{}}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Promouvoir en production}
+\PYG{n}{client}\PYG{o}{.}\PYG{n}{transition\PYGZus{}model\PYGZus{}version\PYGZus{}stage}\PYG{p}{(}
+    \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}WineClassifier\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{version}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,}
+    \PYG{n}{stage}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Production\PYGZdq{}}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Charger le mod\PYGZbs{}`ele en production}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{pyfunc}\PYG{o}{.}\PYG{n}{load\PYGZus{}model}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}models:/WineClassifier/Production\PYGZdq{}}
+\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,97 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% Shared infrastructure + English theorem/box labels
+\input{../../_preamble}
+\input{../../_preamble_en}
+
+% Course bibliography (shared across catalogue)
+\addbibresource{../../_refs.bib}
+
+
+\begin{document}
+
+% ─── Title page (signature TikZ composition — kept from original) ───────────
+\begin{titlepage}
+\definecolor{covNavy}{HTML}{1B2A4A}
+\definecolor{covGold}{HTML}{D4A843}
+\definecolor{covRed}{HTML}{A63028}
+\definecolor{covBlush}{HTML}{E8C7C0}
+\definecolor{covOff}{HTML}{F8F4ED}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[covOff] (current page.south west) rectangle (current page.north east);
+  \fill[covNavy]
+    ([xshift=-9cm]current page.south west) rectangle ([xshift=6.5cm,yshift=11cm]current page.south west);
+  \draw[covGold, line width=1.3pt]
+    ([xshift=6.5cm]current page.south west) -- ([xshift=6.5cm,yshift=11cm]current page.south west);
+  \draw[covGold, line width=1.3pt]
+    ([xshift=0cm,yshift=11cm]current page.south west) -- ([xshift=6.5cm,yshift=11cm]current page.south west);
+  \begin{scope}[shift={([xshift=3cm,yshift=5.5cm]current page.south west)}, scale=1]
+    \draw[covBlush, line width=0.8pt, fill=covBlush, fill opacity=0.25]
+      (0,0) circle (3);
+    \node[text=covBlush, font=\footnotesize\itshape, anchor=south east]
+      at (3,3) {$D^2$};
+    \pgfmathsetmacro{\kk}{0.72}
+    \foreach \n in {0,...,9}{
+      \pgfmathsetmacro{\r}{2.6*pow(\kk,\n)}
+      \pgfmathsetmacro{\ang}{30+140*\n}
+      \coordinate (p\n) at ({\r*cos(\ang)},{\r*sin(\ang)});
+    }
+    \coordinate (p10) at ({2.6*pow(\kk,10)*cos(30+140*10)},{2.6*pow(\kk,10)*sin(30+140*10)});
+    \foreach \n in {0,...,9}{
+      \pgfmathtruncatemacro{\m}{\n+1}
+      \draw[covGold, line width=1pt, -{Latex[length=1.8mm]}]
+        (p\n) to[bend left=18] (p\m);
+    }
+    \foreach \n in {0,...,9}{
+      \fill[covGold] (p\n) circle (2.8pt);
+    }
+    \fill[covRed] (0,0) circle (4pt);
+    \draw[covOff, line width=0.6pt] (0,0) circle (4pt);
+    \node[text=covOff, font=\small\itshape, anchor=west] at (0.25,-0.1) {$x^*$};
+    \node[text=covGold, font=\small, anchor=south west] at (p0) {$x_0$};
+    \node[text=covGold, font=\small, anchor=east] at (p1) {$x_1$};
+    \node[text=covGold, font=\small, anchor=south east] at (p2) {$x_2$};
+    \node[text=covOff!80, font=\footnotesize\itshape, anchor=south west]
+      at (-2.9,-2.9) {$d(Tx,Ty)\le k\,d(x,y),\ k<1$};
+  \end{scope}
+  \node[anchor=north east, text=covNavy, font=\Huge\bfseries]
+    at ([xshift=-1.8cm,yshift=-3.5cm]current page.north east) {Fixed Point};
+  \node[anchor=north east, text=covRed, font=\Huge\bfseries]
+    at ([xshift=-1.8cm,yshift=-5cm]current page.north east) {Theory};
+  \draw[covGold, line width=1.4pt]
+    ([xshift=-1.8cm,yshift=-5.7cm]current page.north east) -- ([xshift=-10cm,yshift=-5.7cm]current page.north east);
+  \node[anchor=north east, text=covNavy, font=\large\itshape]
+    at ([xshift=-1.8cm,yshift=-6.1cm]current page.north east) {Lecture Notes};
+  \node[anchor=north east, text=covNavy, font=\large]
+    at ([xshift=-1.8cm,yshift=-7cm]current page.north east) {M1--PhD \,---\, 2025--2026};
+  \node[anchor=north east, text=covRed, font=\Large\itshape]
+    at ([xshift=-1.8cm,yshift=-8cm]current page.north east) {Ya\'e Ulrich Gaba};
+  \node[anchor=south east, text width=9cm, align=right, text=covNavy, font=\itshape\small]
+    at ([xshift=-1.5cm,yshift=1.5cm]current page.south east) {``Every continuous function from a closed disk to itself has at least one fixed point.''\\[2pt]\textbf{---} L.E.J. Brouwer};
+  \node[anchor=south east, text=gray, font=\small]
+    at ([xshift=-1.5cm,yshift=0.5cm]current page.south east) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+\mainmatter
+
+\input{chapters/preface}
+\input{chapters/ch01_introduction}
+\input{chapters/ch02_banach}
+\input{chapters/ch03_extensions}
+\input{chapters/ch04_generalized_spaces}
+\input{chapters/ch05_brouwer}
+\input{chapters/ch06_schauder}
+\input{chapters/ch07_kakutani}
+\input{chapters/ch08_ordered}
+\input{chapters/ch09_applications}
+\input{chapters/ch10_markov_kakutani}
+\input{chapters/ch11_random}
+
+\backmatter
+\printbibliography[title={References}]
+\printindex
+
+\end{document}

@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Lag features: use past values as predictors}
+\PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}lag1\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}mean\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{shift}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}   \PYG{c+c1}{\PYGZsh{} yesterday}
+\PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}lag7\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}mean\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{shift}\PYG{p}{(}\PYG{l+m+mi}{7}\PYG{p}{)}   \PYG{c+c1}{\PYGZsh{} last week}
+\PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}lag30\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}mean\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{shift}\PYG{p}{(}\PYG{l+m+mi}{30}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} last month}
+
+\PYG{c+c1}{\PYGZsh{} Change features}
+\PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}change\PYGZus{}1d\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}mean\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{diff}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}change\PYGZus{}7d\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}mean\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{diff}\PYG{p}{(}\PYG{l+m+mi}{7}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Percentage change}
+\PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}pct\PYGZus{}change\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{daily}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}mean\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{pct\PYGZus{}change}\PYG{p}{()}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{daily}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}mean\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}lag1\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}lag7\PYGZdq{}}\PYG{p}{,}
+             \PYG{l+s+s2}{\PYGZdq{}temp\PYGZus{}change\PYGZus{}1d\PYGZdq{}}\PYG{p}{]]}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{))}
+\end{MintedVerbatim}

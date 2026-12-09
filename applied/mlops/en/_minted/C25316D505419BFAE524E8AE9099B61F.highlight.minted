@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Interactive ML demo with Streamlit.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{streamlit}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{st}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{requests}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+
+\PYG{n}{API\PYGZus{}URL} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}http://localhost:8000\PYGZdq{}}
+
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ML Model Explorer\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{markdown}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Interactive prediction demo\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Sidebar for input}
+\PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{header}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Input Features\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{feature\PYGZus{}1} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{slider}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Sepal Length\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{4.0}\PYG{p}{,} \PYG{l+m+mf}{8.0}\PYG{p}{,} \PYG{l+m+mf}{5.1}\PYG{p}{)}
+\PYG{n}{feature\PYGZus{}2} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{slider}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Sepal Width\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{2.0}\PYG{p}{,} \PYG{l+m+mf}{4.5}\PYG{p}{,} \PYG{l+m+mf}{3.5}\PYG{p}{)}
+\PYG{n}{feature\PYGZus{}3} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{slider}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Petal Length\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mf}{7.0}\PYG{p}{,} \PYG{l+m+mf}{1.4}\PYG{p}{)}
+\PYG{n}{feature\PYGZus{}4} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{sidebar}\PYG{o}{.}\PYG{n}{slider}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Petal Width\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{l+m+mf}{2.5}\PYG{p}{,} \PYG{l+m+mf}{0.2}\PYG{p}{)}
+
+\PYG{k}{if} \PYG{n}{st}\PYG{o}{.}\PYG{n}{button}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Predict\PYGZdq{}}\PYG{p}{):}
+    \PYG{n}{response} \PYG{o}{=} \PYG{n}{requests}\PYG{o}{.}\PYG{n}{post}\PYG{p}{(}
+        \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{API\PYGZus{}URL}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{/predict\PYGZdq{}}\PYG{p}{,}
+        \PYG{n}{json}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}features\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{n}{feature\PYGZus{}1}\PYG{p}{,} \PYG{n}{feature\PYGZus{}2}\PYG{p}{,}
+                           \PYG{n}{feature\PYGZus{}3}\PYG{p}{,} \PYG{n}{feature\PYGZus{}4}\PYG{p}{]\PYGZcb{},}
+    \PYG{p}{)}
+    \PYG{k}{if} \PYG{n}{response}\PYG{o}{.}\PYG{n}{status\PYGZus{}code} \PYG{o}{==} \PYG{l+m+mi}{200}\PYG{p}{:}
+        \PYG{n}{result} \PYG{o}{=} \PYG{n}{response}\PYG{o}{.}\PYG{n}{json}\PYG{p}{()}
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{success}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Prediction: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{result}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}prediction\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{metric}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Confidence\PYGZdq{}}\PYG{p}{,} \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{result}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}probability\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{metric}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Latency\PYGZdq{}}\PYG{p}{,} \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{result}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}latency\PYGZus{}ms\PYGZsq{}}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ ms\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{else}\PYG{p}{:}
+        \PYG{n}{st}\PYG{o}{.}\PYG{n}{error}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}API error: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{response}\PYG{o}{.}\PYG{n}{status\PYGZus{}code}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

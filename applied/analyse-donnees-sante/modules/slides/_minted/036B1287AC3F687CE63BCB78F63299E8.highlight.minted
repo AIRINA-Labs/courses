@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} statsmodels (for odds ratios and p\PYGZhy{}values)}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{add\PYGZus{}constant}\PYG{p}{(}\PYG{n}{pima}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}bmi\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}glucose\PYGZdq{}}\PYG{p}{]])}
+\PYG{n}{logit} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{Logit}\PYG{p}{(}\PYG{n}{pima}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}outcome\PYGZdq{}}\PYG{p}{],} \PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{logit}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} Odds ratios with 95\PYGZpc{} CI}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{n}{or\PYGZus{}df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}OR\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{logit}\PYG{o}{.}\PYG{n}{params}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}CI\PYGZus{}low\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{logit}\PYG{o}{.}\PYG{n}{conf\PYGZus{}int}\PYG{p}{()[}\PYG{l+m+mi}{0}\PYG{p}{]),}
+    \PYG{l+s+s2}{\PYGZdq{}CI\PYGZus{}high\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{logit}\PYG{o}{.}\PYG{n}{conf\PYGZus{}int}\PYG{p}{()[}\PYG{l+m+mi}{1}\PYG{p}{]),}
+    \PYG{l+s+s2}{\PYGZdq{}p\PYGZdq{}}\PYG{p}{:} \PYG{n}{logit}\PYG{o}{.}\PYG{n}{pvalues}
+\PYG{p}{\PYGZcb{})}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{)}
+\end{MintedVerbatim}

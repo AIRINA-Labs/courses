@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{PostGIS} \PYG{p}{(}\PYG{n}{spatial} \PYG{n}{extension} \PYG{k}{for} \PYG{n}{PostgreSQL}\PYG{p}{)}
+\PYG{n}{CREATE} \PYG{n}{INDEX} \PYG{n}{idx\PYGZus{}geom} \PYG{n}{ON} \PYG{n}{restaurants} \PYG{n}{USING} \PYG{n}{GIST} \PYG{p}{(}\PYG{n}{geom}\PYG{p}{);}
+
+\PYG{n}{SELECT} \PYG{n}{name}\PYG{p}{,} \PYG{n}{ST\PYGZus{}Distance}\PYG{p}{(}\PYG{n}{geom}\PYG{p}{,} \PYG{n}{ST\PYGZus{}MakePoint}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{73.99}\PYG{p}{,} \PYG{l+m+mf}{40.75}\PYG{p}{)::}\PYG{n}{geography}\PYG{p}{)} \PYG{n}{AS} \PYG{n}{dist}
+\PYG{n}{FROM} \PYG{n}{restaurants}
+\PYG{n}{WHERE} \PYG{n}{ST\PYGZus{}DWithin}\PYG{p}{(}\PYG{n}{geom}\PYG{p}{,} \PYG{n}{ST\PYGZus{}MakePoint}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{73.99}\PYG{p}{,} \PYG{l+m+mf}{40.75}\PYG{p}{)::}\PYG{n}{geography}\PYG{p}{,} \PYG{l+m+mi}{500}\PYG{p}{)}
+\PYG{n}{ORDER} \PYG{n}{BY} \PYG{n}{dist}\PYG{p}{;}
+\end{MintedVerbatim}

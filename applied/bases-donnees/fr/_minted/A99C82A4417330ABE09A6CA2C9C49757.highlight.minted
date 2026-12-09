@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{k}{DISTINCT}\PYG{+w}{ }\PYG{n}{filiere}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{p}{;}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{filiere}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{k}{GROUP}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{filiere}\PYG{p}{;}
+\end{MintedVerbatim}

@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{configs} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}Shallow\PYGZhy{}wide\PYGZdq{}}\PYG{p}{:}  \PYG{p}{[}\PYG{l+m+mi}{1024}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}2\PYGZhy{}layers\PYGZdq{}}\PYG{p}{:}      \PYG{p}{[}\PYG{l+m+mi}{256}\PYG{p}{,} \PYG{l+m+mi}{128}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}3\PYGZhy{}layers\PYGZdq{}}\PYG{p}{:}      \PYG{p}{[}\PYG{l+m+mi}{256}\PYG{p}{,} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}Deep\PYGZhy{}narrow\PYGZdq{}}\PYG{p}{:}   \PYG{p}{[}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{],}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{n}{results} \PYG{o}{=} \PYG{p}{\PYGZob{}\PYGZcb{}}
+\PYG{k}{for} \PYG{n}{name}\PYG{p}{,} \PYG{n}{hidden} \PYG{o+ow}{in} \PYG{n}{configs}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{MLP}\PYG{p}{(}\PYG{n}{hidden\PYGZus{}dims}\PYG{o}{=}\PYG{n}{hidden}\PYG{p}{)}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{DEVICE}\PYG{p}{)}
+    \PYG{n}{n\PYGZus{}params} \PYG{o}{=} \PYG{n+nb}{sum}\PYG{p}{(}\PYG{n}{p}\PYG{o}{.}\PYG{n}{numel}\PYG{p}{()} \PYG{k}{for} \PYG{n}{p} \PYG{o+ow}{in} \PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{())}
+    \PYG{c+c1}{\PYGZsh{} ... train and evaluate ...}
+    \PYG{n}{results}\PYG{p}{[}\PYG{n}{name}\PYG{p}{]} \PYG{o}{=} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}params\PYGZdq{}}\PYG{p}{:} \PYG{n}{n\PYGZus{}params}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}acc\PYGZdq{}}\PYG{p}{:} \PYG{n}{test\PYGZus{}acc}\PYG{p}{\PYGZcb{}}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{name}\PYG{l+s+si}{:}\PYG{l+s+s2}{20s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ | }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n\PYGZus{}params}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}8,}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ params | Acc: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{test\PYGZus{}acc}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

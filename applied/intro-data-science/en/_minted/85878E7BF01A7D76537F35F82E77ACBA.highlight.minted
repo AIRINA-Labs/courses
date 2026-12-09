@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Shape: (891, 15)
+
+RangeIndex: 891 entries, 0 to 890
+Data columns (total 15 columns):
+ \PYGZsh{}   Column       Non\PYGZhy{}Null Count  Dtype
+\PYGZhy{}\PYGZhy{}\PYGZhy{}  \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}       \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}  \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}
+ 0   survived     891 non\PYGZhy{}null    int64
+ 1   pclass       891 non\PYGZhy{}null    int64
+ 2   sex          891 non\PYGZhy{}null    object
+ 3   age          714 non\PYGZhy{}null    float64
+ 4   sibsp        891 non\PYGZhy{}null    int64
+ 5   parch        891 non\PYGZhy{}null    int64
+ 6   fare         891 non\PYGZhy{}null    float64
+ 7   embarked     889 non\PYGZhy{}null    object
+ 8   class        891 non\PYGZhy{}null    category
+ 9   who          891 non\PYGZhy{}null    object
+ 10  adult\PYGZus{}male   891 non\PYGZhy{}null    bool
+ 11  deck         203 non\PYGZhy{}null    category
+ 12  embark\PYGZus{}town  889 non\PYGZhy{}null    object
+ 13  alive        891 non\PYGZhy{}null    object
+ 14  alone        891 non\PYGZhy{}null    bool
+\end{MintedVerbatim}

@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Standardized:
+      age\PYGZus{}std  fare\PYGZus{}std
+mean     0.00      0.00
+std      1.00      1.00
+
+Normalized:
+      age\PYGZus{}norm  fare\PYGZus{}norm
+min       0.00       0.00
+max       1.00       1.00
+\end{MintedVerbatim}

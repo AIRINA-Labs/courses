@@ -1,0 +1,104 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}ML model serving API with FastAPI.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{time}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{contextlib}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{asynccontextmanager}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{pathlib}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Path}
+
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{joblib}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{fastapi}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{FastAPI}\PYG{p}{,} \PYG{n}{HTTPException}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{pydantic}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{BaseModel}\PYG{p}{,} \PYG{n}{Field}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{} Pydantic schemas \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{PredictionRequest}\PYG{p}{(}\PYG{n}{BaseModel}\PYG{p}{):}
+    \PYG{n}{features}\PYG{p}{:} \PYG{n+nb}{list}\PYG{p}{[}\PYG{n+nb}{float}\PYG{p}{]} \PYG{o}{=} \PYG{n}{Field}\PYG{p}{(}
+        \PYG{o}{...}\PYG{p}{,} \PYG{n}{min\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,}
+        \PYG{n}{description}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Input feature vector\PYGZdq{}}
+    \PYG{p}{)}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{PredictionResponse}\PYG{p}{(}\PYG{n}{BaseModel}\PYG{p}{):}
+    \PYG{n}{prediction}\PYG{p}{:} \PYG{n+nb}{int}
+    \PYG{n}{probability}\PYG{p}{:} \PYG{n+nb}{float}
+    \PYG{n}{model\PYGZus{}version}\PYG{p}{:} \PYG{n+nb}{str}
+    \PYG{n}{latency\PYGZus{}ms}\PYG{p}{:} \PYG{n+nb}{float}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{HealthResponse}\PYG{p}{(}\PYG{n}{BaseModel}\PYG{p}{):}
+    \PYG{n}{status}\PYG{p}{:} \PYG{n+nb}{str}
+    \PYG{n}{model\PYGZus{}loaded}\PYG{p}{:} \PYG{n+nb}{bool}
+    \PYG{n}{model\PYGZus{}version}\PYG{p}{:} \PYG{n+nb}{str}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{BatchRequest}\PYG{p}{(}\PYG{n}{BaseModel}\PYG{p}{):}
+    \PYG{n}{instances}\PYG{p}{:} \PYG{n+nb}{list}\PYG{p}{[}\PYG{n+nb}{list}\PYG{p}{[}\PYG{n+nb}{float}\PYG{p}{]]} \PYG{o}{=} \PYG{n}{Field}\PYG{p}{(}
+        \PYG{o}{...}\PYG{p}{,} \PYG{n}{min\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,}
+        \PYG{n}{description}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}List of feature vectors\PYGZdq{}}
+    \PYG{p}{)}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{BatchResponse}\PYG{p}{(}\PYG{n}{BaseModel}\PYG{p}{):}
+    \PYG{n}{predictions}\PYG{p}{:} \PYG{n+nb}{list}\PYG{p}{[}\PYG{n+nb}{int}\PYG{p}{]}
+    \PYG{n}{probabilities}\PYG{p}{:} \PYG{n+nb}{list}\PYG{p}{[}\PYG{n+nb}{float}\PYG{p}{]}
+    \PYG{n}{count}\PYG{p}{:} \PYG{n+nb}{int}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{} Application \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+
+\PYG{n}{MODEL\PYGZus{}PATH} \PYG{o}{=} \PYG{n}{Path}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}models/model.joblib\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{MODEL\PYGZus{}VERSION} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}1.0.0\PYGZdq{}}
+\PYG{n}{ml\PYGZus{}model} \PYG{o}{=} \PYG{k+kc}{None}
+
+\PYG{n+nd}{@asynccontextmanager}
+\PYG{k}{async} \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{lifespan}\PYG{p}{(}\PYG{n}{app}\PYG{p}{:} \PYG{n}{FastAPI}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Load model on startup, cleanup on shutdown.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{global} \PYG{n}{ml\PYGZus{}model}
+    \PYG{k}{if} \PYG{o+ow}{not} \PYG{n}{MODEL\PYGZus{}PATH}\PYG{o}{.}\PYG{n}{exists}\PYG{p}{():}
+        \PYG{k}{raise} \PYG{n+ne}{FileNotFoundError}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Model not found: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{MODEL\PYGZus{}PATH}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{ml\PYGZus{}model} \PYG{o}{=} \PYG{n}{joblib}\PYG{o}{.}\PYG{n}{load}\PYG{p}{(}\PYG{n}{MODEL\PYGZus{}PATH}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Model loaded from }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{MODEL\PYGZus{}PATH}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{yield}
+    \PYG{n}{ml\PYGZus{}model} \PYG{o}{=} \PYG{k+kc}{None}
+
+\PYG{n}{app} \PYG{o}{=} \PYG{n}{FastAPI}\PYG{p}{(}
+    \PYG{n}{title}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}ML Prediction API\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{version}\PYG{o}{=}\PYG{n}{MODEL\PYGZus{}VERSION}\PYG{p}{,}
+    \PYG{n}{lifespan}\PYG{o}{=}\PYG{n}{lifespan}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{n+nd}{@app}\PYG{o}{.}\PYG{n}{get}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}/health\PYGZdq{}}\PYG{p}{,} \PYG{n}{response\PYGZus{}model}\PYG{o}{=}\PYG{n}{HealthResponse}\PYG{p}{)}
+\PYG{k}{async} \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{health}\PYG{p}{():}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Health check endpoint.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{n}{HealthResponse}\PYG{p}{(}
+        \PYG{n}{status}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}healthy\PYGZdq{}}\PYG{p}{,}
+        \PYG{n}{model\PYGZus{}loaded}\PYG{o}{=}\PYG{n}{ml\PYGZus{}model} \PYG{o+ow}{is} \PYG{o+ow}{not} \PYG{k+kc}{None}\PYG{p}{,}
+        \PYG{n}{model\PYGZus{}version}\PYG{o}{=}\PYG{n}{MODEL\PYGZus{}VERSION}\PYG{p}{,}
+    \PYG{p}{)}
+
+\PYG{n+nd}{@app}\PYG{o}{.}\PYG{n}{post}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}/predict\PYGZdq{}}\PYG{p}{,} \PYG{n}{response\PYGZus{}model}\PYG{o}{=}\PYG{n}{PredictionResponse}\PYG{p}{)}
+\PYG{k}{async} \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{predict}\PYG{p}{(}\PYG{n}{request}\PYG{p}{:} \PYG{n}{PredictionRequest}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Single prediction endpoint.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{if} \PYG{n}{ml\PYGZus{}model} \PYG{o+ow}{is} \PYG{k+kc}{None}\PYG{p}{:}
+        \PYG{k}{raise} \PYG{n}{HTTPException}\PYG{p}{(}\PYG{l+m+mi}{503}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Model not loaded\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{start} \PYG{o}{=} \PYG{n}{time}\PYG{o}{.}\PYG{n}{perf\PYGZus{}counter}\PYG{p}{()}
+    \PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{(}\PYG{n}{request}\PYG{o}{.}\PYG{n}{features}\PYG{p}{)}\PYG{o}{.}\PYG{n}{reshape}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{n}{pred} \PYG{o}{=} \PYG{n+nb}{int}\PYG{p}{(}\PYG{n}{ml\PYGZus{}model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)[}\PYG{l+m+mi}{0}\PYG{p}{])}
+    \PYG{n}{proba} \PYG{o}{=} \PYG{n+nb}{float}\PYG{p}{(}\PYG{n}{ml\PYGZus{}model}\PYG{o}{.}\PYG{n}{predict\PYGZus{}proba}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{max}\PYG{p}{())}
+    \PYG{n}{latency} \PYG{o}{=} \PYG{p}{(}\PYG{n}{time}\PYG{o}{.}\PYG{n}{perf\PYGZus{}counter}\PYG{p}{()} \PYG{o}{\PYGZhy{}} \PYG{n}{start}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{1000}
+    \PYG{k}{return} \PYG{n}{PredictionResponse}\PYG{p}{(}
+        \PYG{n}{prediction}\PYG{o}{=}\PYG{n}{pred}\PYG{p}{,}
+        \PYG{n}{probability}\PYG{o}{=}\PYG{n}{proba}\PYG{p}{,}
+        \PYG{n}{model\PYGZus{}version}\PYG{o}{=}\PYG{n}{MODEL\PYGZus{}VERSION}\PYG{p}{,}
+        \PYG{n}{latency\PYGZus{}ms}\PYG{o}{=}\PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{latency}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{),}
+    \PYG{p}{)}
+
+\PYG{n+nd}{@app}\PYG{o}{.}\PYG{n}{post}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}/predict/batch\PYGZdq{}}\PYG{p}{,} \PYG{n}{response\PYGZus{}model}\PYG{o}{=}\PYG{n}{BatchResponse}\PYG{p}{)}
+\PYG{k}{async} \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{predict\PYGZus{}batch}\PYG{p}{(}\PYG{n}{request}\PYG{p}{:} \PYG{n}{BatchRequest}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Batch prediction endpoint.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{if} \PYG{n}{ml\PYGZus{}model} \PYG{o+ow}{is} \PYG{k+kc}{None}\PYG{p}{:}
+        \PYG{k}{raise} \PYG{n}{HTTPException}\PYG{p}{(}\PYG{l+m+mi}{503}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Model not loaded\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{(}\PYG{n}{request}\PYG{o}{.}\PYG{n}{instances}\PYG{p}{)}
+    \PYG{n}{preds} \PYG{o}{=} \PYG{n}{ml\PYGZus{}model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{tolist}\PYG{p}{()}
+    \PYG{n}{probas} \PYG{o}{=} \PYG{n}{ml\PYGZus{}model}\PYG{o}{.}\PYG{n}{predict\PYGZus{}proba}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(}\PYG{n}{axis}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{.}\PYG{n}{tolist}\PYG{p}{()}
+    \PYG{k}{return} \PYG{n}{BatchResponse}\PYG{p}{(}
+        \PYG{n}{predictions}\PYG{o}{=}\PYG{n}{preds}\PYG{p}{,}
+        \PYG{n}{probabilities}\PYG{o}{=}\PYG{p}{[}\PYG{n+nb}{round}\PYG{p}{(}\PYG{n}{p}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{)} \PYG{k}{for} \PYG{n}{p} \PYG{o+ow}{in} \PYG{n}{probas}\PYG{p}{],}
+        \PYG{n}{count}\PYG{o}{=}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{preds}\PYG{p}{),}
+    \PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Tabagisme et cancer du poumon (cohorte hypothetique)}
+\PYG{c+c1}{\PYGZsh{} Exposes (fumeurs) :      a=80 cancers, b=920 sans cancer}
+\PYG{c+c1}{\PYGZsh{} Non\PYGZhy{}exposes (non\PYGZhy{}fumeurs) : c=10 cancers, d=990 sans cancer}
+\PYG{n}{a}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{c}\PYG{p}{,} \PYG{n}{d} \PYG{o}{=} \PYG{l+m+mi}{80}\PYG{p}{,} \PYG{l+m+mi}{920}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{990}
+
+\PYG{n}{risk\PYGZus{}exposed} \PYG{o}{=} \PYG{n}{a} \PYG{o}{/} \PYG{p}{(}\PYG{n}{a} \PYG{o}{+} \PYG{n}{b}\PYG{p}{)}
+\PYG{n}{risk\PYGZus{}unexposed} \PYG{o}{=} \PYG{n}{c} \PYG{o}{/} \PYG{p}{(}\PYG{n}{c} \PYG{o}{+} \PYG{n}{d}\PYG{p}{)}
+\PYG{n}{rr} \PYG{o}{=} \PYG{n}{risk\PYGZus{}exposed} \PYG{o}{/} \PYG{n}{risk\PYGZus{}unexposed}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Risque chez les fumeurs :     }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{risk\PYGZus{}exposed}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{risk\PYGZus{}exposed}\PYG{o}{*}\PYG{l+m+mi}{100}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{})\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Risque chez les non\PYGZhy{}fumeurs : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{risk\PYGZus{}unexposed}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{risk\PYGZus{}unexposed}\PYG{o}{*}\PYG{l+m+mi}{100}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{})\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Risque relatif : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{rr}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} IC a 95\PYGZpc{} pour log(RR)}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{math}
+\PYG{n}{se\PYGZus{}ln\PYGZus{}rr} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{a} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{p}{(}\PYG{n}{a}\PYG{o}{+}\PYG{n}{b}\PYG{p}{)} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{c} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{p}{(}\PYG{n}{c}\PYG{o}{+}\PYG{n}{d}\PYG{p}{))}
+\PYG{n}{ln\PYGZus{}rr} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{rr}\PYG{p}{)}
+\PYG{n}{ci\PYGZus{}low} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{ln\PYGZus{}rr} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{se\PYGZus{}ln\PYGZus{}rr}\PYG{p}{)}
+\PYG{n}{ci\PYGZus{}high} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{ln\PYGZus{}rr} \PYG{o}{+} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{se\PYGZus{}ln\PYGZus{}rr}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}IC a 95\PYGZpc{} : [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}low}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}high}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

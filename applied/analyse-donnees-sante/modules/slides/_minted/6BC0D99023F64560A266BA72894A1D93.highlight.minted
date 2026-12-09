@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{prev} \PYG{o}{=} \PYG{l+m+mi}{625} \PYG{o}{/} \PYG{l+m+mi}{5000} \PYG{o}{*} \PYG{l+m+mi}{100}
+\PYG{c+c1}{\PYGZsh{} 12.5\PYGZpc{}}
+\end{MintedVerbatim}

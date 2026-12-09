@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Compare variability of glucose (mg/dL) vs hemoglobin (g/dL)}
+\PYG{n}{glucose} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{([}\PYG{l+m+mi}{95}\PYG{p}{,} \PYG{l+m+mi}{102}\PYG{p}{,} \PYG{l+m+mi}{88}\PYG{p}{,} \PYG{l+m+mi}{110}\PYG{p}{,} \PYG{l+m+mi}{97}\PYG{p}{,} \PYG{l+m+mi}{105}\PYG{p}{,} \PYG{l+m+mi}{92}\PYG{p}{,} \PYG{l+m+mi}{98}\PYG{p}{])}
+\PYG{n}{hemoglobin} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{([}\PYG{l+m+mf}{13.2}\PYG{p}{,} \PYG{l+m+mf}{14.1}\PYG{p}{,} \PYG{l+m+mf}{12.8}\PYG{p}{,} \PYG{l+m+mf}{13.5}\PYG{p}{,} \PYG{l+m+mf}{14.0}\PYG{p}{,} \PYG{l+m+mf}{13.8}\PYG{p}{,} \PYG{l+m+mf}{12.5}\PYG{p}{,} \PYG{l+m+mf}{13.9}\PYG{p}{])}
+
+\PYG{n}{cv\PYGZus{}glucose} \PYG{o}{=} \PYG{p}{(}\PYG{n}{glucose}\PYG{o}{.}\PYG{n}{std}\PYG{p}{()} \PYG{o}{/} \PYG{n}{glucose}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{())} \PYG{o}{*} \PYG{l+m+mi}{100}
+\PYG{n}{cv\PYGZus{}hb} \PYG{o}{=} \PYG{p}{(}\PYG{n}{hemoglobin}\PYG{o}{.}\PYG{n}{std}\PYG{p}{()} \PYG{o}{/} \PYG{n}{hemoglobin}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{())} \PYG{o}{*} \PYG{l+m+mi}{100}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}CV glucose: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{cv\PYGZus{}glucose}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{}\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}CV hemoglobin: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{cv\PYGZus{}hb}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZpc{}\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

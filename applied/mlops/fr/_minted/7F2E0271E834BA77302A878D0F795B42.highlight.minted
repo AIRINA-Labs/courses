@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+python\PYG{+w}{ }src/download\PYGZus{}data.py
+dvc\PYG{+w}{ }add\PYG{+w}{ }data/raw/wine.csv
+git\PYG{+w}{ }add\PYG{+w}{ }data/raw/wine.csv.dvc\PYG{+w}{ }data/raw/.gitignore
+git\PYG{+w}{ }commit\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Ajouter wine dataset v1\PYGZdq{}}
+dvc\PYG{+w}{ }push
+\end{MintedVerbatim}

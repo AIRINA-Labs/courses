@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{stable\PYGZus{}baselines3}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{SAC}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{stable\PYGZus{}baselines3.common.vec\PYGZus{}env}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{SubprocVecEnv}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gymnasium}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{gym}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{make\PYGZus{}env}\PYG{p}{(}\PYG{n}{env\PYGZus{}id}\PYG{p}{):}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{\PYGZus{}init}\PYG{p}{():}
+        \PYG{k}{return} \PYG{n}{gym}\PYG{o}{.}\PYG{n}{make}\PYG{p}{(}\PYG{n}{env\PYGZus{}id}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{\PYGZus{}init}
+
+\PYG{c+c1}{\PYGZsh{} Environnements paralleles}
+\PYG{n}{n\PYGZus{}envs} \PYG{o}{=} \PYG{l+m+mi}{4}
+\PYG{n}{env} \PYG{o}{=} \PYG{n}{SubprocVecEnv}\PYG{p}{([}\PYG{n}{make\PYGZus{}env}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Ant\PYGZhy{}v5\PYGZdq{}}\PYG{p}{)} \PYG{k}{for} \PYG{n}{\PYGZus{}} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}envs}\PYG{p}{)])}
+
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{SAC}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}MlpPolicy\PYGZdq{}}\PYG{p}{,} \PYG{n}{env}\PYG{p}{,}
+    \PYG{n}{learning\PYGZus{}rate}\PYG{o}{=}\PYG{l+m+mf}{3e\PYGZhy{}4}\PYG{p}{,}
+    \PYG{n}{buffer\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{1\PYGZus{}000\PYGZus{}000}\PYG{p}{,}
+    \PYG{n}{batch\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{256}\PYG{p}{,}
+    \PYG{n}{tau}\PYG{o}{=}\PYG{l+m+mf}{0.005}\PYG{p}{,}
+    \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,}
+    \PYG{n}{ent\PYGZus{}coef}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}auto\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{verbose}\PYG{o}{=}\PYG{l+m+mi}{1}
+\PYG{p}{)}
+\PYG{n}{model}\PYG{o}{.}\PYG{n}{learn}\PYG{p}{(}\PYG{n}{total\PYGZus{}timesteps}\PYG{o}{=}\PYG{l+m+mi}{3\PYGZus{}000\PYGZus{}000}\PYG{p}{)}
+\PYG{n}{model}\PYG{o}{.}\PYG{n}{save}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}sac\PYGZus{}ant\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

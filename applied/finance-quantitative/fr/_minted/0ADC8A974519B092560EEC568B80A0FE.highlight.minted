@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{tangent\PYGZus{}portfolio}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{,} \PYG{n}{Sigma}\PYG{p}{,} \PYG{n}{rf}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Portefeuille tangent maximisant le ratio de Sharpe.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{n} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{)}
+    \PYG{n}{Sigma\PYGZus{}inv} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{inv}\PYG{p}{(}\PYG{n}{Sigma}\PYG{p}{)}
+    \PYG{n}{excess} \PYG{o}{=} \PYG{n}{mu} \PYG{o}{\PYGZhy{}} \PYG{n}{rf}
+    \PYG{n}{w\PYGZus{}tan} \PYG{o}{=} \PYG{n}{Sigma\PYGZus{}inv} \PYG{o}{@} \PYG{n}{excess} \PYG{o}{/} \PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)} \PYG{o}{@} \PYG{n}{Sigma\PYGZus{}inv} \PYG{o}{@} \PYG{n}{excess}\PYG{p}{)}
+    \PYG{n}{mu\PYGZus{}tan} \PYG{o}{=} \PYG{n}{w\PYGZus{}tan} \PYG{o}{@} \PYG{n}{mu}
+    \PYG{n}{sigma\PYGZus{}tan} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{w\PYGZus{}tan} \PYG{o}{@} \PYG{n}{Sigma} \PYG{o}{@} \PYG{n}{w\PYGZus{}tan}\PYG{p}{)}
+    \PYG{n}{sharpe} \PYG{o}{=} \PYG{p}{(}\PYG{n}{mu\PYGZus{}tan} \PYG{o}{\PYGZhy{}} \PYG{n}{rf}\PYG{p}{)} \PYG{o}{/} \PYG{n}{sigma\PYGZus{}tan}
+    \PYG{k}{return} \PYG{n}{w\PYGZus{}tan}\PYG{p}{,} \PYG{n}{mu\PYGZus{}tan}\PYG{p}{,} \PYG{n}{sigma\PYGZus{}tan}\PYG{p}{,} \PYG{n}{sharpe}
+
+\PYG{n}{rf} \PYG{o}{=} \PYG{l+m+mf}{0.03}
+\PYG{n}{w\PYGZus{}tan}\PYG{p}{,} \PYG{n}{mu\PYGZus{}tan}\PYG{p}{,} \PYG{n}{sig\PYGZus{}tan}\PYG{p}{,} \PYG{n}{sr} \PYG{o}{=} \PYG{n}{tangent\PYGZus{}portfolio}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{,} \PYG{n}{Sigma}\PYG{p}{,} \PYG{n}{rf}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Portefeuille tangent: w = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{w\PYGZus{}tan}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Rendement: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mu\PYGZus{}tan}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Risque: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sig\PYGZus{}tan}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Ratio de Sharpe: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sr}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.transforms}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{AddLaplacianEigenvectorPE}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Planetoid}
+
+\PYG{n}{dataset} \PYG{o}{=} \PYG{n}{Planetoid}\PYG{p}{(}\PYG{n}{root}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}/tmp/Cora\PYGZsq{}}\PYG{p}{,} \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Cora\PYGZsq{}}\PYG{p}{,}
+                    \PYG{n}{transform}\PYG{o}{=}\PYG{n}{AddLaplacianEigenvectorPE}\PYG{p}{(}\PYG{n}{k}\PYG{o}{=}\PYG{l+m+mi}{8}\PYG{p}{))}
+\PYG{n}{data} \PYG{o}{=} \PYG{n}{dataset}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Original features: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{data}\PYG{o}{.}\PYG{n}{x}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Positional encodings: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{data}\PYG{o}{.}\PYG{n}{laplacian\PYGZus{}eigenvector\PYGZus{}pe}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{x\PYGZus{}augmented} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cat}\PYG{p}{([}\PYG{n}{data}\PYG{o}{.}\PYG{n}{x}\PYG{p}{,} \PYG{n}{data}\PYG{o}{.}\PYG{n}{laplacian\PYGZus{}eigenvector\PYGZus{}pe}\PYG{p}{],} \PYG{n}{dim}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Augmented features: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{x\PYGZus{}augmented}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

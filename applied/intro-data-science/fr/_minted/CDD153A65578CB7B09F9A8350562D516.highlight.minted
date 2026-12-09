@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Moyenne annuelle (5 premi\PYGZbs{}`eres ann\PYGZbs{}\PYGZsq{}ees) :
+1949\PYGZhy{}12\PYGZhy{}31    116.6
+1950\PYGZhy{}12\PYGZhy{}31    149.7
+1951\PYGZhy{}12\PYGZhy{}31    182.5
+1952\PYGZhy{}12\PYGZhy{}31    215.5
+1953\PYGZhy{}12\PYGZhy{}31    248.7
+Freq: YE\PYGZhy{}DEC, Name: passengers, dtype: float64
+
+Moyenne mobile 12 mois (derni\PYGZbs{}`eres valeurs) :
+1960\PYGZhy{}08\PYGZhy{}01    460.4
+1960\PYGZhy{}09\PYGZhy{}01    464.1
+1960\PYGZhy{}10\PYGZhy{}01    467.2
+1960\PYGZhy{}11\PYGZhy{}01    470.5
+1960\PYGZhy{}12\PYGZhy{}01    473.0
+Name: passengers, dtype: float64
+\end{MintedVerbatim}

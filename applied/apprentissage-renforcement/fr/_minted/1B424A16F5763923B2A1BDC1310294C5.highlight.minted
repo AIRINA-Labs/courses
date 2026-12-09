@@ -1,0 +1,87 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{train\PYGZus{}sac}\PYG{p}{(}\PYG{n}{env\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Pendulum\PYGZhy{}v1\PYGZdq{}}\PYG{p}{,} \PYG{n}{total\PYGZus{}steps}\PYG{o}{=}\PYG{l+m+mi}{100000}\PYG{p}{,}
+              \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,} \PYG{n}{tau}\PYG{o}{=}\PYG{l+m+mf}{0.005}\PYG{p}{,} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{3e\PYGZhy{}4}\PYG{p}{,} \PYG{n}{batch\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{256}\PYG{p}{,}
+              \PYG{n}{buffer\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{1000000}\PYG{p}{,} \PYG{n}{start\PYGZus{}steps}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{):}
+    \PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gymnasium}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{gym}
+    \PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{collections}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{deque}
+    \PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{random}
+
+    \PYG{n}{env} \PYG{o}{=} \PYG{n}{gym}\PYG{o}{.}\PYG{n}{make}\PYG{p}{(}\PYG{n}{env\PYGZus{}name}\PYG{p}{)}
+    \PYG{n}{obs\PYGZus{}dim} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{observation\PYGZus{}space}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{n}{act\PYGZus{}dim} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{n}{act\PYGZus{}scale} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{high}\PYG{p}{)}
+
+    \PYG{n}{actor} \PYG{o}{=} \PYG{n}{GaussianActor}\PYG{p}{(}\PYG{n}{obs\PYGZus{}dim}\PYG{p}{,} \PYG{n}{act\PYGZus{}dim}\PYG{p}{)}
+    \PYG{n}{q1} \PYG{o}{=} \PYG{n}{SoftQNetwork}\PYG{p}{(}\PYG{n}{obs\PYGZus{}dim}\PYG{p}{,} \PYG{n}{act\PYGZus{}dim}\PYG{p}{)}
+    \PYG{n}{q2} \PYG{o}{=} \PYG{n}{SoftQNetwork}\PYG{p}{(}\PYG{n}{obs\PYGZus{}dim}\PYG{p}{,} \PYG{n}{act\PYGZus{}dim}\PYG{p}{)}
+    \PYG{n}{q1\PYGZus{}target} \PYG{o}{=} \PYG{n}{SoftQNetwork}\PYG{p}{(}\PYG{n}{obs\PYGZus{}dim}\PYG{p}{,} \PYG{n}{act\PYGZus{}dim}\PYG{p}{)}
+    \PYG{n}{q2\PYGZus{}target} \PYG{o}{=} \PYG{n}{SoftQNetwork}\PYG{p}{(}\PYG{n}{obs\PYGZus{}dim}\PYG{p}{,} \PYG{n}{act\PYGZus{}dim}\PYG{p}{)}
+    \PYG{n}{q1\PYGZus{}target}\PYG{o}{.}\PYG{n}{load\PYGZus{}state\PYGZus{}dict}\PYG{p}{(}\PYG{n}{q1}\PYG{o}{.}\PYG{n}{state\PYGZus{}dict}\PYG{p}{())}
+    \PYG{n}{q2\PYGZus{}target}\PYG{o}{.}\PYG{n}{load\PYGZus{}state\PYGZus{}dict}\PYG{p}{(}\PYG{n}{q2}\PYG{o}{.}\PYG{n}{state\PYGZus{}dict}\PYG{p}{())}
+
+    \PYG{c+c1}{\PYGZsh{} Temperature automatique}
+    \PYG{n}{target\PYGZus{}entropy} \PYG{o}{=} \PYG{o}{\PYGZhy{}}\PYG{n}{act\PYGZus{}dim}
+    \PYG{n}{log\PYGZus{}alpha} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{requires\PYGZus{}grad}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+    \PYG{n}{alpha} \PYG{o}{=} \PYG{n}{log\PYGZus{}alpha}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+
+    \PYG{n}{opt\PYGZus{}actor} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{actor}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr}\PYG{p}{)}
+    \PYG{n}{opt\PYGZus{}q} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}
+        \PYG{n+nb}{list}\PYG{p}{(}\PYG{n}{q1}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{())} \PYG{o}{+} \PYG{n+nb}{list}\PYG{p}{(}\PYG{n}{q2}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{()),} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr}\PYG{p}{)}
+    \PYG{n}{opt\PYGZus{}alpha} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{([}\PYG{n}{log\PYGZus{}alpha}\PYG{p}{],} \PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr}\PYG{p}{)}
+
+    \PYG{n}{buffer} \PYG{o}{=} \PYG{n}{deque}\PYG{p}{(}\PYG{n}{maxlen}\PYG{o}{=}\PYG{n}{buffer\PYGZus{}size}\PYG{p}{)}
+    \PYG{n}{obs}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{reset}\PYG{p}{()}
+
+    \PYG{k}{for} \PYG{n}{step} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{total\PYGZus{}steps}\PYG{p}{):}
+        \PYG{k}{if} \PYG{n}{step} \PYG{o}{\PYGZlt{}} \PYG{n}{start\PYGZus{}steps}\PYG{p}{:}
+            \PYG{n}{action} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{()}
+        \PYG{k}{else}\PYG{p}{:}
+            \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+                \PYG{n}{a}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{actor}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{obs}\PYG{p}{))}
+                \PYG{n}{action} \PYG{o}{=} \PYG{p}{(}\PYG{n}{a} \PYG{o}{*} \PYG{n}{act\PYGZus{}scale}\PYG{p}{)}\PYG{o}{.}\PYG{n}{numpy}\PYG{p}{()}
+
+        \PYG{n}{next\PYGZus{}obs}\PYG{p}{,} \PYG{n}{reward}\PYG{p}{,} \PYG{n}{terminated}\PYG{p}{,} \PYG{n}{truncated}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{step}\PYG{p}{(}\PYG{n}{action}\PYG{p}{)}
+        \PYG{n}{buffer}\PYG{o}{.}\PYG{n}{append}\PYG{p}{((}\PYG{n}{obs}\PYG{p}{,} \PYG{n}{action}\PYG{p}{,} \PYG{n}{reward}\PYG{p}{,} \PYG{n}{next\PYGZus{}obs}\PYG{p}{,} \PYG{n+nb}{float}\PYG{p}{(}\PYG{n}{terminated}\PYG{p}{)))}
+        \PYG{n}{obs} \PYG{o}{=} \PYG{n}{next\PYGZus{}obs} \PYG{k}{if} \PYG{o+ow}{not} \PYG{p}{(}\PYG{n}{terminated} \PYG{o+ow}{or} \PYG{n}{truncated}\PYG{p}{)} \PYG{k}{else} \PYG{n}{env}\PYG{o}{.}\PYG{n}{reset}\PYG{p}{()[}\PYG{l+m+mi}{0}\PYG{p}{]}
+
+        \PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{buffer}\PYG{p}{)} \PYG{o}{\PYGZlt{}} \PYG{n}{batch\PYGZus{}size}\PYG{p}{:}
+            \PYG{k}{continue}
+
+        \PYG{n}{batch} \PYG{o}{=} \PYG{n}{random}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{n+nb}{list}\PYG{p}{(}\PYG{n}{buffer}\PYG{p}{),} \PYG{n}{batch\PYGZus{}size}\PYG{p}{)}
+        \PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{s2}\PYG{p}{,} \PYG{n}{d} \PYG{o}{=} \PYG{p}{[}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{FloatTensor}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{(}\PYG{n}{x}\PYG{p}{))} \PYG{k}{for} \PYG{n}{x} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{o}{*}\PYG{n}{batch}\PYG{p}{)]}
+
+        \PYG{c+c1}{\PYGZsh{} Mise a jour du critique}
+        \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+            \PYG{n}{a2}\PYG{p}{,} \PYG{n}{lp2} \PYG{o}{=} \PYG{n}{actor}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{n}{s2}\PYG{p}{)}
+            \PYG{n}{q\PYGZus{}target} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{min}\PYG{p}{(}\PYG{n}{q1\PYGZus{}target}\PYG{p}{(}\PYG{n}{s2}\PYG{p}{,} \PYG{n}{a2}\PYG{p}{),} \PYG{n}{q2\PYGZus{}target}\PYG{p}{(}\PYG{n}{s2}\PYG{p}{,} \PYG{n}{a2}\PYG{p}{))}
+            \PYG{n}{y} \PYG{o}{=} \PYG{n}{r} \PYG{o}{+} \PYG{n}{gamma} \PYG{o}{*} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{d}\PYG{p}{)} \PYG{o}{*} \PYG{p}{(}\PYG{n}{q\PYGZus{}target} \PYG{o}{\PYGZhy{}} \PYG{n}{alpha} \PYG{o}{*} \PYG{n}{lp2}\PYG{p}{)}
+
+        \PYG{n}{q1\PYGZus{}loss} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{mse\PYGZus{}loss}\PYG{p}{(}\PYG{n}{q1}\PYG{p}{(}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{),} \PYG{n}{y}\PYG{p}{)}
+        \PYG{n}{q2\PYGZus{}loss} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{mse\PYGZus{}loss}\PYG{p}{(}\PYG{n}{q2}\PYG{p}{(}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{),} \PYG{n}{y}\PYG{p}{)}
+        \PYG{n}{opt\PYGZus{}q}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{p}{(}\PYG{n}{q1\PYGZus{}loss} \PYG{o}{+} \PYG{n}{q2\PYGZus{}loss}\PYG{p}{)}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{opt\PYGZus{}q}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Mise a jour de l\PYGZsq{}acteur}
+        \PYG{n}{a\PYGZus{}new}\PYG{p}{,} \PYG{n}{lp\PYGZus{}new} \PYG{o}{=} \PYG{n}{actor}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{n}{s}\PYG{p}{)}
+        \PYG{n}{q\PYGZus{}new} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{min}\PYG{p}{(}\PYG{n}{q1}\PYG{p}{(}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a\PYGZus{}new}\PYG{p}{),} \PYG{n}{q2}\PYG{p}{(}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a\PYGZus{}new}\PYG{p}{))}
+        \PYG{n}{actor\PYGZus{}loss} \PYG{o}{=} \PYG{p}{(}\PYG{n}{alpha} \PYG{o}{*} \PYG{n}{lp\PYGZus{}new} \PYG{o}{\PYGZhy{}} \PYG{n}{q\PYGZus{}new}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+        \PYG{n}{opt\PYGZus{}actor}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{actor\PYGZus{}loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{opt\PYGZus{}actor}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Mise a jour de alpha}
+        \PYG{n}{alpha\PYGZus{}loss} \PYG{o}{=} \PYG{o}{\PYGZhy{}}\PYG{p}{(}\PYG{n}{log\PYGZus{}alpha}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{()} \PYG{o}{*} \PYG{p}{(}\PYG{n}{lp\PYGZus{}new}\PYG{o}{.}\PYG{n}{detach}\PYG{p}{()} \PYG{o}{+} \PYG{n}{target\PYGZus{}entropy}\PYG{p}{))}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+        \PYG{n}{opt\PYGZus{}alpha}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{alpha\PYGZus{}loss}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{()}
+        \PYG{n}{opt\PYGZus{}alpha}\PYG{o}{.}\PYG{n}{step}\PYG{p}{()}
+        \PYG{n}{alpha} \PYG{o}{=} \PYG{n}{log\PYGZus{}alpha}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{()}\PYG{o}{.}\PYG{n}{item}\PYG{p}{()}
+
+        \PYG{c+c1}{\PYGZsh{} Mise a jour douce des cibles}
+        \PYG{k}{for} \PYG{n}{p}\PYG{p}{,} \PYG{n}{pt} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{q1}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{q1\PYGZus{}target}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{()):}
+            \PYG{n}{pt}\PYG{o}{.}\PYG{n}{data}\PYG{o}{.}\PYG{n}{copy\PYGZus{}}\PYG{p}{(}\PYG{n}{tau} \PYG{o}{*} \PYG{n}{p}\PYG{o}{.}\PYG{n}{data} \PYG{o}{+} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{tau}\PYG{p}{)} \PYG{o}{*} \PYG{n}{pt}\PYG{o}{.}\PYG{n}{data}\PYG{p}{)}
+        \PYG{k}{for} \PYG{n}{p}\PYG{p}{,} \PYG{n}{pt} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{q2}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{q2\PYGZus{}target}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{()):}
+            \PYG{n}{pt}\PYG{o}{.}\PYG{n}{data}\PYG{o}{.}\PYG{n}{copy\PYGZus{}}\PYG{p}{(}\PYG{n}{tau} \PYG{o}{*} \PYG{n}{p}\PYG{o}{.}\PYG{n}{data} \PYG{o}{+} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{tau}\PYG{p}{)} \PYG{o}{*} \PYG{n}{pt}\PYG{o}{.}\PYG{n}{data}\PYG{p}{)}
+
+    \PYG{k}{return} \PYG{n}{actor}
+\end{MintedVerbatim}

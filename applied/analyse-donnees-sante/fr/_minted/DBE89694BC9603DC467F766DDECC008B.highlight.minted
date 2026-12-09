@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{missingno}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{msno}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+
+\PYG{c+c1}{\PYGZsh{} Graphique matriciel : barres blanches = manquant}
+\PYG{n}{msno}\PYG{o}{.}\PYG{n}{matrix}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Schema des donnees manquantes\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Diagramme en barres : nombre de valeurs non nulles par colonne}
+\PYG{n}{msno}\PYG{o}{.}\PYG{n}{bar}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Carte thermique : correlations entre les donnees manquantes de differentes colonnes}
+\PYG{c+c1}{\PYGZsh{} Si deux colonnes tendent a etre manquantes ensemble, elles afficheront une correlation elevee}
+\PYG{n}{msno}\PYG{o}{.}\PYG{n}{heatmap}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

@@ -1,0 +1,3 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}new\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{expression}
+\end{MintedVerbatim}

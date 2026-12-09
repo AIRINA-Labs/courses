@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{patient} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}id\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}PAT\PYGZhy{}0042\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{58}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}diagnosis\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Hypertension\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{148}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}medications\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Amlodipine\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Hydrochlorothiazide\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{\PYGZcb{}}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{patient}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}diagnosis\PYGZdq{}}\PYG{p}{])}  \PYG{c+c1}{\PYGZsh{} Hypertension}
+\end{MintedVerbatim}

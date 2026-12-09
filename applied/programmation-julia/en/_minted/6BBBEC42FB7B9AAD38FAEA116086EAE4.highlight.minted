@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DataFrames}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{RDatasets}
+
+\PYG{n}{iris}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dataset}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}datasets\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}iris\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Select columns}
+\PYG{n}{select}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:SepalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:Species}\PYG{p}{)}
+\PYG{n}{select}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Not}\PYG{p}{(}\PYG{l+s+ss}{:PetalWidth}\PYG{p}{))}
+\PYG{n}{select}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Between}\PYG{p}{(}\PYG{l+s+ss}{:SepalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:PetalLength}\PYG{p}{))}
+\PYG{n}{select}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+sa}{r}\PYG{l+s+sr}{\PYGZdq{}Sepal\PYGZdq{}}\PYG{p}{)}\PYG{+w}{          }\PYG{c}{\PYGZsh{} regex column selection}
+
+\PYG{c}{\PYGZsh{} Create new columns with select}
+\PYG{n}{select}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:SepalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:SepalWidth}\PYG{p}{,}
+\PYG{+w}{    }\PYG{p}{[}\PYG{l+s+ss}{:SepalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:SepalWidth}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{ByRow}\PYG{p}{((}\PYG{n}{l}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{w}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{l}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{w}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{l+s+ss}{:SepalArea}
+\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Filter rows}
+\PYG{n}{filter}\PYG{p}{(}\PYG{l+s+ss}{:Species}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{o}{==}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}setosa\PYGZdq{}}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{iris}\PYG{p}{)}
+\PYG{n}{filter}\PYG{p}{(}\PYG{n}{row}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{row}\PYG{o}{.}\PYG{n}{SepalLength}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mf}{5.0}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{n}{row}\PYG{o}{.}\PYG{n}{Species}\PYG{+w}{ }\PYG{o}{==}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}setosa\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{iris}\PYG{p}{)}
+\PYG{n}{subset}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:SepalLength}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{.\PYGZgt{}}\PYG{+w}{ }\PYG{l+m+mf}{5.0}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Combine selection and filtering}
+\PYG{n}{iris}\PYG{+w}{ }\PYG{o}{|\PYGZgt{}}
+\PYG{+w}{    }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{filter}\PYG{p}{(}\PYG{l+s+ss}{:Species}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{o}{==}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}virginica\PYGZdq{}}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{x}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{|\PYGZgt{}}
+\PYG{+w}{    }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{select}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:SepalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:PetalLength}\PYG{p}{)}
+\end{MintedVerbatim}

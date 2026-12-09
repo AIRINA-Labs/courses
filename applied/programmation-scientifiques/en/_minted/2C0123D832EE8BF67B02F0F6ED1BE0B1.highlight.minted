@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Correlation test}
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{c}\PYG{p}{(}\PYG{l+m}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{4}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{5}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{6}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{7}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{8}\PYG{p}{)}
+\PYG{n}{y}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{c}\PYG{p}{(}\PYG{l+m}{2.1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{4.3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{5.8}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{8.2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{9.7}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{12.1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{13.8}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{16.2}\PYG{p}{)}
+\PYG{n+nf}{cor.test}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{)}
+\end{MintedVerbatim}

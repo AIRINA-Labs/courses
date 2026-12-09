@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{diagnoses} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{([}\PYG{l+s+s2}{\PYGZdq{}E11.9\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}e11.9\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}E119\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}E11.9 \PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{} e11.9\PYGZdq{}}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} Standardize: uppercase, strip whitespace, ensure dot format}
+\PYG{n}{cleaned} \PYG{o}{=} \PYG{p}{(}\PYG{n}{diagnoses}
+           \PYG{o}{.}\PYG{n}{str}\PYG{o}{.}\PYG{n}{strip}\PYG{p}{()}
+           \PYG{o}{.}\PYG{n}{str}\PYG{o}{.}\PYG{n}{upper}\PYG{p}{()}
+           \PYG{o}{.}\PYG{n}{str}\PYG{o}{.}\PYG{n}{replace}\PYG{p}{(}\PYG{l+s+sa}{r}\PYG{l+s+s2}{\PYGZdq{}\PYGZca{}([A\PYGZhy{}Z]\PYGZbs{}d}\PYG{l+s+si}{\PYGZob{}2\PYGZcb{}}\PYG{l+s+s2}{)(\PYGZbs{}d+)\PYGZdl{}\PYGZdq{}}\PYG{p}{,} \PYG{l+s+sa}{r}\PYG{l+s+s2}{\PYGZdq{}\PYGZbs{}1.\PYGZbs{}2\PYGZdq{}}\PYG{p}{,} \PYG{n}{regex}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{cleaned}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Additions sup\PYGZbs{}\PYGZsq{}erieures `a 40 €}
+\PYG{n}{gros\PYGZus{}repas} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[}\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}bill\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{40}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{gros\PYGZus{}repas}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}bill\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}tip\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}size\PYGZdq{}}\PYG{p}{]])}
+\end{MintedVerbatim}

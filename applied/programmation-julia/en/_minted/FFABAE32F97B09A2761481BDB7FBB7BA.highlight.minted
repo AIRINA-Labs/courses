@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{ModelingToolkit}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DifferentialEquations}
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{ModelingToolkit}\PYG{o}{:}\PYG{+w}{ }\PYG{n}{t\PYGZus{}nounits}\PYG{+w}{ }\PYG{n}{as}\PYG{+w}{ }\PYG{n}{t}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{D\PYGZus{}nounits}\PYG{+w}{ }\PYG{n}{as}\PYG{+w}{ }\PYG{n}{D}
+
+\PYG{n+nd}{@variables}\PYG{+w}{ }\PYG{n}{S}\PYG{p}{(}\PYG{n}{t}\PYG{p}{)}\PYG{+w}{ }\PYG{n}{I}\PYG{p}{(}\PYG{n}{t}\PYG{p}{)}\PYG{+w}{ }\PYG{n}{R}\PYG{p}{(}\PYG{n}{t}\PYG{p}{)}
+\PYG{n+nd}{@parameters}\PYG{+w}{ }\PYG{n}{β}\PYG{+w}{ }\PYG{n}{γ}
+
+\PYG{n}{N}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{S}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{I}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{R}
+\PYG{n}{eqs}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{n}{D}\PYG{p}{(}\PYG{n}{S}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{\PYGZti{}}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{n}{β}\PYG{o}{*}\PYG{n}{S}\PYG{o}{*}\PYG{n}{I}\PYG{o}{/}\PYG{n}{N}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{D}\PYG{p}{(}\PYG{n}{I}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{\PYGZti{}}\PYG{+w}{ }\PYG{n}{β}\PYG{o}{*}\PYG{n}{S}\PYG{o}{*}\PYG{n}{I}\PYG{o}{/}\PYG{n}{N}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{γ}\PYG{o}{*}\PYG{n}{I}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{D}\PYG{p}{(}\PYG{n}{R}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{\PYGZti{}}\PYG{+w}{ }\PYG{n}{γ}\PYG{o}{*}\PYG{n}{I}\PYG{p}{]}
+\PYG{n+nd}{@named}\PYG{+w}{ }\PYG{n}{sir\PYGZus{}sys}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{ODESystem}\PYG{p}{(}\PYG{n}{eqs}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{t}\PYG{p}{)}
+\PYG{n}{sir\PYGZus{}simple}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{structural\PYGZus{}simplify}\PYG{p}{(}\PYG{n}{sir\PYGZus{}sys}\PYG{p}{)}
+
+\PYG{n}{prob}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{ODEProblem}\PYG{p}{(}\PYG{n}{sir\PYGZus{}simple}\PYG{p}{,}
+\PYG{+w}{    }\PYG{p}{[}\PYG{n}{S}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mf}{0.99}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{I}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mf}{0.01}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{R}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mf}{0.0}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{0.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{200.0}\PYG{p}{),}\PYG{+w}{ }\PYG{p}{[}\PYG{n}{β}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mf}{0.3}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{γ}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mf}{0.1}\PYG{p}{])}
+\PYG{n}{sol}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Tsit5}\PYG{p}{())}
+\end{MintedVerbatim}

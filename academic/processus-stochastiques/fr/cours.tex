@@ -1,0 +1,220 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{D\'efinition}[chapter]
+\newtheorem{exemple}[definition]{Exemple}
+\newtheorem{exercice}{Exercice}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theoreme}[definition]{Th\'eor\`eme}
+\newtheorem{lemme}[definition]{Lemme}
+\newtheorem{corollaire}[definition]{Corollaire}
+
+\theoremstyle{remark}
+\newtheorem{remarque}[definition]{Remarque}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{formules}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Formules cl\'es},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bonnepratique}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Bonne pratique},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Sortie},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithme},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+% --- French guillemets ---
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+\newcommand{\indep}{\perp\!\!\!\perp}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  \definecolor{stochplum}{HTML}{3D1E5C}
+  \definecolor{stochgold}{HTML}{D4A843}
+  \definecolor{stochivory}{HTML}{F5F0E5}
+  \fill[stochivory] (current page.south west) rectangle (current page.north east);
+  % Brownian path (top two-thirds)
+  \begin{scope}[shift={([yshift=4.5cm]current page.west)}]
+    \draw[stochplum!40, line width=0.5pt, -{Latex[length=2mm]}] (1.5,0) -- (18.5,0) node[below, font=\scriptsize]{$t$};
+    \draw[stochplum!40, line width=0.5pt, -{Latex[length=2mm]}] (1.5,-2.5) -- (1.5,2.8) node[left, font=\scriptsize]{$B_t$};
+    % Pseudo-Brownian zig-zag (hand-crafted, fixed seed-like)
+    \draw[stochplum, line width=1.0pt]
+      (1.5,0)
+      -- (2.0,0.4) -- (2.4,0.1) -- (2.9,0.7) -- (3.3,0.5) -- (3.8,1.0) -- (4.2,0.6)
+      -- (4.7,0.9) -- (5.1,1.4) -- (5.6,1.1) -- (6.0,1.7) -- (6.5,1.3) -- (7.0,1.8)
+      -- (7.4,1.5) -- (7.9,2.2) -- (8.3,1.9) -- (8.8,2.5) -- (9.2,2.0) -- (9.7,1.6)
+      -- (10.1,1.0) -- (10.6,1.4) -- (11.0,0.8) -- (11.5,0.2) -- (11.9,-0.3)
+      -- (12.4,0.1) -- (12.8,-0.5) -- (13.3,-1.0) -- (13.7,-0.7) -- (14.2,-1.4)
+      -- (14.6,-0.9) -- (15.1,-1.6) -- (15.5,-1.3) -- (16.0,-1.8) -- (16.4,-1.5)
+      -- (16.9,-2.0) -- (17.3,-1.6) -- (17.8,-2.2) -- (18.2,-1.9);
+    % Mean line (zero)
+    \draw[stochgold, dashed, line width=0.8pt] (1.5,0) -- (18.5,0);
+  \end{scope}
+  % Markov chain inset (bottom-right)
+  \begin{scope}[shift={([xshift=-5cm,yshift=-3.5cm]current page.east)}]
+    \node[circle, draw=stochplum, fill=stochivory, line width=1pt, minimum size=0.9cm, text=stochplum, font=\small\bfseries] (s1) at (0,0.8) {$s_1$};
+    \node[circle, draw=stochplum, fill=stochivory, line width=1pt, minimum size=0.9cm, text=stochplum, font=\small\bfseries] (s2) at (2,0.8) {$s_2$};
+    \node[circle, draw=stochplum, fill=stochivory, line width=1pt, minimum size=0.9cm, text=stochplum, font=\small\bfseries] (s3) at (1,-0.9) {$s_3$};
+    \draw[-{Latex[length=2mm]}, stochplum, line width=0.7pt] (s1) to[bend left=18] (s2);
+    \draw[-{Latex[length=2mm]}, stochplum, line width=0.7pt] (s2) to[bend left=18] (s3);
+    \draw[-{Latex[length=2mm]}, stochplum, line width=0.7pt] (s3) to[bend left=18] (s1);
+    \draw[-{Latex[length=2mm]}, stochgold, line width=0.7pt] (s1) to[loop above] (s1);
+    \draw[-{Latex[length=2mm]}, stochgold, line width=0.7pt] (s2) to[loop above] (s2);
+  \end{scope}
+  % Title band — bottom plum
+  \fill[stochplum] ([yshift=4.5cm]current page.south west) rectangle ([yshift=6.8cm]current page.south east);
+  \node[text=white, font=\Huge\bfseries, anchor=south]
+    at ([yshift=5.6cm]current page.south) {Processus Stochastiques};
+  \node[text=stochgold, font=\large\scshape, anchor=south]
+    at ([yshift=4.8cm]current page.south) {Notes de Cours};
+  % Author
+  \node[text=stochplum, font=\Large\itshape, anchor=south]
+    at ([yshift=3.8cm]current page.south) {Yaé Ulrich Gaba};
+  \node[text=stochplum!70, font=\large, anchor=south]
+    at ([yshift=3.1cm]current page.south) {Master M1 --- 2025--2026};
+  % Neutral tagline (no invented quote)
+  \node[text=stochplum!60, font=\small\itshape, align=center, text width=12cm, anchor=south]
+    at ([yshift=2.0cm]current page.south)
+    {Marches aléatoires, martingales, chaînes de Markov, mouvement brownien};
+  \fill[stochgold] ([yshift=1.4cm]current page.south west) rectangle ([yshift=1.45cm]current page.south east);
+  \node[text=gray, font=\small, anchor=south] at ([yshift=0.7cm]current page.south) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+
+
+\mainmatter
+
+\input{chapitres/preface}
+\input{chapitres/ch01_rappels}
+\input{chapitres/ch02_definitions}
+\input{chapitres/ch03_markov_discret}
+\input{chapitres/ch04_markov_continu}
+\input{chapitres/ch05_poisson}
+\input{chapitres/ch06_martingales_discret}
+\input{chapitres/ch07_martingales_continu}
+\input{chapitres/ch08_brownien}
+\input{chapitres/ch09_ito_integrale}
+\input{chapitres/ch10_ito_eds}
+\input{chapitres/ch11_applications}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{revuzyor} Revuz, D. and Yor, M., \emph{Continuous Martingales and Brownian Motion}, 3rd ed., Springer, 1999.
+\bibitem{karatzas} Karatzas, I. and Shreve, S.E., \emph{Brownian Motion and Stochastic Calculus}, 2nd ed., Springer, 1991.
+\bibitem{durrett} Durrett, R., \emph{Probability: Theory and Examples}, 5th ed., Cambridge, 2019.
+\bibitem{norris} Norris, J.R., \emph{Markov Chains}, Cambridge, 1997.
+\bibitem{protter} Protter, P.E., \emph{Stochastic Integration and Differential Equations}, 2nd ed., Springer, 2005.
+\bibitem{oksendal} \O ksendal, B., \emph{Stochastic Differential Equations: An Introduction with Applications}, 6th ed., Springer, 2003.
+\bibitem{shreve} Shreve, S.E., \emph{Stochastic Calculus for Finance II: Continuous-Time Models}, Springer, 2004.
+\bibitem{legall-brown} Le Gall, J.-F., \emph{Brownian Motion, Martingales, and Stochastic Calculus}, Springer, 2016.
+\end{thebibliography}
+\printindex
+\end{document}

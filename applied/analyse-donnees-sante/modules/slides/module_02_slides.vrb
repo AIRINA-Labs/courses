@@ -1,0 +1,12 @@
+\frametitle{Saving your results}
+\begin{minted}{python}
+# Save to CSV (most common)
+df.to_csv("cleaned_patients.csv", index=False)
+
+# Save to Excel
+df.to_excel("cleaned_patients.xlsx",
+            index=False, sheet_name="Patients")
+\end{minted}
+
+\vspace{6pt}
+Always save cleaned data for reproducibility. Keep the raw data untouched in a separate folder.

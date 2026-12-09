@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{SparseArrays}
+
+\PYG{c}{\PYGZsh{} Create sparse matrices}
+\PYG{n}{S}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{sparse}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{10}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{20}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{30}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{p}{],}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{)}
+\PYG{c}{\PYGZsh{} 3×3 SparseMatrixCSC with 4 stored entries:}
+\PYG{c}{\PYGZsh{}  [1, 1]  =  10}
+\PYG{c}{\PYGZsh{}  [2, 2]  =  20}
+\PYG{c}{\PYGZsh{}  [1, 3]  =  5}
+\PYG{c}{\PYGZsh{}  [3, 3]  =  30}
+
+\PYG{c}{\PYGZsh{} Convert dense to sparse}
+\PYG{n}{A\PYGZus{}dense}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{]}
+\PYG{n}{A\PYGZus{}sparse}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{sparse}\PYG{p}{(}\PYG{n}{A\PYGZus{}dense}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Sparse identity}
+\PYG{n}{I\PYGZus{}sparse}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{spdiagm}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{n}{ones}\PYG{p}{(}\PYG{l+m+mi}{1000}\PYG{p}{))}
+
+\PYG{c}{\PYGZsh{} Memory comparison}
+\PYG{n}{A\PYGZus{}dense}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{zeros}\PYG{p}{(}\PYG{l+m+mi}{1000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1000}\PYG{p}{)}
+\PYG{n}{A\PYGZus{}dense}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{1.0}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{A\PYGZus{}dense}\PYG{p}{[}\PYG{l+m+mi}{500}\PYG{p}{,}\PYG{l+m+mi}{500}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{A\PYGZus{}dense}\PYG{p}{[}\PYG{l+m+mi}{1000}\PYG{p}{,}\PYG{l+m+mi}{1000}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{3.0}
+\PYG{n}{A\PYGZus{}sparse}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{sparse}\PYG{p}{(}\PYG{n}{A\PYGZus{}dense}\PYG{p}{)}
+
+\PYG{n}{Base}\PYG{o}{.}\PYG{n}{summarysize}\PYG{p}{(}\PYG{n}{A\PYGZus{}dense}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} \PYGZti{}8 MB}
+\PYG{n}{Base}\PYG{o}{.}\PYG{n}{summarysize}\PYG{p}{(}\PYG{n}{A\PYGZus{}sparse}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} \PYGZti{}80 bytes (only nonzeros stored)}
+
+\PYG{c}{\PYGZsh{} Operations work the same}
+\PYG{n}{b}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{1000}\PYG{p}{)}
+\PYG{n}{x\PYGZus{}dense}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{A\PYGZus{}dense}\PYG{+w}{ }\PYG{o}{\PYGZbs{}}\PYG{+w}{ }\PYG{n}{b}
+\PYG{n}{x\PYGZus{}sparse}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{A\PYGZus{}sparse}\PYG{+w}{ }\PYG{o}{\PYGZbs{}}\PYG{+w}{ }\PYG{n}{b}\PYG{+w}{     }\PYG{c}{\PYGZsh{} much faster for large sparse systems}
+\end{MintedVerbatim}

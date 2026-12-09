@@ -1,0 +1,236 @@
+% ============================================================
+% NUMERICAL ANALYSIS — Lecture Notes (L2/L3)
+% English version — Compilation: xelatex -shell-escape
+% ============================================================
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+
+% --- Page layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,decorations.pathreplacing,shapes}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Algorithms ---
+\usepackage[ruled,vlined]{algorithm2e}
+\SetKwInput{KwInput}{Input}
+\SetKwInput{KwOutput}{Output}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames]{xcolor}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}[definition]{Example}
+\newtheorem{exercise}{Exercise}[chapter]
+
+\theoremstyle{plain}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{proposition}[definition]{Proposition}
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{corollary}[definition]{Corollary}
+
+\theoremstyle{remark}
+\newtheorem{remark}[definition]{Remark}
+
+% ============================================================
+% Boxes
+% ============================================================
+\newtcolorbox{keyformulas}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Key Formulas},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{warning}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Warning},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{method}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Method},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Implementation},fonttitle=\bfseries,breakable,#1}
+
+% ============================================================
+% Commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\fl}{\mathrm{fl}}
+\newcommand{\cond}{\mathrm{cond}}
+\newcommand{\BigO}{\mathcal{O}}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\spn}{span}
+\DeclareMathOperator{\rang}{rank}
+
+% ============================================================
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+\frontmatter
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  % Warm off-white background with a bottom navy band
+  \fill[white!96!DarkOrange] (current page.south west) rectangle (current page.north east);
+  \fill[NavyBlue!92!black] (current page.south west) rectangle ([yshift=5.5cm]current page.south east);
+  \fill[DarkOrange!80!black] ([yshift=5.5cm]current page.south west) rectangle ([yshift=5.7cm]current page.south east);
+  % Newton iteration: curve f(x) = x^3 - 2x - 5, tangents at x0=2.5, x1, x2 converging to the real root ≈ 2.0946
+  \begin{scope}[shift={([xshift=-1cm,yshift=1.8cm]current page.center)}, x=1.6cm, y=0.4cm]
+    \clip (-0.9,-4.5) rectangle (4.3,8);
+    \draw[NavyBlue!40!black,->,>=Stealth] (-0.6,0) -- (4.1,0) node[below right,font=\scriptsize]{$x$};
+    \draw[NavyBlue!40!black,->,>=Stealth] (0,-4) -- (0,7.5) node[left,font=\scriptsize]{$f(x)$};
+    \draw[NavyBlue!85!black, line width=1.1pt, domain=-0.5:2.5, samples=80, smooth]
+      plot (\x, {\x*\x*\x - 2*\x - 5});
+    \def\root{2.0946}
+    \foreach \xzero/\xone/\lab in {2.5/2.1647/{x_0}, 2.1647/2.0994/{x_1}, 2.0994/2.0946/{x_2}} {
+      \pgfmathsetmacro{\fx}{\xzero*\xzero*\xzero - 2*\xzero - 5}
+      \draw[DarkOrange!75!black, dashed, line width=0.6pt] (\xzero,\fx) -- (\xzero,0);
+      \draw[DarkOrange!80!black, line width=0.8pt] (\xzero,\fx) -- (\xone,0);
+      \fill[DarkOrange!80!black] (\xzero,\fx) circle (2pt);
+      \node[below, font=\scriptsize, text=NavyBlue!60!black] at (\xzero,-0.25) {$\lab$};
+    }
+    \fill[ForestGreen!60!black] (\root,0) circle (2.5pt);
+    \node[above right, font=\scriptsize\bfseries, text=ForestGreen!40!black] at (\root,0.1) {$x^{\star}$};
+  \end{scope}
+  \node[anchor=north east, draw=NavyBlue!40!black, fill=white, rounded corners=1pt,
+        font=\small, text=NavyBlue!70!black, inner sep=4pt]
+    at ([xshift=-1cm,yshift=-7.5cm]current page.north east) {$x_{n+1} = x_n - \dfrac{f(x_n)}{f'(x_n)}$};
+  % Title top-right
+  \node[anchor=north east, text=NavyBlue!90!black, font=\Huge\bfseries, align=right]
+    at ([xshift=-1cm,yshift=-1.8cm]current page.north east) {Numerical\\Analysis};
+  \node[anchor=north east, text=DarkOrange!60!black, font=\Large\itshape]
+    at ([xshift=-1cm,yshift=-4.8cm]current page.north east) {Lecture Notes};
+  % Author in the navy band
+  \node[anchor=south west, text=white, font=\Large\itshape]
+    at ([xshift=1.5cm,yshift=3.2cm]current page.south west) {Yaé Ulrich Gaba};
+  \node[anchor=south west, text=DarkOrange!50!white, font=\normalsize]
+    at ([xshift=1.5cm,yshift=2.4cm]current page.south west) {Licence L3 --- 2025--2026};
+  % Quote: Hamming, "Numerical Methods for Scientists and Engineers" (1962)
+  \node[anchor=south west, text=white!80!DarkOrange, font=\small\itshape,
+        text width=11cm, align=left]
+    at ([xshift=1.5cm,yshift=0.9cm]current page.south west)
+    {``The purpose of computing is insight, not numbers.''\\[0.15em]
+     \normalfont\footnotesize --- R.~W. Hamming, \emph{Numerical Methods for Scientists and Engineers} (1962)};
+  \node[anchor=south, text=DarkOrange!40!white, font=\small]
+    at ([yshift=0.25cm]current page.south) {\today};
+\end{tikzpicture}
+\end{titlepage}
+\tableofcontents
+\listofalgorithms
+\addcontentsline{toc}{chapter}{List of Algorithms}
+
+% --- Preface ---
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+
+Numerical analysis is the art of solving mathematical problems \emph{approximately but with controlled error}. Unlike theoretical analysis, which establishes existence and uniqueness of solutions, numerical analysis is concerned with \emph{actually computing} them and \emph{quantifying the error incurred}.
+
+\medskip
+This course covers the fundamentals: floating-point arithmetic, solving linear systems, interpolation, numerical integration, ordinary differential equations, and eigenvalue problems. Each method is accompanied by its error analysis, pseudocode, and a Python (NumPy/SciPy) implementation.
+
+\medskip
+\textbf{Prerequisites.} Real Analysis I \& II, linear algebra, basic programming.
+
+\medskip
+\textbf{References.}
+\begin{itemize}
+\item \textsc{Quarteroni}, Sacco, Saleri --- \emph{Numerical Mathematics}, Springer.
+\item \textsc{S\"uli}, Mayers --- \emph{An Introduction to Numerical Analysis}, Cambridge.
+\item \textsc{Trefethen}, Bau --- \emph{Numerical Linear Algebra}, SIAM.
+\item \textsc{Higham} --- \emph{Accuracy and Stability of Numerical Algorithms}, SIAM.
+\item \textsc{Demailly} --- \emph{Analyse Num\'erique et \'Equations Diff\'erentielles}, EDP Sciences.
+\end{itemize}
+
+\mainmatter
+
+\input{chapters/ch01_floating_point}
+\input{chapters/ch02_root_finding}
+\input{chapters/ch03_direct_methods}
+\input{chapters/ch04_iterative_methods}
+\input{chapters/ch05_interpolation}
+\input{chapters/ch06_approximation}
+\input{chapters/ch07_differentiation_integration}
+\input{chapters/ch08_gauss_quadrature}
+\input{chapters/ch09_ode}
+\input{chapters/ch10_eigenvalues}
+
+% ============================================================
+\backmatter
+\appendix
+\chapter{Formula Sheet}
+\label{app:formulas}
+
+\section{Vector and Matrix Norms}
+\begin{align}
+\|x\|_1 &= \sum|x_i|, \quad \|x\|_2=\sqrt{\sum x_i^2}, \quad \|x\|_\infty=\max|x_i| \\
+\|A\|_1 &= \max_j\sum_i|a_{ij}|, \quad \|A\|_\infty=\max_i\sum_j|a_{ij}|, \quad \|A\|_2=\sigma_{\max}(A)
+\end{align}
+
+\section{Errors}
+\begin{align}
+\text{Absolute error} &: |x-\tilde{x}| \\
+\text{Relative error} &: \frac{|x-\tilde{x}|}{|x|} \\
+\text{Condition number} &: \cond(A)=\|A\|\cdot\|A^{-1}\|
+\end{align}
+
+\section{Quadrature Rules}
+\begin{align}
+\text{Trapezoidal} &: \frac{h}{2}[f(a)+2\sum f(x_i)+f(b)], \quad E=\BigO(h^2) \\
+\text{Simpson} &: \frac{h}{3}[f(a)+4\sum f_{\text{odd}}+2\sum f_{\text{even}}+f(b)], \quad E=\BigO(h^4)
+\end{align}
+
+\section{ODE Methods}
+\begin{align}
+\text{Explicit Euler} &: y_{n+1}=y_n+hf(t_n,y_n), \quad \BigO(h) \\
+\text{RK4} &: y_{n+1}=y_n+\tfrac{h}{6}(k_1+2k_2+2k_3+k_4), \quad \BigO(h^4)
+\end{align}
+
+% --- Bibliography ---
+\begin{thebibliography}{9}
+\bibitem{quarteroni} \textsc{Quarteroni}, A., Sacco, R. \& Saleri, F. (2007). \emph{Numerical Mathematics}. 2nd ed., Springer.
+\bibitem{suli} \textsc{S\"uli}, E. \& Mayers, D. (2003). \emph{An Introduction to Numerical Analysis}. Cambridge University Press.
+\bibitem{trefethen} \textsc{Trefethen}, L.N. \& Bau, D. (1997). \emph{Numerical Linear Algebra}. SIAM.
+\bibitem{higham} \textsc{Higham}, N.J. (2002). \emph{Accuracy and Stability of Numerical Algorithms}. 2nd ed., SIAM.
+\bibitem{demailly} \textsc{Demailly}, J.-P. (2006). \emph{Analyse Num\'erique et \'Equations Diff\'erentielles}. EDP Sciences.
+\end{thebibliography}
+
+\printindex
+\end{document}

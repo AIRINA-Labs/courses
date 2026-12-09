@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Contingency table}
+\PYG{n}{ct} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{crosstab}\PYG{p}{(}\PYG{n}{titanic}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}sex\PYGZsq{}}\PYG{p}{],} \PYG{n}{titanic}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}survived\PYGZsq{}}\PYG{p}{],}
+                 \PYG{n}{margins}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{ct}\PYG{o}{.}\PYG{n}{columns} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Deceased\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Survived\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Total\PYGZsq{}}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{ct}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Numerical correlation}
+\PYG{n}{cols\PYGZus{}num} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}survived\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}pclass\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}sibsp\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}parch\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}fare\PYGZsq{}}\PYG{p}{]}
+\PYG{n}{corr} \PYG{o}{=} \PYG{n}{titanic}\PYG{p}{[}\PYG{n}{cols\PYGZus{}num}\PYG{p}{]}\PYG{o}{.}\PYG{n}{corr}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Correlation Matrix:\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{corr}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{))}
+\end{MintedVerbatim}

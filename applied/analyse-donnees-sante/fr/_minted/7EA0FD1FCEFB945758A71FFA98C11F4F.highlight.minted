@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Duree de sejour hospitalier (jours) \PYGZhy{}\PYGZhy{}\PYGZhy{} typiquement asymetrique a droite}
+\PYG{n}{los} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{([}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{,} \PYG{l+m+mi}{7}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{12}\PYG{p}{,} \PYG{l+m+mi}{28}\PYG{p}{,} \PYG{l+m+mi}{45}\PYG{p}{])}
+
+\PYG{n}{q25} \PYG{o}{=} \PYG{n}{los}\PYG{o}{.}\PYG{n}{quantile}\PYG{p}{(}\PYG{l+m+mf}{0.25}\PYG{p}{)}
+\PYG{n}{q75} \PYG{o}{=} \PYG{n}{los}\PYG{o}{.}\PYG{n}{quantile}\PYG{p}{(}\PYG{l+m+mf}{0.75}\PYG{p}{)}
+\PYG{n}{iqr} \PYG{o}{=} \PYG{n}{q75} \PYG{o}{\PYGZhy{}} \PYG{n}{q25}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Duree de sejour mediane : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{los}\PYG{o}{.}\PYG{n}{median}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.0f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ jours\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}EIQ : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{q25}\PYG{l+s+si}{:}\PYG{l+s+s2}{.0f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZhy{}\PYGZhy{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{q75}\PYG{l+s+si}{:}\PYG{l+s+s2}{.0f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ jours (etendue : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{iqr}\PYG{l+s+si}{:}\PYG{l+s+s2}{.0f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{)\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Duree de sejour moyenne : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{los}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ jours\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} gonflee par 28 et 45}
+\end{MintedVerbatim}

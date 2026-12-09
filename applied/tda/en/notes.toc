@@ -1,0 +1,123 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Motivations and Overview}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}The Fundamental Problem}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Limitations of Classical Approaches}{5}{section.1.2}%
+\contentsline {section}{\numberline {1.3}The Philosophy of TDA}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Visual Illustration: From Point Cloud to Complex}{6}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Betti Numbers: A First Intuition}{6}{section.1.5}%
+\contentsline {section}{\numberline {1.6}A Typical TDA Pipeline}{7}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Overview of Applications}{8}{section.1.7}%
+\contentsline {subsection}{\numberline {1.7.1}Biology and Medicine}{8}{subsection.1.7.1}%
+\contentsline {subsection}{\numberline {1.7.2}Neuroscience}{8}{subsection.1.7.2}%
+\contentsline {subsection}{\numberline {1.7.3}Materials Science}{8}{subsection.1.7.3}%
+\contentsline {subsection}{\numberline {1.7.4}Time Series and Signals}{8}{subsection.1.7.4}%
+\contentsline {section}{\numberline {1.8}Mathematical Formalism: A First Glimpse}{9}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Why Topology and Not Just Geometry?}{9}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercises}{9}{section.1.10}%
+\contentsline {chapter}{\numberline {2}Simplicial Complexes and Homology}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Simplices}{11}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Abstract Simplicial Complexes}{12}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Chains, Boundaries, and Cycles}{12}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Simplicial Homology}{13}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Matrix Computation of Homology}{13}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Computation Examples}{15}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Relative Homology and Exact Sequences}{15}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Homology with GUDHI}{15}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Reduced Homology and Euler Characteristic}{16}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Simplicial Maps and Functoriality}{16}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercises}{16}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Persistent Homology}{17}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Filtrations}{17}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Persistent Homology: Definition}{18}{section.3.2}%
+\contentsline {section}{\numberline {3.3}The Decomposition Theorem}{18}{section.3.3}%
+\contentsline {section}{\numberline {3.4}The Standard Algorithm}{19}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Algorithmic Complexity}{20}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Persistent Homology with Ripser}{20}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Persistent Homology with GUDHI}{21}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Persistence Modules and Quiver Representations}{21}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Extended Persistence}{22}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Exercises}{22}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Barcodes and Persistence Diagrams}{23}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Persistence Diagrams}{23}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Barcodes}{24}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Betti Functions}{24}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Persistence Landscapes}{25}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Persistence Images}{25}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Implementations}{25}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Persistence Entropy}{27}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Betti Curve}{27}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Persistence Silhouettes}{27}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Statistics on Diagrams}{28}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Exercises}{28}{section.4.11}%
+\contentsline {chapter}{\numberline {5}Stability Theorems}{29}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Distances between Diagrams: Review}{29}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Bottleneck Stability Theorem}{30}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Stability for Point Clouds}{30}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Wasserstein Stability}{31}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Stability of Representations}{31}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Generalized Stability Theorem}{31}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Applications of Stability}{32}{section.5.7}%
+\contentsline {subsection}{\numberline {5.7.1}Topological Inference}{32}{subsection.5.7.1}%
+\contentsline {subsection}{\numberline {5.7.2}Robustness to Noise}{32}{subsection.5.7.2}%
+\contentsline {section}{\numberline {5.8}Numerical Verification}{32}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Limitations of Stability}{33}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Exercises}{33}{section.5.10}%
+\contentsline {chapter}{\numberline {6}Vietoris-Rips, \v {C}ech, and Alpha Complexes}{35}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Vietoris--Rips Complex}{35}{section.6.1}%
+\contentsline {section}{\numberline {6.2}\v {C}ech Complex}{36}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Alpha Complex}{36}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Practical Construction}{37}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Sparse Rips and Weighted Rips}{38}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Cubical Complexes}{39}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Choosing a Complex in Practice}{40}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Exercises}{40}{section.6.8}%
+\contentsline {chapter}{\numberline {7}The Mapper Algorithm}{41}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Motivation}{41}{section.7.1}%
+\contentsline {section}{\numberline {7.2}The Mapper Algorithm}{42}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Parameter Choices}{42}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Filter Function}{42}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Cover}{42}{subsection.7.3.2}%
+\contentsline {section}{\numberline {7.4}Implementation with KeplerMapper}{43}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Mapper with GUDHI}{44}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Theoretical Foundations}{45}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Multidimensional Mapper}{45}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Famous Applications of Mapper}{46}{section.7.8}%
+\contentsline {subsection}{\numberline {7.8.1}Breast Cancer (Nicolau, Levine, Carlsson, 2011)}{46}{subsection.7.8.1}%
+\contentsline {subsection}{\numberline {7.8.2}Basketball Player Analysis (Lum et al., 2013)}{46}{subsection.7.8.2}%
+\contentsline {subsection}{\numberline {7.8.3}Type 2 Diabetes (Li et al., 2015)}{46}{subsection.7.8.3}%
+\contentsline {section}{\numberline {7.9}Ball Mapper}{46}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Exercises}{46}{section.7.10}%
+\contentsline {chapter}{\numberline {8}Distances between Diagrams}{47}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Review of persistence diagrams}{47}{section.8.1}%
+\contentsline {section}{\numberline {8.2}The bottleneck distance}{48}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Wasserstein distances}{48}{section.8.3}%
+\contentsline {section}{\numberline {8.4}The stability theorem}{49}{section.8.4}%
+\contentsline {section}{\numberline {8.5}The interleaving distance}{49}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Algebraic stability}{50}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Practical computation}{50}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercises}{50}{section.8.8}%
+\contentsline {chapter}{\numberline {9}Machine Learning with TDA}{53}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Persistence landscapes}{53}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Persistence images}{54}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Persistence silhouettes}{54}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Kernel methods}{54}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Integration into an ML pipeline}{55}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Scikit-TDA and software ecosystem}{55}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercises}{56}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Applications}{57}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Shape analysis}{57}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Protein structure}{58}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Time series analysis}{58}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Image analysis}{59}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Sensor networks}{59}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Materials science}{60}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercises}{60}{section.10.7}%
+\contentsline {chapter}{\numberline {11}TDA and Deep Learning}{61}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Differentiable persistence}{61}{section.11.1}%
+\contentsline {section}{\numberline {11.2}PersLay: a generic persistence layer}{62}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Topological regularization}{62}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Topological autoencoders}{63}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Graph neural networks and persistent homology}{64}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Implementation with PyTorch}{64}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Exercises}{65}{section.11.7}%

@@ -1,0 +1,556 @@
+\relax 
+\ProvideDocumentCommand \xpg@aux {mm}{}
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand*\HyPL@Entry[1]{}
+\HyPL@Entry{0<</S/r>>}
+\@writefile{toc}{\xpg@aux {}{english}}
+\pgfsyspdfmark {pgfid1}{4661699}{49769019}
+\@writefile{toc}{\contentsline {chapter}{Preface}{xiii}{chapter*.2}\protected@file@percent }
+\HyPL@Entry{14<</S/D>>}
+\@writefile{toc}{\contentsline {chapter}{\numberline {1}Artificial Neural Networks --- Foundations}{1}{chapter.1}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:neural_networks}{{1}{1}{Artificial Neural Networks --- Foundations}{chapter.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.1}The Formal Neuron}{1}{section.1.1}\protected@file@percent }
+\newlabel{sec:neuron}{{1.1}{1}{The Formal Neuron}{section.1.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.1.1}Mathematical Model}{1}{subsection.1.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.1.2}Activation Functions}{2}{subsection.1.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.2}Multilayer Perceptron (MLP)}{3}{section.1.2}\protected@file@percent }
+\newlabel{sec:mlp}{{1.2}{3}{Multilayer Perceptron (MLP)}{section.1.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.2.1}Architecture}{3}{subsection.1.2.1}\protected@file@percent }
+\newlabel{def:fc}{{1.1}{3}{Fully Connected Network}{definition.1.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.2.2}Parameter Count}{3}{subsection.1.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.3}Loss Functions}{3}{section.1.3}\protected@file@percent }
+\newlabel{sec:loss}{{1.3}{3}{Loss Functions}{section.1.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.1}Regression: Mean Squared Error}{3}{subsection.1.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.2}Classification: Cross-Entropy}{4}{subsection.1.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.3.3}Binary Classification: Binary Cross-Entropy}{4}{subsection.1.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.4}Universal Approximation Theorem}{4}{section.1.4}\protected@file@percent }
+\newlabel{sec:uat}{{1.4}{4}{Universal Approximation Theorem}{section.1.4}{}}
+\newlabel{thm:uat}{{1.3}{4}{Cybenko, 1989; Hornik, 1991}{definition.1.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.5}Weight Initialization}{5}{section.1.5}\protected@file@percent }
+\newlabel{sec:init}{{1.5}{5}{Weight Initialization}{section.1.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.6}PyTorch Implementation}{5}{section.1.6}\protected@file@percent }
+\newlabel{sec:impl_mlp}{{1.6}{5}{PyTorch Implementation}{section.1.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.7}Ablation Study: Width and Depth}{7}{section.1.7}\protected@file@percent }
+\newlabel{sec:ablation_mlp}{{1.7}{7}{Ablation Study: Width and Depth}{section.1.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.8}Connection to the State of the Art}{7}{section.1.8}\protected@file@percent }
+\newlabel{sec:sota_mlp}{{1.8}{7}{Connection to the State of the Art}{section.1.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {1.9}Chapter Summary}{8}{section.1.9}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {1.10}Exercises}{8}{section.1.10}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {2}Backpropagation and Optimization}{9}{chapter.2}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:backpropagation}{{2}{9}{Backpropagation and Optimization}{chapter.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.1}Gradient Descent}{9}{section.2.1}\protected@file@percent }
+\newlabel{sec:gradient_descent}{{2.1}{9}{Gradient Descent}{section.2.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.1}Principle}{9}{subsection.2.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1.2}Stochastic Gradient Descent (SGD)}{10}{subsection.2.1.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.2}Backpropagation}{10}{section.2.2}\protected@file@percent }
+\newlabel{sec:backprop}{{2.2}{10}{Backpropagation}{section.2.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.1}Chain Rule}{10}{subsection.2.2.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2.2}Complexity}{11}{subsection.2.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.3}Computation Graph and Autograd}{11}{section.2.3}\protected@file@percent }
+\newlabel{sec:autograd}{{2.3}{11}{Computation Graph and Autograd}{section.2.3}{}}
+\citation{kingmaadam}
+\@writefile{toc}{\contentsline {section}{\numberline {2.4}Advanced Optimizers}{12}{section.2.4}\protected@file@percent }
+\newlabel{sec:optimizers}{{2.4}{12}{Advanced Optimizers}{section.2.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.1}Momentum}{12}{subsection.2.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.2}RMSProp}{12}{subsection.2.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.3}Adam}{12}{subsection.2.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.4}AdamW}{13}{subsection.2.4.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.4.5}Visual Comparison}{13}{subsection.2.4.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.5}Learning Rate Scheduling}{13}{section.2.5}\protected@file@percent }
+\newlabel{sec:lr_schedule}{{2.5}{13}{Learning Rate Scheduling}{section.2.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.5.1}Step Decay}{13}{subsection.2.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.5.2}Cosine Annealing}{13}{subsection.2.5.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.5.3}Linear Warmup + Cosine Decay}{13}{subsection.2.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.6}Gradient Problems}{14}{section.2.6}\protected@file@percent }
+\newlabel{sec:gradient_problems}{{2.6}{14}{Gradient Problems}{section.2.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.6.1}Vanishing Gradient}{14}{subsection.2.6.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.6.2}Exploding Gradient}{14}{subsection.2.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.6.3}Modern Solutions}{15}{subsection.2.6.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.7}Complete Implementation: Manual Backpropagation}{15}{section.2.7}\protected@file@percent }
+\newlabel{sec:backprop_manual}{{2.7}{15}{Complete Implementation: Manual Backpropagation}{section.2.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.8}Ablation Study: Optimizers}{17}{section.2.8}\protected@file@percent }
+\newlabel{sec:ablation_optim}{{2.8}{17}{Ablation Study: Optimizers}{section.2.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.9}Connection to the State of the Art}{17}{section.2.9}\protected@file@percent }
+\newlabel{sec:sota_optim}{{2.9}{17}{Connection to the State of the Art}{section.2.9}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {2.10}Chapter Summary}{18}{section.2.10}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2.11}Exercises}{18}{section.2.11}\protected@file@percent }
+\@writefile{toc}{\contentsline {chapter}{\numberline {3}Regularization and Generalization Techniques}{19}{chapter.3}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:regularization}{{3}{19}{Regularization and Generalization Techniques}{chapter.3}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3.1}Overfitting and underfitting}{19}{section.3.1}\protected@file@percent }
+\newlabel{sec:overfitting-underfitting}{{3.1}{19}{Overfitting and underfitting}{section.3.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1.1}Bias-variance decomposition}{19}{subsection.3.1.1}\protected@file@percent }
+\newlabel{eq:bias-variance}{{3.1}{19}{Bias-variance decomposition}{equation.3.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3.2}L2 Regularization (Ridge)}{20}{section.3.2}\protected@file@percent }
+\newlabel{sec:l2-reg}{{3.2}{20}{L2 Regularization (Ridge)}{section.3.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2.1}Formulation}{20}{subsection.3.2.1}\protected@file@percent }
+\newlabel{eq:l2-cost}{{3.2}{20}{Formulation}{equation.3.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2.2}Gradient derivation}{20}{subsection.3.2.2}\protected@file@percent }
+\newlabel{eq:l2-update}{{3.4}{20}{Gradient derivation}{equation.3.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2.3}Geometric interpretation}{21}{subsection.3.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.3}L1 Regularization (Lasso)}{21}{section.3.3}\protected@file@percent }
+\newlabel{sec:l1-reg}{{3.3}{21}{L1 Regularization (Lasso)}{section.3.3}{}}
+\newlabel{eq:l1-cost}{{3.5}{21}{L1 Regularization (Lasso)}{equation.3.5}{}}
+\citation{srivastava2014dropout}
+\@writefile{toc}{\contentsline {section}{\numberline {3.4}Dropout}{22}{section.3.4}\protected@file@percent }
+\newlabel{sec:dropout}{{3.4}{22}{Dropout}{section.3.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4.1}Bernoulli masking}{22}{subsection.3.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4.2}Expectation and inverted Dropout}{22}{subsection.3.4.2}\protected@file@percent }
+\newlabel{eq:inverted-dropout}{{3.10}{22}{Dropout expectation}{equation.3.10}{}}
+\citation{ioffe2015batch}
+\@writefile{toc}{\contentsline {section}{\numberline {3.5}Batch Normalization}{23}{section.3.5}\protected@file@percent }
+\newlabel{sec:batchnorm}{{3.5}{23}{Batch Normalization}{section.3.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.1}Internal covariate shift problem}{23}{subsection.3.5.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.2}Forward pass}{23}{subsection.3.5.2}\protected@file@percent }
+\newlabel{eq:bn-mean}{{3.11}{23}{Forward pass}{equation.3.11}{}}
+\newlabel{eq:bn-var}{{3.12}{23}{Forward pass}{equation.3.12}{}}
+\newlabel{eq:bn-norm}{{3.13}{23}{Forward pass}{equation.3.13}{}}
+\newlabel{eq:bn-output}{{3.14}{23}{Forward pass}{equation.3.14}{}}
+\citation{ba2016layer}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5.3}Backward pass}{24}{subsection.3.5.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.6}Layer Normalization}{24}{section.3.6}\protected@file@percent }
+\newlabel{sec:layernorm}{{3.6}{24}{Layer Normalization}{section.3.6}{}}
+\citation{zhang2018mixup}
+\citation{yun2019cutmix}
+\@writefile{toc}{\contentsline {section}{\numberline {3.7}Data augmentation}{25}{section.3.7}\protected@file@percent }
+\newlabel{sec:data-augmentation}{{3.7}{25}{Data augmentation}{section.3.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.7.1}Classical transformations}{25}{subsection.3.7.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.7.2}Mixup}{25}{subsection.3.7.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.7.3}CutMix}{25}{subsection.3.7.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.8}Early Stopping}{25}{section.3.8}\protected@file@percent }
+\newlabel{sec:early-stopping}{{3.8}{25}{Early Stopping}{section.3.8}{}}
+\citation{loshchilov2019decoupled}
+\@writefile{toc}{\contentsline {section}{\numberline {3.9}Weight Decay vs L2 in Adam}{26}{section.3.9}\protected@file@percent }
+\newlabel{sec:weight-decay-adam}{{3.9}{26}{Weight Decay vs L2 in Adam}{section.3.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.9.1}L2 regularization in Adam}{26}{subsection.3.9.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.9.2}AdamW: Decoupled Weight Decay}{26}{subsection.3.9.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3.10}PyTorch implementation}{26}{section.3.10}\protected@file@percent }
+\newlabel{sec:reg-pytorch}{{3.10}{26}{PyTorch implementation}{section.3.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3.11}Ablation study}{29}{section.3.11}\protected@file@percent }
+\newlabel{sec:reg-ablation}{{3.11}{29}{Ablation study}{section.3.11}{}}
+\citation{huang2016deep}
+\citation{szegedy2016rethinking}
+\citation{wu2021r}
+\@writefile{toc}{\contentsline {section}{\numberline {3.12}State-of-the-art techniques}{30}{section.3.12}\protected@file@percent }
+\newlabel{sec:reg-sota}{{3.12}{30}{State-of-the-art techniques}{section.3.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {3.13}Exercises}{31}{section.3.13}\protected@file@percent }
+\newlabel{sec:reg-exercises}{{3.13}{31}{Exercises}{section.3.13}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {4}Convolutional Neural Networks (CNN)}{33}{chapter.4}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:cnn}{{4}{33}{Convolutional Neural Networks (CNN)}{chapter.4}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.1}Motivations}{33}{section.4.1}\protected@file@percent }
+\newlabel{sec:cnn-motivations}{{4.1}{33}{Motivations}{section.4.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.2}Convolution operation}{33}{section.4.2}\protected@file@percent }
+\newlabel{sec:convolution}{{4.2}{33}{Convolution operation}{section.4.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.1}2D discrete convolution}{33}{subsection.4.2.1}\protected@file@percent }
+\newlabel{eq:conv2d}{{4.1}{34}{2D discrete convolution}{equation.4.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.2}Output size}{34}{subsection.4.2.2}\protected@file@percent }
+\newlabel{eq:conv-output-size}{{4.2}{34}{Output size formula}{equation.4.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.3}Multi-channel convolution}{34}{subsection.4.2.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2.4}Convolution operation diagram}{34}{subsection.4.2.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4.3}Pooling layers}{34}{section.4.3}\protected@file@percent }
+\newlabel{sec:pooling}{{4.3}{34}{Pooling layers}{section.4.3}{}}
+\citation{krizhevsky2012imagenet}
+\citation{simonyan2015very}
+\newlabel{eq:maxpool}{{4.4}{35}{Pooling layers}{equation.4.4}{}}
+\newlabel{eq:avgpool}{{4.5}{35}{Pooling layers}{equation.4.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.4}Classical architectures}{35}{section.4.4}\protected@file@percent }
+\newlabel{sec:classic-archs}{{4.4}{35}{Classical architectures}{section.4.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.1}LeNet-5 (1998)}{35}{subsection.4.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.2}AlexNet (2012)}{35}{subsection.4.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.3}VGGNet (2014)}{35}{subsection.4.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4.4}ResNet (2015)}{36}{subsection.4.4.4}\protected@file@percent }
+\newlabel{sec:resnet}{{4.4.4}{36}{ResNet (2015)}{subsection.4.4.4}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Residual connection}{36}{section*.3}\protected@file@percent }
+\newlabel{eq:residual-block}{{4.7}{36}{Residual connection}{equation.4.7}{}}
+\@writefile{toc}{\contentsline {subsubsection}{Proof of gradient flow preservation}{36}{section*.4}\protected@file@percent }
+\newlabel{thm:resnet-gradient}{{4.7}{36}{Gradient flow in ResNet}{definition.4.7}{}}
+\newlabel{eq:resnet-unrolled}{{4.8}{36}{Gradient flow in ResNet}{equation.4.8}{}}
+\newlabel{eq:resnet-gradient}{{4.9}{36}{Gradient flow in ResNet}{equation.4.9}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.5}Transfer learning and fine-tuning}{37}{section.4.5}\protected@file@percent }
+\newlabel{sec:transfer-learning}{{4.5}{37}{Transfer learning and fine-tuning}{section.4.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.6}PyTorch implementation}{37}{section.4.6}\protected@file@percent }
+\newlabel{sec:cnn-pytorch}{{4.6}{37}{PyTorch implementation}{section.4.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.7}Transfer learning with a pre-trained model}{40}{section.4.7}\protected@file@percent }
+\newlabel{sec:transfer-code}{{4.7}{40}{Transfer learning with a pre-trained model}{section.4.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.8}Ablation study}{41}{section.4.8}\protected@file@percent }
+\newlabel{sec:cnn-ablation}{{4.8}{41}{Ablation study}{section.4.8}{}}
+\citation{tan2019efficientnet}
+\citation{liu2022convnet}
+\citation{dai2017deformable}
+\@writefile{toc}{\contentsline {section}{\numberline {4.9}Depthwise separable convolutions}{42}{section.4.9}\protected@file@percent }
+\newlabel{sec:depthwise-separable}{{4.9}{42}{Depthwise separable convolutions}{section.4.9}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.10}State-of-the-art techniques}{43}{section.4.10}\protected@file@percent }
+\newlabel{sec:cnn-sota}{{4.10}{43}{State-of-the-art techniques}{section.4.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {4.11}Exercises}{43}{section.4.11}\protected@file@percent }
+\newlabel{sec:cnn-exercises}{{4.11}{43}{Exercises}{section.4.11}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {5}Recurrent Neural Networks and LSTM}{45}{chapter.5}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:rnn_lstm}{{5}{45}{Recurrent Neural Networks and LSTM}{chapter.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.1}Motivation: sequential data}{45}{section.5.1}\protected@file@percent }
+\newlabel{sec:rnn-motivation}{{5.1}{45}{Motivation: sequential data}{section.5.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.2}RNN Architecture}{45}{section.5.2}\protected@file@percent }
+\newlabel{sec:rnn-arch}{{5.2}{45}{RNN Architecture}{section.5.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.1}Recurrence equations}{45}{subsection.5.2.1}\protected@file@percent }
+\newlabel{eq:rnn-hidden}{{5.1}{46}{Recurrence equations}{equation.5.1}{}}
+\newlabel{eq:rnn-output}{{5.2}{46}{Recurrence equations}{equation.5.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.2.2}Unfolded computation graph}{46}{subsection.5.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5.3}Backpropagation Through Time (BPTT)}{46}{section.5.3}\protected@file@percent }
+\newlabel{sec:bptt}{{5.3}{46}{Backpropagation Through Time (BPTT)}{section.5.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.3.1}Full derivation}{46}{subsection.5.3.1}\protected@file@percent }
+\newlabel{eq:bptt-whh}{{5.4}{46}{BPTT gradient with respect to $W_{hh}$}{equation.5.4}{}}
+\citation{hochreiter1997long}
+\newlabel{eq:jacobian-product}{{5.6}{47}{Full derivation}{equation.5.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.4}Vanishing and exploding gradients}{47}{section.5.4}\protected@file@percent }
+\newlabel{sec:vanishing-exploding}{{5.4}{47}{Vanishing and exploding gradients}{section.5.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.1}Singular value analysis}{47}{subsection.5.4.1}\protected@file@percent }
+\newlabel{eq:gradient-bound}{{5.7}{47}{Vanishing/exploding condition}{equation.5.7}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.4.2}Gradient Clipping}{47}{subsection.5.4.2}\protected@file@percent }
+\newlabel{eq:grad-clip}{{5.8}{47}{Gradient Clipping}{equation.5.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.5}Long Short-Term Memory (LSTM)}{48}{section.5.5}\protected@file@percent }
+\newlabel{sec:lstm}{{5.5}{48}{Long Short-Term Memory (LSTM)}{section.5.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.1}The four gates}{48}{subsection.5.5.1}\protected@file@percent }
+\newlabel{eq:lstm-forget}{{5.9}{48}{The four gates}{equation.5.9}{}}
+\newlabel{eq:lstm-input}{{5.10}{48}{The four gates}{equation.5.10}{}}
+\newlabel{eq:lstm-candidate}{{5.11}{48}{The four gates}{equation.5.11}{}}
+\newlabel{eq:lstm-cell}{{5.12}{48}{The four gates}{equation.5.12}{}}
+\newlabel{eq:lstm-output-gate}{{5.13}{48}{The four gates}{equation.5.13}{}}
+\newlabel{eq:lstm-hidden}{{5.14}{48}{The four gates}{equation.5.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.2}LSTM cell diagram}{48}{subsection.5.5.2}\protected@file@percent }
+\citation{cho2014learning}
+\@writefile{toc}{\contentsline {subsection}{\numberline {5.5.3}Gradient preservation in the LSTM}{49}{subsection.5.5.3}\protected@file@percent }
+\newlabel{eq:lstm-gradient}{{5.15}{49}{Gradient flow through the cell}{equation.5.15}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.6}Gated Recurrent Unit (GRU)}{49}{section.5.6}\protected@file@percent }
+\newlabel{sec:gru}{{5.6}{49}{Gated Recurrent Unit (GRU)}{section.5.6}{}}
+\newlabel{eq:gru-update}{{5.16}{49}{Gated Recurrent Unit (GRU)}{equation.5.16}{}}
+\newlabel{eq:gru-reset}{{5.17}{49}{Gated Recurrent Unit (GRU)}{equation.5.17}{}}
+\newlabel{eq:gru-candidate}{{5.18}{49}{Gated Recurrent Unit (GRU)}{equation.5.18}{}}
+\newlabel{eq:gru-hidden}{{5.19}{49}{Gated Recurrent Unit (GRU)}{equation.5.19}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.7}Bidirectional RNN}{49}{section.5.7}\protected@file@percent }
+\newlabel{sec:bidirectional}{{5.7}{49}{Bidirectional RNN}{section.5.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.8}PyTorch implementation}{50}{section.5.8}\protected@file@percent }
+\newlabel{sec:rnn-pytorch}{{5.8}{50}{PyTorch implementation}{section.5.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.9}Ablation study}{53}{section.5.9}\protected@file@percent }
+\newlabel{sec:rnn-ablation}{{5.9}{53}{Ablation study}{section.5.9}{}}
+\citation{gu2024mamba}
+\citation{beck2024xlstm}
+\@writefile{toc}{\contentsline {section}{\numberline {5.10}Connections with the state of the art}{55}{section.5.10}\protected@file@percent }
+\newlabel{sec:rnn-sota}{{5.10}{55}{Connections with the state of the art}{section.5.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5.11}Exercises}{55}{section.5.11}\protected@file@percent }
+\newlabel{sec:rnn-exercices}{{5.11}{55}{Exercises}{section.5.11}{}}
+\citation{sutskever2014sequence}
+\citation{bahdanau2015neural}
+\@writefile{toc}{\contentsline {chapter}{\numberline {6}Attention Mechanism}{57}{chapter.6}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:attention}{{6}{57}{Attention Mechanism}{chapter.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.1}Motivation: limitations of a fixed context vector}{57}{section.6.1}\protected@file@percent }
+\newlabel{sec:attention-motivation}{{6.1}{57}{Motivation: limitations of a fixed context vector}{section.6.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.1.1}The bottleneck problem}{57}{subsection.6.1.1}\protected@file@percent }
+\citation{luong2015effective}
+\@writefile{toc}{\contentsline {section}{\numberline {6.2}Bahdanau attention (additive)}{58}{section.6.2}\protected@file@percent }
+\newlabel{sec:bahdanau}{{6.2}{58}{Bahdanau attention (additive)}{section.6.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2.1}Alignment scores}{58}{subsection.6.2.1}\protected@file@percent }
+\newlabel{eq:bahdanau-score}{{6.2}{58}{Alignment scores}{equation.6.2}{}}
+\newlabel{eq:bahdanau-alpha}{{6.3}{58}{Alignment scores}{equation.6.3}{}}
+\newlabel{eq:bahdanau-context}{{6.4}{58}{Alignment scores}{equation.6.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.2.2}Derivation of the context vector}{58}{subsection.6.2.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.3}Luong attention}{58}{section.6.3}\protected@file@percent }
+\newlabel{sec:luong}{{6.3}{58}{Luong attention}{section.6.3}{}}
+\citation{vaswani2017attention}
+\newlabel{eq:luong-dot}{{6.6}{59}{Luong attention}{equation.6.6}{}}
+\newlabel{eq:luong-general}{{6.7}{59}{Luong attention}{equation.6.7}{}}
+\newlabel{eq:luong-concat}{{6.8}{59}{Luong attention}{equation.6.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.4}Scaled Dot-Product Attention}{59}{section.6.4}\protected@file@percent }
+\newlabel{sec:scaled-attention}{{6.4}{59}{Scaled Dot-Product Attention}{section.6.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.1}Formulation}{59}{subsection.6.4.1}\protected@file@percent }
+\newlabel{eq:scaled-attention}{{6.9}{59}{Formulation}{equation.6.9}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.2}Why divide by $\sqrt  {d_k}$?}{59}{subsection.6.4.2}\protected@file@percent }
+\newlabel{thm:scaling}{{6.3}{59}{Justification of the scaling factor}{definition.6.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.4.3}Attention diagram}{60}{subsection.6.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.5}Multi-head attention}{60}{section.6.5}\protected@file@percent }
+\newlabel{sec:multi-head}{{6.5}{60}{Multi-head attention}{section.6.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.5.1}Derivation}{60}{subsection.6.5.1}\protected@file@percent }
+\newlabel{eq:head-i}{{6.13}{60}{Derivation}{equation.6.13}{}}
+\newlabel{eq:multi-head}{{6.14}{60}{Derivation}{equation.6.14}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.6}Self-attention and cross-attention}{61}{section.6.6}\protected@file@percent }
+\newlabel{sec:self-cross-attention}{{6.6}{61}{Self-attention and cross-attention}{section.6.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.6.1}Self-attention}{61}{subsection.6.6.1}\protected@file@percent }
+\newlabel{eq:self-q}{{6.16}{61}{Self-attention}{equation.6.16}{}}
+\newlabel{eq:self-k}{{6.17}{61}{Self-attention}{equation.6.17}{}}
+\newlabel{eq:self-v}{{6.18}{61}{Self-attention}{equation.6.18}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {6.6.2}Cross-attention}{61}{subsection.6.6.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6.7}Computational complexity}{61}{section.6.7}\protected@file@percent }
+\newlabel{sec:attention-complexity}{{6.7}{61}{Computational complexity}{section.6.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.8}Attention map concept}{62}{section.6.8}\protected@file@percent }
+\newlabel{sec:attention-heatmap}{{6.8}{62}{Attention map concept}{section.6.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.9}PyTorch implementation}{63}{section.6.9}\protected@file@percent }
+\newlabel{sec:attention-pytorch}{{6.9}{63}{PyTorch implementation}{section.6.9}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.10}Causal attention mask}{66}{section.6.10}\protected@file@percent }
+\newlabel{sec:causal-mask}{{6.10}{66}{Causal attention mask}{section.6.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.11}Ablation study}{66}{section.6.11}\protected@file@percent }
+\newlabel{sec:attention-ablation}{{6.11}{66}{Ablation study}{section.6.11}{}}
+\citation{dao2022flashattention}
+\citation{choromanski2021rethinking}
+\citation{child2019generating}
+\citation{shazeer2019fast}
+\citation{ye2024differential}
+\@writefile{toc}{\contentsline {section}{\numberline {6.12}State-of-the-art techniques}{68}{section.6.12}\protected@file@percent }
+\newlabel{sec:attention-sota}{{6.12}{68}{State-of-the-art techniques}{section.6.12}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {6.13}Exercises}{69}{section.6.13}\protected@file@percent }
+\newlabel{sec:attention-exercices}{{6.13}{69}{Exercises}{section.6.13}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {7}Transformers}{71}{chapter.7}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:transformers}{{7}{71}{Transformers}{chapter.7}{}}
+\@writefile{toc}{\contentsline {paragraph}{Chapter objectives}{71}{section*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.1}``Attention Is All You Need'' --- The paradigm shift}{71}{section.7.1}\protected@file@percent }
+\newlabel{sec:transformers-intro}{{7.1}{71}{``Attention Is All You Need'' --- The paradigm shift}{section.7.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.2}Attention mechanism}{71}{section.7.2}\protected@file@percent }
+\newlabel{sec:attention-mechanism}{{7.2}{71}{Attention mechanism}{section.7.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2.1}Scaled Dot-Product Attention}{71}{subsection.7.2.1}\protected@file@percent }
+\newlabel{eq:scaled-attention-transformer}{{7.1}{72}{Scaled Dot-Product Attention}{equation.7.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.2.2}Multi-head attention}{72}{subsection.7.2.2}\protected@file@percent }
+\newlabel{sec:multi-head-attention}{{7.2.2}{72}{Multi-head attention}{subsection.7.2.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.3}Positional encoding}{72}{section.7.3}\protected@file@percent }
+\newlabel{sec:positional-encoding}{{7.3}{72}{Positional encoding}{section.7.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.3.1}Derivation of the sinusoidal formula}{72}{subsection.7.3.1}\protected@file@percent }
+\newlabel{eq:pe-sin}{{7.4}{72}{Sinusoidal positional encoding}{equation.7.4}{}}
+\newlabel{eq:pe-cos}{{7.5}{72}{Sinusoidal positional encoding}{equation.7.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.4}Complete Transformer architecture}{73}{section.7.4}\protected@file@percent }
+\newlabel{sec:transformer-architecture}{{7.4}{73}{Complete Transformer architecture}{section.7.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.1}Encoder block}{73}{subsection.7.4.1}\protected@file@percent }
+\newlabel{sec:encoder-block}{{7.4.1}{73}{Encoder block}{subsection.7.4.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.2}Decoder block}{73}{subsection.7.4.2}\protected@file@percent }
+\newlabel{sec:decoder-block}{{7.4.2}{73}{Decoder block}{subsection.7.4.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.3}Pre-Norm vs Post-Norm}{74}{subsection.7.4.3}\protected@file@percent }
+\newlabel{sec:pre-post-norm}{{7.4.3}{74}{Pre-Norm vs Post-Norm}{subsection.7.4.3}{}}
+\newlabel{eq:post-norm}{{7.9}{74}{Post-Norm (original)}{equation.7.9}{}}
+\newlabel{eq:pre-norm}{{7.10}{74}{Pre-Norm}{equation.7.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {7.4.4}TikZ diagram of the complete architecture}{74}{subsection.7.4.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {7.5}Vision Transformer (ViT)}{74}{section.7.5}\protected@file@percent }
+\newlabel{sec:vit}{{7.5}{74}{Vision Transformer (ViT)}{section.7.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.6}BERT: Masked language modeling}{74}{section.7.6}\protected@file@percent }
+\newlabel{sec:bert}{{7.6}{74}{BERT: Masked language modeling}{section.7.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces Complete Transformer architecture with encoder ($\times N$ blocks) and decoder ($\times N$ blocks). Dashed arrows represent the information flow from the encoder to the decoder's cross-attention mechanism.}}{75}{figure.7.1}\protected@file@percent }
+\newlabel{fig:transformer-architecture}{{7.1}{75}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces Complete Transformer architecture with encoder ($\times N$ blocks) and decoder ($\times N$ blocks). Dashed arrows represent the information flow from the encoder to the decoder's cross-attention mechanism}{figure.7.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.7}GPT: Autoregressive language modeling}{75}{section.7.7}\protected@file@percent }
+\newlabel{sec:gpt}{{7.7}{75}{GPT: Autoregressive language modeling}{section.7.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.8}PyTorch implementation of a Transformer}{76}{section.7.8}\protected@file@percent }
+\newlabel{sec:transformer-pytorch}{{7.8}{76}{PyTorch implementation of a Transformer}{section.7.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.9}Ablation study}{78}{section.7.9}\protected@file@percent }
+\newlabel{sec:transformer-ablation}{{7.9}{78}{Ablation study}{section.7.9}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {7.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces Ablation study on a Transformer for text classification (IMDB). Accuracy on the test set (\%).}}{79}{table.7.1}\protected@file@percent }
+\newlabel{tab:transformer-ablation}{{7.1}{79}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces Ablation study on a Transformer for text classification (IMDB). Accuracy on the test set (\%)}{table.7.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.10}State of the art and connections}{79}{section.7.10}\protected@file@percent }
+\newlabel{sec:transformers-sota}{{7.10}{79}{State of the art and connections}{section.7.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {7.11}Exercises}{80}{section.7.11}\protected@file@percent }
+\newlabel{sec:transformers-exercises}{{7.11}{80}{Exercises}{section.7.11}{}}
+\newlabel{exo:attention-complexity}{{7.1}{80}{Computing the complexity of attention}{exercise.7.1}{}}
+\newlabel{exo:causal-mask}{{7.2}{80}{Causal mask}{exercise.7.2}{}}
+\newlabel{exo:transformer-params}{{7.3}{80}{Number of parameters in a Transformer}{exercise.7.3}{}}
+\newlabel{exo:vit-impl}{{7.4}{81}{ViT implementation}{exercise.7.4}{}}
+\newlabel{exo:bert-vs-gpt}{{7.5}{81}{Comparison BERT vs GPT\@}{exercise.7.5}{}}
+\newlabel{exo:attention-heads}{{7.6}{81}{Analysis of attention heads {\normalfont (project)}}{exercise.7.6}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {8}Generative Models --- GAN}{83}{chapter.8}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:gan}{{8}{83}{Generative Models --- GAN}{chapter.8}{}}
+\@writefile{toc}{\contentsline {paragraph}{Chapter objectives}{83}{section*.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8.1}Generative vs discriminative models}{83}{section.8.1}\protected@file@percent }
+\newlabel{sec:gen-vs-disc}{{8.1}{83}{Generative vs discriminative models}{section.8.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.2}GAN framework: the minimax objective}{83}{section.8.2}\protected@file@percent }
+\newlabel{sec:gan-framework}{{8.2}{83}{GAN framework: the minimax objective}{section.8.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2.1}Formulation}{83}{subsection.8.2.1}\protected@file@percent }
+\newlabel{eq:gan-minimax}{{8.1}{84}{Formulation}{equation.8.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2.2}Derivation of the optimal discriminator $D^*$}{84}{subsection.8.2.2}\protected@file@percent }
+\newlabel{thm:optimal-D}{{8.4}{84}{Optimal discriminator\index {optimal discriminator}}{definition.8.4}{}}
+\newlabel{eq:optimal-D}{{8.2}{84}{Optimal discriminator\index {optimal discriminator}}{equation.8.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2.3}Derivation of generator optimality}{84}{subsection.8.2.3}\protected@file@percent }
+\newlabel{thm:optimal-G}{{8.5}{84}{Generator optimality and Jensen-Shannon divergence\index {Jensen-Shannon divergence}}{definition.8.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.2.4}TikZ diagram of GAN training}{85}{subsection.8.2.4}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {8.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces GAN training loop. The discriminator $D$ is updated to maximize $V$, while the generator $G$ is updated to minimize it. Dashed arrows represent backpropagation.}}{85}{figure.8.1}\protected@file@percent }
+\newlabel{fig:gan-training}{{8.1}{85}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces GAN training loop. The discriminator $D$ is updated to maximize $V$, while the generator $G$ is updated to minimize it. Dashed arrows represent backpropagation}{figure.8.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.3}Training problems}{85}{section.8.3}\protected@file@percent }
+\newlabel{sec:gan-training-problems}{{8.3}{85}{Training problems}{section.8.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.3.1}Mode collapse}{85}{subsection.8.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.3.2}Vanishing gradients for $G$}{85}{subsection.8.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {8.4}Wasserstein GAN (WGAN)}{86}{section.8.4}\protected@file@percent }
+\newlabel{sec:wgan}{{8.4}{86}{Wasserstein GAN (WGAN)}{section.8.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.4.1}Earth Mover's distance (Wasserstein-1)}{86}{subsection.8.4.1}\protected@file@percent }
+\newlabel{eq:kantorovich}{{8.14}{86}{Kantorovich-Rubinstein duality}{equation.8.14}{}}
+\newlabel{eq:wgan-objective}{{8.15}{86}{Earth Mover's distance (Wasserstein-1)}{equation.8.15}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.4.2}WGAN-GP: gradient penalty}{86}{subsection.8.4.2}\protected@file@percent }
+\newlabel{sec:wgan-gp}{{8.4.2}{86}{WGAN-GP: gradient penalty}{subsection.8.4.2}{}}
+\newlabel{eq:wgan-gp}{{8.16}{86}{WGAN-GP: gradient penalty}{equation.8.16}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.5}Conditional GAN (cGAN)}{87}{section.8.5}\protected@file@percent }
+\newlabel{sec:cgan}{{8.5}{87}{Conditional GAN (cGAN)}{section.8.5}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.6}DCGAN: architectural guidelines}{87}{section.8.6}\protected@file@percent }
+\newlabel{sec:dcgan}{{8.6}{87}{DCGAN: architectural guidelines}{section.8.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.7}PyTorch implementation: DCGAN on Fashion-MNIST}{87}{section.8.7}\protected@file@percent }
+\newlabel{sec:dcgan-pytorch}{{8.7}{87}{PyTorch implementation: DCGAN on Fashion-MNIST}{section.8.7}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.8}Evaluation metrics}{90}{section.8.8}\protected@file@percent }
+\newlabel{sec:gan-metrics}{{8.8}{90}{Evaluation metrics}{section.8.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.8.1}Inception Score (IS)}{90}{subsection.8.8.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {8.8.2}Fr\'echet Inception Distance (FID)}{91}{subsection.8.8.2}\protected@file@percent }
+\newlabel{eq:fid}{{8.19}{91}{Fr\'echet Inception Distance (FID)}{equation.8.19}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.9}Ablation study}{91}{section.8.9}\protected@file@percent }
+\newlabel{sec:gan-ablation}{{8.9}{91}{Ablation study}{section.8.9}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {8.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces DCGAN ablation study on Fashion-MNIST. FID measured after 25 epochs (lower = better).}}{91}{table.8.1}\protected@file@percent }
+\newlabel{tab:gan-ablation}{{8.1}{91}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces DCGAN ablation study on Fashion-MNIST. FID measured after 25 epochs (lower = better)}{table.8.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.10}State of the art and connections}{91}{section.8.10}\protected@file@percent }
+\newlabel{sec:gan-sota}{{8.10}{91}{State of the art and connections}{section.8.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {8.11}Exercises}{92}{section.8.11}\protected@file@percent }
+\newlabel{sec:gan-exercises}{{8.11}{92}{Exercises}{section.8.11}{}}
+\newlabel{exo:optimal-disc}{{8.1}{92}{Verifying the optimal discriminator}{exercise.8.1}{}}
+\newlabel{exo:wgan-compare}{{8.2}{92}{WGAN: comparison with standard GAN}{exercise.8.2}{}}
+\newlabel{exo:wgan-gp-impl}{{8.3}{92}{WGAN-GP implementation}{exercise.8.3}{}}
+\newlabel{exo:cgan-impl}{{8.4}{92}{Conditional GAN for targeted generation}{exercise.8.4}{}}
+\newlabel{exo:gan-convergence}{{8.5}{92}{Theoretical analysis --- GAN convergence}{exercise.8.5}{}}
+\newlabel{exo:fid-compute}{{8.6}{93}{FID computation {\normalfont (project)}}{exercise.8.6}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {9}Variational Autoencoders (VAE)}{95}{chapter.9}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:vae}{{9}{95}{Variational Autoencoders (VAE)}{chapter.9}{}}
+\@writefile{toc}{\contentsline {paragraph}{Chapter objectives}{95}{section*.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {9.1}Motivation: latent variable models}{95}{section.9.1}\protected@file@percent }
+\newlabel{sec:vae-motivation}{{9.1}{95}{Motivation: latent variable models}{section.9.1}{}}
+\newlabel{eq:marginal-likelihood}{{9.1}{95}{Motivation: latent variable models}{equation.9.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9.2}Standard autoencoder: review and limitations}{95}{section.9.2}\protected@file@percent }
+\newlabel{sec:autoencoder-standard}{{9.2}{95}{Standard autoencoder: review and limitations}{section.9.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9.3}Variational inference framework}{96}{section.9.3}\protected@file@percent }
+\newlabel{sec:variational-inference}{{9.3}{96}{Variational inference framework}{section.9.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.3.1}The intractable integral problem}{96}{subsection.9.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.3.2}Complete derivation of the ELBO}{96}{subsection.9.3.2}\protected@file@percent }
+\newlabel{thm:elbo-kl}{{9.3}{96}{ELBO --- Derivation 1: via KL divergence}{definition.9.3}{}}
+\newlabel{eq:elbo-start}{{9.3}{96}{ELBO --- Derivation 1: via KL divergence}{equation.9.3}{}}
+\newlabel{eq:elbo}{{9.8}{97}{Complete derivation of the ELBO}{equation.9.8}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.3.3}Alternative derivation: via Jensen's inequality}{97}{subsection.9.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {9.4}The Reparameterization Trick}{97}{section.9.4}\protected@file@percent }
+\newlabel{sec:reparam-trick}{{9.4}{97}{The Reparameterization Trick}{section.9.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.4.1}The gradient-through-sampling problem}{97}{subsection.9.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.4.2}Derivation of the reparameterization trick}{97}{subsection.9.4.2}\protected@file@percent }
+\newlabel{eq:reparam}{{9.14}{97}{Reparameterization trick\index {reparameterization trick}}{equation.9.14}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.4.3}TikZ diagram of the VAE architecture}{98}{subsection.9.4.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {9.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces VAE architecture. The encoder produces $\mu $ and $\sigma $, sampling uses the \emph  {reparameterization trick}, and the decoder reconstructs $x$. The total loss combines reconstruction and KL.}}{98}{figure.9.1}\protected@file@percent }
+\newlabel{fig:vae-architecture}{{9.1}{98}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces VAE architecture. The encoder produces $\mu $ and $\sigma $, sampling uses the \emph {reparameterization trick}, and the decoder reconstructs $x$. The total loss combines reconstruction and KL}{figure.9.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9.5}KL between two Gaussians: closed-form formula}{98}{section.9.5}\protected@file@percent }
+\newlabel{sec:kl-gaussians}{{9.5}{98}{KL between two Gaussians: closed-form formula}{section.9.5}{}}
+\newlabel{eq:kl-closed-form}{{9.18}{98}{KL between two diagonal Gaussians\index {KL divergence!Gaussians}}{equation.9.18}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9.6}$\beta $-VAE: disentangled representations}{99}{section.9.6}\protected@file@percent }
+\newlabel{sec:beta-vae}{{9.6}{99}{$\beta $-VAE: disentangled representations}{section.9.6}{}}
+\newlabel{eq:beta-vae}{{9.23}{99}{$\beta $-VAE\index {beta-VAE@$\beta $-VAE}}{equation.9.23}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9.7}VQ-VAE: vector quantization}{99}{section.9.7}\protected@file@percent }
+\newlabel{sec:vq-vae}{{9.7}{99}{VQ-VAE: vector quantization}{section.9.7}{}}
+\newlabel{eq:vq}{{9.24}{99}{VQ-VAE\index {VQ-VAE}}{equation.9.24}{}}
+\newlabel{eq:vq-vae-loss}{{9.25}{99}{VQ-VAE: vector quantization}{equation.9.25}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9.8}PyTorch implementation: VAE on MNIST}{99}{section.9.8}\protected@file@percent }
+\newlabel{sec:vae-pytorch}{{9.8}{99}{PyTorch implementation: VAE on MNIST}{section.9.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9.9}Ablation study}{103}{section.9.9}\protected@file@percent }
+\newlabel{sec:vae-ablation}{{9.9}{103}{Ablation study}{section.9.9}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {9.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces VAE ablation study on MNIST. Reconstruction loss (BCE) and KL measured after 30 epochs.}}{103}{table.9.1}\protected@file@percent }
+\newlabel{tab:vae-ablation}{{9.1}{103}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces VAE ablation study on MNIST. Reconstruction loss (BCE) and KL measured after 30 epochs}{table.9.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {9.9.1}The posterior collapse problem}{103}{subsection.9.9.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {9.10}State of the art and connections}{104}{section.9.10}\protected@file@percent }
+\newlabel{sec:vae-sota}{{9.10}{104}{State of the art and connections}{section.9.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {9.11}Exercises}{104}{section.9.11}\protected@file@percent }
+\newlabel{sec:vae-exercises}{{9.11}{104}{Exercises}{section.9.11}{}}
+\newlabel{exo:kl-general}{{9.1}{104}{Derivation of KL for general Gaussians}{exercise.9.1}{}}
+\newlabel{exo:elbo-tightness}{{9.2}{105}{Tight vs loose ELBO}{exercise.9.2}{}}
+\newlabel{exo:conv-vae}{{9.3}{105}{Convolutional VAE}{exercise.9.3}{}}
+\newlabel{exo:beta-vae-exp}{{9.4}{105}{$\beta $-VAE and disentanglement}{exercise.9.4}{}}
+\newlabel{exo:vq-vae-impl}{{9.5}{105}{VQ-VAE implementation}{exercise.9.5}{}}
+\newlabel{exo:vae-vs-gan}{{9.6}{105}{VAE vs GAN comparison {\normalfont (project)}}{exercise.9.6}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {10}Diffusion Models}{107}{chapter.10}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:diffusion}{{10}{107}{Diffusion Models}{chapter.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.1}Forward Diffusion Process}{107}{section.10.1}\protected@file@percent }
+\newlabel{sec:diffusion-forward}{{10.1}{107}{Forward Diffusion Process}{section.10.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.1.1}Definition of the Markov Process}{107}{subsection.10.1.1}\protected@file@percent }
+\newlabel{def:forward-diffusion}{{10.1}{107}{Forward Diffusion Process}{definition.10.1}{}}
+\newlabel{eq:forward-step}{{10.1}{107}{Forward Diffusion Process}{equation.10.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.1.2}Closed Form of $q(\mathbf  {x}_t \mid \mathbf  {x}_0)$}{107}{subsection.10.1.2}\protected@file@percent }
+\newlabel{sec:closed-form}{{10.1.2}{107}{Closed Form of $q(\mathbf {x}_t \mid \mathbf {x}_0)$}{subsection.10.1.2}{}}
+\newlabel{thm:closed-form}{{10.3}{107}{Direct Marginalization}{definition.10.3}{}}
+\newlabel{eq:closed-form}{{10.2}{107}{Direct Marginalization}{equation.10.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.2}Reverse Process and Training Objective}{108}{section.10.2}\protected@file@percent }
+\newlabel{sec:diffusion-reverse}{{10.2}{108}{Reverse Process and Training Objective}{section.10.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.2.1}Parameterization of the Reverse Process}{108}{subsection.10.2.1}\protected@file@percent }
+\newlabel{eq:reverse-step}{{10.9}{108}{Parameterization of the Reverse Process}{equation.10.9}{}}
+\newlabel{thm:posterior}{{10.4}{108}{Conditional Forward Posterior}{definition.10.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.2.2}Derivation of the Simplified Objective}{109}{subsection.10.2.2}\protected@file@percent }
+\newlabel{sec:simplified-loss}{{10.2.2}{109}{Derivation of the Simplified Objective}{subsection.10.2.2}{}}
+\newlabel{thm:elbo-diffusion}{{10.5}{109}{Variational Lower Bound (ELBO)}{definition.10.5}{}}
+\newlabel{eq:ddpm-loss}{{10.16}{109}{Derivation of the Simplified Objective}{equation.10.16}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.3}Noise Schedules}{109}{section.10.3}\protected@file@percent }
+\newlabel{sec:noise-schedules}{{10.3}{109}{Noise Schedules}{section.10.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.3.1}Linear Schedule}{109}{subsection.10.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.3.2}Cosine Schedule}{110}{subsection.10.3.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {10.4}Diagram of the Diffusion Process}{110}{section.10.4}\protected@file@percent }
+\newlabel{sec:tikz-diffusion-process}{{10.4}{110}{Diagram of the Diffusion Process}{section.10.4}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces Forward process (noising) and reverse process (denoising) in a diffusion model.}}{110}{figure.10.1}\protected@file@percent }
+\newlabel{fig:diffusion-process}{{10.1}{110}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces Forward process (noising) and reverse process (denoising) in a diffusion model}{figure.10.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.5}U-Net Architecture for Denoising}{110}{section.10.5}\protected@file@percent }
+\newlabel{sec:unet-architecture}{{10.5}{110}{U-Net Architecture for Denoising}{section.10.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.5.1}Time Embedding}{110}{subsection.10.5.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {10.2}{\ignorespaces \xpg@aux {}{english}\ignorespaces U-Net architecture for noise prediction with skip connections and time embedding.}}{111}{figure.10.2}\protected@file@percent }
+\newlabel{fig:unet-arch}{{10.2}{111}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces U-Net architecture for noise prediction with skip connections and time embedding}{figure.10.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.6}Sampling Algorithms}{111}{section.10.6}\protected@file@percent }
+\newlabel{sec:sampling}{{10.6}{111}{Sampling Algorithms}{section.10.6}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.6.1}DDPM: Stochastic Sampling}{111}{subsection.10.6.1}\protected@file@percent }
+\newlabel{eq:ddpm-sampling}{{10.20}{111}{DDPM: Stochastic Sampling}{equation.10.20}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {10.6.2}DDIM: Deterministic Sampling}{111}{subsection.10.6.2}\protected@file@percent }
+\newlabel{sec:ddim}{{10.6.2}{111}{DDIM: Deterministic Sampling}{subsection.10.6.2}{}}
+\newlabel{thm:ddim}{{10.6}{111}{DDIM Sampling}{definition.10.6}{}}
+\newlabel{eq:ddim}{{10.21}{111}{DDIM Sampling}{equation.10.21}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.7}Classifier-Free Guidance}{111}{section.10.7}\protected@file@percent }
+\newlabel{sec:cfg}{{10.7}{111}{Classifier-Free Guidance}{section.10.7}{}}
+\newlabel{eq:cfg}{{10.22}{111}{Classifier-Free Guidance}{equation.10.22}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.8}PyTorch Implementation: DDPM on MNIST}{112}{section.10.8}\protected@file@percent }
+\newlabel{sec:ddpm-pytorch}{{10.8}{112}{PyTorch Implementation: DDPM on MNIST}{section.10.8}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.9}Ablation Study}{115}{section.10.9}\protected@file@percent }
+\newlabel{sec:diffusion-ablation}{{10.9}{115}{Ablation Study}{section.10.9}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {10.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces Ablation study on MNIST: impact of hyperparameters.}}{115}{table.10.1}\protected@file@percent }
+\newlabel{tab:diffusion-ablation}{{10.1}{115}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces Ablation study on MNIST: impact of hyperparameters}{table.10.1}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.10}State of the Art and Connections}{116}{section.10.10}\protected@file@percent }
+\newlabel{sec:diffusion-sota}{{10.10}{116}{State of the Art and Connections}{section.10.10}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {10.11}Exercises}{116}{section.10.11}\protected@file@percent }
+\newlabel{sec:diffusion-exercises}{{10.11}{116}{Exercises}{section.10.11}{}}
+\newlabel{exo:closed-form}{{10.1}{116}{Derivation of the Closed Form \textmd {($\star $)}}{exercise.10.1}{}}
+\newlabel{exo:posterior}{{10.2}{116}{Conditional Posterior \textmd {($\star \star $)}}{exercise.10.2}{}}
+\newlabel{exo:ddim-ode}{{10.3}{116}{DDIM as an ODE \textmd {($\star \star $)}}{exercise.10.3}{}}
+\newlabel{exo:cosine-schedule}{{10.4}{116}{Implementation of the Cosine Schedule \textmd {($\star $)}}{exercise.10.4}{}}
+\newlabel{exo:cfg}{{10.5}{116}{Classifier-Free Guidance \textmd {($\star \star \star $)}}{exercise.10.5}{}}
+\newlabel{exo:ddpm-vs-ddim}{{10.6}{117}{DDPM vs DDIM Comparison \textmd {($\star \star $)}}{exercise.10.6}{}}
+\@writefile{toc}{\contentsline {chapter}{\numberline {11}Theoretical Aspects --- Generalization, Expressivity}{119}{chapter.11}\protected@file@percent }
+\@writefile{lof}{\addvspace {10\p@ }}
+\@writefile{lot}{\addvspace {10\p@ }}
+\newlabel{ch:theory}{{11}{119}{Theoretical Aspects --- Generalization, Expressivity}{chapter.11}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {11.1}PAC Framework for Neural Networks}{119}{section.11.1}\protected@file@percent }
+\newlabel{sec:pac-learning}{{11.1}{119}{PAC Framework for Neural Networks}{section.11.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {11.1.1}Fundamental Definitions}{119}{subsection.11.1.1}\protected@file@percent }
+\newlabel{def:pac}{{11.1}{119}{PAC Learning}{definition.11.1}{}}
+\newlabel{thm:pac-bound}{{11.2}{119}{PAC Generalization Bound}{definition.11.2}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {11.2}VC Dimension of Neural Networks}{119}{section.11.2}\protected@file@percent }
+\newlabel{sec:vc-dimension}{{11.2}{119}{VC Dimension of Neural Networks}{section.11.2}{}}
+\newlabel{def:vc-dim}{{11.4}{119}{VC Dimension}{definition.11.4}{}}
+\newlabel{prop:vc-linear}{{11.5}{120}{VC of Linear Classifiers}{definition.11.5}{}}
+\newlabel{thm:vc-relu}{{11.6}{120}{VC of ReLU Networks}{definition.11.6}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {11.3}Rademacher Complexity}{120}{section.11.3}\protected@file@percent }
+\newlabel{sec:rademacher}{{11.3}{120}{Rademacher Complexity}{section.11.3}{}}
+\newlabel{def:rademacher}{{11.7}{120}{Empirical Rademacher Complexity}{definition.11.7}{}}
+\newlabel{thm:rademacher-bound}{{11.8}{120}{Rademacher Generalization Bound}{definition.11.8}{}}
+\newlabel{prop:spectral-rademacher}{{11.9}{120}{Rademacher of Networks with Spectral Bounds}{definition.11.9}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {11.4}Double Descent and Overparameterization}{121}{section.11.4}\protected@file@percent }
+\newlabel{sec:double-descent}{{11.4}{121}{Double Descent and Overparameterization}{section.11.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {11.4.1}The Double Descent Phenomenon}{121}{subsection.11.4.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {11.1}{\ignorespaces \xpg@aux {}{english}\ignorespaces Double descent curve: the test risk decreases again in the overparameterized regime, contradicting the classical bias-variance trade-off.}}{121}{figure.11.1}\protected@file@percent }
+\newlabel{fig:double-descent}{{11.1}{121}{\texorpdfstring {\xpg@aux {\xpg@current@opts }{\languagename }}{}\ignorespaces Do

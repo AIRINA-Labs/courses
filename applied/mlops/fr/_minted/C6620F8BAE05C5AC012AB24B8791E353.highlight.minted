@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+mkdir\PYG{+w}{ }projet\PYGZhy{}classification\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{n+nb}{cd}\PYG{+w}{ }projet\PYGZhy{}classification
+git\PYG{+w}{ }init\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }dvc\PYG{+w}{ }init
+dvc\PYG{+w}{ }remote\PYG{+w}{ }add\PYG{+w}{ }\PYGZhy{}d\PYG{+w}{ }local\PYGZus{}remote\PYG{+w}{ }/tmp/dvc\PYGZhy{}storage
+\end{MintedVerbatim}

@@ -1,0 +1,65 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Malaria estimated cases from Our World in Data}
+\PYG{n}{url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/owid/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}owid\PYGZhy{}datasets/master/datasets/\PYGZdq{}}
+       \PYG{l+s+s2}{\PYGZdq{}Malaria}\PYG{l+s+si}{\PYGZpc{}20i}\PYG{l+s+s2}{ncidence\PYGZpc{}20\PYGZhy{}\PYGZpc{}20IHME/Malaria}\PYG{l+s+si}{\PYGZpc{}20i}\PYG{l+s+s2}{ncidence\PYGZpc{}20\PYGZhy{}\PYGZpc{}20IHME.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} Alternative: use WHO GHO data directly}
+\PYG{c+c1}{\PYGZsh{} url = \PYGZdq{}https://apps.who.int/gho/athena/api/GHO/MALARIA\PYGZus{}EST\PYGZus{}CASES?format=csv\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} If the above URL does not work, use Our World in Data\PYGZsq{}s GitHub}
+\PYG{n}{url2} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/owid/etl/master/etl/steps/\PYGZdq{}}
+        \PYG{l+s+s2}{\PYGZdq{}data/garden/who/2024\PYGZhy{}07\PYGZhy{}30/gho.py\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} metadata only}
+
+\PYG{c+c1}{\PYGZsh{} For a reliable source, use the preprocessed OWID malaria dataset}
+\PYG{n}{owid\PYGZus{}url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/owid/\PYGZdq{}}
+            \PYG{l+s+s2}{\PYGZdq{}owid\PYGZhy{}datasets/master/datasets/\PYGZdq{}}
+            \PYG{l+s+s2}{\PYGZdq{}Estimated\PYGZpc{}20malaria}\PYG{l+s+si}{\PYGZpc{}20i}\PYG{l+s+s2}{ncidence}\PYG{l+s+si}{\PYGZpc{}20r}\PYG{l+s+s2}{ate\PYGZpc{}20\PYGZdq{}}
+            \PYG{l+s+s2}{\PYGZdq{}(per}\PYG{l+s+si}{\PYGZpc{}201\PYGZpc{}}\PYG{l+s+s2}{2C000\PYGZpc{}20population}\PYG{l+s+si}{\PYGZpc{}20a}\PYG{l+s+s2}{t}\PYG{l+s+si}{\PYGZpc{}20r}\PYG{l+s+s2}{isk)\PYGZpc{}20\PYGZhy{}\PYGZpc{}20WHO/\PYGZdq{}}
+            \PYG{l+s+s2}{\PYGZdq{}Estimated\PYGZpc{}20malaria}\PYG{l+s+si}{\PYGZpc{}20i}\PYG{l+s+s2}{ncidence}\PYG{l+s+si}{\PYGZpc{}20r}\PYG{l+s+s2}{ate\PYGZpc{}20\PYGZdq{}}
+            \PYG{l+s+s2}{\PYGZdq{}(per}\PYG{l+s+si}{\PYGZpc{}201\PYGZpc{}}\PYG{l+s+s2}{2C000\PYGZpc{}20population}\PYG{l+s+si}{\PYGZpc{}20a}\PYG{l+s+s2}{t}\PYG{l+s+si}{\PYGZpc{}20r}\PYG{l+s+s2}{isk)\PYGZpc{}20\PYGZhy{}\PYGZpc{}20WHO.csv\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Simulated malaria data for practice}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{countries} \PYG{o}{=} \PYG{p}{([}\PYG{l+s+s2}{\PYGZdq{}Nigeria\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}DRC\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Mozambique\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Uganda\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Ghana\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{3} \PYG{o}{+}
+             \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}India\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Indonesia\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Myanmar\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Pakistan\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Ethiopia\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{3}\PYG{p}{)}
+\PYG{n}{regions} \PYG{o}{=} \PYG{p}{([}\PYG{l+s+s2}{\PYGZdq{}West Africa\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{5} \PYG{o}{+} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Central Africa\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{5} \PYG{o}{+}
+           \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}East Africa\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{5} \PYG{o}{+}
+           \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}South Asia\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{5} \PYG{o}{+} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Southeast Asia\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{5} \PYG{o}{+}
+           \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}East Africa\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{5}\PYG{p}{)}
+
+\PYG{n}{malaria} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{:} \PYG{n}{countries}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}region\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}West Africa\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Central Africa\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}East Africa\PYGZdq{}}\PYG{p}{,}
+               \PYG{l+s+s2}{\PYGZdq{}East Africa\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}West Africa\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{6}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}year\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{2018}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{5} \PYG{o}{+} \PYG{p}{[}\PYG{l+m+mi}{2019}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{5} \PYG{o}{+} \PYG{p}{[}\PYG{l+m+mi}{2020}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{5} \PYG{o}{+}
+            \PYG{p}{[}\PYG{l+m+mi}{2018}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{5} \PYG{o}{+} \PYG{p}{[}\PYG{l+m+mi}{2019}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{5} \PYG{o}{+} \PYG{p}{[}\PYG{l+m+mi}{2020}\PYG{p}{]}\PYG{o}{*}\PYG{l+m+mi}{5}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}population\PYGZus{}at\PYGZus{}risk\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randint}\PYG{p}{(}\PYG{l+m+mi}{10\PYGZus{}000\PYGZus{}000}\PYG{p}{,} \PYG{l+m+mi}{200\PYGZus{}000\PYGZus{}000}\PYG{p}{,} \PYG{l+m+mi}{30}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}estimated\PYGZus{}cases\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randint}\PYG{p}{(}\PYG{l+m+mi}{500\PYGZus{}000}\PYG{p}{,} \PYG{l+m+mi}{50\PYGZus{}000\PYGZus{}000}\PYG{p}{,} \PYG{l+m+mi}{30}\PYG{p}{)}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Compute prevalence per 1,000 population at risk}
+\PYG{n}{malaria}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}prevalence\PYGZus{}per\PYGZus{}1000\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{p}{(}
+    \PYG{n}{malaria}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}estimated\PYGZus{}cases\PYGZdq{}}\PYG{p}{]} \PYG{o}{/} \PYG{n}{malaria}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}population\PYGZus{}at\PYGZus{}risk\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{1000}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Summary by region}
+\PYG{n}{region\PYGZus{}summary} \PYG{o}{=} \PYG{n}{malaria}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}region\PYGZdq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{agg}\PYG{p}{(}
+    \PYG{n}{total\PYGZus{}cases}\PYG{o}{=}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}estimated\PYGZus{}cases\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}sum\PYGZdq{}}\PYG{p}{),}
+    \PYG{n}{total\PYGZus{}pop}\PYG{o}{=}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}population\PYGZus{}at\PYGZus{}risk\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}sum\PYGZdq{}}\PYG{p}{),}
+    \PYG{n}{n\PYGZus{}countries}\PYG{o}{=}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}nunique\PYGZdq{}}\PYG{p}{)}
+\PYG{p}{)}
+\PYG{n}{region\PYGZus{}summary}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}prevalence\PYGZus{}per\PYGZus{}1000\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{p}{(}
+    \PYG{n}{region\PYGZus{}summary}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}cases\PYGZdq{}}\PYG{p}{]} \PYG{o}{/} \PYG{n}{region\PYGZus{}summary}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}pop\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{1000}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{region\PYGZus{}summary}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}
+
+\PYG{c+c1}{\PYGZsh{} Trend by year}
+\PYG{n}{year\PYGZus{}trend} \PYG{o}{=} \PYG{n}{malaria}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}year\PYGZdq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{agg}\PYG{p}{(}
+    \PYG{n}{total\PYGZus{}cases}\PYG{o}{=}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}estimated\PYGZus{}cases\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}sum\PYGZdq{}}\PYG{p}{),}
+    \PYG{n}{total\PYGZus{}pop}\PYG{o}{=}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}population\PYGZus{}at\PYGZus{}risk\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}sum\PYGZdq{}}\PYG{p}{)}
+\PYG{p}{)}
+\PYG{n}{year\PYGZus{}trend}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}prevalence\PYGZus{}per\PYGZus{}1000\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{p}{(}
+    \PYG{n}{year\PYGZus{}trend}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}cases\PYGZdq{}}\PYG{p}{]} \PYG{o}{/} \PYG{n}{year\PYGZus{}trend}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}pop\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{l+m+mi}{1000}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{year\PYGZus{}trend}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}
+\end{MintedVerbatim}

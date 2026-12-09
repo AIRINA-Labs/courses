@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} GOOD: parameterized query}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}SELECT * FROM Students WHERE major = ?\PYGZdq{}}\PYG{p}{,} \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}CS\PYGZsq{}}\PYG{p}{,))}
+
+\PYG{c+c1}{\PYGZsh{} BAD: string concatenation (SQL injection possible!)}
+\PYG{c+c1}{\PYGZsh{} cur.execute(\PYGZdq{}SELECT * FROM Students WHERE major = \PYGZsq{}\PYGZdq{} + major + \PYGZdq{}\PYGZsq{}\PYGZdq{})}
+\end{MintedVerbatim}

@@ -1,0 +1,41 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{LinearAlgebra}
+
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{power\PYGZus{}iteration}\PYG{p}{(}\PYG{n}{A}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{x0}\PYG{o}{=}\PYG{n+nb}{nothing}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{tol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{maxiter}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{n}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{size}\PYG{p}{(}\PYG{n}{A}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{x0}\PYG{+w}{ }\PYG{o}{===}\PYG{+w}{ }\PYG{n+nb}{nothing}\PYG{+w}{ }\PYG{o}{?}\PYG{+w}{ }\PYG{n}{randn}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{:}\PYG{+w}{ }\PYG{n}{copy}\PYG{p}{(}\PYG{n}{x0}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{./=}\PYG{+w}{ }\PYG{n}{norm}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{lam\PYGZus{}old}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.0}
+\PYG{+w}{    }\PYG{n}{lam}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.0}
+\PYG{+w}{    }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{k}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{n}{maxiter}
+\PYG{+w}{        }\PYG{n}{w}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{x}
+\PYG{+w}{        }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{w}\PYG{+w}{ }\PYG{o}{/}\PYG{+w}{ }\PYG{n}{norm}\PYG{p}{(}\PYG{n}{w}\PYG{p}{)}
+\PYG{+w}{        }\PYG{n}{lam}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dot}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{x}\PYG{p}{)}
+\PYG{+w}{        }\PYG{n}{abs}\PYG{p}{(}\PYG{n}{lam}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{lam\PYGZus{}old}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{\PYGZlt{}}\PYG{+w}{ }\PYG{n}{tol}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{lam}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{x}
+\PYG{+w}{        }\PYG{n}{lam\PYGZus{}old}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{lam}
+\PYG{+w}{    }\PYG{k}{end}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{lam}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{x}
+\PYG{k}{end}
+
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{qr\PYGZus{}algorithm}\PYG{p}{(}\PYG{n}{A}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{maxiter}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{Ak}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{float}\PYG{o}{.}\PYG{p}{(}\PYG{n}{copy}\PYG{p}{(}\PYG{n}{A}\PYG{p}{))}
+\PYG{+w}{    }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{k}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{n}{maxiter}
+\PYG{+w}{        }\PYG{n}{Q}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{R}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{qr}\PYG{p}{(}\PYG{n}{Ak}\PYG{p}{)}
+\PYG{+w}{        }\PYG{n}{Ak}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{R}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{k+kt}{Matrix}\PYG{p}{(}\PYG{n}{Q}\PYG{p}{)}
+\PYG{+w}{        }\PYG{n}{sum}\PYG{p}{(}\PYG{n}{abs}\PYG{o}{.}\PYG{p}{(}\PYG{n}{tril}\PYG{p}{(}\PYG{n}{Ak}\PYG{p}{,}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)))}\PYG{+w}{ }\PYG{o}{\PYGZlt{}}\PYG{+w}{ }\PYG{l+m+mf}{1e\PYGZhy{}12}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{k}{break}
+\PYG{+w}{    }\PYG{k}{end}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{diag}\PYG{p}{(}\PYG{n}{Ak}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{4.0}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{]}
+\PYG{n}{lam}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{v}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{power\PYGZus{}iteration}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Puissance iteree: lambda\PYGZus{}1 = }\PYG{l+s+si}{\PYGZdl{}lam}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}eigvals: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{eigvals}\PYG{p}{(}\PYG{n}{A}\PYG{p}{))}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}QR: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{sort}\PYG{p}{(}\PYG{n}{qr\PYGZus{}algorithm}\PYG{p}{(}\PYG{n}{A}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{rev}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{))}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} SVD}
+\PYG{n}{B}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{+w}{ }\PYG{l+m+mi}{6}\PYG{p}{]}
+\PYG{n}{F}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{svd}\PYG{p}{(}\PYG{n}{B}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Valeurs singulieres: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{F}\PYG{o}{.}\PYG{n}{S}\PYG{p}{)}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}cond(B) = }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{F}\PYG{o}{.}\PYG{n}{S}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{/}\PYG{n}{F}\PYG{o}{.}\PYG{n}{S}\PYG{p}{[}\PYG{k}{end}\PYG{p}{])}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

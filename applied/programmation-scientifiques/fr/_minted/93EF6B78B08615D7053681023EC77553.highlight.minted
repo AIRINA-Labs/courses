@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{math}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{periode\PYGZus{}pendule}\PYG{p}{(}\PYG{n}{L}\PYG{p}{,} \PYG{n}{g}\PYG{o}{=}\PYG{l+m+mf}{9.81}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Période d\PYGZsq{}un pendule simple : T = 2π√(L/g).\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{math}\PYG{o}{.}\PYG{n}{pi} \PYG{o}{*} \PYG{n}{math}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{L} \PYG{o}{/} \PYG{n}{g}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{loi\PYGZus{}ohm}\PYG{p}{(}\PYG{n}{V}\PYG{o}{=}\PYG{k+kc}{None}\PYG{p}{,} \PYG{n}{R}\PYG{o}{=}\PYG{k+kc}{None}\PYG{p}{,} \PYG{n}{I}\PYG{o}{=}\PYG{k+kc}{None}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Loi d\PYGZsq{}Ohm : V = R × I. Fournir deux grandeurs.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{if} \PYG{n}{V} \PYG{o+ow}{is} \PYG{k+kc}{None}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n}{R} \PYG{o}{*} \PYG{n}{I}
+    \PYG{k}{elif} \PYG{n}{R} \PYG{o+ow}{is} \PYG{k+kc}{None}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n}{V} \PYG{o}{/} \PYG{n}{I}
+    \PYG{k}{elif} \PYG{n}{I} \PYG{o+ow}{is} \PYG{k+kc}{None}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n}{V} \PYG{o}{/} \PYG{n}{R}
+
+\PYG{c+c1}{\PYGZsh{} Tests}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Pendule L=1m : T = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{periode\PYGZus{}pendule}\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ s\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Loi d\PYGZsq{}Ohm : V = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{loi\PYGZus{}ohm}\PYG{p}{(}\PYG{n}{R}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{I}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ V\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Loi d\PYGZsq{}Ohm : I = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{loi\PYGZus{}ohm}\PYG{p}{(}\PYG{n}{V}\PYG{o}{=}\PYG{l+m+mi}{12}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{R}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ A\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

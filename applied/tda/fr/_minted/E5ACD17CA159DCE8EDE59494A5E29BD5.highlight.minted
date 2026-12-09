@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{gudhi.wasserstein}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{wasserstein\PYGZus{}distance}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{gudhi.bottleneck}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{bottleneck\PYGZus{}distance}
+
+\PYG{c+c1}{\PYGZsh{} Deux diagrammes de persistance (naissance, mort)}
+\PYG{n}{dgm1} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([[}\PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{l+m+mf}{2.0}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mf}{3.0}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mf}{2.0}\PYG{p}{,} \PYG{l+m+mf}{2.5}\PYG{p}{]])}
+\PYG{n}{dgm2} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([[}\PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{l+m+mf}{2.1}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mf}{1.1}\PYG{p}{,} \PYG{l+m+mf}{3.2}\PYG{p}{]])}
+
+\PYG{c+c1}{\PYGZsh{} Distance bottleneck}
+\PYG{n}{d\PYGZus{}bn} \PYG{o}{=} \PYG{n}{bottleneck\PYGZus{}distance}\PYG{p}{(}\PYG{n}{dgm1}\PYG{p}{,} \PYG{n}{dgm2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Bottleneck: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d\PYGZus{}bn}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Distance de Wasserstein (p=2)}
+\PYG{n}{d\PYGZus{}w2} \PYG{o}{=} \PYG{n}{wasserstein\PYGZus{}distance}\PYG{p}{(}\PYG{n}{dgm1}\PYG{p}{,} \PYG{n}{dgm2}\PYG{p}{,} \PYG{n}{order}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Wasserstein\PYGZhy{}2: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{d\PYGZus{}w2}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

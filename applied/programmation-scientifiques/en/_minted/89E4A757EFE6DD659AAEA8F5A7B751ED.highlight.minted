@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{element} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}Hydrogen\PYGZdq{}}
+\PYG{n}{atomic\PYGZus{}mass} \PYG{o}{=} \PYG{l+m+mf}{1.008}
+\PYG{n}{number} \PYG{o}{=} \PYG{l+m+mi}{1}
+
+\PYG{c+c1}{\PYGZsh{} f\PYGZhy{}string: insert variables into text}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Element }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{element}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ (Z=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{number}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{) has mass }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{atomic\PYGZus{}mass}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ u\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Number formatting}
+\PYG{n}{pi} \PYG{o}{=} \PYG{l+m+mf}{3.141592653589793}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}pi = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{pi}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}      \PYG{c+c1}{\PYGZsh{} 2 decimals}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}pi = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{pi}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}      \PYG{c+c1}{\PYGZsh{} 6 decimals}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}pi = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{pi}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}      \PYG{c+c1}{\PYGZsh{} scientific notation}
+
+\PYG{c+c1}{\PYGZsh{} Alignment}
+\PYG{k}{for} \PYG{n}{element}\PYG{p}{,} \PYG{n}{mass} \PYG{o+ow}{in} \PYG{p}{[(}\PYG{l+s+s2}{\PYGZdq{}H\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{1.008}\PYG{p}{),} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}C\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{12.011}\PYG{p}{),} \PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}O\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{15.999}\PYG{p}{)]:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{element}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZlt{}5}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mass}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}8.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ u\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

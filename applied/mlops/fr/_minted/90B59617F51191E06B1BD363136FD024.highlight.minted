@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Demarrer tous les services}
+docker\PYG{+w}{ }compose\PYG{+w}{ }up\PYG{+w}{ }\PYGZhy{}d
+
+\PYG{c+c1}{\PYGZsh{} Voir les logs de tous les services}
+docker\PYG{+w}{ }compose\PYG{+w}{ }logs\PYG{+w}{ }\PYGZhy{}f
+
+\PYG{c+c1}{\PYGZsh{} Voir les logs d\PYGZsq{}un service specifique}
+docker\PYG{+w}{ }compose\PYG{+w}{ }logs\PYG{+w}{ }\PYGZhy{}f\PYG{+w}{ }ml\PYGZhy{}app
+
+\PYG{c+c1}{\PYGZsh{} Arreter tous les services}
+docker\PYG{+w}{ }compose\PYG{+w}{ }down
+
+\PYG{c+c1}{\PYGZsh{} Arreter et supprimer les volumes}
+docker\PYG{+w}{ }compose\PYG{+w}{ }down\PYG{+w}{ }\PYGZhy{}v
+
+\PYG{c+c1}{\PYGZsh{} Reconstruire les images}
+docker\PYG{+w}{ }compose\PYG{+w}{ }build\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}cache
+
+\PYG{c+c1}{\PYGZsh{} Lancer une commande dans un service}
+docker\PYG{+w}{ }compose\PYG{+w}{ }\PYG{n+nb}{exec}\PYG{+w}{ }ml\PYGZhy{}app\PYG{+w}{ }python\PYG{+w}{ }src/train.py
+\end{MintedVerbatim}

@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Initialise a feature repository}
+feast\PYG{+w}{ }init\PYG{+w}{ }feature\PYGZus{}repo
+\PYG{n+nb}{cd}\PYG{+w}{ }feature\PYGZus{}repo
+
+\PYG{c+c1}{\PYGZsh{} Apply feature definitions}
+feast\PYG{+w}{ }apply
+
+\PYG{c+c1}{\PYGZsh{} Materialise features to the online store}
+feast\PYG{+w}{ }materialize\PYG{+w}{ }\PYG{l+m}{2024}\PYGZhy{}01\PYGZhy{}01T00:00:00\PYG{+w}{ }\PYG{l+m}{2025}\PYGZhy{}06\PYGZhy{}01T00:00:00
+
+\PYG{c+c1}{\PYGZsh{} Serve features via REST API}
+feast\PYG{+w}{ }serve
+\end{MintedVerbatim}

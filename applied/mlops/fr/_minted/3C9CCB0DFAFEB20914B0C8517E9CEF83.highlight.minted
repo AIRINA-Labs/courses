@@ -1,0 +1,37 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYGZsh{} Environnements virtuels
+.venv/
+venv/
+\PYGZus{}\PYGZus{}pycache\PYGZus{}\PYGZus{}/
+*.pyc
+
+\PYGZsh{} Donnees volumineuses
+data/raw/
+data/processed/
+*.csv
+*.parquet
+
+\PYGZsh{} Modeles sauvegardes
+models/*.joblib
+models/*.pkl
+*.onnx
+
+\PYGZsh{} Git et IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+
+\PYGZsh{} Notebooks
+*.ipynb
+.ipynb\PYGZus{}checkpoints/
+
+\PYGZsh{} Docker
+Dockerfile
+docker\PYGZhy{}compose.yml
+.dockerignore
+
+\PYGZsh{} Documentation
+*.md
+docs/
+\end{MintedVerbatim}

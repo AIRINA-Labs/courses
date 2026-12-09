@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{first} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}Marie\PYGZdq{}}
+\PYG{n}{last} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}Curie\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} Concatenation}
+\PYG{n}{full\PYGZus{}name} \PYG{o}{=} \PYG{n}{first} \PYG{o}{+} \PYG{l+s+s2}{\PYGZdq{} \PYGZdq{}} \PYG{o}{+} \PYG{n}{last}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{full\PYGZus{}name}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Repetition}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZdq{}} \PYG{o}{*} \PYG{l+m+mi}{30}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Length}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Length: }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{full\PYGZus{}name}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Index access (starts at 0!)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}First letter: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{full\PYGZus{}name}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Last letter: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{full\PYGZus{}name}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Useful methods}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{full\PYGZus{}name}\PYG{o}{.}\PYG{n}{upper}\PYG{p}{())}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{full\PYGZus{}name}\PYG{o}{.}\PYG{n}{lower}\PYG{p}{())}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{full\PYGZus{}name}\PYG{o}{.}\PYG{n}{replace}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Curie\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Sklodowska\PYGZhy{}Curie\PYGZdq{}}\PYG{p}{))}
+\end{MintedVerbatim}

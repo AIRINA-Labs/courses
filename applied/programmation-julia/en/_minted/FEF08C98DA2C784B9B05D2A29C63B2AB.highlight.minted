@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{CSV}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrames}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Downloads}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{CairoMakie}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Statistics}
+
+\PYG{n}{url}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}https://raw.githubusercontent.com/owid/owid\PYGZhy{}datasets/\PYGZdq{}}\PYG{+w}{ }\PYG{o}{*}
+\PYG{+w}{      }\PYG{l+s}{\PYGZdq{}master/datasets/Life}\PYG{l+s+si}{\PYGZpc{}20e}\PYG{l+s}{xpectancy\PYGZpc{}20\PYGZhy{}\PYGZpc{}20OWID/\PYGZdq{}}\PYG{+w}{ }\PYG{o}{*}
+\PYG{+w}{      }\PYG{l+s}{\PYGZdq{}Life}\PYG{l+s+si}{\PYGZpc{}20e}\PYG{l+s}{xpectancy\PYGZpc{}20\PYGZhy{}\PYGZpc{}20OWID.csv\PYGZdq{}}
+\PYG{n}{Downloads}\PYG{o}{.}\PYG{n}{download}\PYG{p}{(}\PYG{n}{url}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}life\PYGZus{}exp.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{df}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{CSV}\PYG{o}{.}\PYG{n}{read}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}life\PYGZus{}exp.csv\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{)}
+
+\PYG{n}{african}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s}{\PYGZdq{}Nigeria\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Ethiopia\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Egypt\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}South Africa\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Kenya\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{l+s}{\PYGZdq{}Tanzania\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Ghana\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Senegal\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Cameroon\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Rwanda\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{l+s}{\PYGZdq{}Morocco\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Tunisia\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Algeria\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Benin\PYGZdq{}}\PYG{p}{,}\PYG{l+s}{\PYGZdq{}Togo\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{df\PYGZus{}africa}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{filter}\PYG{p}{(}\PYG{l+s+ss}{:Entity}\PYG{+w}{ }\PYG{o}{=\PYGZgt{}}\PYG{+w}{ }\PYG{k}{in}\PYG{p}{(}\PYG{n}{african}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{df}\PYG{p}{)}
+\PYG{c}{\PYGZsh{} Your work: clean, join additional sources, analyze, visualize}
+\end{MintedVerbatim}

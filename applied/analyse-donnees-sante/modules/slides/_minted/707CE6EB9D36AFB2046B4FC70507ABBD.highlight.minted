@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.stats.multitest}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{multipletests}
+
+\PYG{c+c1}{\PYGZsh{} Bonferroni: divide alpha by number of tests}
+\PYG{n}{rejected\PYGZus{}bonf}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{multipletests}\PYG{p}{(}
+    \PYG{n}{p\PYGZus{}values}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}bonferroni\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} FDR (Benjamini\PYGZhy{}Hochberg): less conservative}
+\PYG{n}{rejected\PYGZus{}fdr}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{multipletests}\PYG{p}{(}
+    \PYG{n}{p\PYGZus{}values}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}fdr\PYGZus{}bh\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{pivot} \PYG{o}{=} \PYG{n}{tips}\PYG{o}{.}\PYG{n}{pivot\PYGZus{}table}\PYG{p}{(}
+    \PYG{n}{values}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{,} \PYG{n}{index}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}day\PYGZsq{}}\PYG{p}{,} \PYG{n}{columns}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}sex\PYGZsq{}}\PYG{p}{,}
+    \PYG{n}{aggfunc}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}mean\PYGZsq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{pivot}\PYG{p}{)}
+\end{MintedVerbatim}

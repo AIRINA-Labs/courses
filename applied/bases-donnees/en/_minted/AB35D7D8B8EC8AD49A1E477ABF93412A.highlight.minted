@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{first\PYGZus{}name}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{COUNT}\PYG{p}{(}\PYG{o}{*}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{num\PYGZus{}courses}\PYG{p}{,}
+\PYG{+w}{       }\PYG{n}{ROUND}\PYG{p}{(}\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{e}\PYG{p}{.}\PYG{n}{grade}\PYG{p}{),}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{avg\PYGZus{}grade}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{MIN}\PYG{p}{(}\PYG{n}{e}\PYG{p}{.}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{min\PYGZus{}grade}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{MAX}\PYG{p}{(}\PYG{n}{e}\PYG{p}{.}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{max\PYGZus{}grade}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{n}{e}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}
+\PYG{k}{GROUP}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{first\PYGZus{}name}
+\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{avg\PYGZus{}grade}\PYG{+w}{ }\PYG{k}{DESC}\PYG{p}{;}
+\end{MintedVerbatim}

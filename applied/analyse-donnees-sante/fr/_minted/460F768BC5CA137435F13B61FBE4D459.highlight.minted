@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Patients avec HbA1c \PYGZgt{}= 6.5 (seuil diabetique)}
+\PYG{n}{diabetic} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}hba1c\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}=} \PYG{l+m+mf}{6.5}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Pays africains dans Gapminder}
+\PYG{n}{africa} \PYG{o}{=} \PYG{n}{gapminder}\PYG{p}{[}\PYG{n}{gapminder}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}Africa\PYGZdq{}}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Conditions multiples : patientes de plus de 60 ans avec PA elevee}
+\PYG{n}{high\PYGZus{}risk} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{)} \PYG{o}{\PYGZam{}} \PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{60}\PYG{p}{)} \PYG{o}{\PYGZam{}} \PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}=} \PYG{l+m+mi}{140}\PYG{p}{)]}
+\end{MintedVerbatim}

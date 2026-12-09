@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Type \PYGZbs{}alpha then press Tab to get α}
+\PYG{n}{α}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.05}
+\PYG{n}{β}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{α}
+
+\PYG{c}{\PYGZsh{} Type \PYGZbs{}sqrt then Tab to get √}
+\PYG{o}{√}\PYG{l+m+mi}{2}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{o}{√}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} equivalent to sqrt(2)}
+
+\PYG{c}{\PYGZsh{} Greek letters in functions}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{Δ}\PYG{p}{(}\PYG{n}{a}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{b}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{c}\PYG{p}{)}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{b}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{n}{a}\PYG{o}{*}\PYG{n}{c}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Matrix operations with Unicode}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{;}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{p}{]}
+\PYG{n}{x⃗}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{5}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{6}\PYG{p}{]}\PYG{+w}{           }\PYG{c}{\PYGZsh{} \PYGZbs{}vec then Tab after x}
+\PYG{n}{result}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{x⃗}
+\end{MintedVerbatim}

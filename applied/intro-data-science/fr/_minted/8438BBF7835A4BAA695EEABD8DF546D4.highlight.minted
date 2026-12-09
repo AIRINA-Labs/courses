@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Vocabulaire : [\PYGZsq{}chat\PYGZsq{} \PYGZsq{}chien\PYGZsq{} \PYGZsq{}et\PYGZsq{} \PYGZsq{}jouent\PYGZsq{} \PYGZsq{}la\PYGZsq{} \PYGZsq{}le\PYGZsq{} \PYGZsq{}mange\PYGZsq{} \PYGZsq{}poisson\PYGZsq{} \PYGZsq{}viande\PYGZsq{}]
+
+Matrice TF\PYGZhy{}IDF (arrondie) :
+[[0.35 0.   0.   0.   0.   0.55 0.35 0.46 0.  ]
+ [0.   0.35 0.   0.   0.46 0.28 0.35 0.   0.46]
+ [0.31 0.31 0.41 0.41 0.   0.49 0.   0.   0.  ]]
+\end{MintedVerbatim}

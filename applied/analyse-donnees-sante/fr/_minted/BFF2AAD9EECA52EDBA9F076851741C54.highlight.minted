@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+
+\PYG{c+c1}{\PYGZsh{} Creer un petit DataFrame clinique}
+\PYG{n}{data} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}patient\PYGZus{}id\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}P001\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P002\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P003\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P004\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P005\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{45}\PYG{p}{,} \PYG{l+m+mi}{67}\PYG{p}{,} \PYG{l+m+mi}{34}\PYG{p}{,} \PYG{l+m+mi}{52}\PYG{p}{,} \PYG{l+m+mi}{71}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}M\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}M\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}F\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+m+mi}{158}\PYG{p}{,} \PYG{l+m+mi}{112}\PYG{p}{,} \PYG{l+m+mi}{145}\PYG{p}{,} \PYG{l+m+mi}{162}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}hba1c\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mf}{5.4}\PYG{p}{,} \PYG{l+m+mf}{7.8}\PYG{p}{,} \PYG{l+m+mf}{5.1}\PYG{p}{,} \PYG{l+m+mf}{6.3}\PYG{p}{,} \PYG{l+m+mf}{8.2}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}diagnosis\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}None\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}T2DM\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}None\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Pre\PYGZhy{}DM\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}T2DM\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{\PYGZcb{}}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+\PYG{n}{df}
+\end{MintedVerbatim}

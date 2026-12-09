@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Arithmetic expression}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{grade}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{ROUND}\PYG{p}{(}\PYG{n}{grade}\PYG{+w}{ }\PYG{o}{/}\PYG{+w}{ }\PYG{l+m+mi}{100}\PYG{p}{.}\PYG{l+m+mi}{0}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{l+m+mi}{20}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{grade\PYGZus{}20}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{n}{e}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{p}{;}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} String concatenation}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{last\PYGZus{}name}\PYG{+w}{ }\PYG{o}{||}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{} \PYGZsq{}}\PYG{+w}{ }\PYG{o}{||}\PYG{+w}{ }\PYG{n}{first\PYGZus{}name}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{full\PYGZus{}name}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{p}{;}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Conditional expression CASE}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{grade}\PYG{p}{,}
+\PYG{+w}{    }\PYG{k}{CASE}
+\PYG{+w}{        }\PYG{k}{WHEN}\PYG{+w}{ }\PYG{n}{grade}\PYG{+w}{ }\PYG{o}{\PYGZgt{}=}\PYG{+w}{ }\PYG{l+m+mi}{90}\PYG{+w}{ }\PYG{k}{THEN}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}Excellent\PYGZsq{}}
+\PYG{+w}{        }\PYG{k}{WHEN}\PYG{+w}{ }\PYG{n}{grade}\PYG{+w}{ }\PYG{o}{\PYGZgt{}=}\PYG{+w}{ }\PYG{l+m+mi}{80}\PYG{+w}{ }\PYG{k}{THEN}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}Very Good\PYGZsq{}}
+\PYG{+w}{        }\PYG{k}{WHEN}\PYG{+w}{ }\PYG{n}{grade}\PYG{+w}{ }\PYG{o}{\PYGZgt{}=}\PYG{+w}{ }\PYG{l+m+mi}{70}\PYG{+w}{ }\PYG{k}{THEN}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}Good\PYGZsq{}}
+\PYG{+w}{        }\PYG{k}{WHEN}\PYG{+w}{ }\PYG{n}{grade}\PYG{+w}{ }\PYG{o}{\PYGZgt{}=}\PYG{+w}{ }\PYG{l+m+mi}{60}\PYG{+w}{ }\PYG{k}{THEN}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}Satisfactory\PYGZsq{}}
+\PYG{+w}{        }\PYG{k}{ELSE}\PYG{+w}{ }\PYG{l+s+s1}{\PYGZsq{}Failing\PYGZsq{}}
+\PYG{+w}{    }\PYG{k}{END}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{letter\PYGZus{}grade}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{n}{e}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{p}{;}
+\end{MintedVerbatim}

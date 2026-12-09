@@ -1,0 +1,19 @@
+\frametitle{Effect size: Cohen's d}
+$$d = \frac{\bar{x}_1 - \bar{x}_2}{s_{\text{pooled}}}$$
+
+\begin{itemize}
+  \item $|d| < 0.2$: negligible
+  \item $0.2 \leq |d| < 0.5$: small
+  \item $0.5 \leq |d| < 0.8$: medium
+  \item $|d| \geq 0.8$: large
+\end{itemize}
+
+\begin{minted}{python}
+def cohens_d(g1, g2):
+    n1, n2 = len(g1), len(g2)
+    pooled = np.sqrt(((n1-1)*g1.var(ddof=1) +
+                      (n2-1)*g2.var(ddof=1)) / (n1+n2-2))
+    return (g1.mean() - g2.mean()) / pooled
+\end{minted}
+
+\alert{Always report effect size alongside p-values.} Statistical significance $\neq$ clinical significance.

@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Single node, multiple GPUs}
+torchrun\PYG{+w}{ }\PYGZhy{}\PYGZhy{}nproc\PYGZus{}per\PYGZus{}node\PYG{o}{=}\PYG{l+m}{4}\PYG{+w}{ }train\PYGZus{}ddp.py
+
+\PYG{c+c1}{\PYGZsh{} Multi\PYGZhy{}node (2 nodes, 4 GPUs each)}
+\PYG{c+c1}{\PYGZsh{} On node 0:}
+torchrun\PYG{+w}{ }\PYGZhy{}\PYGZhy{}nproc\PYGZus{}per\PYGZus{}node\PYG{o}{=}\PYG{l+m}{4}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}nnodes\PYG{o}{=}\PYG{l+m}{2}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}node\PYGZus{}rank\PYG{o}{=}\PYG{l+m}{0}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYGZhy{}\PYGZhy{}master\PYGZus{}addr\PYG{o}{=}node0\PYG{+w}{ }\PYGZhy{}\PYGZhy{}master\PYGZus{}port\PYG{o}{=}\PYG{l+m}{12355}\PYG{+w}{ }train\PYGZus{}ddp.py
+\PYG{c+c1}{\PYGZsh{} On node 1:}
+torchrun\PYG{+w}{ }\PYGZhy{}\PYGZhy{}nproc\PYGZus{}per\PYGZus{}node\PYG{o}{=}\PYG{l+m}{4}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}nnodes\PYG{o}{=}\PYG{l+m}{2}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}node\PYGZus{}rank\PYG{o}{=}\PYG{l+m}{1}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYGZhy{}\PYGZhy{}master\PYGZus{}addr\PYG{o}{=}node0\PYG{+w}{ }\PYGZhy{}\PYGZhy{}master\PYGZus{}port\PYG{o}{=}\PYG{l+m}{12355}\PYG{+w}{ }train\PYGZus{}ddp.py
+\end{MintedVerbatim}

@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{x} \PYG{o}{=} \PYG{l+m+mi}{10}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{x} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{5}\PYG{p}{)}       \PYG{c+c1}{\PYGZsh{} True}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{x} \PYG{o}{==} \PYG{l+m+mi}{10}\PYG{p}{)}      \PYG{c+c1}{\PYGZsh{} True (equality)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{x} \PYG{o}{!=} \PYG{l+m+mi}{7}\PYG{p}{)}       \PYG{c+c1}{\PYGZsh{} True (not equal)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{x} \PYG{o}{\PYGZgt{}=} \PYG{l+m+mi}{15}\PYG{p}{)}      \PYG{c+c1}{\PYGZsh{} False}
+
+\PYG{c+c1}{\PYGZsh{} Logical operators}
+\PYG{n}{a} \PYG{o}{=} \PYG{k+kc}{True}
+\PYG{n}{b} \PYG{o}{=} \PYG{k+kc}{False}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{a} \PYG{o+ow}{and} \PYG{n}{b}\PYG{p}{)}      \PYG{c+c1}{\PYGZsh{} False}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{a} \PYG{o+ow}{or} \PYG{n}{b}\PYG{p}{)}       \PYG{c+c1}{\PYGZsh{} True}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{o+ow}{not} \PYG{n}{a}\PYG{p}{)}        \PYG{c+c1}{\PYGZsh{} False}
+\end{MintedVerbatim}

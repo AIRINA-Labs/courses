@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{sqlite3}
+
+\PYG{n}{conn} \PYG{o}{=} \PYG{n}{sqlite3}\PYG{o}{.}\PYG{n}{connect}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}universite.db\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{cur} \PYG{o}{=} \PYG{n}{conn}\PYG{o}{.}\PYG{n}{cursor}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Jointure : etudiants et leurs cours}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}
+\PYG{l+s+s1}{    SELECT e.nom, c.intitule, i.note}
+\PYG{l+s+s1}{    FROM Etudiants e}
+\PYG{l+s+s1}{    JOIN Inscriptions i ON e.id\PYGZus{}etudiant = i.id\PYGZus{}etudiant}
+\PYG{l+s+s1}{    JOIN Cours c ON i.id\PYGZus{}cours = c.id\PYGZus{}cours}
+\PYG{l+s+s1}{    WHERE i.note \PYGZgt{} ?}
+\PYG{l+s+s1}{    ORDER BY i.note DESC}
+\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}\PYG{p}{,} \PYG{p}{(}\PYG{l+m+mi}{14}\PYG{p}{,))}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Etudiants avec note \PYGZgt{} 14 :\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{nom}\PYG{p}{,} \PYG{n}{cours}\PYG{p}{,} \PYG{n}{note} \PYG{o+ow}{in} \PYG{n}{cur}\PYG{o}{.}\PYG{n}{fetchall}\PYG{p}{():}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{nom}\PYG{l+s+si}{:}\PYG{l+s+s2}{10}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ | }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{cours}\PYG{l+s+si}{:}\PYG{l+s+s2}{20}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ | }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{note}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Sous\PYGZhy{}requete : etudiants au\PYGZhy{}dessus de la moyenne}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}
+\PYG{l+s+s1}{    SELECT nom, prenom FROM Etudiants}
+\PYG{l+s+s1}{    WHERE id\PYGZus{}etudiant IN (}
+\PYG{l+s+s1}{        SELECT id\PYGZus{}etudiant FROM Inscriptions}
+\PYG{l+s+s1}{        WHERE note \PYGZgt{} (SELECT AVG(note) FROM Inscriptions)}
+\PYG{l+s+s1}{    )}
+\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Au\PYGZhy{}dessus de la moyenne :\PYGZdq{}}\PYG{p}{,} \PYG{n}{cur}\PYG{o}{.}\PYG{n}{fetchall}\PYG{p}{())}
+
+\PYG{n}{conn}\PYG{o}{.}\PYG{n}{close}\PYG{p}{()}
+\end{MintedVerbatim}

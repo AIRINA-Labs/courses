@@ -1,0 +1,267 @@
+% ============================================================
+% JULIA PROGRAMMING
+% Lecture Notes (30 hours) — English version
+% Compilation: xelatex -shell-escape notes.tex (2 passes)
+% ============================================================
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+
+% --- Page layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[julia]{style=colorful}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{juliapurple}{RGB}{149,88,178}
+\definecolor{juliared}{RGB}{203,60,51}
+\definecolor{juliagreen}{RGB}{56,152,38}
+\definecolor{juliablue}{RGB}{64,99,216}
+\definecolor{warnorange}{RGB}{255,140,0}
+\definecolor{perfgreen}{RGB}{0,128,64}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Custom environments ---
+\newtcolorbox{juliatip}{
+  colback=juliapurple!5,colframe=juliapurple!70,
+  title={\faLightbulb\ Julia tip},
+  fonttitle=\bfseries,breakable
+}
+\newtcolorbox{performancetip}{
+  colback=perfgreen!5,colframe=perfgreen!70,
+  title={\faRocket\ Performance tip},
+  fonttitle=\bfseries,breakable
+}
+\newtcolorbox{warningbox}{
+  colback=warnorange!5,colframe=warnorange!70,
+  title={\faExclamationTriangle\ Caution},
+  fonttitle=\bfseries,breakable
+}
+\newtcolorbox{exercise}{
+  colback=gray!5,colframe=gray!50,
+  title={Exercise},
+  fonttitle=\bfseries,breakable
+}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+% --- Icons ---
+\usepackage{fontawesome5}
+
+% --- Theorem environments ---
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}{Example}[chapter]
+
+% ============================================================
+\title{}
+\date{}
+\author{}
+
+% Custom titlepage: Julia three-dot composition with multiple-dispatch arrows
+\newcommand{\juliatitlepage}{%
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  % Off-white base + top-right triangular wedge in Julia purple
+  \fill[white] (current page.south west) rectangle (current page.north east);
+  \fill[juliapurple!12] (current page.north east)
+    -- ([xshift=-10cm]current page.north east)
+    -- ([yshift=-12cm]current page.north east) -- cycle;
+  % Gold vertical hairline
+  \draw[juliablue!40!black, line width=1pt]
+    ([yshift=2.5cm]current page.west) -- ([xshift=4cm,yshift=2.5cm]current page.west);
+  % Three large Julia dots with method-dispatch arrows feeding a central f node
+  \begin{scope}[shift={([yshift=-1cm]current page.center)}]
+    \node[circle, fill=juliared,    minimum size=2.4cm, inner sep=0pt] (dr) at (-3.5, 1.2) {};
+    \node[circle, fill=juliagreen,  minimum size=2.4cm, inner sep=0pt] (dg) at ( 3.5, 1.2) {};
+    \node[circle, fill=juliapurple, minimum size=2.4cm, inner sep=0pt] (dp) at ( 0  ,-1.8) {};
+    \node[font=\small\ttfamily, text=white, anchor=center] at (dr) {::Int};
+    \node[font=\small\ttfamily, text=white, anchor=center] at (dg) {::Float64};
+    \node[font=\small\ttfamily, text=white, anchor=center] at (dp) {::Matrix};
+    % Central dispatcher node
+    \node[draw=juliablue!70!black, line width=0.8pt, fill=white,
+          rounded corners=2pt, font=\ttfamily\small, text=juliablue!50!black,
+          inner sep=4pt] (f) at (0, 0.2) {f(x)};
+    \draw[->, >=Stealth, line width=1pt, juliared!70!black]    (dr) -- (f);
+    \draw[->, >=Stealth, line width=1pt, juliagreen!70!black]  (dg) -- (f);
+    \draw[->, >=Stealth, line width=1pt, juliapurple!70!black] (dp) -- (f);
+  \end{scope}
+  % Title block top-left
+  \node[anchor=north west, text=juliablue!40!black, font=\Huge\bfseries]
+    at ([xshift=1.5cm,yshift=-2.5cm]current page.north west) {Julia Programming};
+  \node[anchor=north west, text=juliapurple!70!black, font=\Large\itshape,
+        text width=12cm]
+    at ([xshift=1.5cm,yshift=-3.8cm]current page.north west)
+    {From Fundamentals to Scientific Computing};
+  \node[anchor=north west, text=juliablue!50!black, font=\normalsize]
+    at ([xshift=1.5cm,yshift=-5.1cm]current page.north west)
+    {A 30-hour practical course};
+  % Author block
+  \node[anchor=south west, text=juliablue!40!black, font=\large\itshape]
+    at ([xshift=1.5cm,yshift=4cm]current page.south west) {Yaé Ulrich Gaba};
+  \node[anchor=south west, text=juliablue!60!black, font=\normalsize]
+    at ([xshift=1.5cm,yshift=3.3cm]current page.south west) {AIRINA Labs};
+  % Neutral tagline (no attributed quote --- avoid paraphrase-in-quotes)
+  \node[anchor=south west, text=juliablue!40!black, font=\small\itshape,
+        text width=11cm, align=left]
+    at ([xshift=1.5cm,yshift=1.8cm]current page.south west)
+    {Multiple dispatch. Just-in-time compilation. Scientific computing by design.\\[0.15em]
+     \normalfont\footnotesize See Bezanson, Edelman, Karpinski \& Shah, \emph{SIAM Review} 59(1), 65--98 (2017).};
+  \node[anchor=south, text=gray!70!black, font=\small]
+    at ([yshift=0.8cm]current page.south) {\today};
+\end{tikzpicture}
+\end{titlepage}}
+
+% ============================================================
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+% --- Title page ---
+\frontmatter
+\juliatitlepage
+
+% --- Table of contents ---
+\tableofcontents
+\newpage
+
+% --- Preface ---
+\chapter*{Preface}
+\addcontentsline{toc}{chapter}{Preface}
+
+Julia is a programming language designed for people who need both high-level expressiveness and high performance. It was created at MIT in 2012 by researchers who wanted ``the speed of C, the dynamism of Ruby, the mathematical notation of Matlab, and the generality of Python.'' A decade later, Julia has become a serious tool for scientific computing, machine learning, and data science.
+
+This course is for anyone who already knows basic programming concepts in some language --- Python, R, Matlab, C --- and wants to learn Julia. You do not need to be an expert programmer. You need to be comfortable with the idea of variables, loops, functions, and arrays.
+
+We cover Julia from the ground up: types, multiple dispatch, arrays, data wrangling, visualization, performance tuning, differential equations, optimization, and machine learning. Every chapter uses real datasets and real Julia code that you can run in Pluto notebooks or the Julia REPL.
+
+\paragraph{What this course is not.} This is not a computer science theory course. It is not a numerical analysis textbook (though we do numerical computing). It is a \emph{practical programming course} for scientists, engineers, and data practitioners who want to use Julia effectively.
+
+\paragraph{Prerequisites.} Basic programming experience in any language. Familiarity with linear algebra and calculus is helpful for Chapters 8--10 but not required for Chapters 1--7.
+
+\paragraph{Software.} Julia 1.10 or later, VS Code with the Julia extension, and Pluto.jl for reactive notebooks. All packages are free and open source.
+
+\vfill
+\noindent Yaé Ulrich Gaba\\
+Cotonou, 2026
+
+% ============================================================
+\mainmatter
+
+\include{chapters/ch01_getting_started}
+\include{chapters/ch02_types_control}
+\include{chapters/ch03_functions_dispatch}
+\include{chapters/ch04_arrays_linalg}
+\include{chapters/ch05_dataframes}
+\include{chapters/ch06_visualization}
+\include{chapters/ch07_performance}
+\include{chapters/ch08_scientific}
+\include{chapters/ch09_ml_julia}
+\include{chapters/ch10_capstone}
+
+% ============================================================
+\backmatter
+
+\chapter*{Appendix A: Julia installation guide}
+\addcontentsline{toc}{chapter}{Appendix A: Julia installation guide}
+
+\section*{Option 1: juliaup (recommended)}
+Install the Julia version manager:
+\begin{minted}{bash}
+# Windows (PowerShell)
+winget install julia -s msstore
+
+# macOS / Linux
+curl -fsSL https://install.julialang.org | sh
+\end{minted}
+
+Then install Julia 1.10:
+\begin{minted}{bash}
+juliaup add 1.10
+juliaup default 1.10
+\end{minted}
+
+\section*{Option 2: Direct download}
+Download from \url{https://julialang.org/downloads/}. Install with default settings.
+
+\section*{VS Code setup}
+Install VS Code from \url{https://code.visualstudio.com}. In the Extensions panel, search for ``Julia'' and install the official Julia extension by julialang.
+
+\section*{Required packages}
+Open the Julia REPL and run:
+\begin{minted}{julia}
+using Pkg
+Pkg.add([
+    "Pluto", "DataFrames", "CSV", "Plots", "CairoMakie",
+    "AlgebraOfGraphics", "BenchmarkTools", "DifferentialEquations",
+    "Optimization", "OptimizationOptimJL", "ModelingToolkit",
+    "MLJ", "Flux", "MLDatasets", "RDatasets", "IJulia"
+])
+\end{minted}
+
+\chapter*{Appendix B: Key Julia resources}
+\addcontentsline{toc}{chapter}{Appendix B: Key Julia resources}
+
+\begin{longtable}{p{4cm}p{8cm}p{3cm}}
+\toprule
+\textbf{Resource} & \textbf{Description} & \textbf{URL} \\
+\midrule
+Official docs & Julia language documentation & \url{docs.julialang.org} \\
+Julia Discourse & Community forum for questions & \url{discourse.julialang.org} \\
+JuliaHub & Package registry and search & \url{juliahub.com} \\
+Pluto.jl & Reactive notebooks for Julia & \url{github.com/fonsp/Pluto.jl} \\
+SciML & Scientific ML ecosystem & \url{sciml.ai} \\
+MLJ.jl & Machine learning framework & \url{alan-turing-institute.github.io/MLJ.jl} \\
+Flux.jl & Deep learning library & \url{fluxml.ai} \\
+Julia Academy & Free online courses & \url{juliaacademy.com} \\
+\bottomrule
+\end{longtable}
+
+\begin{thebibliography}{9}
+\bibitem{bezanson-julia2017} \textsc{Bezanson}, J., Edelman, A., Karpinski, S. \& Shah, V.B. (2017). ``Julia: A Fresh Approach to Numerical Computing,'' \emph{SIAM Review}, 59(1):65--98.
+\bibitem{lauwens-downey2019} \textsc{Lauwens}, B. \& Downey, A.B. (2019). \emph{Think Julia: How to Think Like a Computer Scientist}, O'Reilly.
+\bibitem{kwong-ds2020} \textsc{Kwong}, T. (2020). \emph{Hands-On Design Patterns and Best Practices with Julia}, Packt.
+\bibitem{sengupta-storopoli2022} \textsc{Storopoli}, J., Huijzer, R. \& Alonso, L. (2022). \emph{Julia Data Science}. \url{https://juliadatascience.io}.
+\bibitem{rackauckas-sciml2020} \textsc{Rackauckas}, C. \& Nie, Q. (2017). ``DifferentialEquations.jl -- A Performant and Feature-Rich Ecosystem for Solving Differential Equations in Julia,'' \emph{Journal of Open Research Software}, 5(1):15.
+\end{thebibliography}
+
+\printindex
+
+\end{document}

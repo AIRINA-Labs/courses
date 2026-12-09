@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.seasonal}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{seasonal\PYGZus{}decompose}
+
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{seasonal\PYGZus{}decompose}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}cases\PYGZdq{}}\PYG{p}{],} \PYG{n}{model}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}additive\PYGZdq{}}\PYG{p}{,} \PYG{n}{period}\PYG{o}{=}\PYG{l+m+mi}{30}\PYG{p}{)}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{12}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{),} \PYG{n}{sharex}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{result}\PYG{o}{.}\PYG{n}{observed}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{ax}\PYG{o}{=}\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{title}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Observed\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{result}\PYG{o}{.}\PYG{n}{trend}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{ax}\PYG{o}{=}\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{title}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Trend\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{result}\PYG{o}{.}\PYG{n}{seasonal}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{ax}\PYG{o}{=}\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{],} \PYG{n}{title}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Seasonal\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{result}\PYG{o}{.}\PYG{n}{resid}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{ax}\PYG{o}{=}\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{3}\PYG{p}{],} \PYG{n}{title}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Residual\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

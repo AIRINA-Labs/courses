@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Standardize glucose to mmol/L}
+\PYG{c+c1}{\PYGZsh{} Assume values \PYGZgt{} 30 are in mg/dL (glucose in mmol/L is rarely \PYGZgt{} 30)}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{standardize\PYGZus{}glucose}\PYG{p}{(}\PYG{n}{value}\PYG{p}{,} \PYG{n}{unit}\PYG{o}{=}\PYG{k+kc}{None}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Convert glucose to mmol/L. Infer unit if not provided.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{if} \PYG{n}{unit} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}mg/dL\PYGZdq{}} \PYG{o+ow}{or} \PYG{p}{(}\PYG{n}{unit} \PYG{o+ow}{is} \PYG{k+kc}{None} \PYG{o+ow}{and} \PYG{n}{value} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{30}\PYG{p}{):}
+        \PYG{k}{return} \PYG{n}{value} \PYG{o}{/} \PYG{l+m+mf}{18.018}
+    \PYG{k}{return} \PYG{n}{value}  \PYG{c+c1}{\PYGZsh{} already in mmol/L}
+
+\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}glucose\PYGZus{}mmol\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}glucose\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{apply}\PYG{p}{(}
+    \PYG{k}{lambda} \PYG{n}{x}\PYG{p}{:} \PYG{n}{standardize\PYGZus{}glucose}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+\PYG{p}{)}
+\end{MintedVerbatim}

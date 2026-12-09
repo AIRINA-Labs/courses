@@ -1,0 +1,142 @@
+\contentsline {chapter}{Preface}{ix}{chapter*.2}%
+\contentsline {paragraph}{Historical context.}{ix}{section*.3}%
+\contentsline {paragraph}{Goals of this course.}{ix}{section*.4}%
+\contentsline {paragraph}{Prerequisites.}{ix}{section*.5}%
+\contentsline {paragraph}{Conventions.}{x}{section*.6}%
+\contentsline {chapter}{Notation}{xi}{chapter*.7}%
+\contentsline {chapter}{\numberline {1}Topological Spaces --- Definitions and Axioms}{1}{chapter.1}%
+\contentsline {section}{Motivation: from metric spaces to topological spaces}{1}{section*.8}%
+\contentsline {section}{\numberline {1.1}Definition of a topological space}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}First examples}{2}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Comparing topologies}{3}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Neighborhoods}{4}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Why finite intersections? A counterexample}{5}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Worked examples}{5}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Exercises}{6}{section.1.7}%
+\contentsline {section}{Chapter summary}{7}{section*.9}%
+\contentsline {chapter}{\numberline {2}Open Sets, Closed Sets, Interior, Closure, Boundary}{9}{chapter.2}%
+\contentsline {section}{Motivation: beyond $\varepsilon $-balls}{9}{section*.10}%
+\contentsline {section}{\numberline {2.1}Closed sets}{9}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Interior of a set}{10}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Closure of a set}{10}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Boundary}{11}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Derived set, limit points, isolated points}{12}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Dense sets, nowhere dense sets, and meager sets}{13}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Kuratowski closure axioms}{13}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Kuratowski's 14-set theorem}{14}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Interior, closure, and boundary in $\mathbb {R}^2$: visualizations}{15}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Counterexamples and subtleties}{16}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Worked examples}{17}{section.2.11}%
+\contentsline {section}{\numberline {2.12}Exercises}{18}{section.2.12}%
+\contentsline {section}{Chapter summary}{19}{section*.11}%
+\contentsline {chapter}{\numberline {3}Bases, Sub-bases, and Generated Topologies}{21}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Bases for a topology}{21}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Sub-bases and generated topologies}{22}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Countability and separability axioms}{23}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Standard examples of bases}{24}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Visualizing base elements}{24}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Counterexample: the Sorgenfrey line}{24}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Worked examples}{25}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercises}{25}{section.3.8}%
+\contentsline {section}{Chapter summary}{26}{section*.12}%
+\contentsline {chapter}{\numberline {4}Continuity, Homeomorphisms, and Topological Invariants}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Continuous maps}{27}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Homeomorphisms and topological invariants}{28}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Open, closed, and continuous maps}{28}{section.4.3}%
+\contentsline {section}{\numberline {4.4}A compact-to-Hausdorff theorem}{29}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Topological embeddings}{29}{section.4.5}%
+\contentsline {section}{\numberline {4.6}The pasting lemma}{30}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Key examples and constructions}{30}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Visualizations}{31}{section.4.8}%
+\contentsline {paragraph}{Homeomorphism between $(0,1)$ and $\mathbb {R}$.}{31}{section*.13}%
+\contentsline {paragraph}{Open, closed, and continuous maps.}{31}{section*.14}%
+\contentsline {section}{\numberline {4.9}Counterexample: a continuous bijection that is not a homeomorphism}{31}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Invariance of domain}{31}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Worked examples}{32}{section.4.11}%
+\contentsline {section}{\numberline {4.12}Exercises}{32}{section.4.12}%
+\contentsline {section}{Chapter summary}{33}{section*.15}%
+\contentsline {chapter}{\numberline {5}Separation Axioms}{35}{chapter.5}%
+\contentsline {section}{\numberline {5.1}The $T_0$ Axiom (Kolmogorov Spaces)}{35}{section.5.1}%
+\contentsline {section}{\numberline {5.2}The $T_1$ Axiom}{35}{section.5.2}%
+\contentsline {section}{\numberline {5.3}The $T_2$ Axiom (Hausdorff Spaces)}{36}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Regular Spaces and the $T_3$ Axiom}{36}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Normal Spaces and the $T_4$ Axiom}{37}{section.5.5}%
+\contentsline {section}{\numberline {5.6}The Hierarchy of Separation Axioms}{37}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Compact Hausdorff Spaces Are Normal}{38}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Every Metric Space Is Normal}{38}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Hierarchy Diagram}{38}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Counterexamples}{39}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Worked Examples}{39}{section.5.11}%
+\contentsline {section}{\numberline {5.12}Exercises}{40}{section.5.12}%
+\contentsline {section}{\numberline {5.13}Chapter Summary}{40}{section.5.13}%
+\contentsline {chapter}{\numberline {6}Compactness and Tychonoff's Theorem}{41}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Definition and First Properties}{41}{section.6.1}%
+\contentsline {section}{\numberline {6.2}The Finite Intersection Property}{41}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Fundamental Theorems on Compactness}{42}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Compactness in $\mathbb {R}^n$}{42}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Sequential and Limit Point Compactness}{43}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Alexander's Sub-base Theorem}{44}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Tychonoff's Theorem}{45}{section.6.7}%
+\contentsline {section}{\numberline {6.8}The Alexandroff One-Point Compactification}{45}{section.6.8}%
+\contentsline {section}{\numberline {6.9}The Stone--\v {C}ech Compactification}{46}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Visualisation: Open Covers}{47}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Counterexamples}{47}{section.6.11}%
+\contentsline {section}{\numberline {6.12}Worked Examples}{47}{section.6.12}%
+\contentsline {section}{\numberline {6.13}Exercises}{48}{section.6.13}%
+\contentsline {section}{\numberline {6.14}Chapter Summary}{49}{section.6.14}%
+\contentsline {chapter}{\numberline {7}Connectedness and Path-Connectedness}{51}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Connected Spaces}{51}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Fundamental Theorems on Connectedness}{52}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Path-Connectedness}{53}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Counterexample: The Topologist's Sine Curve}{53}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Local Connectedness and Local Path-Connectedness}{54}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Totally Disconnected Spaces}{55}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Product of Connected Spaces}{55}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Illustrations}{56}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Worked Examples}{56}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Exercises}{56}{section.7.10}%
+\contentsline {chapter}{\numberline {8}Product Spaces and Quotient Topology}{59}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Finite Products}{59}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Infinite Products: Product vs.\ Box Topology}{59}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Universal Property and Projections}{60}{section.8.3}%
+\contentsline {section}{\numberline {8.4}The Tube Lemma}{60}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Products and Separation}{61}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Quotient Topology}{61}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Quotient Examples with Identification Diagrams}{62}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Disjoint Union (Coproduct) Topology}{63}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Box Topology Pathologies}{64}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Worked Examples}{65}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Exercises}{65}{section.8.11}%
+\contentsline {chapter}{\numberline {9}Urysohn's Lemma and the Tietze Extension Theorem}{67}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Completely Regular Spaces}{67}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Urysohn's Lemma}{68}{section.9.2}%
+\contentsline {section}{\numberline {9.3}The Tietze Extension Theorem}{69}{section.9.3}%
+\contentsline {section}{\numberline {9.4}The Urysohn Metrization Theorem}{71}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Applications: Partitions of Unity}{71}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Counterexample: The Sorgenfrey Plane}{72}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Worked Examples}{72}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercises}{73}{section.9.8}%
+\contentsline {chapter}{\numberline {10}A Preview of Algebraic Topology}{75}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Homotopy}{75}{section.10.1}%
+\contentsline {section}{\numberline {10.2}The Fundamental Group}{76}{section.10.2}%
+\contentsline {section}{\numberline {10.3}The Fundamental Group of the Circle}{77}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Covering Spaces}{77}{section.10.4}%
+\contentsline {section}{\numberline {10.5}The Brouwer Fixed Point Theorem}{78}{section.10.5}%
+\contentsline {section}{\numberline {10.6}The Borsuk--Ulam Theorem}{79}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Higher Invariants: A Brief Glimpse}{79}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Historical Notes}{79}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Exercises}{80}{section.10.9}%
+\contentsline {chapter}{\numberline {A}Catalogue of Counterexamples}{83}{appendix.A}%
+\contentsline {section}{\numberline {A.1}The Sorgenfrey Line}{83}{section.A.1}%
+\contentsline {section}{\numberline {A.2}The Sorgenfrey Plane}{84}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Cofinite Topology on an Infinite Set}{84}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Cocountable Topology on an Uncountable Set}{85}{section.A.4}%
+\contentsline {section}{\numberline {A.5}The Sierpi\'{n}ski Space}{85}{section.A.5}%
+\contentsline {section}{\numberline {A.6}The Cantor Set}{86}{section.A.6}%
+\contentsline {section}{\numberline {A.7}The Topologist's Sine Curve}{86}{section.A.7}%
+\contentsline {section}{\numberline {A.8}The Long Line}{87}{section.A.8}%
+\contentsline {section}{\numberline {A.9}The Double Origin Line (Bug-Eyed Line)}{87}{section.A.9}%
+\contentsline {section}{\numberline {A.10}The Particular Point Topology}{88}{section.A.10}%
+\contentsline {section}{\numberline {A.11}Fort Space}{88}{section.A.11}%
+\contentsline {section}{\numberline {A.12}The Moore Plane (Niemytzki Plane)}{89}{section.A.12}%
+\contentsline {section}{\numberline {A.13}The Tychonoff Plank}{89}{section.A.13}%

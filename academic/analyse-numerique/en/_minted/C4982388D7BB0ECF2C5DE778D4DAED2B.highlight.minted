@@ -1,0 +1,40 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{numpy.polynomial.legendre}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{leggauss}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{gauss\PYGZus{}legendre}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{n}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}n\PYGZhy{}point Gauss\PYGZhy{}Legendre quadrature on [a, b].\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{nodes}\PYG{p}{,} \PYG{n}{weights} \PYG{o}{=} \PYG{n}{leggauss}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} Transform from [\PYGZhy{}1, 1] to [a, b]}
+    \PYG{n}{t} \PYG{o}{=} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{p}{(}\PYG{n}{b} \PYG{o}{\PYGZhy{}} \PYG{n}{a}\PYG{p}{)} \PYG{o}{*} \PYG{n}{nodes} \PYG{o}{+} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{p}{(}\PYG{n}{a} \PYG{o}{+} \PYG{n}{b}\PYG{p}{)}
+    \PYG{k}{return} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{p}{(}\PYG{n}{b} \PYG{o}{\PYGZhy{}} \PYG{n}{a}\PYG{p}{)} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{weights} \PYG{o}{*} \PYG{n}{f}\PYG{p}{(}\PYG{n}{t}\PYG{p}{))}
+
+\PYG{c+c1}{\PYGZsh{} Test: integral of exp(\PYGZhy{}x\PYGZca{}2) from 0 to 1}
+\PYG{n}{f} \PYG{o}{=} \PYG{k}{lambda} \PYG{n}{x}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{n}{x}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n}{I\PYGZus{}exact} \PYG{o}{=} \PYG{l+m+mf}{0.746824132812427}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}n\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}4}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Approximation\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}18}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Error\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}14}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZdq{}} \PYG{o}{*} \PYG{l+m+mi}{40}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{n} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{15}\PYG{p}{,} \PYG{l+m+mi}{20}\PYG{p}{]:}
+    \PYG{n}{approx} \PYG{o}{=} \PYG{n}{gauss\PYGZus{}legendre}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+    \PYG{n}{err} \PYG{o}{=} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{I\PYGZus{}exact} \PYG{o}{\PYGZhy{}} \PYG{n}{approx}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n}\PYG{l+s+si}{:}\PYG{l+s+s2}{4d}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{approx}\PYG{l+s+si}{:}\PYG{l+s+s2}{18.15f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{err}\PYG{l+s+si}{:}\PYG{l+s+s2}{14.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Composite Gauss\PYGZhy{}Legendre}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{composite\PYGZus{}gauss}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{n\PYGZus{}nodes}\PYG{p}{,} \PYG{n}{n\PYGZus{}panels}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Composite Gauss\PYGZhy{}Legendre quadrature.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{h} \PYG{o}{=} \PYG{p}{(}\PYG{n}{b} \PYG{o}{\PYGZhy{}} \PYG{n}{a}\PYG{p}{)} \PYG{o}{/} \PYG{n}{n\PYGZus{}panels}
+    \PYG{n}{result} \PYG{o}{=} \PYG{l+m+mf}{0.0}
+    \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n\PYGZus{}panels}\PYG{p}{):}
+        \PYG{n}{ak} \PYG{o}{=} \PYG{n}{a} \PYG{o}{+} \PYG{n}{k} \PYG{o}{*} \PYG{n}{h}
+        \PYG{n}{bk} \PYG{o}{=} \PYG{n}{ak} \PYG{o}{+} \PYG{n}{h}
+        \PYG{n}{result} \PYG{o}{+=} \PYG{n}{gauss\PYGZus{}legendre}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{n}{ak}\PYG{p}{,} \PYG{n}{bk}\PYG{p}{,} \PYG{n}{n\PYGZus{}nodes}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{result}
+
+\PYG{c+c1}{\PYGZsh{} Compare convergence}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Composite Gauss\PYGZhy{}Legendre (3\PYGZhy{}point per panel):\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{m} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{16}\PYG{p}{]:}
+    \PYG{n}{approx} \PYG{o}{=} \PYG{n}{composite\PYGZus{}gauss}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{m}\PYG{p}{)}
+    \PYG{n}{err} \PYG{o}{=} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{I\PYGZus{}exact} \PYG{o}{\PYGZhy{}} \PYG{n}{approx}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  panels = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{m}\PYG{l+s+si}{:}\PYG{l+s+s2}{3d}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, error = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{err}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

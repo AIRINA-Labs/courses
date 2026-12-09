@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Commandes}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}commande}\PYG{+w}{ }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nom\PYGZus{}client}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{adresse\PYGZus{}client}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{telephone\PYGZus{}client}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{produit}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{prix}\PYG{+w}{ }\PYG{n+nb}{REAL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{quantite}\PYG{+w}{ }\PYG{n+nb}{INTEGER}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nom\PYGZus{}fournisseur}\PYG{+w}{ }\PYG{n+nb}{TEXT}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{adresse\PYGZus{}fournisseur}\PYG{+w}{ }\PYG{n+nb}{TEXT}
+\PYG{p}{);}
+\end{MintedVerbatim}

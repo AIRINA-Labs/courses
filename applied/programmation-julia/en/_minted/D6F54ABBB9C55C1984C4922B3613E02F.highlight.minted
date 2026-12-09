@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DifferentialEquations}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Plots}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Statistics}
+
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{sir\PYGZus{}drift!}\PYG{p}{(}\PYG{n}{du}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{u}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{p}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{t}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{S}\PYG{p}{,}\PYG{n}{I}\PYG{p}{,}\PYG{n}{R}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{u}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{β}\PYG{p}{,}\PYG{n}{γ}\PYG{p}{,}\PYG{n}{σ}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{p}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{N}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{S}\PYG{o}{+}\PYG{n}{I}\PYG{o}{+}\PYG{n}{R}
+\PYG{+w}{    }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{n}{β}\PYG{o}{*}\PYG{n}{S}\PYG{o}{*}\PYG{n}{I}\PYG{o}{/}\PYG{n}{N}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{β}\PYG{o}{*}\PYG{n}{S}\PYG{o}{*}\PYG{n}{I}\PYG{o}{/}\PYG{n}{N}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{γ}\PYG{o}{*}\PYG{n}{I}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{3}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{γ}\PYG{o}{*}\PYG{n}{I}
+\PYG{k}{end}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{sir\PYGZus{}noise!}\PYG{p}{(}\PYG{n}{du}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{u}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{p}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{t}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{S}\PYG{p}{,}\PYG{n}{I}\PYG{p}{,}\PYG{n}{R}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{u}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{β}\PYG{p}{,}\PYG{n}{γ}\PYG{p}{,}\PYG{n}{σ}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{p}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{N}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{S}\PYG{o}{+}\PYG{n}{I}\PYG{o}{+}\PYG{n}{R}
+\PYG{+w}{    }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{n}{σ}\PYG{o}{*}\PYG{n}{S}\PYG{o}{*}\PYG{n}{I}\PYG{o}{/}\PYG{n}{N}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{σ}\PYG{o}{*}\PYG{n}{S}\PYG{o}{*}\PYG{n}{I}\PYG{o}{/}\PYG{n}{N}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{du}\PYG{p}{[}\PYG{l+m+mi}{3}\PYG{p}{]}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.0}
+\PYG{k}{end}
+
+\PYG{n}{prob}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{SDEProblem}\PYG{p}{(}\PYG{n}{sir\PYGZus{}drift!}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{sir\PYGZus{}noise!}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{0.99}\PYG{p}{,}\PYG{l+m+mf}{0.01}\PYG{p}{,}\PYG{l+m+mf}{0.0}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{0.0}\PYG{p}{,}\PYG{l+m+mf}{200.0}\PYG{p}{),}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{0.3}\PYG{p}{,}\PYG{l+m+mf}{0.1}\PYG{p}{,}\PYG{l+m+mf}{0.05}\PYG{p}{))}
+\PYG{n}{ensemble\PYGZus{}sol}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{EnsembleProblem}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{EM}\PYG{p}{();}\PYG{+w}{ }\PYG{n}{dt}\PYG{o}{=}\PYG{l+m+mf}{0.1}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{trajectories}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{)}
+\PYG{c}{\PYGZsh{} Your work: plot confidence bands, analyze peak distribution}
+\end{MintedVerbatim}

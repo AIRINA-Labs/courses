@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+capstone\PYGZus{}project/
+    data/
+        raw/          \PYGZsh{} original downloaded files
+        cleaned/      \PYGZsh{} processed data
+    notebooks/
+        01\PYGZus{}exploration.ipynb
+        02\PYGZus{}analysis.ipynb
+    figures/
+    report.pdf
+\end{MintedVerbatim}

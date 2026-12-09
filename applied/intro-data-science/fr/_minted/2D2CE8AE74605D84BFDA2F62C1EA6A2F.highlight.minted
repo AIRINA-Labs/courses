@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.seasonal}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{seasonal\PYGZus{}decompose}
+
+\PYG{c+c1}{\PYGZsh{} D\PYGZbs{}\PYGZsq{}ecomposition additive}
+\PYG{n}{decomposition} \PYG{o}{=} \PYG{n}{seasonal\PYGZus{}decompose}\PYG{p}{(}\PYG{n}{ts}\PYG{p}{,} \PYG{n}{model}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}additive\PYGZsq{}}\PYG{p}{,} \PYG{n}{period}\PYG{o}{=}\PYG{l+m+mi}{12}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Composante tendance (12 premi\PYGZbs{}`eres valeurs) :\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{decomposition}\PYG{o}{.}\PYG{n}{trend}\PYG{o}{.}\PYG{n}{dropna}\PYG{p}{()}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{6}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Composante saisonni\PYGZbs{}`ere (12 premi\PYGZbs{}`eres valeurs) :\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{decomposition}\PYG{o}{.}\PYG{n}{seasonal}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{12}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}
+\end{MintedVerbatim}

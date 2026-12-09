@@ -1,0 +1,798 @@
+\indexentry{catégorie|hyperpage}{9}
+\indexentry{transformation naturelle|hyperpage}{9}
+\indexentry{Grothendieck|hyperpage}{9}
+\indexentry{catégorie!opposée|hyperpage}{11}
+\indexentry{catégorie!définition|hyperpage}{13}
+\indexentry{objet|hyperpage}{13}
+\indexentry{morphisme|hyperpage}{13}
+\indexentry{composition|hyperpage}{13}
+\indexentry{morphisme!identité|hyperpage}{13}
+\indexentry{associativité|hyperpage}{13}
+\indexentry{source|hyperpage}{14}
+\indexentry{but|hyperpage}{14}
+\indexentry{catégorie!concrète|hyperpage}{14}
+\indexentry{Set@$\Set$|hyperpage}{14}
+\indexentry{Grp@$\Grp$|hyperpage}{14}
+\indexentry{Ab@$\Ab$|hyperpage}{14}
+\indexentry{Ring@$\Ring$|hyperpage}{14}
+\indexentry{Top@$\Top$|hyperpage}{14}
+\indexentry{Vect@$\Vect_\K$|hyperpage}{14}
+\indexentry{Mod@$R$-$\Mod$|hyperpage}{14}
+\indexentry{catégorie!ensemble ordonné|hyperpage}{14}
+\indexentry{ensemble ordonné|hyperpage}{14}
+\indexentry{catégorie!monoïde|hyperpage}{15}
+\indexentry{monoïde|hyperpage}{15}
+\indexentry{catégorie!groupe|hyperpage}{15}
+\indexentry{catégorie!petite|hyperpage}{15}
+\indexentry{catégorie!localement petite|hyperpage}{15}
+\indexentry{monomorphisme|hyperpage}{15}
+\indexentry{morphisme!mono|hyperpage}{15}
+\indexentry{épimorphisme|hyperpage}{16}
+\indexentry{morphisme!épi|hyperpage}{16}
+\indexentry{isomorphisme|hyperpage}{16}
+\indexentry{morphisme!iso|hyperpage}{16}
+\indexentry{$\cong$|hyperpage}{16}
+\indexentry{inverse!unicité|hyperpage}{17}
+\indexentry{objet!initial|hyperpage}{17}
+\indexentry{objet!terminal|hyperpage}{17}
+\indexentry{objet!nul|hyperpage}{17}
+\indexentry{objet!initial!exemples|hyperpage}{17}
+\indexentry{objet!terminal!exemples|hyperpage}{17}
+\indexentry{foncteur!covariant|hyperpage}{18}
+\indexentry{foncteur!définition|hyperpage}{18}
+\indexentry{foncteur!contravariant|hyperpage}{18}
+\indexentry{foncteur!exemples|hyperpage}{18}
+\indexentry{foncteur!d'oubli|hyperpage}{18}
+\indexentry{foncteur!libre|hyperpage}{18}
+\indexentry{abélianisation|hyperpage}{18}
+\indexentry{foncteur!dual|hyperpage}{18}
+\indexentry{foncteur!$\pi_1$|hyperpage}{18}
+\indexentry{foncteur!identité|hyperpage}{18}
+\indexentry{foncteur!constant|hyperpage}{18}
+\indexentry{foncteur!préserve les isomorphismes|hyperpage}{19}
+\indexentry{foncteur!fidèle|hyperpage}{19}
+\indexentry{foncteur!plein|hyperpage}{19}
+\indexentry{foncteur!pleinement fidèle|hyperpage}{19}
+\indexentry{foncteur!essentiellement surjectif|hyperpage}{19}
+\indexentry{foncteur!composition|hyperpage}{20}
+\indexentry{transformation naturelle!définition|hyperpage}{20}
+\indexentry{composante|hyperpage}{20}
+\indexentry{isomorphisme naturel|hyperpage}{20}
+\indexentry{transformation naturelle!isomorphisme|hyperpage}{20}
+\indexentry{double dual|hyperpage}{20}
+\indexentry{déterminant|hyperpage}{21}
+\indexentry{abélianisation!transformation naturelle|hyperpage}{21}
+\indexentry{composition!verticale|hyperpage}{21}
+\indexentry{composition!horizontale|hyperpage}{22}
+\indexentry{loi d'échange|hyperpage}{22}
+\indexentry{catégorie!de foncteurs|hyperpage}{22}
+\indexentry{$[\mathcal{C},\mathcal{D}]$|hyperpage}{22}
+\indexentry{préfaisceau|hyperpage}{23}
+\indexentry{catégorie!des flèches|hyperpage}{23}
+\indexentry{section|hyperpage}{23}
+\indexentry{rétraction|hyperpage}{23}
+\indexentry{foncteur!puissance|hyperpage}{24}
+\indexentry{centre d'un groupe|hyperpage}{24}
+\indexentry{catégorie!de tranches|hyperpage}{24}
+\indexentry{transformation naturelle!endomorphismes de l'identité|hyperpage}{24}
+\indexentry{foncteur!nerf|hyperpage}{24}
+\indexentry{nerf|hyperpage}{24}
+\indexentry{catégorie!opposée|hyperpage}{25}
+\indexentry{$\mathcal{C}^{\op}$|hyperpage}{25}
+\indexentry{dualité!principe de|hyperpage}{26}
+\indexentry{dualité!exemples|hyperpage}{27}
+\indexentry{foncteur!contravariant!et catégorie opposée|hyperpage}{27}
+\indexentry{dualité!de Pontryagin|hyperpage}{28}
+\indexentry{Pontryagin|hyperpage}{28}
+\indexentry{dualité!de Stone|hyperpage}{28}
+\indexentry{Stone|hyperpage}{28}
+\indexentry{foncteur!Hom!covariant|hyperpage}{29}
+\indexentry{Hom@$\Hom$|hyperpage}{29}
+\indexentry{foncteur!Hom!contravariant|hyperpage}{29}
+\indexentry{foncteur!Hom!bifoncteur|hyperpage}{29}
+\indexentry{bifoncteur|hyperpage}{29}
+\indexentry{monomorphisme!caractérisation par Hom|hyperpage}{30}
+\indexentry{épimorphisme!caractérisation par Hom|hyperpage}{30}
+\indexentry{transformation naturelle!entre foncteurs Hom|hyperpage}{30}
+\indexentry{foncteur!pleinement fidèle!et isomorphismes|hyperpage}{31}
+\indexentry{monomorphisme!dans $\Top$|hyperpage}{31}
+\indexentry{dualité!de Gelfand|hyperpage}{31}
+\indexentry{Hom interne|hyperpage}{32}
+\indexentry{Yoneda!plongement|hyperpage}{32}
+\indexentry{plongement de Yoneda|hyperpage}{32}
+\indexentry{limite|(hyperpage}{33}
+\indexentry{colimite|(hyperpage}{33}
+\indexentry{diagramme|hyperpage}{34}
+\indexentry{catégorie d'indices|hyperpage}{34}
+\indexentry{foncteur!diagramme|hyperpage}{34}
+\indexentry{catégorie discrète|hyperpage}{34}
+\indexentry{paire parallèle|hyperpage}{34}
+\indexentry{span|hyperpage}{34}
+\indexentry{cospan|hyperpage}{34}
+\indexentry{diagramme!comme foncteur|hyperpage}{34}
+\indexentry{cône|hyperpage}{34}
+\indexentry{cône!sommet|hyperpage}{34}
+\indexentry{cône!jambe|hyperpage}{34}
+\indexentry{cône!morphisme|hyperpage}{35}
+\indexentry{cône!catégorie des cônes|hyperpage}{35}
+\indexentry{cocône|hyperpage}{35}
+\indexentry{cocône!sommet|hyperpage}{35}
+\indexentry{cocône!jambe|hyperpage}{35}
+\indexentry{foncteur constant|hyperpage}{35}
+\indexentry{transformation naturelle!et cônes|hyperpage}{35}
+\indexentry{limite!définition|hyperpage}{36}
+\indexentry{cône universel|hyperpage}{36}
+\indexentry{limite!propriété universelle|hyperpage}{36}
+\indexentry{projection canonique|hyperpage}{36}
+\indexentry{limite!unicité|hyperpage}{36}
+\indexentry{colimite!définition|hyperpage}{36}
+\indexentry{cocône universel|hyperpage}{36}
+\indexentry{injection canonique|hyperpage}{37}
+\indexentry{dualité!limite-colimite|hyperpage}{37}
+\indexentry{produit|hyperpage}{37}
+\indexentry{produit!projection|hyperpage}{37}
+\indexentry{coproduit|hyperpage}{37}
+\indexentry{coproduit!injection|hyperpage}{37}
+\indexentry{produit!dans $\Set$|hyperpage}{37}
+\indexentry{coproduit!dans $\Set$|hyperpage}{37}
+\indexentry{produit!dans $\Grp$|hyperpage}{37}
+\indexentry{coproduit!dans $\Grp$|hyperpage}{37}
+\indexentry{égaliseur|hyperpage}{38}
+\indexentry{coégaliseur|hyperpage}{38}
+\indexentry{égaliseur!dans $\Set$|hyperpage}{38}
+\indexentry{coégaliseur!dans $\Set$|hyperpage}{38}
+\indexentry{noyau!catégorique|hyperpage}{38}
+\indexentry{objet nul|hyperpage}{38}
+\indexentry{conoyau|hyperpage}{39}
+\indexentry{noyau!dans $\Ab$|hyperpage}{39}
+\indexentry{noyau!dans $\Mod$|hyperpage}{39}
+\indexentry{produit fibré|hyperpage}{39}
+\indexentry{pullback|hyperxindexformat{\see{produit fibré}}}{39}
+\indexentry{carré cartésien|hyperpage}{39}
+\indexentry{somme amalgamée|hyperpage}{39}
+\indexentry{pushout|hyperxindexformat{\see{somme amalgamée}}}{39}
+\indexentry{produit fibré!dans $\Set$|hyperpage}{39}
+\indexentry{somme amalgamée!dans $\Set$|hyperpage}{39}
+\indexentry{produit fibré!dans $\Top$|hyperpage}{39}
+\indexentry{produit fibré!via produit et égaliseur|hyperpage}{40}
+\indexentry{limite!théorème d'existence|hyperpage}{40}
+\indexentry{catégorie finiment complète|hyperpage}{40}
+\indexentry{finiment complète|hyperpage}{40}
+\indexentry{catégorie finiment cocomplète|hyperpage}{41}
+\indexentry{foncteur!qui préserve les limites|hyperpage}{41}
+\indexentry{foncteur continu|hyperpage}{41}
+\indexentry{continu|hyperpage}{41}
+\indexentry{Hom!préserve les limites|hyperpage}{41}
+\indexentry{foncteur représentable!préserve les limites|hyperpage}{41}
+\indexentry{Hom!contravariant et colimites|hyperpage}{42}
+\indexentry{catégorie filtrante|hyperpage}{42}
+\indexentry{filtrant|hyperpage}{42}
+\indexentry{colimite!filtrante|hyperpage}{42}
+\indexentry{limite!cofiltrante|hyperpage}{42}
+\indexentry{système inductif|hyperpage}{43}
+\indexentry{colimite!filtrante dans $\Set$|hyperpage}{43}
+\indexentry{monomorphisme!et produit fibré|hyperpage}{43}
+\indexentry{égaliseur!est un monomorphisme|hyperpage}{43}
+\indexentry{produit!dans $\Cat$|hyperpage}{43}
+\indexentry{limite!dans une catégorie de foncteurs|hyperpage}{43}
+\indexentry{catégorie complète|hyperpage}{44}
+\indexentry{colimite!filtrante!exactitude|hyperpage}{44}
+\indexentry{somme amalgamée!dans $\Grp$|hyperpage}{44}
+\indexentry{limite|)hyperpage}{44}
+\indexentry{colimite|)hyperpage}{44}
+\indexentry{Kan, Daniel|hyperpage}{45}
+\indexentry{adjonction|(hyperpage}{45}
+\indexentry{adjonction!définition|hyperpage}{46}
+\indexentry{adjoint à gauche|hyperpage}{46}
+\indexentry{adjoint à droite|hyperpage}{46}
+\indexentry{$F\dashv G$|hyperpage}{46}
+\indexentry{transposée|hyperpage}{46}
+\indexentry{morphisme adjoint|hyperpage}{46}
+\indexentry{unité!d'une adjonction|hyperpage}{46}
+\indexentry{counité!d'une adjonction|hyperpage}{46}
+\indexentry{$\eta$ (unité)|hyperpage}{46}
+\indexentry{$\varepsilon$ (counité)|hyperpage}{46}
+\indexentry{transposée!via unité et counité|hyperpage}{47}
+\indexentry{identités triangulaires|hyperpage}{47}
+\indexentry{identités zigzag|hyperxindexformat{\see{identités triangulaires}}}{47}
+\indexentry{adjonction!équivalence des définitions|hyperpage}{48}
+\indexentry{adjonction!libre-oubli|hyperpage}{49}
+\indexentry{foncteur libre|hyperpage}{49}
+\indexentry{foncteur d'oubli|hyperpage}{49}
+\indexentry{adjonction!produit-hom|hyperpage}{49}
+\indexentry{catégorie cartésienne fermée|hyperpage}{49}
+\indexentry{exponentiation|hyperpage}{49}
+\indexentry{curryfication|hyperpage}{49}
+\indexentry{adjonction!$f^*\dashv f_*$|hyperpage}{49}
+\indexentry{image directe|hyperpage}{49}
+\indexentry{image réciproque|hyperpage}{49}
+\indexentry{adjonction!$\Sigma\dashv\Omega$|hyperpage}{49}
+\indexentry{suspension|hyperpage}{49}
+\indexentry{espace de lacets|hyperpage}{49}
+\indexentry{adjonction!diagonal-produit|hyperpage}{50}
+\indexentry{foncteur diagonal|hyperpage}{50}
+\indexentry{adjonction!extension-restriction des scalaires|hyperpage}{50}
+\indexentry{extension des scalaires|hyperpage}{50}
+\indexentry{adjoint à droite!préserve les limites|hyperpage}{50}
+\indexentry{RAPL|hyperpage}{50}
+\indexentry{adjoint à gauche!préserve les colimites|hyperpage}{51}
+\indexentry{LAPC|hyperpage}{51}
+\indexentry{adjonction!et Hom|hyperpage}{51}
+\indexentry{condition d'ensemble de solutions|hyperpage}{51}
+\indexentry{solution set condition|hyperpage}{51}
+\indexentry{théorème de Freyd|hyperpage}{52}
+\indexentry{GAFT|hyperpage}{52}
+\indexentry{théorème de l'adjoint|hyperpage}{52}
+\indexentry{catégorie comma|hyperpage}{52}
+\indexentry{SAFT|hyperpage}{53}
+\indexentry{théorème de l'adjoint spécial|hyperpage}{53}
+\indexentry{famille cogénératrice|hyperpage}{53}
+\indexentry{complétion!de groupe abélien|hyperpage}{53}
+\indexentry{théorème de Stone-Čech|hyperpage}{53}
+\indexentry{adjonction!et catégorie comma|hyperpage}{53}
+\indexentry{catégorie comma|hyperpage}{53}
+\indexentry{adjonction!et foncteur pleinement fidèle|hyperpage}{54}
+\indexentry{foncteur pleinement fidèle!et adjonction|hyperpage}{54}
+\indexentry{adjonction!unicité|hyperpage}{54}
+\indexentry{adjonction!composition|hyperpage}{54}
+\indexentry{monade|hyperpage}{54}
+\indexentry{adjonction!groupe abélien libre|hyperpage}{55}
+\indexentry{adjonction!tenseur-hom|hyperpage}{55}
+\indexentry{adjoint à gauche!préserve les épimorphismes|hyperpage}{55}
+\indexentry{équivalence de catégories!et adjonction|hyperpage}{55}
+\indexentry{sous-catégorie réflexive|hyperpage}{55}
+\indexentry{théorème de Freyd!application|hyperpage}{55}
+\indexentry{extension de Kan!à gauche|hyperpage}{55}
+\indexentry{monade!axiomes|hyperpage}{56}
+\indexentry{correspondance de Galois|hyperpage}{56}
+\indexentry{adjonction!de Galois|hyperpage}{56}
+\indexentry{adjonction|)hyperpage}{56}
+\indexentry{Yoneda, lemme de|(hyperpage}{57}
+\indexentry{préfaisceau|(hyperpage}{58}
+\indexentry{foncteur représentable|(hyperpage}{58}
+\indexentry{préfaisceau!définition|hyperpage}{58}
+\indexentry{catégorie!des préfaisceaux|hyperpage}{58}
+\indexentry{$\widehat{\mathcal{C}}$|hyperpage}{58}
+\indexentry{PSh@$\mathrm{PSh}(\mathcal{C})$|hyperpage}{58}
+\indexentry{préfaisceau!questions de taille|hyperpage}{58}
+\indexentry{foncteur Hom@foncteur $\Hom$!covariant|hyperpage}{58}
+\indexentry{h@$h^A$|hyperpage}{58}
+\indexentry{foncteur Hom@foncteur $\Hom$!contravariant|hyperpage}{58}
+\indexentry{h@$h_A$|hyperpage}{58}
+\indexentry{foncteur Hom@foncteur $\Hom$!exemples|hyperpage}{59}
+\indexentry{foncteur oubli|hyperpage}{59}
+\indexentry{foncteur!des chemins|hyperpage}{59}
+\indexentry{foncteur dual|hyperpage}{59}
+\indexentry{foncteur Hom@foncteur $\Hom$!bifuncteur|hyperpage}{59}
+\indexentry{bifuncteur|hyperpage}{59}
+\indexentry{foncteur Hom@foncteur $\Hom$!fonctorialité|hyperpage}{59}
+\indexentry{plongement de Yoneda!covariant|hyperpage}{60}
+\indexentry{Yoneda!plongement|hyperpage}{60}
+\indexentry{plongement de Yoneda!contravariant|hyperpage}{60}
+\indexentry{plongement de Yoneda!notations|hyperpage}{60}
+\indexentry{plongement de Yoneda!bonne définition|hyperpage}{60}
+\indexentry{Yoneda, lemme de!énoncé|hyperpage}{61}
+\indexentry{transformation naturelle!et lemme de Yoneda|hyperpage}{61}
+\indexentry{Yoneda, lemme de!preuve|hyperpage}{61}
+\indexentry{Yoneda, lemme de!version covariante|hyperpage}{63}
+\indexentry{plongement de Yoneda!pleinement fidèle|hyperpage}{64}
+\indexentry{foncteur!pleinement fidèle|hyperpage}{64}
+\indexentry{Yoneda, lemme de!conséquence isomorphisme|hyperpage}{64}
+\indexentry{isomorphisme!et foncteurs représentables|hyperpage}{64}
+\indexentry{Yoneda, lemme de!et éléments|hyperpage}{65}
+\indexentry{Yoneda, lemme de!interprétation philosophique|hyperpage}{65}
+\indexentry{foncteur représentable!définition|hyperpage}{65}
+\indexentry{objet représentant|hyperpage}{65}
+\indexentry{élément universel|hyperpage}{65}
+\indexentry{foncteur représentable!exemples|hyperpage}{65}
+\indexentry{foncteur oubli!des groupes|hyperpage}{65}
+\indexentry{foncteur!ensemble de puissance|hyperpage}{65}
+\indexentry{produit!comme foncteur représentable|hyperpage}{65}
+\indexentry{Grassmannienne|hyperpage}{65}
+\indexentry{foncteur représentable!unicité du représentant|hyperpage}{66}
+\indexentry{catégorie des éléments|hyperpage}{66}
+\indexentry{$\int_{\mathcal{C}} F$|hyperpage}{66}
+\indexentry{catégorie des éléments!foncteur projection|hyperpage}{66}
+\indexentry{préfaisceau!comme colimite de représentables|hyperpage}{66}
+\indexentry{colimite!de représentables|hyperpage}{66}
+\indexentry{Yoneda!densité|hyperpage}{67}
+\indexentry{théorème de densité|hyperpage}{67}
+\indexentry{Yoneda, lemme de!exercice|hyperpage}{67}
+\indexentry{G-ensemble@$G$-ensemble|hyperpage}{67}
+\indexentry{préordre!et préfaisceaux|hyperpage}{67}
+\indexentry{foncteur représentable!et limites|hyperpage}{68}
+\indexentry{catégorie des éléments!et catégorie comma|hyperpage}{68}
+\indexentry{Yoneda, lemme de!co-Yoneda|hyperpage}{68}
+\indexentry{co-Yoneda, lemme de|hyperpage}{68}
+\indexentry{coend|hyperpage}{68}
+\indexentry{préfaisceau!complétude|hyperpage}{68}
+\indexentry{extension de Kan!et Yoneda|hyperpage}{68}
+\indexentry{Yoneda, lemme de|)hyperpage}{68}
+\indexentry{préfaisceau|)hyperpage}{68}
+\indexentry{foncteur représentable|)hyperpage}{68}
+\indexentry{monade|(hyperpage}{69}
+\indexentry{monade!définition|hyperpage}{70}
+\indexentry{endofoncteur|hyperpage}{70}
+\indexentry{multiplication!d'une monade|hyperpage}{70}
+\indexentry{unité!d'une monade|hyperpage}{70}
+\indexentry{monade!associativité|hyperpage}{70}
+\indexentry{monade!axiomes d'unité|hyperpage}{70}
+\indexentry{monade!comme monoïde|hyperpage}{70}
+\indexentry{monoïde!dans une catégorie monoïdale|hyperpage}{70}
+\indexentry{monade!notation|hyperpage}{70}
+\indexentry{monade!morphisme de monades|hyperpage}{70}
+\indexentry{adjonction!et monade|hyperpage}{71}
+\indexentry{monade!issue d'une adjonction|hyperpage}{71}
+\indexentry{monade!exemples|hyperpage}{71}
+\indexentry{monade!libre!groupes|hyperpage}{71}
+\indexentry{monade!libre!modules|hyperpage}{71}
+\indexentry{monade!ensemble de puissance|hyperpage}{72}
+\indexentry{monade!en informatique|hyperpage}{72}
+\indexentry{comonade|hyperpage}{72}
+\indexentry{comonade!co-unité|hyperpage}{72}
+\indexentry{comonade!comultiplication|hyperpage}{72}
+\indexentry{Eilenberg--Moore|(hyperpage}{72}
+\indexentry{T-algèbre@$T$-algèbre!définition|hyperpage}{72}
+\indexentry{algèbre!d'une monade|hyperpage}{72}
+\indexentry{application de structure|hyperpage}{72}
+\indexentry{T-algèbre@$T$-algèbre!axiome d'unité|hyperpage}{72}
+\indexentry{T-algèbre@$T$-algèbre!axiome d'associativité|hyperpage}{73}
+\indexentry{T-algèbre@$T$-algèbre!morphisme|hyperpage}{73}
+\indexentry{catégorie!d'Eilenberg--Moore|hyperpage}{73}
+\indexentry{Eilenberg--Moore!catégorie|hyperpage}{73}
+\indexentry{$\mathcal{C}^T$|hyperpage}{73}
+\indexentry{T-algèbre@$T$-algèbre!exemples|hyperpage}{73}
+\indexentry{monade!libre!algèbres|hyperpage}{73}
+\indexentry{treillis complet|hyperpage}{73}
+\indexentry{T-algèbre@$T$-algèbre!libre|hyperpage}{73}
+\indexentry{adjonction!d'Eilenberg--Moore|hyperpage}{73}
+\indexentry{Eilenberg--Moore!adjonction|hyperpage}{73}
+\indexentry{Kleisli!catégorie de|hyperpage}{74}
+\indexentry{catégorie!de Kleisli|hyperpage}{74}
+\indexentry{$\mathcal{C}_T$|hyperpage}{74}
+\indexentry{Kleisli!bonne définition|hyperpage}{75}
+\indexentry{Kleisli!adjonction|hyperpage}{75}
+\indexentry{adjonction!de Kleisli|hyperpage}{75}
+\indexentry{Kleisli!propriété universelle|hyperpage}{75}
+\indexentry{Eilenberg--Moore!propriété universelle|hyperpage}{75}
+\indexentry{Beck, théorème de|(hyperpage}{76}
+\indexentry{paire coégalisatrice scindée|hyperpage}{76}
+\indexentry{coégalisateur!scindé|hyperpage}{76}
+\indexentry{coégalisateur!absolu|hyperpage}{76}
+\indexentry{paire coégalisatrice scindée!est coégalisateur|hyperpage}{76}
+\indexentry{foncteur!de comparaison|hyperpage}{77}
+\indexentry{comparaison, foncteur de|hyperpage}{77}
+\indexentry{foncteur!de comparaison!bonne définition|hyperpage}{77}
+\indexentry{foncteur!monadique|hyperpage}{77}
+\indexentry{monadique, foncteur|hyperpage}{77}
+\indexentry{paire coégalisatrice!$G$-scindée|hyperpage}{77}
+\indexentry{Beck, théorème de!énoncé|hyperpage}{77}
+\indexentry{monadicité, théorème de|hyperpage}{77}
+\indexentry{foncteur!qui reflète les isomorphismes|hyperpage}{77}
+\indexentry{Beck, théorème de!preuve|hyperpage}{78}
+\indexentry{Beck, théorème de!version stricte|hyperpage}{79}
+\indexentry{coégalisateur!réflexif|hyperpage}{79}
+\indexentry{Beck, théorème de|)hyperpage}{79}
+\indexentry{catégorie!algébrique|hyperpage}{79}
+\indexentry{Grp@$\Grp$!monadicité|hyperpage}{79}
+\indexentry{Ab@$\Ab$!monadicité|hyperpage}{79}
+\indexentry{Ring@$\mathsf{Ring}$!monadicité|hyperpage}{79}
+\indexentry{catégorie!non monadique|hyperpage}{80}
+\indexentry{espace de Hausdorff compact|hyperpage}{80}
+\indexentry{Manes, théorème de|hyperpage}{80}
+\indexentry{monade!ultrafiltres|hyperpage}{80}
+\indexentry{catégorie!monadique!propriétés|hyperpage}{80}
+\indexentry{Beck, théorème de!critère simplifié|hyperpage}{80}
+\indexentry{monadicité!critère simplifié|hyperpage}{80}
+\indexentry{coégalisateur!réflexif|hyperpage}{81}
+\indexentry{monade!idempotente|hyperpage}{81}
+\indexentry{Kleisli!en informatique|hyperpage}{81}
+\indexentry{monade!de distribution|hyperpage}{81}
+\indexentry{adjonction!et monade|hyperpage}{82}
+\indexentry{T-algèbre@$T$-algèbre!libre!colimites|hyperpage}{82}
+\indexentry{Top@$\Top$!non monadicité|hyperpage}{82}
+\indexentry{loi distributive|hyperpage}{82}
+\indexentry{monade!de codensité|hyperpage}{82}
+\indexentry{Eilenberg--Moore|)hyperpage}{83}
+\indexentry{monade|)hyperpage}{83}
+\indexentry{catégorie!abélienne|(hyperpage}{85}
+\indexentry{Grothendieck, Alexander|hyperpage}{85}
+\indexentry{Tôhoku (article)|hyperpage}{85}
+\indexentry{suite exacte|(hyperpage}{85}
+\indexentry{catégorie!pré-additive|hyperpage}{86}
+\indexentry{enrichissement!sur $\Ab$|hyperpage}{86}
+\indexentry{Ab-catégorie@$\Ab$-catégorie|hyperpage}{86}
+\indexentry{groupe abélien|hyperpage}{86}
+\indexentry{bilinéarité de la composition|hyperpage}{86}
+\indexentry{catégorie!des modules|hyperpage}{86}
+\indexentry{R-Mod@$R\text{-}\Mod$|hyperpage}{86}
+\indexentry{Ab@$\Ab$|hyperpage}{86}
+\indexentry{Set@$\Set$|hyperpage}{86}
+\indexentry{morphisme nul|hyperpage}{86}
+\indexentry{foncteur!additif|hyperpage}{86}
+\indexentry{objet nul|hyperpage}{87}
+\indexentry{objet initial|hyperpage}{87}
+\indexentry{objet terminal|hyperpage}{87}
+\indexentry{biproduit|hyperpage}{87}
+\indexentry{somme directe!catégorique|hyperpage}{87}
+\indexentry{biproduit|hyperxindexformat{\textbf}}{87}
+\indexentry{biproduit!produit et coproduit|hyperpage}{87}
+\indexentry{catégorie!additive|hyperpage}{87}
+\indexentry{catégorie!des espaces vectoriels|hyperpage}{88}
+\indexentry{Vect@$\mathsf{Vect}_k$|hyperpage}{88}
+\indexentry{matrice de morphismes|hyperpage}{88}
+\indexentry{noyau!catégorique|hyperpage}{88}
+\indexentry{conoyau|hyperpage}{88}
+\indexentry{noyau|hyperxindexformat{\textbf}}{88}
+\indexentry{égalisateur|hyperpage}{88}
+\indexentry{conoyau|hyperxindexformat{\textbf}}{88}
+\indexentry{coégalisateur|hyperpage}{88}
+\indexentry{image!catégorique|hyperpage}{89}
+\indexentry{coimage|hyperpage}{89}
+\indexentry{catégorie!abélienne|hyperxindexformat{\textbf}}{89}
+\indexentry{axiomes de Grothendieck|hyperpage}{89}
+\indexentry{monomorphisme!dans une catégorie abélienne|hyperpage}{89}
+\indexentry{épimorphisme!dans une catégorie abélienne|hyperpage}{89}
+\indexentry{théorème d'isomorphisme!premier|hyperpage}{89}
+\indexentry{théorème!de Freyd--Mitchell|hyperpage}{89}
+\indexentry{Freyd, Peter|hyperpage}{89}
+\indexentry{Mitchell, Barry|hyperpage}{89}
+\indexentry{chasse au diagramme|hyperpage}{89}
+\indexentry{théorème!de Freyd--Mitchell|hyperpage}{90}
+\indexentry{chasse au diagramme|hyperxindexformat{\textbf}}{90}
+\indexentry{R-Mod@$R\text{-}\Mod$!catégorie abélienne|hyperpage}{90}
+\indexentry{Ab@$\Ab$!catégorie abélienne|hyperpage}{90}
+\indexentry{faisceau!de modules|hyperpage}{90}
+\indexentry{catégorie!des faisceaux|hyperpage}{90}
+\indexentry{espace annelé|hyperpage}{90}
+\indexentry{noyau!de faisceaux|hyperpage}{90}
+\indexentry{conoyau!de faisceaux|hyperpage}{90}
+\indexentry{catégorie!de foncteurs!abélienne|hyperpage}{90}
+\indexentry{Fun@$\Fun(\mathcal{C}, \Ab)$|hyperpage}{90}
+\indexentry{point par point|hyperpage}{90}
+\indexentry{Grp@$\Grp$!pas abélienne|hyperpage}{90}
+\indexentry{suite exacte!en un point|hyperpage}{91}
+\indexentry{sous-objet|hyperpage}{91}
+\indexentry{suite exacte!courte|hyperpage}{91}
+\indexentry{SES|hyperxindexformat{\see{suite exacte courte}}}{91}
+\indexentry{suite exacte!courte!exemples|hyperpage}{91}
+\indexentry{suite exacte!scindée|hyperpage}{91}
+\indexentry{suite exacte!scindée|hyperxindexformat{\textbf}}{91}
+\indexentry{section|hyperpage}{92}
+\indexentry{rétraction|hyperpage}{92}
+\indexentry{foncteur!exact|hyperpage}{92}
+\indexentry{foncteur!exact à gauche|hyperpage}{92}
+\indexentry{foncteur!exact à droite|hyperpage}{92}
+\indexentry{foncteur!exact à gauche|hyperxindexformat{\textbf}}{92}
+\indexentry{foncteur!exact à droite|hyperxindexformat{\textbf}}{92}
+\indexentry{foncteur!exact|hyperxindexformat{\textbf}}{92}
+\indexentry{Hom@$\Hom$!exactitude à gauche|hyperpage}{92}
+\indexentry{produit tensoriel!exactitude à droite|hyperpage}{93}
+\indexentry{Tor@$\operatorname{Tor}$|hyperpage}{93}
+\indexentry{lemme!du serpent|hyperxindexformat{\textbf}}{93}
+\indexentry{morphisme connectant|hyperpage}{93}
+\indexentry{morphisme connectant|hyperxindexformat{\textbf}}{93}
+\indexentry{théorème!de Freyd--Mitchell|hyperpage}{93}
+\indexentry{lemme!du serpent!construction|hyperpage}{93}
+\indexentry{lemme!des cinq|hyperxindexformat{\textbf}}{95}
+\indexentry{five lemma|hyperxindexformat{\see{lemme des cinq}}}{95}
+\indexentry{lemme!des cinq!court|hyperpage}{96}
+\indexentry{objet projectif|hyperxindexformat{\textbf}}{96}
+\indexentry{objet injectif|hyperxindexformat{\textbf}}{96}
+\indexentry{module libre!est projectif|hyperpage}{97}
+\indexentry{objet projectif!modules libres|hyperpage}{97}
+\indexentry{critère de Baer|hyperxindexformat{\textbf}}{97}
+\indexentry{Baer, Reinhold|hyperpage}{97}
+\indexentry{assez d'injectifs|hyperxindexformat{\textbf}}{97}
+\indexentry{assez de projectifs|hyperxindexformat{\textbf}}{97}
+\indexentry{R-Mod@$R\text{-}\Mod$!assez d'injectifs|hyperpage}{97}
+\indexentry{R-Mod@$R\text{-}\Mod$!assez de projectifs|hyperpage}{97}
+\indexentry{groupe abélien!divisible|hyperpage}{98}
+\indexentry{résolution!projective|hyperxindexformat{\textbf}}{98}
+\indexentry{résolution!injective|hyperxindexformat{\textbf}}{98}
+\indexentry{résolution!existence|hyperpage}{98}
+\indexentry{lemme!de comparaison|hyperxindexformat{\textbf}}{98}
+\indexentry{homotopie de chaînes|hyperpage}{99}
+\indexentry{foncteur!additif!préserve l'objet nul|hyperpage}{99}
+\indexentry{monomorphisme!dans une catégorie abélienne|hyperpage}{99}
+\indexentry{lemme!du serpent!détails|hyperpage}{99}
+\indexentry{lemme!du fer à cheval|hyperpage}{99}
+\indexentry{suite exacte!courte!scindée!caractérisation projective|hyperpage}{100}
+\indexentry{groupe abélien!divisible|hyperpage}{100}
+\indexentry{objet injectif!groupes abéliens divisibles|hyperpage}{100}
+\indexentry{divisible|hyperpage}{100}
+\indexentry{lemme!des neuf|hyperpage}{100}
+\indexentry{axiome AB5|hyperpage}{101}
+\indexentry{catégorie!de Grothendieck|hyperpage}{101}
+\indexentry{AB5|hyperpage}{101}
+\indexentry{suite exacte|)hyperpage}{101}
+\indexentry{catégorie!abélienne|)hyperpage}{101}
+\indexentry{catégorie!dérivée|(hyperpage}{103}
+\indexentry{Grothendieck, Alexander|hyperpage}{103}
+\indexentry{Verdier, Jean-Louis|hyperpage}{103}
+\indexentry{localisation!de catégories|hyperpage}{103}
+\indexentry{catégorie!triangulée|hyperpage}{103}
+\indexentry{complexe de chaînes|(hyperpage}{103}
+\indexentry{complexe de chaînes|hyperxindexformat{\textbf}}{104}
+\indexentry{différentielle|hyperpage}{104}
+\indexentry{différentielle|hyperxindexformat{\textbf}}{104}
+\indexentry{morphisme!de complexes|hyperxindexformat{\textbf}}{104}
+\indexentry{Ch(A)@$\mathsf{Ch}(\mathcal{A})$|hyperpage}{104}
+\indexentry{Ch+@$\mathsf{Ch}^+(\mathcal{A})$|hyperpage}{104}
+\indexentry{Ch-@$\mathsf{Ch}^-(\mathcal{A})$|hyperpage}{104}
+\indexentry{Chb@$\mathsf{Ch}^b(\mathcal{A})$|hyperpage}{104}
+\indexentry{cohomologie!d'un complexe|hyperxindexformat{\textbf}}{104}
+\indexentry{cocycle|hyperpage}{104}
+\indexentry{cobord|hyperpage}{104}
+\indexentry{cohomologie|hyperxindexformat{\textbf}}{104}
+\indexentry{cocycle|hyperxindexformat{\textbf}}{104}
+\indexentry{cobord|hyperxindexformat{\textbf}}{104}
+\indexentry{cohomologie!foncteur|hyperpage}{104}
+\indexentry{Ch(A)@$\mathsf{Ch}(\mathcal{A})$!catégorie abélienne|hyperpage}{105}
+\indexentry{homotopie de chaînes|hyperxindexformat{\textbf}}{105}
+\indexentry{homotope|hyperpage}{105}
+\indexentry{homotopie de chaînes!relation d'équivalence|hyperpage}{105}
+\indexentry{homotopie de chaînes!et cohomologie|hyperpage}{106}
+\indexentry{catégorie!homotopique|hyperxindexformat{\textbf}}{106}
+\indexentry{K(A)@$K(\mathcal{A})$|hyperpage}{106}
+\indexentry{K+@$K^+(\mathcal{A})$|hyperpage}{106}
+\indexentry{K-@$K^-(\mathcal{A})$|hyperpage}{106}
+\indexentry{Kb@$K^b(\mathcal{A})$|hyperpage}{106}
+\indexentry{équivalence d'homotopie|hyperxindexformat{\textbf}}{106}
+\indexentry{quasi-isomorphisme|hyperxindexformat{\textbf}}{106}
+\indexentry{équivalence d'homotopie!est un quasi-isomorphisme|hyperpage}{106}
+\indexentry{quasi-isomorphisme!qui n'est pas une équivalence d'homotopie|hyperpage}{106}
+\indexentry{localisation!de catégories|hyperxindexformat{\textbf}}{107}
+\indexentry{Gabriel, Pierre|hyperpage}{107}
+\indexentry{Zisman, Michel|hyperpage}{107}
+\indexentry{localisation!existence|hyperpage}{107}
+\indexentry{fraction!formelle|hyperpage}{107}
+\indexentry{système multiplicatif|hyperpage}{107}
+\indexentry{système multiplicatif|hyperxindexformat{\textbf}}{107}
+\indexentry{conditions d'Ore|hyperpage}{107}
+\indexentry{quasi-isomorphisme!système multiplicatif|hyperpage}{107}
+\indexentry{cône!de mapping|hyperpage}{108}
+\indexentry{catégorie!dérivée|hyperxindexformat{\textbf}}{108}
+\indexentry{D(A)@$D(\mathcal{A})$|hyperpage}{108}
+\indexentry{D+@$D^+(\mathcal{A})$|hyperpage}{108}
+\indexentry{D-@$D^-(\mathcal{A})$|hyperpage}{108}
+\indexentry{Db@$D^b(\mathcal{A})$|hyperpage}{108}
+\indexentry{catégorie!dérivée!morphismes|hyperpage}{108}
+\indexentry{toit|hyperpage}{108}
+\indexentry{toit|hyperxindexformat{\textbf}}{108}
+\indexentry{catégorie!dérivée!et résolutions injectives|hyperpage}{108}
+\indexentry{foncteur!de décalage|hyperxindexformat{\textbf}}{109}
+\indexentry{décalage|hyperpage}{109}
+\indexentry{translation|hyperpage}{109}
+\indexentry{cône!de mapping|hyperxindexformat{\textbf}}{109}
+\indexentry{mapping cone|hyperxindexformat{\see{cône de mapping}}}{109}
+\indexentry{cône!de mapping!suite exacte|hyperpage}{109}
+\indexentry{triangle!distingué|hyperpage}{109}
+\indexentry{catégorie!triangulée|hyperxindexformat{\textbf}}{110}
+\indexentry{axiomes TR|hyperpage}{110}
+\indexentry{foncteur!de translation|hyperpage}{110}
+\indexentry{triangle!distingué|hyperxindexformat{\textbf}}{110}
+\indexentry{TR1|hyperpage}{110}
+\indexentry{TR2|hyperpage}{110}
+\indexentry{TR3|hyperpage}{110}
+\indexentry{TR4|hyperpage}{110}
+\indexentry{axiome!de l'octaèdre|hyperpage}{111}
+\indexentry{K(A)@$K(\mathcal{A})$!structure triangulée|hyperpage}{111}
+\indexentry{catégorie!homotopique!triangulée|hyperpage}{111}
+\indexentry{D(A)@$D(\mathcal{A})$!structure triangulée|hyperpage}{112}
+\indexentry{foncteur!dérivé à droite|hyperxindexformat{\textbf}}{112}
+\indexentry{RF@$RF$|hyperpage}{112}
+\indexentry{foncteur!dérivé à gauche|hyperxindexformat{\textbf}}{112}
+\indexentry{LF@$LF$|hyperpage}{112}
+\indexentry{foncteur!dérivé!classique|hyperpage}{112}
+\indexentry{Ext@$\operatorname{Ext}$|hyperxindexformat{\textbf}}{112}
+\indexentry{Tor@$\operatorname{Tor}$|hyperxindexformat{\textbf}}{112}
+\indexentry{groupe d'extension|hyperpage}{112}
+\indexentry{groupe de torsion!Tor|hyperpage}{113}
+\indexentry{Ext@$\operatorname{Ext}$!balancé|hyperpage}{113}
+\indexentry{Tor@$\operatorname{Tor}$!balancé|hyperpage}{113}
+\indexentry{Ext@$\operatorname{Ext}$!en degré zéro|hyperpage}{113}
+\indexentry{Tor@$\operatorname{Tor}$!en degré zéro|hyperpage}{113}
+\indexentry{suite exacte!longue|hyperxindexformat{\textbf}}{113}
+\indexentry{morphisme connectant!suite exacte longue|hyperpage}{113}
+\indexentry{foncteur!dérivé!suite exacte longue|hyperpage}{114}
+\indexentry{Ext@$\operatorname{Ext}$!suite exacte longue|hyperpage}{114}
+\indexentry{cône!de mapping!de l'identité|hyperpage}{115}
+\indexentry{quasi-isomorphisme!et cône|hyperpage}{115}
+\indexentry{Ext@$\operatorname{Ext}$!groupes cycliques|hyperpage}{115}
+\indexentry{Tor@$\operatorname{Tor}$!groupes cycliques|hyperpage}{115}
+\indexentry{Ext@$\operatorname{Ext}$!interprétation par extensions|hyperpage}{115}
+\indexentry{extension!de modules|hyperpage}{115}
+\indexentry{catégorie!triangulée!pas abélienne|hyperpage}{115}
+\indexentry{D(Ab)@$D(\Ab)$|hyperpage}{115}
+\indexentry{catégorie!dérivée!de $\Ab$|hyperpage}{115}
+\indexentry{lemme!du fer à cheval!et foncteurs dérivés|hyperpage}{115}
+\indexentry{dimension homologique|hyperpage}{116}
+\indexentry{dimension projective|hyperpage}{116}
+\indexentry{dimension projective|hyperxindexformat{\textbf}}{116}
+\indexentry{dimension!globale|hyperpage}{116}
+\indexentry{triangle!distingué!rotation|hyperpage}{116}
+\indexentry{foncteur!dérivé!et adjonction|hyperpage}{116}
+\indexentry{complexe de chaînes|)hyperpage}{116}
+\indexentry{catégorie!dérivée|)hyperpage}{116}
+\indexentry{catégorie monoïdale|(hyperpage}{117}
+\indexentry{catégorie monoïdale!définition|hyperpage}{118}
+\indexentry{produit tensoriel|hyperpage}{118}
+\indexentry{objet unité|hyperpage}{118}
+\indexentry{associateur|hyperpage}{118}
+\indexentry{uniteur|hyperpage}{118}
+\indexentry{pentagone (axiome du)|hyperpage}{118}
+\indexentry{triangle (axiome du)|hyperpage}{118}
+\indexentry{catégorie monoïdale!stricte|hyperpage}{118}
+\indexentry{théorème de cohérence!Mac Lane|hyperpage}{119}
+\indexentry{Mac Lane!théorème de cohérence|hyperpage}{119}
+\indexentry{théorème de cohérence!conséquence pratique|hyperpage}{119}
+\indexentry{catégorie monoïdale!exemples|hyperpage}{119}
+\indexentry{Set@$\Set$!monoïdale|hyperpage}{119}
+\indexentry{Ab@$\Ab$!monoïdale|hyperpage}{119}
+\indexentry{Mod@$\Mod$!monoïdale|hyperpage}{119}
+\indexentry{Vect@$\Vect$!monoïdale|hyperpage}{119}
+\indexentry{Cat@$\Cat$!monoïdale|hyperpage}{119}
+\indexentry{catégorie d'endofoncteurs|hyperpage}{119}
+\indexentry{espace vectoriel gradué!structure monoïdale|hyperpage}{120}
+\indexentry{catégorie monoïdale!tressée|hyperpage}{120}
+\indexentry{tressage|hyperpage}{120}
+\indexentry{hexagone (axiome de l')|hyperpage}{120}
+\indexentry{catégorie monoïdale!symétrique|hyperpage}{120}
+\indexentry{symétrie (tressage)|hyperpage}{120}
+\indexentry{groupe quantique|hyperpage}{121}
+\indexentry{monoïde!dans une catégorie monoïdale|hyperpage}{121}
+\indexentry{objet monoïde|hyperpage}{121}
+\indexentry{objet monoïde!exemples|hyperpage}{121}
+\indexentry{anneau!comme monoïde dans Ab|hyperpage}{121}
+\indexentry{algèbre!comme monoïde|hyperpage}{121}
+\indexentry{monade!comme monoïde|hyperpage}{121}
+\indexentry{comonoïde|hyperpage}{121}
+\indexentry{coalgèbre|hyperpage}{121}
+\indexentry{catégorie enrichie|hyperpage}{122}
+\indexentry{catégorie-$\mathcal{V}$|hyperpage}{122}
+\indexentry{catégorie enrichie!exemples|hyperpage}{122}
+\indexentry{catégorie préadditive|hyperpage}{122}
+\indexentry{2-catégorie|hyperpage}{122}
+\indexentry{espace métrique!de Lawvere|hyperpage}{122}
+\indexentry{catégorie monoïdale!fermée|hyperpage}{122}
+\indexentry{Hom interne|hyperpage}{122}
+\indexentry{exponentiation|hyperpage}{122}
+\indexentry{catégorie cartésienne fermée|hyperpage}{123}
+\indexentry{CCC|hyperxindexformat{\see{catégorie cartésienne fermée}}}{123}
+\indexentry{catégorie cartésienne fermée!exemples|hyperpage}{123}
+\indexentry{ensemble simplicial|hyperpage}{123}
+\indexentry{évaluation (morphisme d')|hyperpage}{123}
+\indexentry{curryfication|hyperpage}{123}
+\indexentry{correspondance de Curry--Howard--Lambek|(hyperpage}{123}
+\indexentry{Curry--Howard--Lambek|hyperxindexformat{\see{correspondance de Curry--Howard--Lambek}}}{123}
+\indexentry{Lambek!théorème de|hyperpage}{124}
+\indexentry{lambda-calcul@$\lambda$-calcul!simplement typé|hyperpage}{124}
+\indexentry{correspondance de Curry--Howard--Lambek|)hyperpage}{124}
+\indexentry{catégorie monoïdale!stricte|hyperpage}{124}
+\indexentry{Top@$\Top$!pas cartésienne fermée|hyperpage}{125}
+\indexentry{espace métrique!de Lawvere|hyperpage}{125}
+\indexentry{groupe de tresses|hyperpage}{125}
+\indexentry{catégorie monoïdale|)hyperpage}{125}
+\indexentry{topos|(hyperpage}{127}
+\indexentry{crible|hyperpage}{128}
+\indexentry{crible!sous-foncteur|hyperpage}{128}
+\indexentry{topologie de Grothendieck|hyperpage}{128}
+\indexentry{site|hyperpage}{128}
+\indexentry{site!exemples|hyperpage}{128}
+\indexentry{site!ouvert|hyperpage}{128}
+\indexentry{topologie étale|hyperpage}{128}
+\indexentry{topologie fppf|hyperpage}{128}
+\indexentry{topologie de Zariski|hyperpage}{128}
+\indexentry{topologie grossière|hyperpage}{128}
+\indexentry{topologie canonique|hyperpage}{128}
+\indexentry{préfaisceau!sur une catégorie|hyperpage}{129}
+\indexentry{catégorie de préfaisceaux|hyperpage}{129}
+\indexentry{faisceau!sur un site|hyperpage}{129}
+\indexentry{condition de recollement|hyperpage}{129}
+\indexentry{diagramme égalisateur|hyperpage}{129}
+\indexentry{topos!de Grothendieck|hyperpage}{129}
+\indexentry{Sh@$\mathrm{Sh}(\mathcal{C}, J)$|hyperpage}{129}
+\indexentry{faisceautisation|hyperpage}{129}
+\indexentry{foncteur faisceau associé|hyperpage}{129}
+\indexentry{topos!exemples|hyperpage}{130}
+\indexentry{topos!de faisceaux sur un espace|hyperpage}{130}
+\indexentry{topos!étale|hyperpage}{130}
+\indexentry{topos!de préfaisceaux|hyperpage}{130}
+\indexentry{topos!classifiant|hyperpage}{130}
+\indexentry{topos!élémentaire|hyperpage}{130}
+\indexentry{Lawvere|hyperpage}{130}
+\indexentry{Tierney|hyperpage}{130}
+\indexentry{classificateur de sous-objets|hyperpage}{130}
+\indexentry{Omega@$\Omega$ (classificateur)|hyperpage}{130}
+\indexentry{morphisme caractéristique|hyperpage}{130}
+\indexentry{classificateur de sous-objets!dans Set|hyperpage}{130}
+\indexentry{topos!de Grothendieck!est élémentaire|hyperpage}{131}
+\indexentry{logique interne|(hyperpage}{131}
+\indexentry{logique intuitionniste|hyperpage}{131}
+\indexentry{algèbre de Heyting!interne|hyperpage}{131}
+\indexentry{sous-objet!treillis de|hyperpage}{131}
+\indexentry{Omega@$\Omega$!algèbre de Heyting|hyperpage}{131}
+\indexentry{topos!booléen|hyperpage}{131}
+\indexentry{morphisme géométrique|hyperpage}{132}
+\indexentry{image directe|hyperpage}{132}
+\indexentry{image inverse|hyperpage}{132}
+\indexentry{morphisme géométrique!exemples|hyperpage}{132}
+\indexentry{point global|hyperpage}{132}
+\indexentry{théorème de Giraud|hyperpage}{132}
+\indexentry{Giraud!théorème de|hyperpage}{132}
+\indexentry{logique interne|)hyperpage}{133}
+\indexentry{crible!exercice|hyperpage}{133}
+\indexentry{topologie grossière!exercice|hyperpage}{133}
+\indexentry{classificateur de sous-objets!dans Sh(X)|hyperpage}{133}
+\indexentry{topos!classifiant!exercice|hyperpage}{133}
+\indexentry{point d'un topos|hyperpage}{133}
+\indexentry{topos|)hyperpage}{133}
+\indexentry{infty-catégorie@$\infty$-catégorie|(hyperpage}{135}
+\indexentry{type d'homotopie|hyperpage}{136}
+\indexentry{catégorie dérivée|hyperpage}{136}
+\indexentry{champ (stack)|hyperpage}{136}
+\indexentry{modèles d'$\infty$-catégories|hyperpage}{136}
+\indexentry{quasi-catégorie|(hyperpage}{136}
+\indexentry{catégorie simpliciale!Delta@$\Delta$|hyperpage}{136}
+\indexentry{ensemble simplicial|hyperpage}{136}
+\indexentry{corne|hyperpage}{136}
+\indexentry{Lambda@$\Lambda^n_k$ (corne)|hyperpage}{136}
+\indexentry{quasi-catégorie!définition|hyperpage}{137}
+\indexentry{complexe de Kan faible|hyperpage}{137}
+\indexentry{Joyal|hyperpage}{137}
+\indexentry{quasi-catégorie!exemples|hyperpage}{137}
+\indexentry{nerf d'une catégorie|hyperpage}{137}
+\indexentry{complexe de Kan|hyperpage}{137}
+\indexentry{nerf de Dold--Kan|hyperpage}{137}
+\indexentry{catégorie homotopique!d'une quasi-catégorie|hyperpage}{137}
+\indexentry{quasi-catégorie|)hyperpage}{138}
+\indexentry{(infty,1)-catégorie@$(\infty,1)$-catégorie|(hyperpage}{138}
+\indexentry{(infty,1)-catégorie@$(\infty,1)$-catégorie!définition|hyperpage}{138}
+\indexentry{espace de morphismes|hyperpage}{138}
+\indexentry{mapping space|hyperpage}{138}
+\indexentry{(infty,1)-catégorie@$(\infty,1)$-catégorie!exemples|hyperpage}{138}
+\indexentry{S@$\mathcal{S}$ ($\infty$-catégorie des espaces)|hyperpage}{138}
+\indexentry{Cat infty@$\mathcal{C}\mathrm{at}_\infty$|hyperpage}{138}
+\indexentry{catégorie dérivée!infty@$\infty$-catégorique|hyperpage}{139}
+\indexentry{lemme de Yoneda!infty-catégorique@$\infty$-catégorique|hyperpage}{139}
+\indexentry{Lurie|hyperpage}{139}
+\indexentry{adjonction!infty-catégorique@$\infty$-catégorique|hyperpage}{139}
+\indexentry{adjonction!unité et coünité ($\infty$)|hyperpage}{139}
+\indexentry{topos!supérieur|(hyperpage}{140}
+\indexentry{topos!supérieur!définition|hyperpage}{140}
+\indexentry{Lurie!topos supérieur|hyperpage}{140}
+\indexentry{théorème de Giraud!infty-catégorique@$\infty$-catégorique|hyperpage}{140}
+\indexentry{topos!supérieur!exemples|hyperpage}{140}
+\indexentry{géométrie algébrique dérivée|hyperpage}{140}
+\indexentry{homotopie chromatique|hyperpage}{140}
+\indexentry{hypothèse du cobordisme|hyperpage}{141}
+\indexentry{HoTT (théorie des types homotopiques)|hyperpage}{141}
+\indexentry{topos!supérieur|)hyperpage}{141}
+\indexentry{nerf d'une catégorie!exercice|hyperpage}{141}
+\indexentry{complexe de Kan!et $\infty$-groupoïde|hyperpage}{141}
+\indexentry{S@$\mathcal{S}$!comme $\infty$-topos|hyperpage}{141}
+\indexentry{ensemble simplicial singulier|hyperpage}{141}
+\indexentry{infty-catégorie@$\infty$-catégorie|)hyperpage}{141}
+\indexentry{(infty,1)-catégorie@$(\infty,1)$-catégorie|)hyperpage}{141}
+\indexentry{rappels d'algèbre|(hyperpage}{143}
+\indexentry{groupe!rappel|hyperpage}{143}
+\indexentry{anneau!rappel|hyperpage}{143}
+\indexentry{module!rappel|hyperpage}{143}
+\indexentry{produit tensoriel!rappel|hyperpage}{144}
+\indexentry{suite exacte!rappel|hyperpage}{144}
+\indexentry{algèbre libre!rappel|hyperpage}{144}
+\indexentry{quotient!rappel|hyperpage}{144}
+\indexentry{rappels d'algèbre|)hyperpage}{144}
+\indexentry{rappels de topologie|(hyperpage}{144}
+\indexentry{espace topologique!rappel|hyperpage}{144}
+\indexentry{application continue!rappel|hyperpage}{144}
+\indexentry{homéomorphisme!rappel|hyperpage}{144}
+\indexentry{compacité!rappel|hyperpage}{145}
+\indexentry{connexité!rappel|hyperpage}{145}
+\indexentry{faisceau!rappel|hyperpage}{145}
+\indexentry{préfaisceau!rappel|hyperpage}{145}
+\indexentry{homotopie!rappel|hyperpage}{145}
+\indexentry{équivalence d'homotopie!rappel|hyperpage}{145}
+\indexentry{groupe fondamental!rappel|hyperpage}{145}
+\indexentry{rappels de topologie|)hyperpage}{145}

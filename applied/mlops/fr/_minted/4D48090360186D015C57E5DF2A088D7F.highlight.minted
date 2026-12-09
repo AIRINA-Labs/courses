@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+pip\PYG{+w}{ }install\PYG{+w}{ }mlflow
+mlflow\PYG{+w}{ }ui\PYG{+w}{ }\PYGZhy{}\PYGZhy{}port\PYG{+w}{ }\PYG{l+m}{5000}\PYG{+w}{ }\PYG{p}{\PYGZam{}}
+\end{MintedVerbatim}

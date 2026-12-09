@@ -1,0 +1,141 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{ix}{chapter*.2}%
+\contentsline {paragraph}{What this course is not.}{ix}{section*.3}%
+\contentsline {paragraph}{Prerequisites.}{ix}{section*.4}%
+\contentsline {paragraph}{Software.}{ix}{section*.5}%
+\contentsline {chapter}{\numberline {1}Data landscape and pipelines}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}What is data preprocessing?}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Data types and structures}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Structured, semi-structured, and unstructured data}{2}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Variable types}{2}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Numerical vs.\ categorical}{3}{subsection.1.2.3}%
+\contentsline {section}{\numberline {1.3}Common data formats}{3}{section.1.3}%
+\contentsline {section}{\numberline {1.4}First look at a real dataset}{3}{section.1.4}%
+\contentsline {section}{\numberline {1.5}The preprocessing workflow}{4}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Pandas review: essential operations}{5}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Selection and filtering}{5}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Groupby and aggregation}{5}{subsection.1.6.2}%
+\contentsline {section}{\numberline {1.7}Tools and libraries overview}{5}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exercises}{6}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Chapter summary}{6}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Data loading}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Loading CSV files}{7}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Common CSV problems}{7}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Optimizing CSV loads}{8}{subsection.2.1.2}%
+\contentsline {section}{\numberline {2.2}Loading Excel files}{8}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Loading JSON data}{9}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Loading from SQL databases}{10}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Loading from APIs}{10}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Web scraping basics}{11}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Comparing formats: performance}{12}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Exercises}{12}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Chapter summary}{12}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Missing data}{15}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Why data goes missing}{15}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Detecting missing values}{16}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Hidden missing values}{16}{subsection.3.2.1}%
+\contentsline {section}{\numberline {3.3}Visualizing missing data}{17}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Deletion strategies}{18}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Listwise deletion (dropping rows)}{18}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Column deletion}{18}{subsection.3.4.2}%
+\contentsline {section}{\numberline {3.5}Simple imputation}{18}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Mean, median, and mode imputation}{18}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Constant imputation}{19}{subsection.3.5.2}%
+\contentsline {section}{\numberline {3.6}Advanced imputation}{19}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}KNN imputation}{19}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Iterative imputation (MICE)}{19}{subsection.3.6.2}%
+\contentsline {section}{\numberline {3.7}Imputation with an indicator}{20}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Choosing an imputation strategy}{20}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Exercises}{20}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Chapter summary}{21}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Outlier detection and treatment}{23}{chapter.4}%
+\contentsline {section}{\numberline {4.1}What is an outlier?}{23}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Visual detection}{24}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Statistical methods}{24}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Z-score method}{24}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}IQR method}{25}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4}Multivariate outlier detection}{26}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Mahalanobis distance}{26}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Isolation Forest}{26}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Domain-specific rules}{27}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Treatment strategies}{27}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Exercises}{28}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Chapter summary}{29}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Data type transformations}{31}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Why transform data types?}{31}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Categorical encoding}{32}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}Label (ordinal) encoding}{32}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}One-hot encoding}{32}{subsection.5.2.2}%
+\contentsline {subsection}{\numberline {5.2.3}Target encoding}{33}{subsection.5.2.3}%
+\contentsline {subsection}{\numberline {5.2.4}Frequency and binary encoding}{33}{subsection.5.2.4}%
+\contentsline {section}{\numberline {5.3}Numerical scaling}{34}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}StandardScaler (z-score normalization)}{34}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}MinMaxScaler}{34}{subsection.5.3.2}%
+\contentsline {subsection}{\numberline {5.3.3}RobustScaler}{34}{subsection.5.3.3}%
+\contentsline {section}{\numberline {5.4}Comparing scalers visually}{35}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Discretization (binning)}{35}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Power transforms}{36}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Exercises}{36}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Chapter summary}{37}{section.5.8}%
+\contentsline {chapter}{\numberline {6}Feature engineering}{39}{chapter.6}%
+\contentsline {section}{\numberline {6.1}What is feature engineering?}{39}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Polynomial and interaction features}{40}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Mathematical transformations}{40}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Date and time features}{41}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Aggregation features}{42}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Text-derived features}{42}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Domain knowledge features}{43}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Feature selection after engineering}{43}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercises}{44}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Chapter summary}{44}{section.6.10}%
+\contentsline {chapter}{\numberline {7}Text preprocessing}{47}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Why text needs preprocessing}{47}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Loading text datasets}{47}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Text cleaning}{48}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Tokenization}{49}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Stopword removal}{49}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Stemming and lemmatization}{50}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Complete text preprocessing pipeline}{51}{section.7.7}%
+\contentsline {section}{\numberline {7.8}TF-IDF vectorization}{51}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Regular expressions for text extraction}{52}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Exercises}{53}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Chapter summary}{53}{section.7.11}%
+\contentsline {chapter}{\numberline {8}Time series and temporal data}{55}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Datetime parsing}{55}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Handling multiple date formats}{56}{subsection.8.1.1}%
+\contentsline {section}{\numberline {8.2}Resampling}{56}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Lag features}{57}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Rolling statistics}{58}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Trend and seasonality decomposition}{59}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Air Quality case study}{59}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Datetime feature extraction summary}{60}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercises}{60}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Chapter summary}{61}{section.8.9}%
+\contentsline {chapter}{\numberline {9}Pipelines and automation}{63}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Why pipelines?}{63}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Basic Pipeline}{64}{section.9.2}%
+\contentsline {section}{\numberline {9.3}ColumnTransformer}{64}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Full pipeline with a model}{65}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Custom transformers}{66}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Saving and loading pipelines}{67}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Melbourne Housing full pipeline}{68}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercises}{69}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Chapter summary}{69}{section.9.9}%
+\contentsline {chapter}{\numberline {10}Capstone project}{71}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Capstone overview}{71}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Evaluation criteria}{71}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Project 1: Melbourne Housing price prediction}{72}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Requirements}{72}{subsection.10.3.1}%
+\contentsline {section}{\numberline {10.4}Project 2: Titanic survival classification}{73}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}Requirements}{73}{subsection.10.4.1}%
+\contentsline {section}{\numberline {10.5}Project 3: FIFA 21 player value estimation}{73}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Requirements}{73}{subsection.10.5.1}%
+\contentsline {section}{\numberline {10.6}Project 4: Jena Climate time series forecasting}{74}{section.10.6}%
+\contentsline {subsection}{\numberline {10.6.1}Requirements}{74}{subsection.10.6.1}%
+\contentsline {section}{\numberline {10.7}Project 5: 20 Newsgroups text classification}{75}{section.10.7}%
+\contentsline {subsection}{\numberline {10.7.1}Requirements}{75}{subsection.10.7.1}%
+\contentsline {section}{\numberline {10.8}Deliverables checklist}{75}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Exercises}{76}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Chapter summary}{76}{section.10.10}%
+\contentsline {chapter}{Appendix A: Python installation guide}{77}{chapter*.6}%
+\contentsline {chapter}{Appendix B: Dataset sources}{79}{chapter*.10}%

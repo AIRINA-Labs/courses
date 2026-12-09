@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{confusion\PYGZus{}matrix}
+\PYG{n}{cm} \PYG{o}{=} \PYG{n}{confusion\PYGZus{}matrix}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{)}
+\PYG{n}{tn}\PYG{p}{,} \PYG{n}{fp}\PYG{p}{,} \PYG{n}{fn}\PYG{p}{,} \PYG{n}{tp} \PYG{o}{=} \PYG{n}{cm}\PYG{o}{.}\PYG{n}{ravel}\PYG{p}{()}
+
+\PYG{n}{sensitivity} \PYG{o}{=} \PYG{n}{tp} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tp} \PYG{o}{+} \PYG{n}{fn}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} recall}
+\PYG{n}{specificity} \PYG{o}{=} \PYG{n}{tn} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tn} \PYG{o}{+} \PYG{n}{fp}\PYG{p}{)}
+\PYG{n}{ppv} \PYG{o}{=} \PYG{n}{tp} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tp} \PYG{o}{+} \PYG{n}{fp}\PYG{p}{)}          \PYG{c+c1}{\PYGZsh{} precision}
+\PYG{n}{npv} \PYG{o}{=} \PYG{n}{tn} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tn} \PYG{o}{+} \PYG{n}{fn}\PYG{p}{)}
+\end{MintedVerbatim}

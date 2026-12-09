@@ -1,0 +1,227 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+\usepackage{stmaryrd}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}[definition]{Example}
+\newtheorem{exercise}{Exercise}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{corollary}[definition]{Corollary}
+
+\theoremstyle{remark}
+\newtheorem{remark}[definition]{Remark}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{keyformulas}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Key Formulas},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{warning}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Warning},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bestpractice}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Best Practice},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Output},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithm},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newcommand{\indep}{\perp\!\!\!\perp}
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+\usepackage{stmaryrd}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\definecolor{covNavy}{HTML}{1B2A4A}
+\definecolor{covGold}{HTML}{D4A843}
+\definecolor{covSteel}{HTML}{4A6A8A}
+\definecolor{covBone}{HTML}{F1EDE4}
+\begin{tikzpicture}[remember picture, overlay]
+  \fill[covBone] (current page.south west) rectangle (current page.north east);
+  \fill[covGold]
+    ([xshift=-7.5cm]current page.north east) rectangle (current page.south east);
+  \draw[covNavy, line width=1.2pt]
+    ([xshift=-7.5cm]current page.north east) -- ([xshift=-7.5cm]current page.south east);
+  \begin{scope}[shift={([xshift=6cm,yshift=-14.5cm]current page.north west)}, scale=1.05,
+      every node/.style={circle, draw=covNavy, fill=covBone, inner sep=1.2pt, line width=0.7pt, font=\footnotesize, text=covNavy}]
+    \node (bot) at (0,-5) {$\bot$};
+    \node (a1)  at (-2.4,-3) {$a$};
+    \node (a2)  at (-0.8,-3) {$b$};
+    \node (a3)  at (0.8,-3) {$c$};
+    \node (a4)  at (2.4,-3) {$d$};
+    \node (b1)  at (-2,-1) {$x$};
+    \node (b2)  at (0,-1) {$y$};
+    \node (b3)  at (2,-1) {$z$};
+    \node (c1)  at (-1,1) {$p$};
+    \node (c2)  at (1,1) {$q$};
+    \node (top) at (0,3) {$\top$};
+    \foreach \u/\v in {bot/a1,bot/a2,bot/a3,bot/a4,
+                        a1/b1,a2/b1,a2/b2,a3/b2,a3/b3,a4/b3,
+                        b1/c1,b2/c1,b2/c2,b3/c2,
+                        c1/top,c2/top}
+      \draw[covSteel, line width=0.6pt] (\u) -- (\v);
+    \draw[covNavy, line width=1pt, -{Latex[length=2.2mm]}]
+      (-3.4,-4.5) -- (-3.4,3.5);
+    \node[circle, draw=none, fill=none, text=covNavy, font=\scriptsize\itshape, anchor=west]
+      at (-3.6,3.6) {$\uparrow$};
+  \end{scope}
+  \node[text=covNavy!70, font=\footnotesize\itshape]
+    at ([xshift=5cm,yshift=-9cm]current page.north west) {$(L,\sqsubseteq)$ \,--\, dcpo};
+  \node[anchor=north east, text=covNavy, font=\Huge\bfseries]
+    at ([xshift=-2cm,yshift=-4cm]current page.north east) {Advanced};
+  \node[anchor=north east, text=covNavy, font=\Huge\bfseries]
+    at ([xshift=-2cm,yshift=-5.6cm]current page.north east) {Point-Set};
+  \node[anchor=north east, text=covNavy, font=\Huge\bfseries]
+    at ([xshift=-2cm,yshift=-7.2cm]current page.north east) {Topology};
+  \draw[covNavy, line width=1.2pt]
+    ([xshift=-2cm,yshift=-8.2cm]current page.north east) -- ([xshift=-7cm,yshift=-8.2cm]current page.north east);
+  \node[anchor=north east, text=covNavy, font=\large\itshape]
+    at ([xshift=-2cm,yshift=-8.7cm]current page.north east) {Lecture Notes};
+  \node[anchor=north east, text=covNavy, font=\large]
+    at ([xshift=-2cm,yshift=-9.6cm]current page.north east) {Master M1 \,---\, 2025--2026};
+  \node[anchor=north east, text=covNavy!80!black, font=\Large\itshape]
+    at ([xshift=-2cm,yshift=-10.7cm]current page.north east) {Ya\'e Ulrich Gaba};
+  \node[anchor=south east, text width=6.5cm, align=right, text=covNavy, font=\itshape\footnotesize]
+    at ([xshift=-2cm,yshift=3cm]current page.south east) {``A mathematician is a machine for turning coffee into theorems.''\\[2pt]\textbf{---} Alfr\'ed R\'enyi};
+  \node[anchor=south, text=covNavy!70, font=\footnotesize]
+    at ([xshift=-3.7cm,yshift=0.6cm]current page.south east) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+\mainmatter
+
+\input{chapters/preface}
+\input{chapters/ch01_review}
+\input{chapters/ch02_t0_specialization}
+\input{chapters/ch03_sober_locales}
+\input{chapters/ch04_quasi_metrics}
+\input{chapters/ch05_bitopological}
+\input{chapters/ch06_scott}
+\input{chapters/ch07_convergence}
+\input{chapters/ch08_compactness}
+\input{chapters/ch09_theoretical_cs}
+\input{chapters/ch10_fixed_points}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{nachbin1965} Nachbin, L., \emph{Topology and Order}, Van Nostrand, Princeton, 1965.
+\bibitem{kelly} Kelly, J.C., \emph{Bitopological Spaces}, Proc. London Math. Soc.\ \textbf{13} (1963), 71--89.
+\bibitem{johnstone} Johnstone, P.T., \emph{Stone Spaces}, Cambridge Studies in Advanced Mathematics \textbf{3}, Cambridge University Press, 1982.
+\bibitem{fletcher-lindgren1982} Fletcher, P. and Lindgren, W.F., \emph{Quasi-Uniform Spaces}, Lecture Notes in Pure and Applied Mathematics \textbf{77}, Marcel Dekker, New York, 1982.
+\bibitem{vickers1989} Vickers, S., \emph{Topology via Logic}, Cambridge Tracts in Theoretical Computer Science \textbf{5}, Cambridge University Press, 1989.
+\bibitem{smyth} Smyth, M.B., \emph{Topology}, in S.\ Abramsky, D.M.\ Gabbay, T.S.E.\ Maibaum (eds.), Handbook of Logic in Computer Science, vol.~1, Oxford University Press, 1992, pp.~641--761.
+\bibitem{abramsky-jung1994} Abramsky, S. and Jung, A., \emph{Domain Theory}, in S.\ Abramsky, D.M.\ Gabbay, T.S.E.\ Maibaum (eds.), Handbook of Logic in Computer Science, vol.~3, Oxford University Press, 1994, pp.~1--168.
+\bibitem{bonsangue-vanbreugel-rutten1998} Bonsangue, M.M., van Breugel, F., and Rutten, J.J.M.M., \emph{Generalized metric spaces: Completion, topology, and powerdomains via the Yoneda embedding}, Theoret.\ Comput.\ Sci.\ \textbf{193} (1998), 1--51.
+\bibitem{kunzi} K\"unzi, H.-P.A., \emph{Nonsymmetric Distances and Their Associated Topologies: About the Origins of Basic Ideas in the Area of Asymmetric Topology}, in C.E.\ Aull, R.\ Lowen (eds.), Handbook of the History of General Topology, vol.~3, Kluwer, 2001, pp.~853--968.
+\bibitem{gierz} Gierz, G., Hofmann, K.H., Keimel, K., Lawson, J.D., Mislove, M., Scott, D.S., \emph{Continuous Lattices and Domains}, Encyclopedia of Mathematics and its Applications \textbf{93}, Cambridge University Press, 2003.
+\bibitem{escardo2004} Escard\'o, M.H., \emph{Synthetic Topology of Data Types and Classical Spaces}, Electronic Notes in Theoret.\ Comput.\ Sci.\ \textbf{87} (2004), 21--156.
+\bibitem{goubault} Goubault-Larrecq, J., \emph{Non-Hausdorff Topology and Domain Theory: Selected Topics in Point-Set Topology}, New Mathematical Monographs \textbf{22}, Cambridge University Press, 2013.
+\end{thebibliography}
+\printindex
+\end{document}

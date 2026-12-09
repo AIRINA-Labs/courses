@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Correlation with target}
+\PYG{n}{correlations} \PYG{o}{=} \PYG{n}{df}\PYG{o}{.}\PYG{n}{corr}\PYG{p}{()[}\PYG{l+s+s1}{\PYGZsq{}MedHouseVal\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{drop}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}MedHouseVal\PYGZsq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sort\PYGZus{}values}\PYG{p}{(}
+    \PYG{n}{ascending}\PYG{o}{=}\PYG{k+kc}{False}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Correlations with median house value:\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{feat}\PYG{p}{,} \PYG{n}{corr} \PYG{o+ow}{in} \PYG{n}{correlations}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n}{sign} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}+\PYGZsq{}} \PYG{k}{if} \PYG{n}{corr} \PYG{o}{\PYGZgt{}=} \PYG{l+m+mi}{0} \PYG{k}{else} \PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}}
+    \PYG{n}{bar} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}\PYGZsh{}\PYGZsq{}} \PYG{o}{*} \PYG{n+nb}{int}\PYG{p}{(}\PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{corr}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{30}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{feat}\PYG{l+s+si}{:}\PYG{l+s+s2}{12s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sign}\PYG{l+s+si}{\PYGZcb{}\PYGZob{}}\PYG{n}{corr}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{bar}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,34 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Auteurs}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}auteur}\PYG{+w}{    }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nom}\PYG{+w}{          }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nationalite}\PYG{+w}{  }\PYG{n+nb}{TEXT}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Livres}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{isbn}\PYG{+w}{         }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{titre}\PYG{+w}{        }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{annee\PYGZus{}pub}\PYG{+w}{    }\PYG{n+nb}{INTEGER}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Ecrit\PYGZus{}par}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{isbn}\PYG{+w}{         }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Livres}\PYG{p}{(}\PYG{n}{isbn}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}auteur}\PYG{+w}{    }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Auteurs}\PYG{p}{(}\PYG{n}{id\PYGZus{}auteur}\PYG{p}{),}
+\PYG{+w}{    }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{isbn}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{id\PYGZus{}auteur}\PYG{p}{)}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Adherents}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}adherent}\PYG{+w}{  }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{nom}\PYG{+w}{          }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{adresse}\PYG{+w}{      }\PYG{n+nb}{TEXT}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Emprunts}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}emprunt}\PYG{+w}{   }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{isbn}\PYG{+w}{         }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Livres}\PYG{p}{(}\PYG{n}{isbn}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{id\PYGZus{}adherent}\PYG{+w}{  }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Adherents}\PYG{p}{(}\PYG{n}{id\PYGZus{}adherent}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{date\PYGZus{}emprunt}\PYG{+w}{ }\PYG{n+nb}{DATE}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{date\PYGZus{}retour\PYGZus{}prevue}\PYG{+w}{ }\PYG{n+nb}{DATE}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{date\PYGZus{}retour\PYGZus{}effective}\PYG{+w}{ }\PYG{n+nb}{DATE}
+\PYG{p}{);}
+\end{MintedVerbatim}

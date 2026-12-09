@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Trier par pourboire décroissant}
+\PYG{n}{top5} \PYG{o}{=} \PYG{n}{tips}\PYG{o}{.}\PYG{n}{nlargest}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{)[[}\PYG{l+s+s1}{\PYGZsq{}total\PYGZus{}bill\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}day\PYGZsq{}}\PYG{p}{]]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{top5}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Rang}
+\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZus{}rank\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{rank}\PYG{p}{(}\PYG{n}{ascending}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}\PYG{o}{.}\PYG{n}{astype}\PYG{p}{(}\PYG{n+nb}{int}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tips}\PYG{p}{[[}\PYG{l+s+s1}{\PYGZsq{}total\PYGZus{}bill\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}tip\PYGZus{}rank\PYGZsq{}}\PYG{p}{]]}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{))}
+\end{MintedVerbatim}

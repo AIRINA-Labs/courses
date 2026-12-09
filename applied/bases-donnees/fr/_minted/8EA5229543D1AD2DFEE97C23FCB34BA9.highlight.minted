@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Equivalent avec LEFT JOIN + IS NULL}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{nom}\PYG{+w}{ }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{n}{e}
+\PYG{k}{LEFT}\PYG{+w}{ }\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{k}{IS}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{;}
+\end{MintedVerbatim}

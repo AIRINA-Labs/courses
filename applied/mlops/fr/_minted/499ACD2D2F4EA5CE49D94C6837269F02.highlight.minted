@@ -1,0 +1,71 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Reproducibility utilities for PyTorch projects.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{os}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{random}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{set\PYGZus{}seed}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{:} \PYG{n+nb}{int} \PYG{o}{=} \PYG{l+m+mi}{42}\PYG{p}{,} \PYG{n}{deterministic}\PYG{p}{:} \PYG{n+nb}{bool} \PYG{o}{=} \PYG{k+kc}{True}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{k+kc}{None}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Set all random seeds for reproducibility.}
+
+\PYG{l+s+sd}{    Args:}
+\PYG{l+s+sd}{        seed: Random seed value.}
+\PYG{l+s+sd}{        deterministic: If True, enforce deterministic algorithms}
+\PYG{l+s+sd}{            (may reduce performance).}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{c+c1}{\PYGZsh{} Python built\PYGZhy{}in random}
+    \PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Numpy}
+    \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} PyTorch CPU}
+    \PYG{n}{torch}\PYG{o}{.}\PYG{n}{manual\PYGZus{}seed}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} PyTorch GPU (all devices)}
+    \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cuda}\PYG{o}{.}\PYG{n}{manual\PYGZus{}seed}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{)}
+    \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cuda}\PYG{o}{.}\PYG{n}{manual\PYGZus{}seed\PYGZus{}all}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Hash seed for Python dicts, sets, etc.}
+    \PYG{n}{os}\PYG{o}{.}\PYG{n}{environ}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}PYTHONHASHSEED\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n+nb}{str}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{)}
+
+    \PYG{k}{if} \PYG{n}{deterministic}\PYG{p}{:}
+        \PYG{c+c1}{\PYGZsh{} Force deterministic algorithms}
+        \PYG{n}{torch}\PYG{o}{.}\PYG{n}{use\PYGZus{}deterministic\PYGZus{}algorithms}\PYG{p}{(}\PYG{k+kc}{True}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} Disable cuDNN benchmark (non\PYGZhy{}deterministic)}
+        \PYG{n}{torch}\PYG{o}{.}\PYG{n}{backends}\PYG{o}{.}\PYG{n}{cudnn}\PYG{o}{.}\PYG{n}{benchmark} \PYG{o}{=} \PYG{k+kc}{False}
+        \PYG{n}{torch}\PYG{o}{.}\PYG{n}{backends}\PYG{o}{.}\PYG{n}{cudnn}\PYG{o}{.}\PYG{n}{deterministic} \PYG{o}{=} \PYG{k+kc}{True}
+
+        \PYG{c+c1}{\PYGZsh{} Handle CUBLAS non\PYGZhy{}determinism}
+        \PYG{n}{os}\PYG{o}{.}\PYG{n}{environ}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}CUBLAS\PYGZus{}WORKSPACE\PYGZus{}CONFIG\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}:4096:8\PYGZdq{}}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{seed\PYGZus{}worker}\PYG{p}{(}\PYG{n}{worker\PYGZus{}id}\PYG{p}{:} \PYG{n+nb}{int}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{k+kc}{None}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Seed function for DataLoader workers.}
+
+\PYG{l+s+sd}{    Usage:}
+\PYG{l+s+sd}{        DataLoader(..., worker\PYGZus{}init\PYGZus{}fn=seed\PYGZus{}worker)}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{worker\PYGZus{}seed} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{initial\PYGZus{}seed}\PYG{p}{()} \PYG{o}{\PYGZpc{}} \PYG{l+m+mi}{2}\PYG{o}{**}\PYG{l+m+mi}{32}
+    \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{n}{worker\PYGZus{}seed}\PYG{p}{)}
+    \PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{n}{worker\PYGZus{}seed}\PYG{p}{)}
+
+
+\PYG{c+c1}{\PYGZsh{} Usage}
+\PYG{n}{set\PYGZus{}seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} DataLoader with reproducible workers}
+\PYG{n}{g} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{Generator}\PYG{p}{()}
+\PYG{n}{g}\PYG{o}{.}\PYG{n}{manual\PYGZus{}seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{n}{train\PYGZus{}loader} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{utils}\PYG{o}{.}\PYG{n}{data}\PYG{o}{.}\PYG{n}{DataLoader}\PYG{p}{(}
+    \PYG{n}{dataset}\PYG{p}{,}
+    \PYG{n}{batch\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{32}\PYG{p}{,}
+    \PYG{n}{shuffle}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,}
+    \PYG{n}{num\PYGZus{}workers}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{,}
+    \PYG{n}{worker\PYGZus{}init\PYGZus{}fn}\PYG{o}{=}\PYG{n}{seed\PYGZus{}worker}\PYG{p}{,}
+    \PYG{n}{generator}\PYG{o}{=}\PYG{n}{g}\PYG{p}{,}
+\PYG{p}{)}
+\end{MintedVerbatim}

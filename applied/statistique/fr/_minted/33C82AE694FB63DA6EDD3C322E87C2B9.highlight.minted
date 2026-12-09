@@ -1,0 +1,62 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Modele Beta\PYGZhy{}Binomial \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{c+c1}{\PYGZsh{} Prieur : Beta(2, 2) (leger a priori pour p \PYGZti{} 0.5)}
+\PYG{n}{alpha\PYGZus{}prior}\PYG{p}{,} \PYG{n}{beta\PYGZus{}prior} \PYG{o}{=} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}
+\PYG{n}{n}\PYG{p}{,} \PYG{n}{s} \PYG{o}{=} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mi}{68}  \PYG{c+c1}{\PYGZsh{} 68 succes sur 100}
+
+\PYG{c+c1}{\PYGZsh{} Posterieur}
+\PYG{n}{alpha\PYGZus{}post} \PYG{o}{=} \PYG{n}{alpha\PYGZus{}prior} \PYG{o}{+} \PYG{n}{s}
+\PYG{n}{beta\PYGZus{}post} \PYG{o}{=} \PYG{n}{beta\PYGZus{}prior} \PYG{o}{+} \PYG{n}{n} \PYG{o}{\PYGZhy{}} \PYG{n}{s}
+
+\PYG{n}{p\PYGZus{}grid} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{500}\PYG{p}{)}
+\PYG{n}{prior} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{beta}\PYG{o}{.}\PYG{n}{pdf}\PYG{p}{(}\PYG{n}{p\PYGZus{}grid}\PYG{p}{,} \PYG{n}{alpha\PYGZus{}prior}\PYG{p}{,} \PYG{n}{beta\PYGZus{}prior}\PYG{p}{)}
+\PYG{n}{likelihood} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{binom}\PYG{o}{.}\PYG{n}{pmf}\PYG{p}{(}\PYG{n}{s}\PYG{p}{,} \PYG{n}{n}\PYG{p}{,} \PYG{n}{p\PYGZus{}grid}\PYG{p}{)}
+\PYG{n}{posterior} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{beta}\PYG{o}{.}\PYG{n}{pdf}\PYG{p}{(}\PYG{n}{p\PYGZus{}grid}\PYG{p}{,} \PYG{n}{alpha\PYGZus{}post}\PYG{p}{,} \PYG{n}{beta\PYGZus{}post}\PYG{p}{)}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{))}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{p\PYGZus{}grid}\PYG{p}{,} \PYG{n}{prior}\PYG{o}{/}\PYG{n}{prior}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(),} \PYG{l+s+s1}{\PYGZsq{}b\PYGZhy{}\PYGZhy{}\PYGZsq{}}\PYG{p}{,} \PYG{n}{lw}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Prieur Beta(2,2)\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{p\PYGZus{}grid}\PYG{p}{,} \PYG{n}{likelihood}\PYG{o}{/}\PYG{n}{likelihood}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(),} \PYG{l+s+s1}{\PYGZsq{}g:\PYGZsq{}}\PYG{p}{,} \PYG{n}{lw}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Vraisemblance\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{p\PYGZus{}grid}\PYG{p}{,} \PYG{n}{posterior}\PYG{o}{/}\PYG{n}{posterior}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(),} \PYG{l+s+s1}{\PYGZsq{}r\PYGZhy{}\PYGZsq{}}\PYG{p}{,} \PYG{n}{lw}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}Post. Beta(}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{alpha\PYGZus{}post}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{,}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{beta\PYGZus{}post}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{)\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{axvline}\PYG{p}{(}\PYG{n}{s}\PYG{o}{/}\PYG{n}{n}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}gray\PYGZsq{}}\PYG{p}{,} \PYG{n}{linestyle}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}:\PYGZsq{}}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+sa}{f}\PYG{l+s+s1}{\PYGZsq{}EMV = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{s}\PYG{o}{/}\PYG{n}{n}\PYG{l+s+si}{:}\PYG{l+s+s1}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s1}{\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xlabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}p\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}ylabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Densite (normalisee)\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Inference bayesienne : modele Beta\PYGZhy{}Binomial\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ch10\PYGZus{}beta\PYGZus{}binomial.pdf\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Estimateurs bayesiens}
+\PYG{n}{mean\PYGZus{}post} \PYG{o}{=} \PYG{n}{alpha\PYGZus{}post} \PYG{o}{/} \PYG{p}{(}\PYG{n}{alpha\PYGZus{}post} \PYG{o}{+} \PYG{n}{beta\PYGZus{}post}\PYG{p}{)}
+\PYG{n}{median\PYGZus{}post} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{beta}\PYG{o}{.}\PYG{n}{median}\PYG{p}{(}\PYG{n}{alpha\PYGZus{}post}\PYG{p}{,} \PYG{n}{beta\PYGZus{}post}\PYG{p}{)}
+\PYG{n}{mode\PYGZus{}post} \PYG{o}{=} \PYG{p}{(}\PYG{n}{alpha\PYGZus{}post} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{alpha\PYGZus{}post} \PYG{o}{+} \PYG{n}{beta\PYGZus{}post} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Moyenne posterieure : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mean\PYGZus{}post}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Mediane posterieure : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{median\PYGZus{}post}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Mode (MAP)          : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mode\PYGZus{}post}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}EMV                 : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{s}\PYG{o}{/}\PYG{n}{n}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Intervalle de credibilite 95\PYGZpc{}}
+\PYG{n}{ci\PYGZus{}bayes} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{beta}\PYG{o}{.}\PYG{n}{interval}\PYG{p}{(}\PYG{l+m+mf}{0.95}\PYG{p}{,} \PYG{n}{alpha\PYGZus{}post}\PYG{p}{,} \PYG{n}{beta\PYGZus{}post}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}IC credibilite 95\PYGZpc{}  : [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}bayes}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}bayes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Modele Normal\PYGZhy{}Normal \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{n}{sigma2} \PYG{o}{=} \PYG{l+m+mi}{4}  \PYG{c+c1}{\PYGZsh{} variance connue}
+\PYG{n}{mu0}\PYG{p}{,} \PYG{n}{tau2} \PYG{o}{=} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}  \PYG{c+c1}{\PYGZsh{} prieur N(0, 10)}
+\PYG{n}{n\PYGZus{}obs} \PYG{o}{=} \PYG{l+m+mi}{20}
+\PYG{n}{x\PYGZus{}data} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{sigma2}\PYG{p}{),} \PYG{n}{n\PYGZus{}obs}\PYG{p}{)}
+\PYG{n}{xbar} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{x\PYGZus{}data}\PYG{p}{)}
+
+\PYG{n}{prec\PYGZus{}prior} \PYG{o}{=} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{tau2}
+\PYG{n}{prec\PYGZus{}data} \PYG{o}{=} \PYG{n}{n\PYGZus{}obs}\PYG{o}{/}\PYG{n}{sigma2}
+\PYG{n}{prec\PYGZus{}post} \PYG{o}{=} \PYG{n}{prec\PYGZus{}prior} \PYG{o}{+} \PYG{n}{prec\PYGZus{}data}
+\PYG{n}{mu\PYGZus{}post} \PYG{o}{=} \PYG{p}{(}\PYG{n}{mu0} \PYG{o}{*} \PYG{n}{prec\PYGZus{}prior} \PYG{o}{+} \PYG{n}{xbar} \PYG{o}{*} \PYG{n}{prec\PYGZus{}data}\PYG{p}{)} \PYG{o}{/} \PYG{n}{prec\PYGZus{}post}
+\PYG{n}{tau2\PYGZus{}post} \PYG{o}{=} \PYG{l+m+mi}{1} \PYG{o}{/} \PYG{n}{prec\PYGZus{}post}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Normal\PYGZhy{}Normal:\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Moyenne posterieure : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mu\PYGZus{}post}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Variance posterieure: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tau2\PYGZus{}post}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Xbar (EMV)          : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{xbar}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Accuracy (train): 0.6962
+Accuracy (test):  0.6878
+\end{MintedVerbatim}

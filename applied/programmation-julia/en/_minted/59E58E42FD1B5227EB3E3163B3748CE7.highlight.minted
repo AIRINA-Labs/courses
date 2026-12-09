@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{make\PYGZus{}counter}\PYG{p}{(}\PYG{n}{start}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{count}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{start}
+\PYG{+w}{    }\PYG{n}{increment}\PYG{p}{()}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{count}\PYG{+w}{ }\PYG{o}{+=}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{count}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{reset}\PYG{p}{()}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{count}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{start}\PYG{p}{;}\PYG{+w}{ }\PYG{n}{count}\PYG{p}{)}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{increment}\PYG{o}{=}\PYG{n}{increment}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{reset}\PYG{o}{=}\PYG{n}{reset}\PYG{p}{)}
+\PYG{k}{end}
+
+\PYG{n}{c}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{make\PYGZus{}counter}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{)}
+\PYG{n}{c}\PYG{o}{.}\PYG{n}{increment}\PYG{p}{()}\PYG{+w}{    }\PYG{c}{\PYGZsh{} 11}
+\PYG{n}{c}\PYG{o}{.}\PYG{n}{increment}\PYG{p}{()}\PYG{+w}{    }\PYG{c}{\PYGZsh{} 12}
+\PYG{n}{c}\PYG{o}{.}\PYG{n}{increment}\PYG{p}{()}\PYG{+w}{    }\PYG{c}{\PYGZsh{} 13}
+\PYG{n}{c}\PYG{o}{.}\PYG{n}{reset}\PYG{p}{()}\PYG{+w}{        }\PYG{c}{\PYGZsh{} 10}
+
+\PYG{c}{\PYGZsh{} Closures are common with map/filter}
+\PYG{n}{threshold}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.5}
+\PYG{n}{data}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{)}
+\PYG{n}{filtered}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{filter}\PYG{p}{(}\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZgt{}}\PYG{+w}{ }\PYG{n}{threshold}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{data}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Adder factory}
+\PYG{n}{make\PYGZus{}adder}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{n}
+\PYG{n}{add5}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{make\PYGZus{}adder}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{add5}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{)}\PYG{+w}{         }\PYG{c}{\PYGZsh{} 15}
+\end{MintedVerbatim}

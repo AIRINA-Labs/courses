@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Direct standardization}
+\PYG{n}{std\PYGZus{}weight} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mf}{0.26}\PYG{p}{,} \PYG{l+m+mf}{0.42}\PYG{p}{,} \PYG{l+m+mf}{0.22}\PYG{p}{,} \PYG{l+m+mf}{0.10}\PYG{p}{]}  \PYG{c+c1}{\PYGZsh{} WHO World Std}
+
+\PYG{c+c1}{\PYGZsh{} Age\PYGZhy{}specific rates x standard weights}
+\PYG{n}{asr\PYGZus{}a} \PYG{o}{=} \PYG{p}{(}\PYG{n}{data\PYGZus{}a}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}rate\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{n}{std\PYGZus{}weight}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\PYG{n}{asr\PYGZus{}b} \PYG{o}{=} \PYG{p}{(}\PYG{n}{data\PYGZus{}b}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}rate\PYGZdq{}}\PYG{p}{]} \PYG{o}{*} \PYG{n}{std\PYGZus{}weight}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\end{MintedVerbatim}

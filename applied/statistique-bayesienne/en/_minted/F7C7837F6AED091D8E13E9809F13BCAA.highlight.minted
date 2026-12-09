@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+\PYG{c+c1}{\PYGZsh{} Poisson data}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{123}\PYG{p}{)}
+\PYG{n}{data\PYGZus{}pois} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{poisson}\PYG{p}{(}\PYG{l+m+mf}{3.0}\PYG{p}{,} \PYG{n}{size}\PYG{o}{=}\PYG{l+m+mi}{20}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Gamma(2, 1) prior}
+\PYG{n}{alpha\PYGZus{}n} \PYG{o}{=} \PYG{l+m+mi}{2} \PYG{o}{+} \PYG{n}{data\PYGZus{}pois}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\PYG{n}{beta\PYGZus{}n} \PYG{o}{=} \PYG{l+m+mi}{1} \PYG{o}{+} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{data\PYGZus{}pois}\PYG{p}{)}
+\PYG{n}{p\PYGZus{}nb} \PYG{o}{=} \PYG{n}{beta\PYGZus{}n} \PYG{o}{/} \PYG{p}{(}\PYG{n}{beta\PYGZus{}n} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Predictive: NegBin(alpha\PYGZus{}n, p\PYGZus{}nb)}
+\PYG{n}{x\PYGZus{}grid} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{arange}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{15}\PYG{p}{)}
+\PYG{n}{pred\PYGZus{}pmf} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{nbinom}\PYG{o}{.}\PYG{n}{pmf}\PYG{p}{(}\PYG{n}{x\PYGZus{}grid}\PYG{p}{,} \PYG{n}{alpha\PYGZus{}n}\PYG{p}{,} \PYG{n}{p\PYGZus{}nb}\PYG{p}{)}
+
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{figure}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{))}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{bar}\PYG{p}{(}\PYG{n}{x\PYGZus{}grid}\PYG{p}{,} \PYG{n}{pred\PYGZus{}pmf}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.7}\PYG{p}{,}
+        \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}NegBin predictive\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{xlabel}\PYG{p}{(}\PYG{l+s+sa}{r}\PYG{l+s+s2}{\PYGZdq{}\PYGZdl{}\PYGZbs{}tilde}\PYG{l+s+si}{\PYGZob{}x\PYGZcb{}}\PYG{l+s+s2}{\PYGZdl{}\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{ylabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Probability\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Poisson\PYGZhy{}Gamma predictive\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}pred\PYGZus{}negbin.pdf\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

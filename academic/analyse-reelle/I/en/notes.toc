@@ -1,0 +1,99 @@
+\contentsline {chapter}{Preface}{v}{chapter*.2}%
+\contentsline {chapter}{Notation}{vii}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Logic, Sets, and Mathematical Reasoning}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Propositions and Logical Connectives}{1}{section.1.1}%
+\contentsline {paragraph}{Truth tables.}{2}{section*.4}%
+\contentsline {section}{\numberline {1.2}Quantifiers}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Negation of Quantified Statements}{3}{subsection.1.2.1}%
+\contentsline {section}{\numberline {1.3}Proof Techniques}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Direct Proof}{4}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Proof by Contrapositive}{4}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Proof by Contradiction}{5}{subsection.1.3.3}%
+\contentsline {subsection}{\numberline {1.3.4}Mathematical Induction}{6}{subsection.1.3.4}%
+\contentsline {section}{\numberline {1.4}Sets and Set Operations}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Functions}{9}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Equivalence Relations and Order Relations}{9}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Common Errors in Logic}{10}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exercises}{10}{section.1.8}%
+\contentsline {section}{Chapter Summary}{11}{section*.6}%
+\contentsline {chapter}{\numberline {2}The Real Numbers --- Axioms and Completeness}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Why $\mathbb {Q}$ Is Not Enough}{13}{section.2.1}%
+\contentsline {section}{\numberline {2.2}The Ordered Field Axioms}{13}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Absolute Value}{14}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Bounded Sets, Supremum, and Infimum}{15}{section.2.4}%
+\contentsline {section}{\numberline {2.5}The Completeness Axiom}{17}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Consequences of Completeness}{17}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}The Archimedean Property}{17}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}Density of $\mathbb {Q}$ in $\mathbb {R}$}{18}{subsection.2.6.2}%
+\contentsline {subsection}{\numberline {2.6.3}The Floor Function}{18}{subsection.2.6.3}%
+\contentsline {subsection}{\numberline {2.6.4}The Nested Intervals Theorem}{19}{subsection.2.6.4}%
+\contentsline {section}{\numberline {2.7}Historical Remarks}{20}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Common Errors}{20}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercises}{21}{section.2.9}%
+\contentsline {section}{Chapter Summary}{22}{section*.7}%
+\contentsline {chapter}{\numberline {3}Sequences of Real Numbers}{24}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Sequences: first definitions}{24}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Convergence of a sequence}{25}{section.3.2}%
+\contentsline {section}{\numberline {3.3}First proofs of convergence}{26}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Strategy: scratch work then formal proof}{26}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Worked example: $\lim _{n\to \infty }\frac {1}{n} = 0$}{26}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Worked example: $\lim _{n\to \infty }\frac {n}{n+1} = 1$}{26}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}Worked example: $((-1)^n)$ diverges}{27}{subsection.3.3.4}%
+\contentsline {section}{\numberline {3.4}Uniqueness of the limit}{27}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Bounded sequences}{28}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Squeeze theorem}{28}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Algebra of limits}{29}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Monotone sequences and the Monotone Convergence Theorem}{30}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Subsequences and the Bolzano--Weierstrass theorem}{31}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Cauchy sequences}{32}{section.3.10}%
+\contentsline {section}{\numberline {3.11}Recursive sequences}{33}{section.3.11}%
+\contentsline {section}{\numberline {3.12}Adjacent sequences}{34}{section.3.12}%
+\contentsline {section}{\numberline {3.13}Additional visualizations}{34}{section.3.13}%
+\contentsline {section}{\numberline {3.14}Common errors}{35}{section.3.14}%
+\contentsline {section}{\numberline {3.15}Exercises}{35}{section.3.15}%
+\contentsline {chapter}{\numberline {4}Numerical Series}{37}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Definitions}{37}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Necessary condition for convergence}{38}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Geometric series}{38}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Telescoping series}{39}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Series with non-negative terms}{39}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Comparison test}{40}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Ratio test (d'Alembert)}{40}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Root test (Cauchy)}{41}{subsection.4.5.3}%
+\contentsline {subsection}{\numberline {4.5.4}Integral test}{41}{subsection.4.5.4}%
+\contentsline {section}{\numberline {4.6}Absolute and conditional convergence}{42}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Alternating series: the Leibniz criterion}{42}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Power series}{44}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Classical power series}{44}{subsection.4.8.1}%
+\contentsline {section}{\numberline {4.9}Cauchy product}{45}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Visualizations}{45}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Common errors}{46}{section.4.11}%
+\contentsline {section}{\numberline {4.12}Exercises}{46}{section.4.12}%
+\contentsline {chapter}{\numberline {5}Limits and Continuity of Functions}{49}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Limits of Functions}{49}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}The $\varepsilon $--$\delta $ Definition}{49}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Sequential Characterization (Heine's Criterion)}{50}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.1.3}Worked Example: $\lim _{x\to 2}(3x-1)=5$}{51}{subsection.5.1.3}%
+\contentsline {subsection}{\numberline {5.1.4}Worked Example: $\lim _{x\to 0}\frac {\sin x}{x}=1$}{51}{subsection.5.1.4}%
+\contentsline {section}{\numberline {5.2}One-Sided Limits, Infinite Limits, Limits at Infinity}{51}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Continuity at a Point}{52}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Examples of Continuous Functions}{53}{subsection.5.3.1}%
+\contentsline {section}{\numberline {5.4}Algebra of Continuous Functions}{54}{section.5.4}%
+\contentsline {section}{\numberline {5.5}The Intermediate Value Theorem}{54}{section.5.5}%
+\contentsline {section}{\numberline {5.6}The Extreme Value Theorem}{55}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Uniform Continuity}{55}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Common Errors}{57}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercises}{57}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Differentiation}{59}{chapter.6}%
+\contentsline {section}{\numberline {6.1}The Derivative}{59}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Counterexamples}{60}{subsection.6.1.1}%
+\contentsline {section}{\numberline {6.2}Differentiation Rules}{60}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Local Extrema and the Mean Value Theorem}{62}{section.6.3}%
+\contentsline {section}{\numberline {6.4}L'H\^opital's Rule}{63}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Taylor's Formula}{64}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}Taylor Polynomial and Lagrange Remainder}{64}{subsection.6.5.1}%
+\contentsline {subsection}{\numberline {6.5.2}Taylor--Young Formula (Landau Notation)}{65}{subsection.6.5.2}%
+\contentsline {subsection}{\numberline {6.5.3}Standard Taylor Expansions}{66}{subsection.6.5.3}%
+\contentsline {subsection}{\numberline {6.5.4}Operations on Taylor Expansions and Applications}{66}{subsection.6.5.4}%
+\contentsline {section}{\numberline {6.6}Common Errors}{67}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Exercises}{68}{section.6.7}%

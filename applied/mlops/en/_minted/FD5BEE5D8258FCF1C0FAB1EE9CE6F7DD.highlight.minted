@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Interactive configuration}
+accelerate\PYG{+w}{ }config
+\PYG{c+c1}{\PYGZsh{} Generates \PYGZti{}/.cache/huggingface/accelerate/default\PYGZus{}config.yaml}
+
+\PYG{c+c1}{\PYGZsh{} Launch training}
+accelerate\PYG{+w}{ }launch\PYG{+w}{ }train\PYGZus{}accelerate.py
+
+\PYG{c+c1}{\PYGZsh{} Launch with overrides}
+accelerate\PYG{+w}{ }launch\PYG{+w}{ }\PYGZhy{}\PYGZhy{}num\PYGZus{}processes\PYG{+w}{ }\PYG{l+m}{4}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}mixed\PYGZus{}precision\PYG{+w}{ }fp16\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }train\PYGZus{}accelerate.py
+\end{MintedVerbatim}

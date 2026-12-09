@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Define an abstract type and concrete subtypes}
+\PYG{k}{abstract}\PYG{+w}{ }\PYG{k}{type} \PYG{k+kt}{Shape}\PYG{+w}{ }\PYG{k}{end}
+
+\PYG{k}{struct} \PYG{k+kt}{Circle}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Shape}
+\PYG{+w}{    }\PYG{n}{radius}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{k}{end}
+
+\PYG{k}{struct} \PYG{k+kt}{Rectangle}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Shape}
+\PYG{+w}{    }\PYG{n}{width}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{+w}{    }\PYG{n}{height}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{k}{end}
+
+\PYG{k}{struct} \PYG{k+kt}{Triangle}\PYG{+w}{ }\PYG{o}{\PYGZlt{}:}\PYG{+w}{ }\PYG{k+kt}{Shape}
+\PYG{+w}{    }\PYG{n}{base}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{+w}{    }\PYG{n}{height}\PYG{o}{::}\PYG{k+kt}{Float64}
+\PYG{k}{end}
+
+\PYG{c}{\PYGZsh{} Define area() with multiple methods}
+\PYG{n}{area}\PYG{p}{(}\PYG{n}{c}\PYG{o}{::}\PYG{k+kt}{Circle}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nb}{π}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{c}\PYG{o}{.}\PYG{n}{radius}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{2}
+\PYG{n}{area}\PYG{p}{(}\PYG{n}{r}\PYG{o}{::}\PYG{k+kt}{Rectangle}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{r}\PYG{o}{.}\PYG{n}{width}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{r}\PYG{o}{.}\PYG{n}{height}
+\PYG{n}{area}\PYG{p}{(}\PYG{n}{t}\PYG{o}{::}\PYG{k+kt}{Triangle}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mf}{0.5}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{t}\PYG{o}{.}\PYG{n}{base}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{t}\PYG{o}{.}\PYG{n}{height}
+
+\PYG{c}{\PYGZsh{} Julia dispatches based on the argument type}
+\PYG{n}{area}\PYG{p}{(}\PYG{n}{Circle}\PYG{p}{(}\PYG{l+m+mf}{5.0}\PYG{p}{))}\PYG{+w}{           }\PYG{c}{\PYGZsh{} 78.539...}
+\PYG{n}{area}\PYG{p}{(}\PYG{n}{Rectangle}\PYG{p}{(}\PYG{l+m+mf}{3.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{4.0}\PYG{p}{))}\PYG{+w}{  }\PYG{c}{\PYGZsh{} 12.0}
+\PYG{n}{area}\PYG{p}{(}\PYG{n}{Triangle}\PYG{p}{(}\PYG{l+m+mf}{6.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{3.0}\PYG{p}{))}\PYG{+w}{   }\PYG{c}{\PYGZsh{} 9.0}
+
+\PYG{c}{\PYGZsh{} Check all methods of a function}
+\PYG{n}{methods}\PYG{p}{(}\PYG{n}{area}\PYG{p}{)}\PYG{+w}{   }\PYG{c}{\PYGZsh{} 3 methods}
+\end{MintedVerbatim}

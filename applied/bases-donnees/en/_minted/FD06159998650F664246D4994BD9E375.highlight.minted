@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{sqlite3}
+
+\PYG{n}{conn} \PYG{o}{=} \PYG{n}{sqlite3}\PYG{o}{.}\PYG{n}{connect}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}:memory:\PYGZsq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} in\PYGZhy{}memory database}
+\PYG{n}{cur} \PYG{o}{=} \PYG{n}{conn}\PYG{o}{.}\PYG{n}{cursor}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Create and insert}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{executescript}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}
+\PYG{l+s+s1}{    CREATE TABLE Students (}
+\PYG{l+s+s1}{        id INTEGER PRIMARY KEY, last\PYGZus{}name TEXT, first\PYGZus{}name TEXT, major TEXT}
+\PYG{l+s+s1}{    );}
+\PYG{l+s+s1}{    INSERT INTO Students VALUES (1, \PYGZsq{}Brown\PYGZsq{}, \PYGZsq{}Alice\PYGZsq{}, \PYGZsq{}CS\PYGZsq{});}
+\PYG{l+s+s1}{    INSERT INTO Students VALUES (2, \PYGZsq{}Davis\PYGZsq{}, \PYGZsq{}Bob\PYGZsq{}, \PYGZsq{}CS\PYGZsq{});}
+\PYG{l+s+s1}{    INSERT INTO Students VALUES (3, \PYGZsq{}Miller\PYGZsq{}, \PYGZsq{}Claire\PYGZsq{}, \PYGZsq{}Math\PYGZsq{});}
+\PYG{l+s+s1}{\PYGZsq{}\PYGZsq{}\PYGZsq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Read with parameters}
+\PYG{n}{major} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}CS\PYGZsq{}}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}SELECT * FROM Students WHERE major = ?\PYGZdq{}}\PYG{p}{,} \PYG{p}{(}\PYG{n}{major}\PYG{p}{,))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}CS Students:\PYGZdq{}}\PYG{p}{,} \PYG{n}{cur}\PYG{o}{.}\PYG{n}{fetchall}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} Update}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}UPDATE Students SET major = ? WHERE id = ?\PYGZdq{}}\PYG{p}{,} \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Math\PYGZsq{}}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{))}
+\PYG{n}{conn}\PYG{o}{.}\PYG{n}{commit}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Verify}
+\PYG{n}{cur}\PYG{o}{.}\PYG{n}{execute}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}SELECT * FROM Students ORDER BY id\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{row} \PYG{o+ow}{in} \PYG{n}{cur}\PYG{o}{.}\PYG{n}{fetchall}\PYG{p}{():}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{row}\PYG{p}{)}
+
+\PYG{n}{conn}\PYG{o}{.}\PYG{n}{close}\PYG{p}{()}
+\end{MintedVerbatim}

@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Two groups: treatment vs control}
+\PYG{n}{treatment}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{c}\PYG{p}{(}\PYG{l+m}{23.1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{25.4}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{22.8}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{26.1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{24.5}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{27.0}\PYG{p}{)}
+\PYG{n}{control}\PYG{+w}{   }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{c}\PYG{p}{(}\PYG{l+m}{19.2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{20.1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{18.5}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{21.3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{19.8}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{20.5}\PYG{p}{)}
+
+\PYG{n}{result}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{t.test}\PYG{p}{(}\PYG{n}{treatment}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{control}\PYG{p}{)}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{result}\PYG{p}{)}
+\end{MintedVerbatim}

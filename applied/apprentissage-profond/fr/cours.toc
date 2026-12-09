@@ -1,0 +1,275 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{xiii}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}R\'eseaux de neurones artificiels --- Fondements}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Le neurone formel}{1}{section.1.1}%
+\contentsline {subsection}{\numberline {1.1.1}Mod\`ele math\'ematique}{1}{subsection.1.1.1}%
+\contentsline {subsection}{\numberline {1.1.2}Fonctions d'activation}{2}{subsection.1.1.2}%
+\contentsline {section}{\numberline {1.2}Perceptron multicouche (MLP)}{3}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Architecture}{3}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Nombre de param\`etres}{3}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Fonctions de perte}{3}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}R\'egression : erreur quadratique moyenne}{3}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Classification : entropie crois\'ee}{4}{subsection.1.3.2}%
+\contentsline {subsection}{\numberline {1.3.3}Classification binaire : entropie crois\'ee binaire}{4}{subsection.1.3.3}%
+\contentsline {section}{\numberline {1.4}Th\'eor\`eme d'approximation universelle}{4}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Initialisation des poids}{5}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Impl\'ementation PyTorch}{5}{section.1.6}%
+\contentsline {section}{\numberline {1.7}\'Etude d'ablation : influence de la largeur et de la profondeur}{7}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Connexion \`a l'\'etat de l'art}{8}{section.1.8}%
+\contentsline {section}{\numberline {1.9}R\'esum\'e du chapitre}{8}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercices}{8}{section.1.10}%
+\contentsline {chapter}{\numberline {2}R\'etropropagation et optimisation}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Descente de gradient}{11}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Principe}{11}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Descente de gradient stochastique (SGD)}{12}{subsection.2.1.2}%
+\contentsline {section}{\numberline {2.2}R\'etropropagation}{12}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}R\`egle de cha\^ine}{12}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Complexit\'e}{13}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3}Graphe de calcul et autograd}{13}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Optimiseurs avanc\'es}{14}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Momentum}{14}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}RMSProp}{14}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Adam}{14}{subsection.2.4.3}%
+\contentsline {subsection}{\numberline {2.4.4}AdamW}{15}{subsection.2.4.4}%
+\contentsline {subsection}{\numberline {2.4.5}Comparaison visuelle}{15}{subsection.2.4.5}%
+\contentsline {section}{\numberline {2.5}Planification du taux d'apprentissage}{15}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}D\'ecroissance par paliers (Step Decay)}{15}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}D\'ecroissance cosinus}{16}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Warmup lin\'eaire + d\'ecroissance cosinus}{16}{subsection.2.5.3}%
+\contentsline {section}{\numberline {2.6}Probl\`emes de gradients}{17}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}Gradient \'evanescent}{17}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}Gradient explosif}{17}{subsection.2.6.2}%
+\contentsline {subsection}{\numberline {2.6.3}Solutions modernes}{17}{subsection.2.6.3}%
+\contentsline {section}{\numberline {2.7}Impl\'ementation compl\`ete : r\'etropropagation manuelle}{17}{section.2.7}%
+\contentsline {section}{\numberline {2.8}\'Etude d'ablation : optimiseurs}{19}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Connexion \`a l'\'etat de l'art}{20}{section.2.9}%
+\contentsline {section}{\numberline {2.10}R\'esum\'e du chapitre}{20}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercices}{20}{section.2.11}%
+\contentsline {chapter}{\numberline {3}R\'egularisation et Techniques de G\'en\'eralisation}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Surapprentissage et sous-apprentissage}{23}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}D\'ecomposition biais-variance}{23}{subsection.3.1.1}%
+\contentsline {section}{\numberline {3.2}R\'egularisation L2 (Ridge)}{24}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Formulation}{24}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}D\'erivation du gradient}{24}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Interpr\'etation g\'eom\'etrique}{25}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}R\'egularisation L1 (Lasso)}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Dropout}{26}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Masquage de Bernoulli}{26}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Esp\'erance et Dropout invers\'e}{26}{subsection.3.4.2}%
+\contentsline {section}{\numberline {3.5}Batch Normalization}{27}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Probl\`eme du d\'ecalage interne des covariables}{27}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Passe avant (Forward)}{27}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}Passe arri\`ere (Backward)}{28}{subsection.3.5.3}%
+\contentsline {section}{\numberline {3.6}Layer Normalization}{28}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Augmentation des donn\'ees}{29}{section.3.7}%
+\contentsline {subsection}{\numberline {3.7.1}Transformations classiques}{29}{subsection.3.7.1}%
+\contentsline {subsection}{\numberline {3.7.2}Mixup}{29}{subsection.3.7.2}%
+\contentsline {subsection}{\numberline {3.7.3}CutMix}{29}{subsection.3.7.3}%
+\contentsline {section}{\numberline {3.8}Arr\^et pr\'ecoce (Early Stopping)}{29}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Weight Decay vs L2 dans Adam}{30}{section.3.9}%
+\contentsline {subsection}{\numberline {3.9.1}R\'egularisation L2 dans Adam}{30}{subsection.3.9.1}%
+\contentsline {subsection}{\numberline {3.9.2}AdamW : Weight Decay d\'ecoupl\'e}{30}{subsection.3.9.2}%
+\contentsline {section}{\numberline {3.10}Impl\'ementation PyTorch}{31}{section.3.10}%
+\contentsline {section}{\numberline {3.11}\'Etude d'ablation}{33}{section.3.11}%
+\contentsline {section}{\numberline {3.12}Techniques \'etat de l'art}{34}{section.3.12}%
+\contentsline {section}{\numberline {3.13}Exercices}{35}{section.3.13}%
+\contentsline {chapter}{\numberline {4}R\'eseaux de Neurones Convolutifs (CNN)}{37}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Motivations}{37}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Op\'eration de convolution}{37}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Convolution discr\`ete 2D}{37}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}Taille de sortie}{38}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Convolution multi-canaux}{38}{subsection.4.2.3}%
+\contentsline {subsection}{\numberline {4.2.4}Diagramme de l'op\'eration de convolution}{38}{subsection.4.2.4}%
+\contentsline {section}{\numberline {4.3}Couches de Pooling}{38}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Architectures classiques}{39}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}LeNet-5 (1998)}{39}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}AlexNet (2012)}{39}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}VGGNet (2014)}{39}{subsection.4.4.3}%
+\contentsline {subsection}{\numberline {4.4.4}ResNet (2015)}{40}{subsection.4.4.4}%
+\contentsline {subsubsection}{Connexion r\'esiduelle}{40}{section*.3}%
+\contentsline {subsubsection}{Preuve de la pr\'eservation du flux de gradient}{40}{section*.4}%
+\contentsline {section}{\numberline {4.5}Transfert d'apprentissage et fine-tuning}{41}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Impl\'ementation PyTorch}{41}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Transfer learning avec un mod\`ele pr\'e-entra\^in\'e}{44}{section.4.7}%
+\contentsline {section}{\numberline {4.8}\'Etude d'ablation}{45}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Convolutions s\'eparables en profondeur}{46}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Techniques \'etat de l'art}{47}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Exercices}{47}{section.4.11}%
+\contentsline {chapter}{\numberline {5}R\'eseaux R\'ecurrents et LSTM}{49}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Motivation : donn\'ees s\'equentielles}{49}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Architecture RNN}{49}{section.5.2}%
+\contentsline {subsection}{\numberline {5.2.1}\'Equations de r\'ecurrence}{49}{subsection.5.2.1}%
+\contentsline {subsection}{\numberline {5.2.2}Graphe de calcul d\'epli\'e}{50}{subsection.5.2.2}%
+\contentsline {section}{\numberline {5.3}R\'etropropagation \`a travers le temps (BPTT)}{50}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}D\'erivation compl\`ete}{50}{subsection.5.3.1}%
+\contentsline {section}{\numberline {5.4}Disparition et explosion des gradients}{51}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Analyse par les valeurs singuli\`eres}{51}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Gradient Clipping}{51}{subsection.5.4.2}%
+\contentsline {section}{\numberline {5.5}Long Short-Term Memory (LSTM)}{52}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Les quatre portes}{52}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Diagramme de la cellule LSTM}{53}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Pr\'eservation du gradient dans le LSTM}{53}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}Gated Recurrent Unit (GRU)}{53}{section.5.6}%
+\contentsline {section}{\numberline {5.7}RNN bidirectionnel}{54}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Impl\'ementation PyTorch}{54}{section.5.8}%
+\contentsline {section}{\numberline {5.9}\'Etude d'ablation}{57}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Connexions avec l'\'etat de l'art}{59}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Exercices}{60}{section.5.11}%
+\contentsline {chapter}{\numberline {6}M\'ecanisme d'Attention}{61}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation : limites du vecteur de contexte fixe}{61}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Le probl\`eme du goulot d'\'etranglement}{61}{subsection.6.1.1}%
+\contentsline {section}{\numberline {6.2}Attention de Bahdanau (additive)}{62}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Scores d'alignement}{62}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}D\'erivation du vecteur de contexte}{62}{subsection.6.2.2}%
+\contentsline {section}{\numberline {6.3}Attention de Luong}{62}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Scaled Dot-Product Attention}{63}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Formulation}{63}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Pourquoi diviser par $\sqrt {d_k}$ ?}{63}{subsection.6.4.2}%
+\contentsline {subsection}{\numberline {6.4.3}Diagramme de l'attention}{64}{subsection.6.4.3}%
+\contentsline {section}{\numberline {6.5}Attention multi-t\^ete}{64}{section.6.5}%
+\contentsline {subsection}{\numberline {6.5.1}D\'erivation}{64}{subsection.6.5.1}%
+\contentsline {section}{\numberline {6.6}Self-attention et cross-attention}{65}{section.6.6}%
+\contentsline {subsection}{\numberline {6.6.1}Self-attention}{65}{subsection.6.6.1}%
+\contentsline {subsection}{\numberline {6.6.2}Cross-attention}{65}{subsection.6.6.2}%
+\contentsline {section}{\numberline {6.7}Complexit\'e computationnelle}{65}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Concept de carte d'attention}{66}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Impl\'ementation PyTorch}{67}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Masque d'attention causal}{70}{section.6.10}%
+\contentsline {section}{\numberline {6.11}\'Etude d'ablation}{70}{section.6.11}%
+\contentsline {section}{\numberline {6.12}Techniques \'etat de l'art}{72}{section.6.12}%
+\contentsline {section}{\numberline {6.13}Exercices}{73}{section.6.13}%
+\contentsline {chapter}{\numberline {7}Transformers}{75}{chapter.7}%
+\contentsline {paragraph}{Objectifs du chapitre}{75}{section*.5}%
+\contentsline {section}{\numberline {7.1}<<~Attention Is All You Need~>> --- Le changement de paradigme}{75}{section.7.1}%
+\contentsline {section}{\numberline {7.2}M\'ecanisme d'attention}{75}{section.7.2}%
+\contentsline {subsection}{\numberline {7.2.1}Attention Scaled Dot-Product}{75}{subsection.7.2.1}%
+\contentsline {subsection}{\numberline {7.2.2}Attention multi-t\^ete}{76}{subsection.7.2.2}%
+\contentsline {section}{\numberline {7.3}Encodage positionnel}{76}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}D\'erivation de la formule sinuso\"idale}{77}{subsection.7.3.1}%
+\contentsline {section}{\numberline {7.4}Architecture compl\`ete du Transformer}{77}{section.7.4}%
+\contentsline {subsection}{\numberline {7.4.1}Bloc encodeur}{77}{subsection.7.4.1}%
+\contentsline {subsection}{\numberline {7.4.2}Bloc d\'ecodeur}{77}{subsection.7.4.2}%
+\contentsline {subsection}{\numberline {7.4.3}Pre-Norm vs Post-Norm}{78}{subsection.7.4.3}%
+\contentsline {subsection}{\numberline {7.4.4}Diagramme TikZ de l'architecture compl\`ete}{78}{subsection.7.4.4}%
+\contentsline {section}{\numberline {7.5}Vision Transformer (ViT)}{78}{section.7.5}%
+\contentsline {section}{\numberline {7.6}BERT : Mod\'elisation de langage masqu\'ee}{79}{section.7.6}%
+\contentsline {section}{\numberline {7.7}GPT : Mod\'elisation de langage autorégressive}{79}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Impl\'ementation PyTorch d'un Transformer}{80}{section.7.8}%
+\contentsline {section}{\numberline {7.9}\'Etude d'ablation}{83}{section.7.9}%
+\contentsline {section}{\numberline {7.10}\'Etat de l'art et connexions}{83}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Exercices}{84}{section.7.11}%
+\contentsline {chapter}{\numberline {8}Mod\`eles G\'en\'eratifs --- GAN}{87}{chapter.8}%
+\contentsline {paragraph}{Objectifs du chapitre}{87}{section*.6}%
+\contentsline {section}{\numberline {8.1}Mod\`eles g\'en\'eratifs vs discriminatifs}{87}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Cadre GAN : l'objectif minimax}{87}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}Formulation}{87}{subsection.8.2.1}%
+\contentsline {subsection}{\numberline {8.2.2}D\'erivation du discriminateur optimal $D^*$}{88}{subsection.8.2.2}%
+\contentsline {subsection}{\numberline {8.2.3}D\'erivation de l'optimalit\'e du g\'en\'erateur}{88}{subsection.8.2.3}%
+\contentsline {subsection}{\numberline {8.2.4}Diagramme TikZ de l'entra\^inement GAN}{89}{subsection.8.2.4}%
+\contentsline {section}{\numberline {8.3}Probl\`emes d'entra\^inement}{89}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Effondrement de mode (Mode Collapse)}{89}{subsection.8.3.1}%
+\contentsline {subsection}{\numberline {8.3.2}Gradients \'evanescents pour $G$}{90}{subsection.8.3.2}%
+\contentsline {section}{\numberline {8.4}Wasserstein GAN (WGAN)}{90}{section.8.4}%
+\contentsline {subsection}{\numberline {8.4.1}Distance de Earth Mover (Wasserstein-1)}{90}{subsection.8.4.1}%
+\contentsline {subsection}{\numberline {8.4.2}WGAN-GP : p\'enalit\'e de gradient}{90}{subsection.8.4.2}%
+\contentsline {section}{\numberline {8.5}GAN conditionnel (cGAN)}{91}{section.8.5}%
+\contentsline {section}{\numberline {8.6}DCGAN : directives architecturales}{91}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Impl\'ementation PyTorch : DCGAN sur Fashion-MNIST}{91}{section.8.7}%
+\contentsline {section}{\numberline {8.8}M\'etriques d'\'evaluation}{95}{section.8.8}%
+\contentsline {subsection}{\numberline {8.8.1}Inception Score (IS)}{95}{subsection.8.8.1}%
+\contentsline {subsection}{\numberline {8.8.2}Fr\'echet Inception Distance (FID)}{95}{subsection.8.8.2}%
+\contentsline {section}{\numberline {8.9}\'Etude d'ablation}{95}{section.8.9}%
+\contentsline {section}{\numberline {8.10}\'Etat de l'art et connexions}{96}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Exercices}{96}{section.8.11}%
+\contentsline {chapter}{\numberline {9}Auto-encodeurs Variationnels (VAE)}{99}{chapter.9}%
+\contentsline {paragraph}{Objectifs du chapitre}{99}{section*.7}%
+\contentsline {section}{\numberline {9.1}Motivation : mod\`eles \`a variables latentes}{99}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Auto-encodeur standard : rappels et limitations}{99}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Cadre d'inf\'erence variationnelle}{100}{section.9.3}%
+\contentsline {subsection}{\numberline {9.3.1}Le probl\`eme de l'int\'egrale intractable}{100}{subsection.9.3.1}%
+\contentsline {subsection}{\numberline {9.3.2}D\'erivation compl\`ete de l'ELBO}{100}{subsection.9.3.2}%
+\contentsline {subsection}{\numberline {9.3.3}D\'erivation alternative : par l'in\'egalit\'e de Jensen}{101}{subsection.9.3.3}%
+\contentsline {section}{\numberline {9.4}Le Reparameterization Trick}{101}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Le probl\`eme du gradient \`a travers l'\'echantillonnage}{101}{subsection.9.4.1}%
+\contentsline {subsection}{\numberline {9.4.2}D\'erivation du reparameterization trick}{101}{subsection.9.4.2}%
+\contentsline {subsection}{\numberline {9.4.3}Diagramme TikZ de l'architecture VAE}{102}{subsection.9.4.3}%
+\contentsline {section}{\numberline {9.5}KL entre deux gaussiennes : formule ferm\'ee}{102}{section.9.5}%
+\contentsline {section}{\numberline {9.6}$\beta $-VAE : repr\'esentations d\'em\^el\'ees}{103}{section.9.6}%
+\contentsline {section}{\numberline {9.7}VQ-VAE : quantification vectorielle}{103}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Impl\'ementation PyTorch : VAE sur MNIST}{103}{section.9.8}%
+\contentsline {section}{\numberline {9.9}\'Etude d'ablation}{107}{section.9.9}%
+\contentsline {subsection}{\numberline {9.9.1}Le probl\`eme du posterior collapse}{107}{subsection.9.9.1}%
+\contentsline {section}{\numberline {9.10}\'Etat de l'art et connexions}{108}{section.9.10}%
+\contentsline {section}{\numberline {9.11}Exercices}{108}{section.9.11}%
+\contentsline {chapter}{\numberline {10}Mod\`eles de Diffusion}{111}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Processus direct de diffusion}{111}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}D\'efinition du processus de Markov}{111}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}Forme ferm\'ee de $q(\mathbf {x}_t \mid \mathbf {x}_0)$}{111}{subsection.10.1.2}%
+\contentsline {section}{\numberline {10.2}Processus inverse et objectif d'entra\^inement}{112}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Param\'etrisation du processus inverse}{112}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}D\'erivation de l'objectif simplifi\'e}{113}{subsection.10.2.2}%
+\contentsline {section}{\numberline {10.3}Schedules de bruit}{113}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Schedule lin\'eaire}{113}{subsection.10.3.1}%
+\contentsline {subsection}{\numberline {10.3.2}Schedule cosinus}{114}{subsection.10.3.2}%
+\contentsline {section}{\numberline {10.4}Diagramme du processus de diffusion}{114}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Architecture U-Net pour le d\'ebruitage}{114}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Embedding temporel}{114}{subsection.10.5.1}%
+\contentsline {section}{\numberline {10.6}Algorithmes d'\'echantillonnage}{115}{section.10.6}%
+\contentsline {subsection}{\numberline {10.6.1}DDPM : \'echantillonnage stochastique}{115}{subsection.10.6.1}%
+\contentsline {subsection}{\numberline {10.6.2}DDIM : \'echantillonnage d\'eterministe}{115}{subsection.10.6.2}%
+\contentsline {section}{\numberline {10.7}Guidage sans classifieur}{115}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Impl\'ementation PyTorch : DDPM sur MNIST}{116}{section.10.8}%
+\contentsline {section}{\numberline {10.9}\'Etude d'ablation}{119}{section.10.9}%
+\contentsline {section}{\numberline {10.10}\'Etat de l'art et connexions}{120}{section.10.10}%
+\contentsline {section}{\numberline {10.11}Exercices}{120}{section.10.11}%
+\contentsline {chapter}{\numberline {11}Aspects Th\'eoriques --- G\'en\'eralisation, Expressivit\'e}{123}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Cadre PAC pour les r\'eseaux de neurones}{123}{section.11.1}%
+\contentsline {subsection}{\numberline {11.1.1}D\'efinitions fondamentales}{123}{subsection.11.1.1}%
+\contentsline {section}{\numberline {11.2}Dimension VC des r\'eseaux de neurones}{124}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Complexit\'e de Rademacher}{124}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Double descente et surparam\'etrisation}{125}{section.11.4}%
+\contentsline {subsection}{\numberline {11.4.1}Le ph\'enom\`ene de double descente}{125}{subsection.11.4.1}%
+\contentsline {subsection}{\numberline {11.4.2}Biais implicite de la descente de gradient}{125}{subsection.11.4.2}%
+\contentsline {section}{\numberline {11.5}Noyau Tangent Neural (NTK)}{126}{section.11.5}%
+\contentsline {subsection}{\numberline {11.5.1}Lin\'earisation \`a l'initialisation}{126}{subsection.11.5.1}%
+\contentsline {subsection}{\numberline {11.5.2}D\'erivation de la lin\'earisation}{126}{subsection.11.5.2}%
+\contentsline {section}{\numberline {11.6}Expressivit\'e : profondeur vs largeur}{127}{section.11.6}%
+\contentsline {subsection}{\numberline {11.6.1}Th\'eor\`eme d'approximation universelle}{127}{subsection.11.6.1}%
+\contentsline {subsection}{\numberline {11.6.2}S\'eparation profondeur-largeur}{127}{subsection.11.6.2}%
+\contentsline {section}{\numberline {11.7}Hypoth\`ese du billet gagnant}{127}{section.11.7}%
+\contentsline {section}{\numberline {11.8}G\'eom\'etrie du paysage de perte}{128}{section.11.8}%
+\contentsline {subsection}{\numberline {11.8.1}Points selles et minima plats}{128}{subsection.11.8.1}%
+\contentsline {section}{\numberline {11.9}Th\'eorie du goulot d'\'etranglement informationnel}{128}{section.11.9}%
+\contentsline {section}{\numberline {11.10}D\'emonstration exp\'erimentale de la double descente}{129}{section.11.10}%
+\contentsline {section}{\numberline {11.11}\'Etat de l'art et connexions r\'ecentes}{130}{section.11.11}%
+\contentsline {section}{\numberline {11.12}Exercices}{131}{section.11.12}%
+\contentsline {chapter}{\numberline {12}Applications et \'ethique}{133}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Vision par ordinateur}{133}{section.12.1}%
+\contentsline {subsection}{\numberline {12.1.1}D\'etection d'objets}{133}{subsection.12.1.1}%
+\contentsline {subsection}{\numberline {12.1.2}Segmentation s\'emantique}{134}{subsection.12.1.2}%
+\contentsline {subsection}{\numberline {12.1.3}G\'en\'eration d'images}{134}{subsection.12.1.3}%
+\contentsline {section}{\numberline {12.2}Traitement du langage naturel}{134}{section.12.2}%
+\contentsline {subsection}{\numberline {12.2.1}Mod\'elisation du langage}{134}{subsection.12.2.1}%
+\contentsline {subsection}{\numberline {12.2.2}Traduction automatique}{134}{subsection.12.2.2}%
+\contentsline {subsection}{\numberline {12.2.3}R\'esum\'e automatique et r\'eponse aux questions}{135}{subsection.12.2.3}%
+\contentsline {section}{\numberline {12.3}Applications scientifiques}{135}{section.12.3}%
+\contentsline {subsection}{\numberline {12.3.1}Pr\'ediction de structures prot\'eiques}{135}{subsection.12.3.1}%
+\contentsline {subsection}{\numberline {12.3.2}Pr\'evision m\'et\'eorologique}{135}{subsection.12.3.2}%
+\contentsline {subsection}{\numberline {12.3.3}D\'ecouverte de m\'edicaments}{135}{subsection.12.3.3}%
+\contentsline {section}{\numberline {12.4}Chronologie des avanc\'ees majeures}{136}{section.12.4}%
+\contentsline {section}{\numberline {12.5}Interpr\'etabilit\'e}{136}{section.12.5}%
+\contentsline {subsection}{\numberline {12.5.1}Cartes de saillance}{136}{subsection.12.5.1}%
+\contentsline {subsection}{\numberline {12.5.2}Grad-CAM}{136}{subsection.12.5.2}%
+\contentsline {subsection}{\numberline {12.5.3}SHAP et valeurs de Shapley}{137}{subsection.12.5.3}%
+\contentsline {section}{\numberline {12.6}Biais et \'equit\'e}{137}{section.12.6}%
+\contentsline {subsection}{\numberline {12.6.1}Sources de biais}{137}{subsection.12.6.1}%
+\contentsline {subsection}{\numberline {12.6.2}M\'etriques d'\'equit\'e}{137}{subsection.12.6.2}%
+\contentsline {section}{\numberline {12.7}Confidentialit\'e}{138}{section.12.7}%
+\contentsline {subsection}{\numberline {12.7.1}Confidentialit\'e diff\'erentielle}{138}{subsection.12.7.1}%
+\contentsline {subsection}{\numberline {12.7.2}Apprentissage f\'ed\'er\'e}{138}{subsection.12.7.2}%
+\contentsline {section}{\numberline {12.8}Impact environnemental}{138}{section.12.8}%
+\contentsline {section}{\numberline {12.9}Cadre r\'eglementaire}{139}{section.12.9}%
+\contentsline {section}{\numberline {12.10}Mod\`eles multimodaux et perspectives}{139}{section.12.10}%
+\contentsline {section}{\numberline {12.11}R\'esum\'e du chapitre}{139}{section.12.11}%
+\contentsline {section}{\numberline {12.12}Exercices}{140}{section.12.12}%
+\contentsline {chapter}{Glossaire des architectures}{141}{appendix*.8}%

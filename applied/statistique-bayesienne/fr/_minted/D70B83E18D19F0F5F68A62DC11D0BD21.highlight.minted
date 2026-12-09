@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{skopt}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{gp\PYGZus{}minimize}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{objective}\PYG{p}{(}\PYG{n}{params}\PYG{p}{):}
+    \PYG{n}{lr}\PYG{p}{,} \PYG{n}{dropout} \PYG{o}{=} \PYG{n}{params}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{build\PYGZus{}model}\PYG{p}{(}\PYG{n}{lr}\PYG{o}{=}\PYG{n}{lr}\PYG{p}{,} \PYG{n}{dropout}\PYG{o}{=}\PYG{n}{dropout}\PYG{p}{)}
+    \PYG{k}{return} \PYG{o}{\PYGZhy{}}\PYG{n}{model}\PYG{o}{.}\PYG{n}{fit\PYGZus{}and\PYGZus{}evaluate}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{X\PYGZus{}val}\PYG{p}{,} \PYG{n}{y\PYGZus{}val}\PYG{p}{)}
+
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{gp\PYGZus{}minimize}\PYG{p}{(}
+    \PYG{n}{objective}\PYG{p}{,}
+    \PYG{n}{dimensions}\PYG{o}{=}\PYG{p}{[(}\PYG{l+m+mf}{1e\PYGZhy{}5}\PYG{p}{,} \PYG{l+m+mf}{1e\PYGZhy{}1}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}log\PYGZhy{}uniform\PYGZdq{}}\PYG{p}{),}  \PYG{c+c1}{\PYGZsh{} learning rate}
+                \PYG{p}{(}\PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{)],}                    \PYG{c+c1}{\PYGZsh{} dropout}
+    \PYG{n}{n\PYGZus{}calls}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,}
+    \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}
+\PYG{p}{)}
+\end{MintedVerbatim}

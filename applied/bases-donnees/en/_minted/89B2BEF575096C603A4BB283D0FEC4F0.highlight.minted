@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} All student\PYGZhy{}course combinations}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{s}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{p}{,}\PYG{+w}{ }\PYG{k}{c}\PYG{p}{.}\PYG{n}{title}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s}
+\PYG{k}{CROSS}\PYG{+w}{ }\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Courses}\PYG{+w}{ }\PYG{k}{c}\PYG{p}{;}
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} 5 students x 4 courses = 20 rows}
+\end{MintedVerbatim}

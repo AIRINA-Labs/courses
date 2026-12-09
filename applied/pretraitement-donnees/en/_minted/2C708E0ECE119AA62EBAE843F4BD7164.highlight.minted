@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Template for the final deliverable check}
+\PYG{n}{deliverables} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}data\PYGZus{}quality\PYGZus{}report\PYGZdq{}}\PYG{p}{:} \PYG{k+kc}{False}\PYG{p}{,}    \PYG{c+c1}{\PYGZsh{} Section with quality metrics}
+    \PYG{l+s+s2}{\PYGZdq{}missing\PYGZus{}data\PYGZus{}handled\PYGZdq{}}\PYG{p}{:} \PYG{k+kc}{False}\PYG{p}{,}    \PYG{c+c1}{\PYGZsh{} Justified imputation}
+    \PYG{l+s+s2}{\PYGZdq{}outliers\PYGZus{}handled\PYGZdq{}}\PYG{p}{:} \PYG{k+kc}{False}\PYG{p}{,}        \PYG{c+c1}{\PYGZsh{} Detection + treatment}
+    \PYG{l+s+s2}{\PYGZdq{}features\PYGZus{}engineered\PYGZdq{}}\PYG{p}{:} \PYG{k+kc}{False}\PYG{p}{,}     \PYG{c+c1}{\PYGZsh{} \PYGZgt{}= 5 new features}
+    \PYG{l+s+s2}{\PYGZdq{}pipeline\PYGZus{}built\PYGZdq{}}\PYG{p}{:} \PYG{k+kc}{False}\PYG{p}{,}          \PYG{c+c1}{\PYGZsh{} sklearn Pipeline}
+    \PYG{l+s+s2}{\PYGZdq{}pipeline\PYGZus{}saved\PYGZdq{}}\PYG{p}{:} \PYG{k+kc}{False}\PYG{p}{,}          \PYG{c+c1}{\PYGZsh{} joblib file}
+    \PYG{l+s+s2}{\PYGZdq{}baseline\PYGZus{}model\PYGZdq{}}\PYG{p}{:} \PYG{k+kc}{False}\PYG{p}{,}          \PYG{c+c1}{\PYGZsh{} Train + evaluate}
+    \PYG{l+s+s2}{\PYGZdq{}report\PYGZus{}written\PYGZdq{}}\PYG{p}{:} \PYG{k+kc}{False}\PYG{p}{,}          \PYG{c+c1}{\PYGZsh{} 1\PYGZhy{}2 page summary}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{c+c1}{\PYGZsh{} Check off each item as you complete it}
+\PYG{k}{for} \PYG{n}{item}\PYG{p}{,} \PYG{n}{done} \PYG{o+ow}{in} \PYG{n}{deliverables}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n}{status} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}DONE\PYGZdq{}} \PYG{k}{if} \PYG{n}{done} \PYG{k}{else} \PYG{l+s+s2}{\PYGZdq{}TODO\PYGZdq{}}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{status}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{] }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{item}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

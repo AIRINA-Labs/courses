@@ -1,0 +1,34 @@
+\indexentry{RAG|hyperpage}{61}
+\indexentry{DPR|hyperpage}{62}
+\indexentry{r\'ecup\'eration dense|hyperpage}{62}
+\indexentry{ColBERT|hyperpage}{62}
+\indexentry{base de donn\'ees vectorielle|hyperpage}{63}
+\indexentry{chunking|hyperpage}{63}
+\indexentry{RAG-Sequence|hyperpage}{63}
+\indexentry{RAG-Token|hyperpage}{63}
+\indexentry{Self-RAG|hyperpage}{64}
+\indexentry{RAPTOR|hyperpage}{64}
+\indexentry{\'evaluation RAG|hyperpage}{64}
+\indexentry{\'evaluation intrins\`eque|hyperpage}{67}
+\indexentry{\'evaluation extrins\`eque|hyperpage}{67}
+\indexentry{perplexit\'e|hyperpage}{68}
+\indexentry{BLEU|hyperpage}{68}
+\indexentry{ROUGE|hyperpage}{69}
+\indexentry{BERTScore|hyperpage}{69}
+\indexentry{\'evaluation humaine|hyperpage}{69}
+\indexentry{accord inter-annotateurs|hyperpage}{70}
+\indexentry{GLUE|hyperpage}{70}
+\indexentry{SuperGLUE|hyperpage}{70}
+\indexentry{LLM-as-a-Judge|hyperpage}{70}
+\indexentry{biais!embeddings|hyperpage}{73}
+\indexentry{WEAT|hyperpage}{73}
+\indexentry{biais!LLM|hyperpage}{73}
+\indexentry{equalized odds|hyperpage}{74}
+\indexentry{parit\'e d\'emographique|hyperpage}{74}
+\indexentry{toxicit\'e|hyperpage}{74}
+\indexentry{d\'ebiaisage|hyperpage}{74}
+\indexentry{d\'ebiaisage!LLM|hyperpage}{75}
+\indexentry{d\'etection de toxicit\'e|hyperpage}{75}
+\indexentry{impact environnemental|hyperpage}{75}
+\indexentry{model cards|hyperpage}{76}
+\indexentry{datasheets|hyperpage}{76}

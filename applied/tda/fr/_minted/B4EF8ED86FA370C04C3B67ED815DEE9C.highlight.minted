@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gudhi}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} Nuage de points}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Complexe de Rips}
+\PYG{n}{rips} \PYG{o}{=} \PYG{n}{gudhi}\PYG{o}{.}\PYG{n}{RipsComplex}\PYG{p}{(}\PYG{n}{points}\PYG{o}{=}\PYG{n}{X}\PYG{p}{,} \PYG{n}{max\PYGZus{}edge\PYGZus{}length}\PYG{o}{=}\PYG{l+m+mf}{2.0}\PYG{p}{)}
+\PYG{n}{st} \PYG{o}{=} \PYG{n}{rips}\PYG{o}{.}\PYG{n}{create\PYGZus{}simplex\PYGZus{}tree}\PYG{p}{(}\PYG{n}{max\PYGZus{}dimension}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Nombre de simplexes: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{st}\PYG{o}{.}\PYG{n}{num\PYGZus{}simplices}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Nombre de sommets: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{st}\PYG{o}{.}\PYG{n}{num\PYGZus{}vertices}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Dimension: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{st}\PYG{o}{.}\PYG{n}{dimension}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Persistance}
+\PYG{n}{pers} \PYG{o}{=} \PYG{n}{st}\PYG{o}{.}\PYG{n}{persistence}\PYG{p}{()}
+\PYG{n}{gudhi}\PYG{o}{.}\PYG{n}{plot\PYGZus{}persistence\PYGZus{}diagram}\PYG{p}{(}\PYG{n}{pers}\PYG{p}{)}
+\end{MintedVerbatim}

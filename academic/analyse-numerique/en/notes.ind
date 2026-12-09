@@ -1,0 +1,144 @@
+\begin{theindex}
+
+  \item A-stability, \hyperpage{53}
+  \item absolute error, \hyperpage{2}
+  \item amplification factor, \hyperpage{55}
+  \item approximation, \hyperpage{27}
+
+  \indexspace
+
+  \item best uniform approximation, \hyperpage{30}
+  \item bisection, \hyperpage{5}
+  \item Butcher tableau, \hyperpage{53}
+
+  \indexspace
+
+  \item Cauchy problem, \hyperpage{51}
+  \item Chebyshev
+    \subitem nodes, \hyperpage{23}
+  \item Chebyshev polynomials, \hyperpage{30}
+  \item Cholesky, \hyperpage{12}
+  \item condition number, \hyperpage{2}
+  \item conjugate gradient, \hyperpage{16}
+
+  \indexspace
+
+  \item degree of exactness, \hyperpage{43}
+
+  \indexspace
+
+  \item Eckart--Young theorem, \hyperpage{67}
+  \item equioscillation theorem, \hyperpage{31}
+  \item Euler method
+    \subitem error, \hyperpage{52}
+    \subitem explicit, \hyperpage{52}
+    \subitem implicit, \hyperpage{53}
+
+  \indexspace
+
+  \item finite differences, \hyperpage{35}
+  \item fixed point, \hyperpage{7}
+  \item floating-point number, \hyperpage{1}
+
+  \indexspace
+
+  \item Gauss quadrature, \hyperpage{44}
+    \subitem error, \hyperpage{45}
+  \item Gauss--Hermite quadrature, \hyperpage{46}
+  \item Gauss--Laguerre quadrature, \hyperpage{45}
+  \item Gauss--Legendre quadrature, \hyperpage{44}
+  \item Gauss--Seidel, \hyperpage{16}
+  \item Gerschgorin theorem, \hyperpage{62}
+
+  \indexspace
+
+  \item Hessenberg form, \hyperpage{65}
+
+  \indexspace
+
+  \item IEEE 754, \hyperpage{2}
+  \item initial value problem, \hyperpage{51}
+  \item interval change, \hyperpage{45}
+  \item inverse iteration, \hyperpage{64}
+
+  \indexspace
+
+  \item Jacobi, \hyperpage{16}
+
+  \indexspace
+
+  \item Lagrange, \hyperpage{21}
+  \item least squares
+    \subitem continuous, \hyperpage{29}
+    \subitem discrete, \hyperpage{28}
+  \item Lorenz system, \hyperpage{59}
+  \item LU, \hyperpage{11}
+  \item LU factorisation, \hyperpage{11}
+
+  \indexspace
+
+  \item machine epsilon, \hyperpage{2}
+  \item matrix condition number, \hyperpage{2}
+  \item minimax property, \hyperpage{30}
+
+  \indexspace
+
+  \item Newton, \hyperpage{6}
+    \subitem interpolation, \hyperpage{22}
+  \item normal equations, \hyperpage{28}
+
+  \indexspace
+
+  \item orthogonal polynomials, \hyperpage{29}
+
+  \indexspace
+
+  \item partial pivoting, \hyperpage{12}
+  \item Picard--Lindel\"of theorem, \hyperpage{51}
+  \item power iteration, \hyperpage{63}
+    \subitem convergence, \hyperpage{63}
+
+  \indexspace
+
+  \item QR algorithm, \hyperpage{65}
+    \subitem shift, \hyperpage{66}
+  \item QR factorization
+    \subitem least squares, \hyperpage{29}
+  \item quadrature rule, \hyperpage{43}
+
+  \indexspace
+
+  \item Rayleigh quotient iteration, \hyperpage{65}
+  \item relative error, \hyperpage{2}
+  \item Richardson extrapolation, \hyperpage{38}
+  \item Romberg integration, \hyperpage{38}
+  \item Runge--Kutta method, \hyperpage{53}
+    \subitem RK4, \hyperpage{54}
+
+  \indexspace
+
+  \item secant method, \hyperpage{7}
+  \item Simpson's rule, \hyperpage{38}
+    \subitem composite, \hyperpage{38}
+  \item singular value decomposition, \hyperpage{66}
+  \item SOR, \hyperpage{16}
+  \item spectrum, \hyperpage{61}
+  \item spline, \hyperpage{23}
+  \item stability, \hyperpage{3}
+  \item stability region, \hyperpage{54}
+  \item SVD, \hyperxindexformat{\see{singular value decomposition}}{66}
+
+  \indexspace
+
+  \item test equation, \hyperpage{54}
+  \item three-term recurrence, \hyperpage{29}
+  \item trapezoidal rule, \hyperpage{37}
+    \subitem composite, \hyperpage{37}
+  \item truncation error
+    \subitem finite differences, \hyperpage{36}
+
+  \indexspace
+
+  \item Wilkinson shift, \hyperpage{66}
+
+\end{theindex}

@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Gradient\PYGZhy{}based with automatic differentiation}
+\PYG{n}{optf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{OptimizationFunction}\PYG{p}{(}\PYG{n}{rosenbrock}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{Optimization}\PYG{o}{.}\PYG{n}{AutoForwardDiff}\PYG{p}{())}
+\PYG{n}{prob}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{OptimizationProblem}\PYG{p}{(}\PYG{n}{optf}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{1.0}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{100.0}\PYG{p}{);}
+\PYG{+w}{    }\PYG{n}{lb}\PYG{o}{=}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{2.0}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{ub}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{l+m+mf}{2.0}\PYG{p}{])}
+\PYG{n}{sol}\PYG{+w}{  }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{prob}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{LBFGS}\PYG{p}{())}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}LBFGS result: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{sol}\PYG{o}{.}\PYG{n}{u}\PYG{p}{)}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}\PYG{+w}{  }\PYG{c}{\PYGZsh{} ≈ [1.0, 1.0]}
+\end{MintedVerbatim}

@@ -1,0 +1,34 @@
+\indexentry{RAG|hyperpage}{55}
+\indexentry{DPR|hyperpage}{56}
+\indexentry{dense retrieval|hyperpage}{56}
+\indexentry{ColBERT|hyperpage}{56}
+\indexentry{vector database|hyperpage}{57}
+\indexentry{chunking|hyperpage}{57}
+\indexentry{RAG-Sequence|hyperpage}{57}
+\indexentry{RAG-Token|hyperpage}{57}
+\indexentry{Self-RAG|hyperpage}{58}
+\indexentry{RAPTOR|hyperpage}{58}
+\indexentry{RAG evaluation|hyperpage}{58}
+\indexentry{intrinsic evaluation|hyperpage}{61}
+\indexentry{extrinsic evaluation|hyperpage}{61}
+\indexentry{perplexity|hyperpage}{61}
+\indexentry{BLEU|hyperpage}{62}
+\indexentry{ROUGE|hyperpage}{62}
+\indexentry{BERTScore|hyperpage}{63}
+\indexentry{human evaluation|hyperpage}{63}
+\indexentry{inter-annotator agreement|hyperpage}{63}
+\indexentry{GLUE|hyperpage}{64}
+\indexentry{SuperGLUE|hyperpage}{64}
+\indexentry{LLM-as-a-Judge|hyperpage}{64}
+\indexentry{bias!embeddings|hyperpage}{67}
+\indexentry{WEAT|hyperpage}{67}
+\indexentry{bias!LLM|hyperpage}{67}
+\indexentry{equalized odds|hyperpage}{68}
+\indexentry{demographic parity|hyperpage}{68}
+\indexentry{toxicity|hyperpage}{68}
+\indexentry{debiasing|hyperpage}{68}
+\indexentry{debiasing!LLM|hyperpage}{69}
+\indexentry{toxicity detection|hyperpage}{69}
+\indexentry{environmental impact|hyperpage}{69}
+\indexentry{model cards|hyperpage}{70}
+\indexentry{datasheets|hyperpage}{70}

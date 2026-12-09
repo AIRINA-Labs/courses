@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{k}{COUNT}\PYG{p}{(}\PYG{o}{*}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{num\PYGZus{}enrollments}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{COUNT}\PYG{p}{(}\PYG{k}{DISTINCT}\PYG{+w}{ }\PYG{n}{student\PYGZus{}id}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{num\PYGZus{}students}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{AVG}\PYG{p}{(}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{avg\PYGZus{}grade}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{MIN}\PYG{p}{(}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{min\PYGZus{}grade}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{MAX}\PYG{p}{(}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{max\PYGZus{}grade}\PYG{p}{,}
+\PYG{+w}{       }\PYG{k}{SUM}\PYG{p}{(}\PYG{n}{grade}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{total\PYGZus{}grades}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{p}{;}
+\end{MintedVerbatim}

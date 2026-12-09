@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{patient\PYGZus{}age} \PYG{o}{=} \PYG{l+m+mi}{45}              \PYG{c+c1}{\PYGZsh{} int (entier)}
+\PYG{n}{temperature} \PYG{o}{=} \PYG{l+m+mf}{37.2}            \PYG{c+c1}{\PYGZsh{} float (nombre decimal)}
+\PYG{n}{diagnosis} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}Type 2 Diabetes\PYGZdq{}} \PYG{c+c1}{\PYGZsh{} str (chaine de caracteres / texte)}
+\PYG{n}{is\PYGZus{}hospitalized} \PYG{o}{=} \PYG{k+kc}{True}        \PYG{c+c1}{\PYGZsh{} bool (True ou False)}
+\end{MintedVerbatim}

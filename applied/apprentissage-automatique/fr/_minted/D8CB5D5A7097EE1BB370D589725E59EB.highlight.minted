@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+beta\PYGZus{}0 = 4.114
+beta\PYGZus{}1 = 2.840
+R\PYGZca{}2    = 0.8765
+MSE (CV 5\PYGZhy{}folds) = 1.0432
+\end{MintedVerbatim}

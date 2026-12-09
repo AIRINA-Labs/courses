@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Values \PYGZgt{} 30 are likely in mg/dL}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{standardize\PYGZus{}glucose}\PYG{p}{(}\PYG{n}{value}\PYG{p}{):}
+    \PYG{k}{if} \PYG{n}{value} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{30}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n}{value} \PYG{o}{/} \PYG{l+m+mf}{18.018}  \PYG{c+c1}{\PYGZsh{} mg/dL \PYGZhy{}\PYGZgt{} mmol/L}
+    \PYG{k}{return} \PYG{n}{value}  \PYG{c+c1}{\PYGZsh{} already mmol/L}
+\end{MintedVerbatim}

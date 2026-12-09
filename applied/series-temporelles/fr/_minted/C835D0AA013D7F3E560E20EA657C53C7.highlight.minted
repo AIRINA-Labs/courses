@@ -1,0 +1,25 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.api}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{VAR}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.stattools}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{adfuller}
+
+\PYG{c+c1}{\PYGZsh{} Exemple avec données simulées (remplacer par FRED/Eurostat)}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{200}
+\PYG{n}{gdp} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{cumsum}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{n}\PYG{p}{))}      \PYG{c+c1}{\PYGZsh{} trend + bruit}
+\PYG{n}{cpi} \PYG{o}{=} \PYG{l+m+mf}{0.3} \PYG{o}{*} \PYG{n}{gdp} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{cumsum}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{n}{n}\PYG{p}{))}
+
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}GDP\PYGZus{}growth\PYGZsq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{diff}\PYG{p}{(}\PYG{n}{gdp}\PYG{p}{),}
+                    \PYG{l+s+s1}{\PYGZsq{}Inflation\PYGZsq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{diff}\PYG{p}{(}\PYG{n}{cpi}\PYG{p}{)\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} VAR}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{VAR}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n}{results} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{ic}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}bic\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Ordre sélectionné: VAR(}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{results}\PYG{o}{.}\PYG{n}{k\PYGZus{}ar}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{)\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{results}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} Prévision}
+\PYG{n}{forecast} \PYG{o}{=} \PYG{n}{results}\PYG{o}{.}\PYG{n}{forecast}\PYG{p}{(}\PYG{n}{df}\PYG{o}{.}\PYG{n}{values}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{n}{results}\PYG{o}{.}\PYG{n}{k\PYGZus{}ar}\PYG{p}{:],} \PYG{n}{steps}\PYG{o}{=}\PYG{l+m+mi}{8}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Prévision PIB (8 trimestres):\PYGZdq{}}\PYG{p}{,} \PYG{n}{forecast}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{])}
+\end{MintedVerbatim}

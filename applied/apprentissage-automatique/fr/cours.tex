@@ -1,0 +1,262 @@
+% ============================================================
+% APPRENTISSAGE AUTOMATIQUE — Notes de cours (L3/Master 1)
+% Version fran\c{c}aise — Compilation: xelatex -shell-escape (3 passes)
+% ============================================================
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encodage et langue (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+
+% --- Mise en page ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Math\'ematiques ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphiques ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,datavisualization}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tableaux ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Couleurs et bo\^ites ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Liens ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliographie et index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+% ============================================================
+% Environnements th\'eor\`emes
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{D\'efinition}[chapter]
+\newtheorem{exemple}[definition]{Exemple}
+\newtheorem{exercice}{Exercice}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theoreme}[definition]{Th\'eor\`eme}
+\newtheorem{lemme}[definition]{Lemme}
+\newtheorem{corollaire}[definition]{Corollaire}
+
+\theoremstyle{remark}
+\newtheorem{remarque}[definition]{Remarque}
+
+% ============================================================
+% Bo\^ites color\'ees
+% ============================================================
+\newtcolorbox{formules}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Formules cl\'es},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bonnepratique}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Bonne pratique},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Sortie},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithme},fonttitle=\bfseries,breakable,#1}
+
+% ============================================================
+% Commandes math\'ematiques
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+
+% --- Commandes utilitaires ---
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+% ============================================================
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+% --- Page de titre ---
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  % Warm off-cream background
+  \fill[Goldenrod!8] (current page.south west) rectangle (current page.north east);
+  % Right-side navy panel 45% width
+  \fill[NavyBlue] ([xshift=2cm]current page.north) rectangle (current page.south east);
+  % Decision boundary scene occupying left-centre
+  \begin{scope}[shift={([xshift=-8cm,yshift=-4.5cm]current page.center)}]
+    % Axes implied by faint grid
+    \draw[gray!30, line width=0.3pt] (0,0) rectangle (9,6);
+    \foreach \g in {1,2,...,8}{ \draw[gray!15, line width=0.2pt] (\g,0) -- (\g,6); }
+    \foreach \g in {1,2,...,5}{ \draw[gray!15, line width=0.2pt] (0,\g) -- (9,\g); }
+    % Class A (lower-left) cluster (teal)
+    \foreach \x/\y in {1.0/1.0, 1.5/0.8, 1.2/1.6, 2.0/1.2, 1.8/2.0, 2.4/1.8, 2.6/0.9, 0.8/2.2, 1.6/2.6, 2.8/2.3, 3.3/1.5, 3.0/2.8, 2.1/0.5, 0.6/1.3}{
+      \fill[Teal!80!NavyBlue] (\x,\y) circle (2.2pt);
+    }
+    % Class B (upper-right) cluster (brickred)
+    \foreach \x/\y in {5.5/4.0, 6.0/4.5, 6.5/3.8, 5.8/5.0, 6.8/4.8, 7.3/4.2, 7.0/5.3, 6.2/3.3, 7.6/4.7, 8.0/5.0, 5.3/4.6, 7.8/3.8, 6.6/5.5, 5.9/3.6}{
+      \fill[BrickRed] (\x,\y) circle (2.2pt);
+    }
+    % Decision hyperplane
+    \draw[NavyBlue, line width=1.5pt] (0.4,0.2) -- (8.8,5.5);
+    % Margins (dashed)
+    \draw[NavyBlue!60, dashed, line width=0.7pt] (0.0,0.9) -- (8.4,6.3);
+    \draw[NavyBlue!60, dashed, line width=0.7pt] (0.8,-0.5) -- (9.2,4.8);
+    % Support vectors (highlighted)
+    \foreach \x/\y in {3.3/1.5, 3.0/2.8, 5.5/4.0, 5.3/4.6}{
+      \draw[Goldenrod, line width=1.6pt] (\x,\y) circle (4.5pt);
+    }
+    \node[anchor=south east, text=NavyBlue, font=\scriptsize\itshape] at (9,6.05) {marge maximale};
+  \end{scope}
+  % Title on the right panel (rotated 90 for diagonal effect — keep horizontal, stacked)
+  \node[anchor=north east, text=white, font=\Huge\bfseries, text width=9cm, align=right]
+    at ([xshift=-1.5cm,yshift=-1.3cm]current page.north east)
+    {Apprentissage\\[2pt]Automatique};
+  \node[anchor=north east, text=Goldenrod, font=\Large\itshape]
+    at ([xshift=-1.5cm,yshift=-4.5cm]current page.north east) {Notes de Cours};
+  \node[anchor=east, text=white, font=\Large\itshape]
+    at ([xshift=-1.5cm,yshift=-1cm]current page.east) {Yaé Ulrich Gaba};
+  \node[anchor=east, text=Goldenrod!90, font=\normalsize]
+    at ([xshift=-1.5cm,yshift=-2cm]current page.east) {L3 / Master 1 --- 2025--2026};
+  \draw[Goldenrod, line width=2pt]
+    ([xshift=-8cm,yshift=-3cm]current page.east) -- ([xshift=-1.5cm,yshift=-3cm]current page.east);
+  \node[anchor=east, text width=7cm, align=right, text=white!85!black, font=\small\itshape]
+    at ([xshift=-1.5cm,yshift=-5cm]current page.east)
+    {Fondements th\'eoriques et m\'ethodes pratiques de l'apprentissage statistique et computationnel.};
+  \node[anchor=south east, text=white!60, font=\small] at ([xshift=-1.5cm,yshift=1cm]current page.south east) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+
+
+
+\mainmatter
+
+% --- Pr\'eface ---
+\input{chapitres/preface}
+
+% --- Chapitres ---
+\input{chapitres/ch01_introduction}
+\input{chapitres/ch02_regression}
+\input{chapitres/ch03_classification}
+\input{chapitres/ch04_regularisation}
+\input{chapitres/ch05_svm}
+\input{chapitres/ch06_arbres}
+\input{chapitres/ch07_ensembles}
+\input{chapitres/ch08_non_supervise}
+\input{chapitres/ch09_reduction}
+\input{chapitres/ch10_bayesien}
+\input{chapitres/ch11_selection}
+\input{chapitres/ch12_noyaux}
+
+% --- Bibliographie ---
+\bibliographystyle{plainnat}
+\begin{thebibliography}{20}
+
+\bibitem{bishop2006}
+C.~M.~Bishop.
+\newblock \emph{Pattern Recognition and Machine Learning}.
+\newblock Springer, 2006.
+
+\bibitem{hastie2009}
+T.~Hastie, R.~Tibshirani, J.~Friedman.
+\newblock \emph{The Elements of Statistical Learning}.
+\newblock Springer, 2nd edition, 2009.
+
+\bibitem{murphy2022}
+K.~P.~Murphy.
+\newblock \emph{Probabilistic Machine Learning: An Introduction}.
+\newblock MIT Press, 2022.
+
+\bibitem{shalev2014}
+S.~Shalev-Shwartz, S.~Ben-David.
+\newblock \emph{Understanding Machine Learning: From Theory to Algorithms}.
+\newblock Cambridge University Press, 2014.
+
+\bibitem{mohri2018}
+M.~Mohri, A.~Rostamizadeh, A.~Talwalkar.
+\newblock \emph{Foundations of Machine Learning}.
+\newblock MIT Press, 2nd edition, 2018.
+
+\bibitem{james2021}
+G.~James, D.~Witten, T.~Hastie, R.~Tibshirani.
+\newblock \emph{An Introduction to Statistical Learning}.
+\newblock Springer, 2nd edition, 2021.
+
+\bibitem{rasmussen2006}
+C.~E.~Rasmussen, C.~K.~I.~Williams.
+\newblock \emph{Gaussian Processes for Machine Learning}.
+\newblock MIT Press, 2006.
+
+\bibitem{scholkopf2002}
+B.~Sch\"olkopf, A.~J.~Smola.
+\newblock \emph{Learning with Kernels}.
+\newblock MIT Press, 2002.
+
+\bibitem{vapnik1998}
+V.~N.~Vapnik.
+\newblock \emph{Statistical Learning Theory}.
+\newblock Wiley, 1998.
+
+\bibitem{scikit2011}
+F.~Pedregosa et~al.
+\newblock Scikit-learn: Machine Learning in Python.
+\newblock \emph{JMLR}, 12:2825--2830, 2011.
+
+\bibitem{arthur2007}
+D.~Arthur, S.~Vassilvitskii.
+\newblock $k$-means++: The Advantages of Careful Seeding.
+\newblock \emph{Proceedings of the 18th Annual ACM-SIAM Symposium on Discrete Algorithms (SODA)}, pages 1027--1035, 2007.
+
+\end{thebibliography}
+
+\printindex
+\end{document}

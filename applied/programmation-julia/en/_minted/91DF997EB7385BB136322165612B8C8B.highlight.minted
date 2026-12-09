@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Plot the fit vs observed data}
+\PYG{n}{sol\PYGZus{}fit}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{solve}\PYG{p}{(}\PYG{n}{ODEProblem}\PYG{p}{(}\PYG{n}{sir!}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{0.99}\PYG{p}{,}\PYG{l+m+mf}{0.01}\PYG{p}{,}\PYG{l+m+mf}{0.0}\PYG{p}{],}\PYG{+w}{ }\PYG{p}{(}\PYG{l+m+mf}{0.0}\PYG{p}{,}\PYG{l+m+mf}{100.0}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{result}\PYG{o}{.}\PYG{n}{u}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{Tsit5}\PYG{p}{())}
+\PYG{n}{plot}\PYG{p}{(}\PYG{n}{sol\PYGZus{}fit}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{idxs}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{label}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}Fitted I(t)\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{linewidth}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n}{scatter!}\PYG{p}{(}\PYG{n}{sol\PYGZus{}true}\PYG{o}{.}\PYG{n}{t}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{I\PYGZus{}obs}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{label}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}Observed\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{markersize}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{)}
+\PYG{n}{xlabel!}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Time (days)\PYGZdq{}}\PYG{p}{);}\PYG{+w}{ }\PYG{n}{ylabel!}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Fraction infected\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{title!}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}SIR parameter fitting\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,58 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{EGNNLayer}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Couche E(n) equivariante.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{node\PYGZus{}dim}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}dim}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{phi\PYGZus{}e} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{node\PYGZus{}dim} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}dim}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{SiLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{hidden\PYGZus{}dim}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}dim}\PYG{p}{),}
+        \PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{phi\PYGZus{}h} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{node\PYGZus{}dim} \PYG{o}{+} \PYG{n}{hidden\PYGZus{}dim}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}dim}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{SiLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{hidden\PYGZus{}dim}\PYG{p}{,} \PYG{n}{node\PYGZus{}dim}\PYG{p}{),}
+        \PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{phi\PYGZus{}x} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{hidden\PYGZus{}dim}\PYG{p}{,} \PYG{n}{hidden\PYGZus{}dim}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{SiLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{hidden\PYGZus{}dim}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{),}
+        \PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{h}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{):}
+        \PYG{n}{row}\PYG{p}{,} \PYG{n}{col} \PYG{o}{=} \PYG{n}{edge\PYGZus{}index}
+        \PYG{c+c1}{\PYGZsh{} Distances au carre (invariant)}
+        \PYG{n}{diff} \PYG{o}{=} \PYG{n}{x}\PYG{p}{[}\PYG{n}{row}\PYG{p}{]} \PYG{o}{\PYGZhy{}} \PYG{n}{x}\PYG{p}{[}\PYG{n}{col}\PYG{p}{]}
+        \PYG{n}{dist\PYGZus{}sq} \PYG{o}{=} \PYG{p}{(}\PYG{n}{diff} \PYG{o}{**} \PYG{l+m+mi}{2}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{keepdim}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+        \PYG{c+c1}{\PYGZsh{} Messages}
+        \PYG{n}{m} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{phi\PYGZus{}e}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{cat}\PYG{p}{([}\PYG{n}{h}\PYG{p}{[}\PYG{n}{row}\PYG{p}{],} \PYG{n}{h}\PYG{p}{[}\PYG{n}{col}\PYG{p}{],} \PYG{n}{dist\PYGZus{}sq}\PYG{p}{],} \PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{))}
+        \PYG{c+c1}{\PYGZsh{} Aggregation pour h}
+        \PYG{n}{agg} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{zeros\PYGZus{}like}\PYG{p}{(}\PYG{n}{h}\PYG{p}{)}
+        \PYG{n}{agg}\PYG{o}{.}\PYG{n}{index\PYGZus{}add\PYGZus{}}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{row}\PYG{p}{,} \PYG{n}{m}\PYG{p}{)}
+        \PYG{n}{h\PYGZus{}new} \PYG{o}{=} \PYG{n}{h} \PYG{o}{+} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{phi\PYGZus{}h}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{cat}\PYG{p}{([}\PYG{n}{h}\PYG{p}{,} \PYG{n}{agg}\PYG{p}{],} \PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{))}
+        \PYG{c+c1}{\PYGZsh{} Mise a jour des positions (equivariante)}
+        \PYG{n}{x\PYGZus{}weights} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{phi\PYGZus{}x}\PYG{p}{(}\PYG{n}{m}\PYG{p}{)}
+        \PYG{n}{x\PYGZus{}agg} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{zeros\PYGZus{}like}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+        \PYG{n}{x\PYGZus{}agg}\PYG{o}{.}\PYG{n}{index\PYGZus{}add\PYGZus{}}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{row}\PYG{p}{,} \PYG{n}{diff} \PYG{o}{*} \PYG{n}{x\PYGZus{}weights}\PYG{p}{)}
+        \PYG{n}{x\PYGZus{}new} \PYG{o}{=} \PYG{n}{x} \PYG{o}{+} \PYG{n}{x\PYGZus{}agg}
+        \PYG{k}{return} \PYG{n}{h\PYGZus{}new}\PYG{p}{,} \PYG{n}{x\PYGZus{}new}
+
+\PYG{c+c1}{\PYGZsh{} Test d\PYGZsq{}equivariance}
+\PYG{n}{layer} \PYG{o}{=} \PYG{n}{EGNNLayer}\PYG{p}{(}\PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{)}
+\PYG{n}{h} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{32}\PYG{p}{)}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{)}
+\PYG{n}{edge\PYGZus{}index} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randint}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{30}\PYG{p}{))}
+
+\PYG{n}{h\PYGZus{}out}\PYG{p}{,} \PYG{n}{x\PYGZus{}out} \PYG{o}{=} \PYG{n}{layer}\PYG{p}{(}\PYG{n}{h}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Rotation aleatoire}
+\PYG{n}{R} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{qr}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{))[}\PYG{l+m+mi}{0}\PYG{p}{]}
+\PYG{k}{if} \PYG{n}{R}\PYG{o}{.}\PYG{n}{det}\PYG{p}{()} \PYG{o}{\PYGZlt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+    \PYG{n}{R}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{*=} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}
+\PYG{n}{h\PYGZus{}rot}\PYG{p}{,} \PYG{n}{x\PYGZus{}rot} \PYG{o}{=} \PYG{n}{layer}\PYG{p}{(}\PYG{n}{h}\PYG{p}{,} \PYG{n}{x} \PYG{o}{@} \PYG{n}{R}\PYG{o}{.}\PYG{n}{T}\PYG{p}{,} \PYG{n}{edge\PYGZus{}index}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}h invariant: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{allclose}\PYG{p}{(}\PYG{n}{h\PYGZus{}out}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{h\PYGZus{}rot}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{atol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}4}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}x equivariant: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{allclose}\PYG{p}{(}\PYG{n}{x\PYGZus{}out}\PYG{+w}{ }\PYG{o}{@}\PYG{+w}{ }\PYG{n}{R}\PYG{o}{.}\PYG{n}{T}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{x\PYGZus{}rot}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{atol}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}4}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

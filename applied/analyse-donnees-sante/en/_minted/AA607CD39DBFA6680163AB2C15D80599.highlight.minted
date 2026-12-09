@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Column descriptions}
+\PYG{n}{column\PYGZus{}info} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Age in years\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}1 = male, 0 = female\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}cp\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Chest pain type (0\PYGZhy{}3)\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}trestbps\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Resting blood pressure (mmHg)\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}chol\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Serum cholesterol (mg/dL)\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}fbs\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Fasting blood sugar \PYGZgt{} 120 mg/dL (1 = true)\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}restecg\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Resting ECG results (0\PYGZhy{}2)\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}thalach\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Maximum heart rate achieved\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}exang\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Exercise\PYGZhy{}induced angina (1 = yes)\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}oldpeak\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}ST depression induced by exercise\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}slope\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Slope of peak exercise ST segment\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}ca\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Number of major vessels colored by fluoroscopy (0\PYGZhy{}3)\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}thal\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Thalassemia (1 = normal, 2 = fixed defect, 3 = reversible)\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}target\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Heart disease (1 = yes, 0 = no)\PYGZdq{}}
+\PYG{p}{\PYGZcb{}}
+\PYG{k}{for} \PYG{n}{col}\PYG{p}{,} \PYG{n}{desc} \PYG{o+ow}{in} \PYG{n}{column\PYGZus{}info}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{col}\PYG{l+s+si}{:}\PYG{l+s+s2}{12s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{desc}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

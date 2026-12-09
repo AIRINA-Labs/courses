@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.animation}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{animation}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{))}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{update}\PYG{p}{(}\PYG{n}{frame\PYGZus{}date}\PYG{p}{):}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{clear}\PYG{p}{()}
+    \PYG{c+c1}{\PYGZsh{} Fusionner les donnees de cas pour cette date avec la carte}
+    \PYG{n}{temp} \PYG{o}{=} \PYG{n}{africa\PYGZus{}map}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}
+    \PYG{c+c1}{\PYGZsh{} ... logique de fusion similaire a ci\PYGZhy{}dessus ...}
+    \PYG{n}{temp}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{column}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}cases\PYGZdq{}}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Reds\PYGZdq{}}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{,} \PYG{n}{edgecolor}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}black\PYGZdq{}}\PYG{p}{,}
+              \PYG{n}{linewidth}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{n}{missing\PYGZus{}kwds}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}color\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}lightgrey\PYGZdq{}}\PYG{p}{\PYGZcb{},}
+              \PYG{n}{vmin}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{vmax}\PYG{o}{=}\PYG{n}{max\PYGZus{}cases}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Cas COVID\PYGZhy{}19 \PYGZhy{} }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{frame\PYGZus{}date}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}axis\PYGZus{}off}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Creer l\PYGZsq{}animation (une image par mois)}
+\PYG{c+c1}{\PYGZsh{} ani = animation.FuncAnimation(fig, update, frames=monthly\PYGZus{}dates,}
+\PYG{c+c1}{\PYGZsh{}                                interval=500)}
+\PYG{c+c1}{\PYGZsh{} ani.save(\PYGZdq{}covid\PYGZus{}africa.gif\PYGZdq{}, writer=\PYGZdq{}pillow\PYGZdq{})}
+\end{MintedVerbatim}

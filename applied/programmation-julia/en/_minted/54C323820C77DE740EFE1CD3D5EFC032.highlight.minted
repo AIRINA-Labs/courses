@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Model, loss, optimizer}
+\PYG{n}{model}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Chain}\PYG{p}{(}\PYG{n}{Dense}\PYG{p}{(}\PYG{l+m+mi}{784}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mi}{256}\PYG{p}{,}\PYG{n}{relu}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{Dropout}\PYG{p}{(}\PYG{l+m+mf}{0.3}\PYG{p}{),}
+\PYG{+w}{              }\PYG{n}{Dense}\PYG{p}{(}\PYG{l+m+mi}{256}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mi}{128}\PYG{p}{,}\PYG{n}{relu}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{Dropout}\PYG{p}{(}\PYG{l+m+mf}{0.3}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{Dense}\PYG{p}{(}\PYG{l+m+mi}{128}\PYG{o}{=\PYGZgt{}}\PYG{l+m+mi}{10}\PYG{p}{))}
+\PYG{n}{loss}\PYG{p}{(}\PYG{n}{m}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Flux}\PYG{o}{.}\PYG{n}{logitcrossentropy}\PYG{p}{(}\PYG{n}{m}\PYG{p}{(}\PYG{n}{x}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{)}
+\PYG{n}{opt}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Flux}\PYG{o}{.}\PYG{n}{setup}\PYG{p}{(}\PYG{n}{Adam}\PYG{p}{(}\PYG{l+m+mf}{0.001}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{model}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Training loop}
+\PYG{k}{for}\PYG{+w}{ }\PYG{n}{epoch}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{o}{:}\PYG{l+m+mi}{10}
+\PYG{+w}{    }\PYG{k}{for}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{xb}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{yb}\PYG{p}{)}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{n}{train\PYGZus{}loader}
+\PYG{+w}{        }\PYG{n}{grads}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Flux}\PYG{o}{.}\PYG{n}{gradient}\PYG{p}{(}\PYG{n}{m}\PYG{+w}{ }\PYG{o}{\PYGZhy{}\PYGZgt{}}\PYG{+w}{ }\PYG{n}{loss}\PYG{p}{(}\PYG{n}{m}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{xb}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{yb}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{model}\PYG{p}{)}
+\PYG{+w}{        }\PYG{n}{Flux}\PYG{o}{.}\PYG{n}{update!}\PYG{p}{(}\PYG{n}{opt}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{model}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{grads}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{])}
+\PYG{+w}{    }\PYG{k}{end}
+\PYG{+w}{    }\PYG{n}{y\PYGZus{}pred}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{Flux}\PYG{o}{.}\PYG{n}{onecold}\PYG{p}{(}\PYG{n}{model}\PYG{p}{(}\PYG{n}{x\PYGZus{}test}\PYG{p}{),}\PYG{+w}{ }\PYG{l+m+mi}{0}\PYG{o}{:}\PYG{l+m+mi}{9}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{acc}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{mean}\PYG{p}{(}\PYG{n}{y\PYGZus{}pred}\PYG{+w}{ }\PYG{o}{.==}\PYG{+w}{ }\PYG{n}{test\PYGZus{}y}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Epoch }\PYG{l+s+si}{\PYGZdl{}epoch}\PYG{l+s}{: test\PYGZus{}acc=}\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{round}\PYG{p}{(}\PYG{n}{acc}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{digits}\PYG{o}{=}\PYG{l+m+mi}{4}\PYG{p}{))}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{end}
+\end{MintedVerbatim}

@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{celsius\PYGZus{}vers\PYGZus{}kelvin}\PYG{p}{(}\PYG{n}{temp\PYGZus{}c}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Convertit une temp\PYGZbs{}\PYGZsq{}erature de Celsius en Kelvin.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{n}{temp\PYGZus{}c} \PYG{o}{+} \PYG{l+m+mf}{273.15}
+
+\PYG{c+c1}{\PYGZsh{} Tests simples avec assert}
+\PYG{k}{assert} \PYG{n}{celsius\PYGZus{}vers\PYGZus{}kelvin}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)} \PYG{o}{==} \PYG{l+m+mf}{273.15}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Erreur : 0°C != 273.15 K\PYGZdq{}}
+\PYG{k}{assert} \PYG{n}{celsius\PYGZus{}vers\PYGZus{}kelvin}\PYG{p}{(}\PYG{l+m+mi}{100}\PYG{p}{)} \PYG{o}{==} \PYG{l+m+mf}{373.15}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Erreur : 100°C\PYGZdq{}}
+\PYG{k}{assert} \PYG{n}{celsius\PYGZus{}vers\PYGZus{}kelvin}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{273.15}\PYG{p}{)} \PYG{o}{==} \PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Erreur : z}\PYG{l+s+se}{\PYGZbs{}\PYGZsq{}}\PYG{l+s+s2}{ero absolu\PYGZdq{}}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Tous les tests sont pass}\PYG{l+s+se}{\PYGZbs{}\PYGZsq{}}\PYG{l+s+s2}{es !\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

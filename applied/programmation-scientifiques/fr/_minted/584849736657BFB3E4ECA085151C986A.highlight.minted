@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Données}
+\PYG{n}{masse} \PYG{o}{=} \PYG{l+m+mf}{75.0}       \PYG{c+c1}{\PYGZsh{} kg (une personne)}
+\PYG{n}{vitesse} \PYG{o}{=} \PYG{l+m+mf}{10.0}     \PYG{c+c1}{\PYGZsh{} m/s (course rapide)}
+
+\PYG{c+c1}{\PYGZsh{} Calcul de l\PYGZsq{}énergie cinétique}
+\PYG{n}{Ec} \PYG{o}{=} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{masse} \PYG{o}{*} \PYG{n}{vitesse} \PYG{o}{**} \PYG{l+m+mi}{2}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Masse    : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{masse}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ kg\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Vitesse  : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{vitesse}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ m/s\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Énergie  : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{Ec}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ J\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,46 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{creer\PYGZus{}promotion}\PYG{p}{():}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Crée un dictionnaire vide de promotion.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{p}{\PYGZob{}\PYGZcb{}}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{ajouter\PYGZus{}etudiant}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{n}{nom}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Ajoute un étudiant avec une liste de notes vide.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{promo}\PYG{p}{[}\PYG{n}{nom}\PYG{p}{]} \PYG{o}{=} \PYG{p}{[]}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{n}{nom}\PYG{p}{,} \PYG{n}{note}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Ajoute une note à un étudiant.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{promo}\PYG{p}{[}\PYG{n}{nom}\PYG{p}{]}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{note}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{moyenne}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Calcule la moyenne d\PYGZsq{}une liste de notes.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{n+nb}{sum}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{)} \PYG{o}{/} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{)} \PYG{k}{if} \PYG{n}{notes} \PYG{k}{else} \PYG{l+m+mi}{0}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{afficher\PYGZus{}resultats}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Affiche les résultats de la promotion.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Étudiant\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZlt{}15}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Notes\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZlt{}25}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Moyenne\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}8}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZdq{}} \PYG{o}{*} \PYG{l+m+mi}{50}\PYG{p}{)}
+    \PYG{k}{for} \PYG{n}{nom}\PYG{p}{,} \PYG{n}{notes} \PYG{o+ow}{in} \PYG{n}{promo}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+        \PYG{n}{notes\PYGZus{}str} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}, \PYGZdq{}}\PYG{o}{.}\PYG{n}{join}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}} \PYG{k}{for} \PYG{n}{n} \PYG{o+ow}{in} \PYG{n}{notes}\PYG{p}{)}
+        \PYG{n}{moy} \PYG{o}{=} \PYG{n}{moyenne}\PYG{p}{(}\PYG{n}{notes}\PYG{p}{)}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{nom}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZlt{}15}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{notes\PYGZus{}str}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZlt{}25}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{moy}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}7.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Utilisation}
+\PYG{n}{promo} \PYG{o}{=} \PYG{n}{creer\PYGZus{}promotion}\PYG{p}{()}
+\PYG{k}{for} \PYG{n}{nom} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Alice\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Bob\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Claire\PYGZdq{}}\PYG{p}{]:}
+    \PYG{n}{ajouter\PYGZus{}etudiant}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{n}{nom}\PYG{p}{)}
+
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Alice\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{15.5}\PYG{p}{)}
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Alice\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{17.0}\PYG{p}{)}
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Alice\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{14.0}\PYG{p}{)}
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Bob\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{12.0}\PYG{p}{)}
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Bob\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{11.5}\PYG{p}{)}
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Bob\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{13.0}\PYG{p}{)}
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Claire\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{18.0}\PYG{p}{)}
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Claire\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{16.5}\PYG{p}{)}
+\PYG{n}{ajouter\PYGZus{}note}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Claire\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mf}{19.0}\PYG{p}{)}
+
+\PYG{n}{afficher\PYGZus{}resultats}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{)}
+
+\PYG{n}{major} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{,} \PYG{n}{key}\PYG{o}{=}\PYG{k}{lambda} \PYG{n}{nom}\PYG{p}{:} \PYG{n}{moyenne}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{[}\PYG{n}{nom}\PYG{p}{]))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Major de promotion : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{major}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ (}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{moyenne}\PYG{p}{(}\PYG{n}{promo}\PYG{p}{[}\PYG{n}{major}\PYG{p}{])}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{/20)\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

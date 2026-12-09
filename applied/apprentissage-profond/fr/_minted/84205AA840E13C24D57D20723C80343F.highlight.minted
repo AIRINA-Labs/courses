@@ -1,0 +1,77 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nn}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{math}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{SinusoidalTimeEmbedding}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Embedding temporel sinusoidal.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{dim}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dim} \PYG{o}{=} \PYG{n}{dim}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{t}\PYG{p}{):}
+        \PYG{n}{device} \PYG{o}{=} \PYG{n}{t}\PYG{o}{.}\PYG{n}{device}
+        \PYG{n}{half} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dim} \PYG{o}{//} \PYG{l+m+mi}{2}
+        \PYG{n}{emb} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{l+m+mi}{10000}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{half} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{n}{emb} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{arange}\PYG{p}{(}\PYG{n}{half}\PYG{p}{,} \PYG{n}{device}\PYG{o}{=}\PYG{n}{device}\PYG{p}{)} \PYG{o}{*} \PYG{o}{\PYGZhy{}}\PYG{n}{emb}\PYG{p}{)}
+        \PYG{n}{emb} \PYG{o}{=} \PYG{n}{t}\PYG{p}{[:,} \PYG{k+kc}{None}\PYG{p}{]}\PYG{o}{.}\PYG{n}{float}\PYG{p}{()} \PYG{o}{*} \PYG{n}{emb}\PYG{p}{[}\PYG{k+kc}{None}\PYG{p}{,} \PYG{p}{:]}
+        \PYG{k}{return} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{cat}\PYG{p}{([}\PYG{n}{emb}\PYG{o}{.}\PYG{n}{sin}\PYG{p}{(),} \PYG{n}{emb}\PYG{o}{.}\PYG{n}{cos}\PYG{p}{()],} \PYG{n}{dim}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{ResBlock}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Bloc residentiel avec injection temporelle.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{in\PYGZus{}ch}\PYG{p}{,} \PYG{n}{out\PYGZus{}ch}\PYG{p}{,} \PYG{n}{time\PYGZus{}dim}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv1} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{GroupNorm}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{n}{in\PYGZus{}ch}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{SiLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{n}{in\PYGZus{}ch}\PYG{p}{,} \PYG{n}{out\PYGZus{}ch}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{padding}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{))}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{time\PYGZus{}mlp} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{SiLU}\PYG{p}{(),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{time\PYGZus{}dim}\PYG{p}{,} \PYG{n}{out\PYGZus{}ch}\PYG{p}{))}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv2} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{GroupNorm}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{n}{out\PYGZus{}ch}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{SiLU}\PYG{p}{(),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{n}{out\PYGZus{}ch}\PYG{p}{,} \PYG{n}{out\PYGZus{}ch}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{padding}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{))}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{skip} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{n}{in\PYGZus{}ch}\PYG{p}{,} \PYG{n}{out\PYGZus{}ch}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{k}{if} \PYG{n}{in\PYGZus{}ch} \PYG{o}{!=} \PYG{n}{out\PYGZus{}ch} \PYG{k}{else} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Identity}\PYG{p}{()}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{t\PYGZus{}emb}\PYG{p}{):}
+        \PYG{n}{h} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv1}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+        \PYG{n}{h} \PYG{o}{=} \PYG{n}{h} \PYG{o}{+} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{time\PYGZus{}mlp}\PYG{p}{(}\PYG{n}{t\PYGZus{}emb}\PYG{p}{)[:,} \PYG{p}{:,} \PYG{k+kc}{None}\PYG{p}{,} \PYG{k+kc}{None}\PYG{p}{]}
+        \PYG{n}{h} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{conv2}\PYG{p}{(}\PYG{n}{h}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n}{h} \PYG{o}{+} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{skip}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{SimpleUNet}\PYG{p}{(}\PYG{n}{nn}\PYG{o}{.}\PYG{n}{Module}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}U\PYGZhy{}Net simplifi\PYGZbs{}\PYGZsq{}e pour MNIST (28x28, 1 canal).\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{time\PYGZus{}dim}\PYG{o}{=}\PYG{l+m+mi}{128}\PYG{p}{):}
+        \PYG{n+nb}{super}\PYG{p}{()}\PYG{o}{.}\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{()}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{time\PYGZus{}embed} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Sequential}\PYG{p}{(}
+            \PYG{n}{SinusoidalTimeEmbedding}\PYG{p}{(}\PYG{n}{time\PYGZus{}dim}\PYG{p}{),}
+            \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Linear}\PYG{p}{(}\PYG{n}{time\PYGZus{}dim}\PYG{p}{,} \PYG{n}{time\PYGZus{}dim}\PYG{p}{),} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{SiLU}\PYG{p}{())}
+
+        \PYG{c+c1}{\PYGZsh{} Encodeur}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{enc1} \PYG{o}{=} \PYG{n}{ResBlock}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{32}\PYG{p}{,} \PYG{n}{time\PYGZus{}dim}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{enc2} \PYG{o}{=} \PYG{n}{ResBlock}\PYG{p}{(}\PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{,} \PYG{n}{time\PYGZus{}dim}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{pool} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{MaxPool2d}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} Goulot}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{bot} \PYG{o}{=} \PYG{n}{ResBlock}\PYG{p}{(}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{128}\PYG{p}{,} \PYG{n}{time\PYGZus{}dim}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} Decodeur}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{up2} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ConvTranspose2d}\PYG{p}{(}\PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{stride}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dec2} \PYG{o}{=} \PYG{n}{ResBlock}\PYG{p}{(}\PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+m+mi}{64}\PYG{p}{,} \PYG{n}{time\PYGZus{}dim}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{up1} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{ConvTranspose2d}\PYG{p}{(}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{stride}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dec1} \PYG{o}{=} \PYG{n}{ResBlock}\PYG{p}{(}\PYG{l+m+mi}{64}\PYG{p}{,} \PYG{l+m+mi}{32}\PYG{p}{,} \PYG{n}{time\PYGZus{}dim}\PYG{p}{)}
+
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{out} \PYG{o}{=} \PYG{n}{nn}\PYG{o}{.}\PYG{n}{Conv2d}\PYG{p}{(}\PYG{l+m+mi}{32}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{)}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{forward}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{t}\PYG{p}{):}
+        \PYG{n}{t\PYGZus{}emb} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{time\PYGZus{}embed}\PYG{p}{(}\PYG{n}{t}\PYG{p}{)}
+        \PYG{c+c1}{\PYGZsh{} Encodeur}
+        \PYG{n}{e1} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{enc1}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{t\PYGZus{}emb}\PYG{p}{)}           \PYG{c+c1}{\PYGZsh{} 28x28}
+        \PYG{n}{e2} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{enc2}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{pool}\PYG{p}{(}\PYG{n}{e1}\PYG{p}{),} \PYG{n}{t\PYGZus{}emb}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} 14x14}
+        \PYG{c+c1}{\PYGZsh{} Goulot}
+        \PYG{n}{b} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{bot}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{pool}\PYG{p}{(}\PYG{n}{e2}\PYG{p}{),} \PYG{n}{t\PYGZus{}emb}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} 7x7}
+        \PYG{c+c1}{\PYGZsh{} Decodeur + skip connections}
+        \PYG{n}{d2} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dec2}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{cat}\PYG{p}{([}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{up2}\PYG{p}{(}\PYG{n}{b}\PYG{p}{),} \PYG{n}{e2}\PYG{p}{],} \PYG{l+m+mi}{1}\PYG{p}{),} \PYG{n}{t\PYGZus{}emb}\PYG{p}{)}
+        \PYG{n}{d1} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{dec1}\PYG{p}{(}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{cat}\PYG{p}{([}\PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{up1}\PYG{p}{(}\PYG{n}{d2}\PYG{p}{),} \PYG{n}{e1}\PYG{p}{],} \PYG{l+m+mi}{1}\PYG{p}{),} \PYG{n}{t\PYGZus{}emb}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{out}\PYG{p}{(}\PYG{n}{d1}\PYG{p}{)}
+\end{MintedVerbatim}

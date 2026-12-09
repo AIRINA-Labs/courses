@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{e3nn}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{o3}
+
+\PYG{c+c1}{\PYGZsh{} Irreducible representations of SO(3)}
+\PYG{n}{irreps\PYGZus{}1} \PYG{o}{=} \PYG{n}{o3}\PYG{o}{.}\PYG{n}{Irreps}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}1x0e + 1x1o\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} scalar + vector}
+\PYG{n}{irreps\PYGZus{}2} \PYG{o}{=} \PYG{n}{o3}\PYG{o}{.}\PYG{n}{Irreps}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}1x1o\PYGZdq{}}\PYG{p}{)}          \PYG{c+c1}{\PYGZsh{} vector}
+
+\PYG{c+c1}{\PYGZsh{} Tensor product}
+\PYG{n}{tp} \PYG{o}{=} \PYG{n}{o3}\PYG{o}{.}\PYG{n}{FullTensorProduct}\PYG{p}{(}\PYG{n}{irreps\PYGZus{}1}\PYG{p}{,} \PYG{n}{irreps\PYGZus{}2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Input 1: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{irreps\PYGZus{}1}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Input 2: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{irreps\PYGZus{}2}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Output: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tp}\PYG{o}{.}\PYG{n}{irreps\PYGZus{}out}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} 0e x 1o \PYGZhy{}\PYGZgt{} 1o, 1o x 1o \PYGZhy{}\PYGZgt{} 0e + 1e + 2e}
+
+\PYG{n}{x1} \PYG{o}{=} \PYG{n}{irreps\PYGZus{}1}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} batch of 5}
+\PYG{n}{x2} \PYG{o}{=} \PYG{n}{irreps\PYGZus{}2}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{out} \PYG{o}{=} \PYG{n}{tp}\PYG{p}{(}\PYG{n}{x1}\PYG{p}{,} \PYG{n}{x2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Output shape: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{out}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

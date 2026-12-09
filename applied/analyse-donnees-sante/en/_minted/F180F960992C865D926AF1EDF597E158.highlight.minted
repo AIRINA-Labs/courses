@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} WHO life expectancy data (Gapminder)}
+\PYG{n}{url} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}https://raw.githubusercontent.com/datasets/gapminder/main/data/gapminder.csv\PYGZdq{}}
+\PYG{n}{gapminder} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Shape: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{gapminder}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} (rows, columns)}
+\PYG{n}{gapminder}\PYG{o}{.}\PYG{n}{head}\PYG{p}{()}
+\end{MintedVerbatim}

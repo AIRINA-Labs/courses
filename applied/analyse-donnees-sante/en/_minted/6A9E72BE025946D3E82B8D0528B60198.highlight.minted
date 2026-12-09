@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{18}\PYG{p}{,} \PYG{l+m+mi}{14}\PYG{p}{))}
+\PYG{c+c1}{\PYGZsh{} axes[0, 0] \PYGZhy{}\PYGZgt{} Panel 1: Cases}
+\PYG{c+c1}{\PYGZsh{} axes[0, 1] \PYGZhy{}\PYGZgt{} Panel 2: Deaths}
+\PYG{c+c1}{\PYGZsh{} axes[1, 0] \PYGZhy{}\PYGZgt{} Panel 3: Vaccination}
+\PYG{c+c1}{\PYGZsh{} axes[1, 1] \PYGZhy{}\PYGZgt{} Panel 4: Choropleth map}
+\end{MintedVerbatim}

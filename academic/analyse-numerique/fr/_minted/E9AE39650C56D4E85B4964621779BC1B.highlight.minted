@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.linalg}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{lu}\PYG{p}{,} \PYG{n}{cholesky}\PYG{p}{,} \PYG{n}{solve\PYGZus{}triangular}
+
+\PYG{c+c1}{\PYGZsh{} LU}
+\PYG{n}{A} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([[}\PYG{l+m+mf}{2.}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mi}{4}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{7}\PYG{p}{,} \PYG{l+m+mi}{9}\PYG{p}{]])}
+\PYG{n}{b} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mf}{4.}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{24}\PYG{p}{])}
+\PYG{n}{P}\PYG{p}{,} \PYG{n}{L}\PYG{p}{,} \PYG{n}{U} \PYG{o}{=} \PYG{n}{lu}\PYG{p}{(}\PYG{n}{A}\PYG{p}{)}
+\PYG{n}{y} \PYG{o}{=} \PYG{n}{solve\PYGZus{}triangular}\PYG{p}{(}\PYG{n}{L}\PYG{p}{,} \PYG{n}{P} \PYG{o}{@} \PYG{n}{b}\PYG{p}{,} \PYG{n}{lower}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{solve\PYGZus{}triangular}\PYG{p}{(}\PYG{n}{U}\PYG{p}{,} \PYG{n}{y}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}LU: x = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{x}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Cholesky}
+\PYG{n}{A\PYGZus{}spd} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([[}\PYG{l+m+mf}{4.}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{]])}
+\PYG{n}{b\PYGZus{}spd} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mf}{8.}\PYG{p}{,} \PYG{l+m+mi}{9}\PYG{p}{])}
+\PYG{n}{L\PYGZus{}chol} \PYG{o}{=} \PYG{n}{cholesky}\PYG{p}{(}\PYG{n}{A\PYGZus{}spd}\PYG{p}{,} \PYG{n}{lower}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{y} \PYG{o}{=} \PYG{n}{solve\PYGZus{}triangular}\PYG{p}{(}\PYG{n}{L\PYGZus{}chol}\PYG{p}{,} \PYG{n}{b\PYGZus{}spd}\PYG{p}{,} \PYG{n}{lower}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{solve\PYGZus{}triangular}\PYG{p}{(}\PYG{n}{L\PYGZus{}chol}\PYG{o}{.}\PYG{n}{T}\PYG{p}{,} \PYG{n}{y}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Cholesky: x = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{x}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Cout LU (n=100): \PYGZti{}}\PYG{l+s+si}{\PYGZob{}}\PYG{l+m+mi}{2}\PYG{o}{*}\PYG{l+m+mi}{100}\PYG{o}{**}\PYG{l+m+mi}{3}\PYG{o}{//}\PYG{l+m+mi}{3}\PYG{l+s+si}{:}\PYG{l+s+s2}{.0f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ flops\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

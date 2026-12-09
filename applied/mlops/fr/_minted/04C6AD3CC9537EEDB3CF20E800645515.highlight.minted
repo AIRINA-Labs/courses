@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{prometheus\PYGZus{}client}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Counter}\PYG{p}{,} \PYG{n}{Histogram}\PYG{p}{,} \PYG{n}{Gauge}
+\PYG{n}{PREDICTIONS} \PYG{o}{=} \PYG{n}{Counter}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}predictions\PYGZus{}total\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}...\PYGZdq{}}\PYG{p}{,} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}class\PYGZdq{}}\PYG{p}{])}
+\PYG{n}{LATENCY} \PYG{o}{=} \PYG{n}{Histogram}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}prediction\PYGZus{}latency\PYGZus{}s\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}...\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{DRIFT} \PYG{o}{=} \PYG{n}{Gauge}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}drift\PYGZus{}psi\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}...\PYGZdq{}}\PYG{p}{,} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZdq{}}\PYG{p}{])}
+\end{MintedVerbatim}

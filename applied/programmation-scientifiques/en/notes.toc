@@ -1,0 +1,135 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{ix}{chapter*.2}%
+\contentsline {chapter}{Chapter 0 --- Installation and Setup}{1}{chapter*.3}%
+\contentsline {section}{Installing Python}{1}{section*.4}%
+\contentsline {section}{Jupyter Notebook}{2}{section*.7}%
+\contentsline {section}{Text Editors}{2}{section*.8}%
+\contentsline {section}{Verifying the Installation}{3}{section*.9}%
+\contentsline {section}{Installing R}{3}{section*.10}%
+\contentsline {chapter}{\numberline {1}Introduction to Programming}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Why Program?}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Why Python?}{6}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Your First Program}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Python as a Calculator}{6}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Comments}{7}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Scientific Example: Kinetic Energy}{8}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Errors: Don't Be Afraid!}{8}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Interactive Mode vs Scripts}{9}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Mini-Project: Unit Conversions}{9}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Exercises}{10}{section.1.10}%
+\contentsline {chapter}{\numberline {2}Variables, Types, and Basic Operations}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Variables: Labeled Boxes}{11}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Data Types}{12}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Scientific Notation}{13}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Type Conversion}{13}{section.2.4}%
+\contentsline {section}{\numberline {2.5}String Operations}{14}{section.2.5}%
+\contentsline {section}{\numberline {2.6}f-strings (Formatted Strings)}{15}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Comparison Operators and Booleans}{15}{section.2.7}%
+\contentsline {section}{\numberline {2.8}User Input}{16}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Common Pitfalls}{17}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Mini-Project: Atom Identity Card}{17}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercises}{18}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Control Structures --- Conditions and Loops}{21}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Conditions: \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{if}}, \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{elif}}, \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{else}}}{21}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Comparison operators and logical operators}{22}{subsection.3.1.1}%
+\contentsline {section}{\numberline {3.2}The \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{while}} loop}{23}{section.3.2}%
+\contentsline {section}{\numberline {3.3}The \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{for}} loop and \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{range()}}}{23}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Nested loops}{24}{section.3.4}%
+\contentsline {section}{\numberline {3.5}\FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{break}} and \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{continue}}}{25}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Common errors}{26}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Mini-project: Radioactive Decay}{26}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercises}{27}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Functions and Scope}{29}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Why use functions?}{29}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Defining and calling a function}{29}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Docstrings}{30}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Default arguments and keyword arguments}{31}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Functions with multiple return values}{31}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Variable scope: local vs global}{32}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Lambda functions}{32}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Common errors}{33}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Mini-project: Physics Formula Calculator}{34}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercises}{35}{section.4.10}%
+\contentsline {chapter}{\numberline {5}Data Structures}{37}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Lists}{37}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Creation and indexing}{37}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Slicing}{38}{subsection.5.1.2}%
+\contentsline {subsection}{\numberline {5.1.3}Useful methods}{38}{subsection.5.1.3}%
+\contentsline {section}{\numberline {5.2}List comprehensions}{39}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Tuples}{39}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Dictionaries}{40}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}The periodic table as a dictionary}{40}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Iterating over a dictionary}{40}{subsection.5.4.2}%
+\contentsline {section}{\numberline {5.5}Sets}{41}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Common errors}{41}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Mini-project: Student Grade Management}{42}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Exercises}{43}{section.5.8}%
+\contentsline {chapter}{\numberline {6}NumPy --- Arrays and Numerical Computing}{45}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Why NumPy?}{45}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Creating arrays}{46}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Element-wise operations}{47}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Indexing and slicing}{47}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Mathematical functions}{48}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Descriptive statistics}{49}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Elementary linear algebra}{49}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Random numbers}{50}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Common errors}{50}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Mini-project: Estimating $\pi $ with Monte Carlo}{51}{section.6.10}%
+\contentsline {section}{\numberline {6.11}Exercises}{52}{section.6.11}%
+\contentsline {chapter}{\numberline {7}Matplotlib --- Scientific Visualization}{55}{chapter.7}%
+\contentsline {section}{\numberline {7.1}First plot: \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{plt.plot()}}}{55}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Scatter plots: \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{plt.scatter()}}}{56}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Histograms: \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{plt.hist()}}}{57}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Bar charts: \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{plt.bar()}}}{57}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Subplots: \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{plt.subplots()}}}{58}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Advanced customization}{59}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Saving a figure: \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{plt.savefig()}}}{60}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Scientific figures: projectile trajectory}{60}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Common errors}{61}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Mini-project: Projectile Motion Visualization}{61}{section.7.10}%
+\contentsline {section}{\numberline {7.11}Exercises}{63}{section.7.11}%
+\contentsline {chapter}{\numberline {8}Pandas --- Data Analysis}{65}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Series and DataFrames}{65}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Loading data: \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{pd.read\_csv}}}{66}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Quick exploration}{66}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Selecting data}{67}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Filtering with Boolean masks}{68}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Aggregation with GroupBy}{69}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Quick visualization with \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{df.plot()}}}{70}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Creating new columns}{71}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Exercises}{72}{section.8.9}%
+\contentsline {chapter}{\numberline {9}Introduction to R for Statistics}{73}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Why R?}{73}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Variables and vectors}{73}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Data frames in R}{75}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Basic statistical functions}{75}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Statistical tests}{76}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Linear regression with \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {r}{lm()}}}{77}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Basic plots in R}{77}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Python vs R comparison}{78}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Exercises}{79}{section.9.9}%
+\contentsline {chapter}{\numberline {10}Scientific Computing with SciPy}{81}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Overview of SciPy}{81}{section.10.1}%
+\contentsline {section}{\numberline {10.2}\FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{scipy.optimize}} --- Optimization and fitting}{81}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Fitting an experimental curve with \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{curve\_fit}}}{81}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}Minimization with \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{minimize}}}{82}{subsection.10.2.2}%
+\contentsline {section}{\numberline {10.3}\FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{scipy.integrate}} --- Numerical integration}{83}{section.10.3}%
+\contentsline {section}{\numberline {10.4}\FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{scipy.linalg}} --- Linear algebra}{84}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}Solving a linear system}{84}{subsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.4.2}Eigenvalues}{84}{subsection.10.4.2}%
+\contentsline {section}{\numberline {10.5}\FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{scipy.stats}} --- Statistics}{85}{section.10.5}%
+\contentsline {section}{\numberline {10.6}\FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{scipy.interpolate}} --- Interpolation}{85}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercises}{87}{section.10.7}%
+\contentsline {chapter}{\numberline {11}Best Practices --- Testing, Documentation, Git}{89}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Code style: PEP\,8}{89}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Docstrings and documentation}{90}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Testing with \FVExtraRobustCommand \RobustMintInline \FVExtraAlwaysUnexpanded {\FVExtraUnexpandedReadStarOArgMArgBVArg {python}{assert}}}{92}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Version control with Git}{93}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Virtual environments}{94}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Structure of a scientific project}{95}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Exercises}{96}{section.11.7}%
+\contentsline {chapter}{Python Quick Reference}{99}{appendix*.11}%
+\contentsline {section}{\numberline {.1}Types and Operations}{99}{section.Alph0.1}%
+\contentsline {section}{\numberline {.2}Built-in Functions}{99}{section.Alph0.2}%
+\contentsline {section}{\numberline {.3}NumPy}{100}{section.Alph0.3}%
+\contentsline {section}{\numberline {.4}R Quick Reference}{100}{section.Alph0.4}%

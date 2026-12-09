@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Affectation}
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{l+m}{42}
+\PYG{n}{nom}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}physique\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} Vecteur num\PYGZbs{}\PYGZsq{}erique}
+\PYG{n}{mesures}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n+nf}{c}\PYG{p}{(}\PYG{l+m}{12.3}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{14.1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{11.8}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{13.5}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m}{12.9}\PYG{p}{)}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{mesures}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Op\PYGZbs{}\PYGZsq{}erations vectoris\PYGZbs{}\PYGZsq{}ees}
+\PYG{n}{mesures\PYGZus{}cm}\PYG{+w}{ }\PYG{o}{\PYGZlt{}\PYGZhy{}}\PYG{+w}{ }\PYG{n}{mesures}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{l+m}{100}
+\PYG{n+nf}{print}\PYG{p}{(}\PYG{n}{mesures\PYGZus{}cm}\PYG{p}{)}
+\end{MintedVerbatim}

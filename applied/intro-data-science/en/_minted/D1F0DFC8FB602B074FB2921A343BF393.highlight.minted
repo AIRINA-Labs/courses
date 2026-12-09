@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Monthly averages (first 6 months):
+2023\PYGZhy{}01\PYGZhy{}31    101.23
+2023\PYGZhy{}02\PYGZhy{}28    102.56
+2023\PYGZhy{}03\PYGZhy{}31    103.18
+2023\PYGZhy{}04\PYGZhy{}30    101.94
+2023\PYGZhy{}05\PYGZhy{}31    103.47
+2023\PYGZhy{}06\PYGZhy{}30    105.12
+Freq: M, Name: value, dtype: float64
+
+Rolling 7\PYGZhy{}day mean (days 7\PYGZhy{}12):
+2023\PYGZhy{}01\PYGZhy{}07    101.42
+2023\PYGZhy{}01\PYGZhy{}08    101.58
+2023\PYGZhy{}01\PYGZhy{}09    101.73
+2023\PYGZhy{}01\PYGZhy{}10    101.89
+2023\PYGZhy{}01\PYGZhy{}11    102.05
+2023\PYGZhy{}01\PYGZhy{}12    102.21
+Name: value, dtype: float64
+\end{MintedVerbatim}

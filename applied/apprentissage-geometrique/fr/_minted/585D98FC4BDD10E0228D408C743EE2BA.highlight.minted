@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{torch\PYGZus{}geometric.nn}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{SchNet}
+
+\PYG{c+c1}{\PYGZsh{} SchNet pour la prediction d\PYGZsq{}energie moleculaire}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{SchNet}\PYG{p}{(}
+    \PYG{n}{hidden\PYGZus{}channels}\PYG{o}{=}\PYG{l+m+mi}{128}\PYG{p}{,}
+    \PYG{n}{num\PYGZus{}filters}\PYG{o}{=}\PYG{l+m+mi}{128}\PYG{p}{,}
+    \PYG{n}{num\PYGZus{}interactions}\PYG{o}{=}\PYG{l+m+mi}{6}\PYG{p}{,}
+    \PYG{n}{num\PYGZus{}gaussians}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,}
+    \PYG{n}{cutoff}\PYG{o}{=}\PYG{l+m+mf}{10.0}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} z: numeros atomiques, pos: positions 3D, batch: indices}
+\PYG{c+c1}{\PYGZsh{} energy = model(z, pos, batch)}
+\end{MintedVerbatim}

@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DataFrames}
+
+\PYG{c}{\PYGZsh{} Create a DataFrame from columns}
+\PYG{n}{df}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{DataFrame}\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{name}\PYG{+w}{   }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s}{\PYGZdq{}Alice\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Bob\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Charlie\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Diana\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Eve\PYGZdq{}}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{age}\PYG{+w}{    }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{28}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{35}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{42}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{31}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{27}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{salary}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mi}{55000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{72000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{88000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{63000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{51000}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{dept}\PYG{+w}{   }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s}{\PYGZdq{}Engineering\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Marketing\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Engineering\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}HR\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Marketing\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Basic inspection}
+\PYG{n}{size}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}\PYG{+w}{              }\PYG{c}{\PYGZsh{} (5, 4)}
+\PYG{n}{nrow}\PYG{p}{(}\PYG{n}{df}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{ncol}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} (5, 4)}
+\PYG{n}{names}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}\PYG{+w}{             }\PYG{c}{\PYGZsh{} [\PYGZdq{}name\PYGZdq{}, \PYGZdq{}age\PYGZdq{}, \PYGZdq{}salary\PYGZdq{}, \PYGZdq{}dept\PYGZdq{}]}
+\PYG{n}{describe}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}\PYG{+w}{          }\PYG{c}{\PYGZsh{} summary statistics}
+\PYG{n}{first}\PYG{p}{(}\PYG{n}{df}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{)}\PYG{+w}{          }\PYG{c}{\PYGZsh{} first 3 rows}
+\PYG{n}{last}\PYG{p}{(}\PYG{n}{df}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{+w}{           }\PYG{c}{\PYGZsh{} last 2 rows}
+\PYG{n}{eltype}\PYG{o}{.}\PYG{p}{(}\PYG{n}{eachcol}\PYG{p}{(}\PYG{n}{df}\PYG{p}{))}\PYG{+w}{  }\PYG{c}{\PYGZsh{} column types}
+\end{MintedVerbatim}

@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{c+c1}{\PYGZsh{} From a dictionary}
+\PYG{n}{data} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s1}{\PYGZsq{}Name\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Alice\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Bob\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Charlie\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Diana\PYGZsq{}}\PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}Age\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{25}\PYG{p}{,} \PYG{l+m+mi}{30}\PYG{p}{,} \PYG{l+m+mi}{35}\PYG{p}{,} \PYG{l+m+mi}{28}\PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}Salary\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{45000}\PYG{p}{,} \PYG{l+m+mi}{55000}\PYG{p}{,} \PYG{l+m+mi}{70000}\PYG{p}{,} \PYG{l+m+mi}{52000}\PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}City\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Paris\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Lyon\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Paris\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Marseille\PYGZsq{}}\PYG{p}{]}
+\PYG{p}{\PYGZcb{}}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Shape: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{df}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Types:}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{df}\PYG{o}{.}\PYG{n}{dtypes}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

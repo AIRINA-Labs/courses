@@ -1,0 +1,36 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.cluster}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DBSCAN}\PYG{p}{,} \PYG{n}{AgglomerativeClustering}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{make\PYGZus{}moons}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.cluster.hierarchy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{dendrogram}\PYG{p}{,} \PYG{n}{linkage}
+
+\PYG{c+c1}{\PYGZsh{} Donnees non convexes}
+\PYG{n}{X\PYGZus{}moons}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{make\PYGZus{}moons}\PYG{p}{(}\PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{300}\PYG{p}{,} \PYG{n}{noise}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{,}
+                         \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} DBSCAN}
+\PYG{n}{db} \PYG{o}{=} \PYG{n}{DBSCAN}\PYG{p}{(}\PYG{n}{eps}\PYG{o}{=}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{min\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{labels\PYGZus{}db} \PYG{o}{=} \PYG{n}{db}\PYG{o}{.}\PYG{n}{fit\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}moons}\PYG{p}{)}
+\PYG{n}{n\PYGZus{}clusters} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n+nb}{set}\PYG{p}{(}\PYG{n}{labels\PYGZus{}db}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{p}{\PYGZob{}}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{\PYGZcb{})}
+\PYG{n}{n\PYGZus{}noise} \PYG{o}{=} \PYG{p}{(}\PYG{n}{labels\PYGZus{}db} \PYG{o}{==} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}DBSCAN: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n\PYGZus{}clusters}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ clusters, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n\PYGZus{}noise}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ bruit\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Clustering hierarchique}
+\PYG{n}{agg} \PYG{o}{=} \PYG{n}{AgglomerativeClustering}\PYG{p}{(}\PYG{n}{n\PYGZus{}clusters}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{linkage}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}ward\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{labels\PYGZus{}agg} \PYG{o}{=} \PYG{n}{agg}\PYG{o}{.}\PYG{n}{fit\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}moons}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Dendrogramme}
+\PYG{n}{Z} \PYG{o}{=} \PYG{n}{linkage}\PYG{p}{(}\PYG{n}{X\PYGZus{}moons}\PYG{p}{[:}\PYG{l+m+mi}{50}\PYG{p}{],} \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}ward\PYGZsq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} sous\PYGZhy{}echantillon}
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{15}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{))}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{X\PYGZus{}moons}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{X\PYGZus{}moons}\PYG{p}{[:,} \PYG{l+m+mi}{1}\PYG{p}{],}
+                \PYG{n}{c}\PYG{o}{=}\PYG{n}{labels\PYGZus{}db}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}viridis\PYGZsq{}}\PYG{p}{,} \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{15}\PYG{p}{)}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}DBSCAN\PYGZsq{}}\PYG{p}{)}
+
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{X\PYGZus{}moons}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{X\PYGZus{}moons}\PYG{p}{[:,} \PYG{l+m+mi}{1}\PYG{p}{],}
+                \PYG{n}{c}\PYG{o}{=}\PYG{n}{labels\PYGZus{}agg}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}viridis\PYGZsq{}}\PYG{p}{,} \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{15}\PYG{p}{)}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Agglomeratif (Ward)\PYGZsq{}}\PYG{p}{)}
+
+\PYG{n}{dendrogram}\PYG{p}{(}\PYG{n}{Z}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{],} \PYG{n}{leaf\PYGZus{}font\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mi}{6}\PYG{p}{)}
+\PYG{n}{axes}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{]}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Dendrogramme\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}dbscan\PYGZus{}hierarchique.pdf\PYGZsq{}}\PYG{p}{)}
+\end{MintedVerbatim}

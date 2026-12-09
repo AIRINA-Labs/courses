@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Avant} \PYG{p}{:} \PYG{n}{ligne} \PYG{n}{courante}
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n+nb}{id}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{nom}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Dupont\PYGZsq{}}\PYG{p}{,} \PYG{n}{ville}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Paris\PYGZsq{}}\PYG{p}{,} \PYG{n}{date\PYGZus{}debut}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}2020\PYGZhy{}01\PYGZhy{}01\PYGZsq{}}\PYG{p}{,}
+\PYG{o}{\PYGZhy{}\PYGZhy{}}        \PYG{n}{date\PYGZus{}fin}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}9999\PYGZhy{}12\PYGZhy{}31\PYGZsq{}}\PYG{p}{,} \PYG{n}{est\PYGZus{}courant}\PYG{o}{=}\PYG{n}{TRUE}
+
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{Apres} \PYG{n}{demenagement} \PYG{p}{:}
+\PYG{n}{UPDATE} \PYG{n}{dim\PYGZus{}client} \PYG{n}{SET} \PYG{n}{date\PYGZus{}fin} \PYG{o}{=} \PYG{l+s+s1}{\PYGZsq{}2025\PYGZhy{}06\PYGZhy{}15\PYGZsq{}}\PYG{p}{,} \PYG{n}{est\PYGZus{}courant} \PYG{o}{=} \PYG{n}{FALSE}
+\PYG{n}{WHERE} \PYG{n+nb}{id} \PYG{o}{=} \PYG{l+m+mi}{1} \PYG{n}{AND} \PYG{n}{est\PYGZus{}courant} \PYG{o}{=} \PYG{n}{TRUE}\PYG{p}{;}
+
+\PYG{n}{INSERT} \PYG{n}{INTO} \PYG{n}{dim\PYGZus{}client} \PYG{p}{(}\PYG{n}{id\PYGZus{}naturel}\PYG{p}{,} \PYG{n}{nom}\PYG{p}{,} \PYG{n}{ville}\PYG{p}{,} \PYG{n}{date\PYGZus{}debut}\PYG{p}{,} \PYG{n}{date\PYGZus{}fin}\PYG{p}{,} \PYG{n}{est\PYGZus{}courant}\PYG{p}{)}
+\PYG{n}{VALUES} \PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Dupont\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Lyon\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}2025\PYGZhy{}06\PYGZhy{}15\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}9999\PYGZhy{}12\PYGZhy{}31\PYGZsq{}}\PYG{p}{,} \PYG{n}{TRUE}\PYG{p}{);}
+\end{MintedVerbatim}

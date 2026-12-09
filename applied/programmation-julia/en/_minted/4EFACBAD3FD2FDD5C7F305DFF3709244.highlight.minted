@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+julia\PYG{+w}{ }\PYGZhy{}\PYGZhy{}version
+\PYG{c+c1}{\PYGZsh{} julia version 1.10.x}
+\end{MintedVerbatim}

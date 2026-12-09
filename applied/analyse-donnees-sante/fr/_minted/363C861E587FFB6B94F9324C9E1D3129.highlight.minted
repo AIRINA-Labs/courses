@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Etude cas\PYGZhy{}temoins : obesite et gonarthrose}
+\PYG{c+c1}{\PYGZsh{} Cas (arthrose) :     a=120 obeses, c=80 non\PYGZhy{}obeses}
+\PYG{c+c1}{\PYGZsh{} Temoins (pas d\PYGZsq{}arthrose) : b=60 obeses,  d=140 non\PYGZhy{}obeses}
+\PYG{n}{a}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{c}\PYG{p}{,} \PYG{n}{d} \PYG{o}{=} \PYG{l+m+mi}{120}\PYG{p}{,} \PYG{l+m+mi}{60}\PYG{p}{,} \PYG{l+m+mi}{80}\PYG{p}{,} \PYG{l+m+mi}{140}
+
+\PYG{n}{odds\PYGZus{}ratio} \PYG{o}{=} \PYG{p}{(}\PYG{n}{a} \PYG{o}{*} \PYG{n}{d}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{b} \PYG{o}{*} \PYG{n}{c}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Rapport des cotes : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{odds\PYGZus{}ratio}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} IC a 95\PYGZpc{}}
+\PYG{n}{se\PYGZus{}ln\PYGZus{}or} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{a} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{b} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{c} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{d}\PYG{p}{)}
+\PYG{n}{ln\PYGZus{}or} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{odds\PYGZus{}ratio}\PYG{p}{)}
+\PYG{n}{ci\PYGZus{}low} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{ln\PYGZus{}or} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{se\PYGZus{}ln\PYGZus{}or}\PYG{p}{)}
+\PYG{n}{ci\PYGZus{}high} \PYG{o}{=} \PYG{n}{math}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{ln\PYGZus{}or} \PYG{o}{+} \PYG{l+m+mf}{1.96} \PYG{o}{*} \PYG{n}{se\PYGZus{}ln\PYGZus{}or}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}IC a 95\PYGZpc{} : [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}low}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci\PYGZus{}high}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{]\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

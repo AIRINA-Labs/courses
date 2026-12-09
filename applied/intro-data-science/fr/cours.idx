@@ -1,0 +1,98 @@
+\indexentry{Pandas|hyperpage}{9}
+\indexentry{groupby|hyperpage}{12}
+\indexentry{grammaire des graphiques|hyperpage}{19}
+\indexentry{grammar of graphics|hyperpage}{19}
+\indexentry{Matplotlib|hyperpage}{20}
+\indexentry{Seaborn|hyperpage}{22}
+\indexentry{choix de graphique|hyperpage}{24}
+\indexentry{palette de couleurs|hyperpage}{24}
+\indexentry{erreurs de visualisation|hyperpage}{25}
+\indexentry{EDA|hyperpage}{27}
+\indexentry{analyse exploratoire|hyperpage}{27}
+\indexentry{EDA|hyperpage}{27}
+\indexentry{Titanic|hyperpage}{28}
+\indexentry{analyse univari\'ee|hyperpage}{30}
+\indexentry{analyse bivari\'ee|hyperpage}{31}
+\indexentry{table de contingence|hyperpage}{32}
+\indexentry{analyse multivari\'ee|hyperpage}{32}
+\indexentry{valeurs aberrantes|hyperpage}{33}
+\indexentry{IQR|hyperpage}{33}
+\indexentry{\'ecart interquartile|hyperpage}{33}
+\indexentry{nettoyage des donn\'ees|hyperpage}{35}
+\indexentry{valeurs manquantes|hyperpage}{35}
+\indexentry{doublons|hyperpage}{35}
+\indexentry{types de donn\'ees|hyperpage}{35}
+\indexentry{valeurs aberrantes|hyperpage}{35}
+\indexentry{Titanic|hyperpage}{36}
+\indexentry{valeurs manquantes|hyperpage}{37}
+\indexentry{MCAR|hyperpage}{37}
+\indexentry{MAR|hyperpage}{37}
+\indexentry{MNAR|hyperpage}{37}
+\indexentry{doublons|hyperpage}{38}
+\indexentry{conversion de types|hyperpage}{39}
+\indexentry{valeurs aberrantes|hyperpage}{39}
+\indexentry{nettoyage textuel|hyperpage}{40}
+\indexentry{feature engineering|hyperpage}{41}
+\indexentry{encodage|hyperpage}{41}
+\indexentry{one-hot encoding|hyperpage}{41}
+\indexentry{label encoding|hyperpage}{41}
+\indexentry{label encoding|hyperpage}{42}
+\indexentry{one-hot encoding|hyperpage}{42}
+\indexentry{standardisation|hyperpage}{42}
+\indexentry{normalisation|hyperpage}{42}
+\indexentry{StandardScaler|hyperpage}{42}
+\indexentry{MinMaxScaler|hyperpage}{42}
+\indexentry{data leakage|hyperpage}{43}
+\indexentry{statistiques descriptives|hyperpage}{45}
+\indexentry{moyenne|hyperpage}{45}
+\indexentry{m\'ediane|hyperpage}{45}
+\indexentry{mode|hyperpage}{45}
+\indexentry{variance|hyperpage}{45}
+\indexentry{\'ecart-type|hyperpage}{46}
+\indexentry{quantile|hyperpage}{46}
+\indexentry{distribution de probabilit\'e|hyperpage}{46}
+\indexentry{loi normale|hyperpage}{46}
+\indexentry{loi binomiale|hyperpage}{47}
+\indexentry{loi de Poisson|hyperpage}{47}
+\indexentry{intervalle de confiance|hyperpage}{48}
+\indexentry{test d'hypoth\`ese|hyperpage}{49}
+\indexentry{p-valeur|hyperpage}{49}
+\indexentry{test t de Student|hyperpage}{49}
+\indexentry{test du chi-deux|hyperpage}{50}
+\indexentry{chi2\_contingency|hyperpage}{50}
+\indexentry{corr\'elation|hyperpage}{50}
+\indexentry{Pearson|hyperpage}{50}
+\indexentry{Spearman|hyperpage}{50}
+\indexentry{Pearson|hyperpage}{50}
+\indexentry{Spearman|hyperpage}{51}
+\indexentry{ANOVA|hyperpage}{51}
+\indexentry{ANOVA|hyperpage}{51}
+\indexentry{apprentissage automatique|hyperpage}{55}
+\indexentry{apprentissage supervis\'e|hyperpage}{56}
+\indexentry{apprentissage non supervis\'e|hyperpage}{56}
+\indexentry{apprentissage par renforcement|hyperpage}{56}
+\indexentry{variables explicatives|hyperpage}{56}
+\indexentry{cible|hyperpage}{56}
+\indexentry{classification|hyperpage}{56}
+\indexentry{r\'egression|hyperpage}{56}
+\indexentry{train/test split|hyperpage}{56}
+\indexentry{d\'ecoupage entra\^inement/test|hyperpage}{56}
+\indexentry{ensemble d'entra\^inement|hyperpage}{56}
+\indexentry{ensemble de test|hyperpage}{56}
+\indexentry{scikit-learn|hyperpage}{57}
+\indexentry{fit|hyperpage}{57}
+\indexentry{predict|hyperpage}{57}
+\indexentry{score|hyperpage}{57}
+\indexentry{k plus proches voisins|hyperpage}{57}
+\indexentry{KNN|hyperpage}{57}
+\indexentry{exactitude|hyperpage}{58}
+\indexentry{sur-apprentissage|hyperpage}{58}
+\indexentry{sous-apprentissage|hyperpage}{58}
+\indexentry{biais|hyperpage}{58}
+\indexentry{variance|hyperpage}{58}
+\indexentry{sous-apprentissage|hyperpage}{58}
+\indexentry{sur-apprentissage|hyperpage}{58}
+\indexentry{erreur de g\'en\'eralisation|hyperpage}{58}
+\indexentry{validation crois\'ee|hyperpage}{59}
+\indexentry{k-fold|hyperpage}{59}
+\indexentry{r\'eg

@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Table de contingence :
+survived    0    1
+sex
+female     81  233
+male      468  109
+
+Chi² = 260.72
+p\PYGZhy{}valeur = 1.20e\PYGZhy{}58
+Degrés de liberté = 1
+=\PYGZgt{} Dépendance significative
+\end{MintedVerbatim}

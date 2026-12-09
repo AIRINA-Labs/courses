@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+1949\PYGZhy{}01\PYGZhy{}01    105.0
+1949\PYGZhy{}02\PYGZhy{}01    118.2
+1949\PYGZhy{}03\PYGZhy{}01    139.4
+1949\PYGZhy{}04\PYGZhy{}01    147.8
+1949\PYGZhy{}05\PYGZhy{}01    141.9
+1949\PYGZhy{}06\PYGZhy{}01    127.2
+1949\PYGZhy{}07\PYGZhy{}01    110.3
+1949\PYGZhy{}08\PYGZhy{}01     96.7
+1949\PYGZhy{}09\PYGZhy{}01     88.4
+1949\PYGZhy{}10\PYGZhy{}01     92.4
+1949\PYGZhy{}11\PYGZhy{}01    107.5
+1949\PYGZhy{}12\PYGZhy{}01    124.1
+Freq: MS, Name: passengers, dtype: float64
+
+Type d\PYGZsq{}index : \PYGZlt{}class \PYGZsq{}pandas.core.indexes.datetimes.DatetimeIndex\PYGZsq{}\PYGZgt{}
+\end{MintedVerbatim}

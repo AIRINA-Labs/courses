@@ -1,0 +1,211 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{xi}{chapter*.2}%
+\contentsline {paragraph}{Ce que ce cours n'est pas.}{xi}{section*.3}%
+\contentsline {paragraph}{Pr\'erequis.}{xi}{section*.4}%
+\contentsline {paragraph}{Logiciels.}{xi}{section*.5}%
+\contentsline {chapter}{\numberline {1}Bases de Python pour les professionnels de la sant\'e}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Pourquoi Python pour les donn\'ees de sant\'e ?}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Configurer votre environnement}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Google Colab (recommand\'e)}{2}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Installation locale avec Anaconda}{2}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Votre premier notebook}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Variables et types}{2}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Collections : listes et dictionnaires}{3}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Listes}{3}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Dictionnaires}{3}{subsection.1.5.2}%
+\contentsline {section}{\numberline {1.6}Structures de contr\^ole}{3}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Conditions}{3}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Boucles}{4}{subsection.1.6.2}%
+\contentsline {section}{\numberline {1.7}Fonctions}{4}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Importer des biblioth\`eques}{5}{section.1.8}%
+\contentsline {section}{\numberline {1.9}R\'esum\'e du chapitre}{5}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Donn\'ees de sant\'e avec Pandas}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Qu'est-ce qu'un DataFrame ?}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Charger des donn\'ees de sant\'e r\'eelles}{8}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Fichiers CSV}{8}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Fichiers Excel}{8}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}Depuis l'Observatoire mondial de la sant\'e de l'OMS}{8}{subsection.2.2.3}%
+\contentsline {section}{\numberline {2.3}Explorer vos donn\'ees}{9}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}S\'electionner des colonnes}{9}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Filtrer des lignes}{9}{subsection.2.3.2}%
+\contentsline {section}{\numberline {2.4}Tri et classement}{9}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Regroupement et agr\'egation}{10}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Cr\'eer de nouvelles colonnes}{10}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Sauvegarder vos r\'esultats}{10}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Travaux pratiques : analyse de l'esp\'erance de vie (OMS)}{11}{section.2.8}%
+\contentsline {section}{\numberline {2.9}R\'esum\'e du chapitre}{11}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Nettoyage des donn\'ees en contexte sanitaire}{13}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Pourquoi le nettoyage des donn\'ees est essentiel en sant\'e}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Donn\'ees manquantes : types et m\'ecanismes}{14}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Les trois m\'ecanismes}{14}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Exemples cliniques de chaque m\'ecanisme}{15}{subsection.3.2.2}%
+\contentsline {section}{\numberline {3.3}D\'etecter les valeurs manquantes avec pandas}{15}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}D\'etection de base}{15}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Visualiser les donn\'ees manquantes avec msno}{16}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}Sch\'emas de co-absence}{16}{subsection.3.3.3}%
+\contentsline {section}{\numberline {3.4}Strat\'egies d'imputation}{17}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Quand imputer ou quand supprimer}{17}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Imputation par la moyenne/m\'ediane pour les variables continues}{17}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Imputation par le mode pour les variables cat\'egorielles}{18}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}Imputation sp\'ecifique par groupe}{18}{subsection.3.4.4}%
+\contentsline {subsection}{\numberline {3.4.5}Imputation par KNN}{18}{subsection.3.4.5}%
+\contentsline {subsection}{\numberline {3.4.6}Cr\'eer un indicateur de donn\'ee manquante}{18}{subsection.3.4.6}%
+\contentsline {section}{\numberline {3.5}Gestion des doublons}{19}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}D\'etecter les doublons}{19}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}D\'ecider ce qui constitue un doublon}{19}{subsection.3.5.2}%
+\contentsline {section}{\numberline {3.6}Donn\'ees incoh\'erentes}{20}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Formats de codes CIM}{20}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Formats de dates}{20}{subsection.3.6.2}%
+\contentsline {subsection}{\numberline {3.6.3}Conversions d'unit\'es}{21}{subsection.3.6.3}%
+\contentsline {subsection}{\numberline {3.6.4}Standardiser les champs textuels}{22}{subsection.3.6.4}%
+\contentsline {section}{\numberline {3.7}Validation des donn\'ees}{22}{section.3.7}%
+\contentsline {subsection}{\numberline {3.7.1}V\'erifications de plage}{22}{subsection.3.7.1}%
+\contentsline {subsection}{\numberline {3.7.2}Validation crois\'ee entre champs}{23}{subsection.3.7.2}%
+\contentsline {subsection}{\numberline {3.7.3}Rapport de validation automatis\'e}{23}{subsection.3.7.3}%
+\contentsline {section}{\numberline {3.8}Un pipeline de nettoyage complet}{24}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Travaux pratiques : nettoyage d'un jeu de donn\'ees clinique d\'esordonn\'e}{25}{section.3.9}%
+\contentsline {section}{\numberline {3.10}R\'esum\'e du chapitre}{26}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Statistiques descriptives et mesures \'epid\'emiologiques}{29}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Tendance centrale : qu'est-ce qui est <<\,typique\,>> ?}{29}{section.4.1}%
+\contentsline {subsection}{\numberline {4.1.1}Moyenne, m\'ediane et quand utiliser chacune}{29}{subsection.4.1.1}%
+\contentsline {subsection}{\numberline {4.1.2}Mode}{30}{subsection.4.1.2}%
+\contentsline {section}{\numberline {4.2}Dispersion : quelle est la variabilit\'e des donn\'ees ?}{30}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}\'Ecart-type et variance}{30}{subsection.4.2.1}%
+\contentsline {subsection}{\numberline {4.2.2}\'Ecart interquartile et percentiles}{30}{subsection.4.2.2}%
+\contentsline {subsection}{\numberline {4.2.3}Coefficient de variation}{31}{subsection.4.2.3}%
+\contentsline {section}{\numberline {4.3}Tableaux de fr\'equences et tableaux crois\'es}{31}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Tableaux de fr\'equences simples}{31}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Tableaux crois\'es}{32}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4}Mesures \'epid\'emiologiques : d\'enombrer la maladie}{32}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Pr\'evalence}{32}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Taux d'incidence}{33}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Taux de mortalit\'e}{34}{subsection.4.4.3}%
+\contentsline {section}{\numberline {4.5}Mesures d'association}{34}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Risque relatif}{34}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Rapport des cotes (\emph {odds ratio})}{35}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Fonctions r\'eutilisables}{36}{subsection.4.5.3}%
+\contentsline {section}{\numberline {4.6}Taux standardis\'es sur l'\'age}{36}{section.4.6}%
+\contentsline {subsection}{\numberline {4.6.1}Standardisation directe}{37}{subsection.4.6.1}%
+\contentsline {section}{\numberline {4.7}Travaux pratiques : calcul de statistiques descriptives avec des donn\'ees r\'eelles}{38}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Statistiques descriptives sur les donn\'ees Gapminder}{38}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Calcul de la pr\'evalence du paludisme par r\'egion}{38}{subsection.4.7.2}%
+\contentsline {section}{\numberline {4.8}R\'esum\'e du chapitre}{40}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Visualisation pour la sant\'e}{41}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Principes de la visualisation de donn\'ees de sant\'e}{41}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Mise en place : matplotlib et seaborn}{42}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Histogrammes et courbes de densit\'e}{42}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Bo\^ites \`a moustaches}{44}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Diagrammes en barres}{45}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Courbes temporelles et courbes \'epid\'emiques}{45}{section.5.6}%
+\contentsline {subsection}{\numberline {5.6.1}Tendances temporelles}{46}{subsection.5.6.1}%
+\contentsline {subsection}{\numberline {5.6.2}Courbes \'epid\'emiques}{46}{subsection.5.6.2}%
+\contentsline {section}{\numberline {5.7}Nuages de points}{47}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Courbes de survie de Kaplan-Meier}{48}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Cartes thermiques}{49}{section.5.9}%
+\contentsline {subsection}{\numberline {5.9.1}Matrices de corr\'elation}{50}{subsection.5.9.1}%
+\contentsline {subsection}{\numberline {5.9.2}Co-occurrence de maladies}{50}{subsection.5.9.2}%
+\contentsline {section}{\numberline {5.10}Travaux pratiques : construire un tableau de bord sant\'e \`a 4 panneaux}{51}{section.5.10}%
+\contentsline {section}{\numberline {5.11}R\'esum\'e du chapitre}{53}{section.5.11}%
+\contentsline {chapter}{\numberline {6}Tests d'hypoth\`eses}{55}{chapter.6}%
+\contentsline {section}{\numberline {6.1}La logique des tests d'hypoth\`eses}{55}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Les \'etapes d'un test d'hypoth\`ese}{56}{subsection.6.1.1}%
+\contentsline {section}{\numberline {6.2}Valeurs $p$ : ce qu'elles signifient et ce qu'elles ne signifient pas}{56}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Ce qu'est une valeur $p$}{56}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Ce qu'une valeur $p$ n'est PAS}{56}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Erreurs de type I et de type II}{57}{subsection.6.2.3}%
+\contentsline {section}{\numberline {6.3}Test $t$ \`a un \'echantillon}{57}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Test $t$ \`a deux \'echantillons}{58}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}V\'erification des hypoth\`eses}{58}{subsection.6.4.1}%
+\contentsline {section}{\numberline {6.5}Test $t$ appari\'e}{59}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Test du chi-deux d'ind\'ependance}{60}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Test U de Mann-Whitney}{61}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Correction pour tests multiples}{62}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}Le probl\`eme}{62}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {6.8.2}Correction de Bonferroni}{63}{subsection.6.8.2}%
+\contentsline {subsection}{\numberline {6.8.3}Benjamini-Hochberg (FDR)}{63}{subsection.6.8.3}%
+\contentsline {section}{\numberline {6.9}Taille d'effet : signification clinique vs statistique}{63}{section.6.9}%
+\contentsline {subsection}{\numberline {6.9.1}$d$ de Cohen}{63}{subsection.6.9.1}%
+\contentsline {subsection}{\numberline {6.9.2}Pourquoi la taille d'effet est importante}{64}{subsection.6.9.2}%
+\contentsline {section}{\numberline {6.10}Travaux pratiques : tests d'hypoth\`eses avec des donn\'ees de type Framingham}{65}{section.6.10}%
+\contentsline {section}{\numberline {6.11}R\'esum\'e du chapitre}{66}{section.6.11}%
+\contentsline {chapter}{\numberline {7}R\'egression pour les r\'esultats de sant\'e}{67}{chapter.7}%
+\contentsline {section}{\numberline {7.1}De la corr\'elation \`a la pr\'ediction}{67}{section.7.1}%
+\contentsline {section}{\numberline {7.2}R\'egression lin\'eaire simple}{68}{section.7.2}%
+\contentsline {section}{\numberline {7.3}R\'egression lin\'eaire multiple}{68}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Interpr\'etation des coefficients en contexte clinique}{69}{subsection.7.3.1}%
+\contentsline {section}{\numberline {7.4}Facteurs de confusion}{70}{section.7.4}%
+\contentsline {section}{\numberline {7.5}V\'erification des hypoth\`eses de la r\'egression}{71}{section.7.5}%
+\contentsline {section}{\numberline {7.6}R\'egression logistique}{71}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Rapports des cotes issus de la r\'egression logistique}{72}{section.7.7}%
+\contentsline {section}{\numberline {7.8}\'Evaluation du mod\`ele : matrice de confusion et au-del\`a}{73}{section.7.8}%
+\contentsline {subsection}{\numberline {7.8.1}Sensibilit\'e, sp\'ecificit\'e, VPP, VPN}{73}{subsection.7.8.1}%
+\contentsline {section}{\numberline {7.9}Introduction \`a l'analyse de survie}{74}{section.7.9}%
+\contentsline {subsection}{\numberline {7.9.1}Pourquoi ne pas simplement utiliser la r\'egression logistique ?}{74}{subsection.7.9.1}%
+\contentsline {subsection}{\numberline {7.9.2}Courbes de Kaplan-Meier}{74}{subsection.7.9.2}%
+\contentsline {subsection}{\numberline {7.9.3}Mod\`ele de Cox \`a risques proportionnels}{75}{subsection.7.9.3}%
+\contentsline {section}{\numberline {7.10}Travaux pratiques : pr\'ediction du risque de diab\`ete}{76}{section.7.10}%
+\contentsline {section}{\numberline {7.11}R\'esum\'e du chapitre}{77}{section.7.11}%
+\contentsline {chapter}{\numberline {8}Apprentissage automatique pour la pr\'ediction clinique}{79}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Quand utiliser l'AA vs les statistiques traditionnelles}{79}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Quand NE PAS utiliser l'AA}{80}{subsection.8.1.1}%
+\contentsline {section}{\numberline {8.2}Chargement des donn\'ees cliniques}{80}{section.8.2}%
+\contentsline {section}{\numberline {8.3}S\'eparation entra\^inement/test et validation crois\'ee}{81}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Pourquoi s\'eparer les donn\'ees ?}{81}{subsection.8.3.1}%
+\contentsline {subsection}{\numberline {8.3.2}Validation crois\'ee}{82}{subsection.8.3.2}%
+\contentsline {section}{\numberline {8.4}Arbres de d\'ecision}{82}{section.8.4}%
+\contentsline {subsection}{\numberline {8.4.1}Le danger des arbres profonds}{83}{subsection.8.4.1}%
+\contentsline {section}{\numberline {8.5}For\^ets al\'eatoires}{83}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Courbes ROC et AUC}{84}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Importance des variables}{85}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Calibration}{86}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Sur-ajustement : le danger des petits jeux de donn\'ees cliniques}{87}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Travaux pratiques : pipeline de pr\'ediction de maladie cardiaque}{88}{section.8.10}%
+\contentsline {section}{\numberline {8.11}\'Ethique : \'equit\'e dans les mod\`eles de pr\'ediction clinique}{88}{section.8.11}%
+\contentsline {section}{\numberline {8.12}R\'esum\'e du chapitre}{90}{section.8.12}%
+\contentsline {chapter}{\numberline {9}Donn\'ees g\'eospatiales et temporelles de sant\'e}{91}{chapter.9}%
+\contentsline {section}{\numberline {9.1}S\'eries temporelles en sant\'e}{91}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Tracer des s\'eries temporelles avec pandas}{92}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Analyse et indexation des dates}{92}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}Moyennes glissantes}{92}{subsection.9.2.2}%
+\contentsline {subsection}{\numberline {9.2.3}D\'ecomposition de tendance}{93}{subsection.9.2.3}%
+\contentsline {section}{\numberline {9.3}Courbes de cas COVID-19}{94}{section.9.3}%
+\contentsline {subsection}{\numberline {9.3.1}Chargement des donn\'ees JHU}{94}{subsection.9.3.1}%
+\contentsline {subsection}{\numberline {9.3.2}Reformater du format large au format long}{94}{subsection.9.3.2}%
+\contentsline {subsection}{\numberline {9.3.3}Calcul des cas quotidiens et moyennes sur 7 jours}{94}{subsection.9.3.3}%
+\contentsline {section}{\numberline {9.4}Introduction aux donn\'ees g\'eospatiales}{95}{section.9.4}%
+\contentsline {section}{\numberline {9.5}geopandas pour la cartographie des maladies}{95}{section.9.5}%
+\contentsline {subsection}{\numberline {9.5.1}Installation}{95}{subsection.9.5.1}%
+\contentsline {subsection}{\numberline {9.5.2}Charger une carte du monde}{96}{subsection.9.5.2}%
+\contentsline {subsection}{\numberline {9.5.3}Cartes choropl\`ethes}{96}{subsection.9.5.3}%
+\contentsline {section}{\numberline {9.6}Cartographie de la pr\'evalence du paludisme par pays africain}{96}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Combiner analyse temporelle et spatiale}{98}{section.9.7}%
+\contentsline {subsection}{\numberline {9.7.1}Petits multiples : une carte par p\'eriode}{98}{subsection.9.7.1}%
+\contentsline {subsection}{\numberline {9.7.2}Cartes anim\'ees (option avanc\'ee)}{98}{subsection.9.7.2}%
+\contentsline {section}{\numberline {9.8}Travaux pratiques : tableau de bord COVID-19 pour 5 pays africains}{99}{section.9.8}%
+\contentsline {section}{\numberline {9.9}R\'esum\'e du chapitre}{100}{section.9.9}%
+\contentsline {chapter}{\numberline {10}Projet de synth\`ese}{103}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Consignes du projet}{103}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}Calendrier}{103}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}Attendus}{104}{subsection.10.1.2}%
+\contentsline {section}{\numberline {10.2}Projets sugg\'er\'es}{104}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Projet 1 : Analyse des facteurs de risque du diab\`ete}{104}{subsection.10.2.1}%
+\contentsline {subsection}{\numberline {10.2.2}Projet 2 : Analyse de l'impact de la COVID-19 dans les pays africains}{105}{subsection.10.2.2}%
+\contentsline {subsection}{\numberline {10.2.3}Projet 3 : D\'eterminants de la mortalit\'e maternelle}{107}{subsection.10.2.3}%
+\contentsline {subsection}{\numberline {10.2.4}Projet 4 : Comparaison de mod\`eles de pr\'ediction des maladies cardiaques}{108}{subsection.10.2.4}%
+\contentsline {subsection}{\numberline {10.2.5}Projet 5 : Charge du paludisme et efficacit\'e des interventions}{109}{subsection.10.2.5}%
+\contentsline {section}{\numberline {10.3}Mod\`ele de rapport}{111}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}1. Introduction (0,5 \`a 1 page)}{111}{subsection.10.3.1}%
+\contentsline {subsection}{\numberline {10.3.2}2. Description des donn\'ees (1 page)}{111}{subsection.10.3.2}%
+\contentsline {subsection}{\numberline {10.3.3}3. M\'ethodes (1 page)}{111}{subsection.10.3.3}%
+\contentsline {subsection}{\numberline {10.3.4}4. R\'esultats (1,5 \`a 2 pages)}{111}{subsection.10.3.4}%
+\contentsline {subsection}{\numberline {10.3.5}5. Discussion (1 \`a 1,5 page)}{112}{subsection.10.3.5}%
+\contentsline {subsection}{\numberline {10.3.6}6. Limites (0,5 page)}{112}{subsection.10.3.6}%
+\contentsline {section}{\numberline {10.4}Consignes de pr\'esentation}{112}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}Structure}{112}{subsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.4.2}Conseils}{113}{subsection.10.4.2}%
+\contentsline {section}{\numberline {10.5}Bar\`eme de notation}{113}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Limites de notes}{114}{subsection.10.5.1}%
+\contentsline {section}{\numberline {10.6}Pour d\'emarrer : une liste de v\'erification}{114}{section.10.6}%
+\contentsline {section}{\numberline {10.7}R\'esum\'e du chapitre}{115}{section.10.7}%
+\contentsline {chapter}{Annexe A : Guide d'installation de Python}{117}{chapter*.6}%
+\contentsline {chapter}{Annexe B : Sources de donn\'ees de sant\'e}{119}{chapter*.10}%

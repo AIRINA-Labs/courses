@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Dimensions : (891, 15)
+survived         int64
+pclass           int64
+sex             object
+age            float64
+sibsp            int64
+parch            int64
+fare           float64
+embarked        object
+class         category
+who             object
+adult\PYGZus{}male        bool
+deck          category
+embark\PYGZus{}town     object
+alive           object
+alone             bool
+\end{MintedVerbatim}

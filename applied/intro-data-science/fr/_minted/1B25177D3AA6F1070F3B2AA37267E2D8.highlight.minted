@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+P(X \PYGZlt{} 1.96) = 0.9750
+P(\PYGZhy{}1.96 \PYGZlt{} X \PYGZlt{} 1.96) = 0.9500
+Quantile 97.5\PYGZpc{} = 1.9600
+\end{MintedVerbatim}

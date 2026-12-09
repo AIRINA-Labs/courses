@@ -1,0 +1,116 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{ix}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Descriptive Statistics --- Summary and Visualization}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Motivating Example}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Population, Sample, Variables}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Measures of Central Tendency}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Measures of Spread}{2}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Shape Measures}{3}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Graphical Representations}{3}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Histogram}{3}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Boxplot}{3}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}Empirical Distribution Function}{4}{subsection.1.6.3}%
+\contentsline {section}{\numberline {1.7}Bivariate Data}{4}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Python Implementation}{5}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercises}{5}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Statistical Model and Sampling}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Motivating Example}{7}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Statistical Model}{7}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Random Sample}{8}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Statistics and Sampling Distributions}{8}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Key Sampling Results}{8}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Distribution of the Sample Variance}{9}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Python Implementation}{9}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Exercises}{10}{section.2.8}%
+\contentsline {chapter}{\numberline {3}Point Estimation --- MLE and Method of Moments}{11}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Motivating Example}{11}{section.3.1}%
+\contentsline {section}{\numberline {3.2}General Framework}{11}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Method of Moments (MoM)}{12}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Maximum Likelihood Estimation (MLE)}{12}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Fundamental Examples}{12}{subsection.3.4.1}%
+\contentsline {section}{\numberline {3.5}Properties of the MLE}{12}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Fisher Information}{13}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Python Implementation}{13}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercises}{14}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Estimator Properties --- Bias, Consistency, Efficiency}{15}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Motivating Example}{15}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Bias}{15}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Mean Squared Error}{16}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Consistency}{16}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Efficiency and Cram\'er--Rao Bound}{16}{section.4.5}%
+\contentsline {section}{\numberline {4.6}UMVUE and Rao--Blackwell}{17}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Python Implementation}{17}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Exercises}{17}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Confidence Intervals}{19}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Motivating Example}{19}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Definition and Interpretation}{19}{section.5.2}%
+\contentsline {section}{\numberline {5.3}CI for the Mean}{20}{section.5.3}%
+\contentsline {section}{\numberline {5.4}CI for the Variance}{20}{section.5.4}%
+\contentsline {section}{\numberline {5.5}CI for a Proportion}{20}{section.5.5}%
+\contentsline {section}{\numberline {5.6}CI for Two Means}{20}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Sample Size Determination}{20}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Python Implementation}{20}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercises}{21}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Hypothesis Testing --- General Framework}{23}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivating Example}{23}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Hypotheses}{23}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Type I and Type II Errors}{24}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Test Structure}{24}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Power Function}{24}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Neyman--Pearson Lemma}{24}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Generalized Likelihood Ratio Test}{24}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Python Implementation}{25}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercises}{25}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Classical Tests: $z$, $t$, $\chi ^2$, $F$}{27}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Motivating Example}{27}{section.7.1}%
+\contentsline {section}{\numberline {7.2}$z$-Test (Known Variance)}{27}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Student's $t$-Test}{27}{section.7.3}%
+\contentsline {section}{\numberline {7.4}$\chi ^2$ Tests}{28}{section.7.4}%
+\contentsline {section}{\numberline {7.5}$F$-Test}{28}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Test Selection Guide}{28}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Python Implementation}{28}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Exercises}{29}{section.7.8}%
+\contentsline {chapter}{\numberline {8}Simple Linear Regression}{31}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Motivating Example}{31}{section.8.1}%
+\contentsline {section}{\numberline {8.2}The Model}{31}{section.8.2}%
+\contentsline {section}{\numberline {8.3}OLS Estimation}{31}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Variance Decomposition}{32}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Inference under Normality}{32}{section.8.5}%
+\contentsline {subsection}{\numberline {8.5.1}Prediction}{32}{subsection.8.5.1}%
+\contentsline {section}{\numberline {8.6}Residual Diagnostics}{32}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Python Implementation}{32}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercises}{33}{section.8.8}%
+\contentsline {chapter}{\numberline {9}Multiple Linear Regression and ANOVA}{35}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Motivating Example}{35}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Matrix Model}{35}{section.9.2}%
+\contentsline {section}{\numberline {9.3}OLS Estimation}{35}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Inference}{36}{section.9.4}%
+\contentsline {section}{\numberline {9.5}One-Way ANOVA}{36}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Python Implementation}{36}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercises}{37}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Introduction to Bayesian Statistics}{39}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Motivating Example}{39}{section.10.1}%
+\contentsline {section}{\numberline {10.2}The Bayesian Paradigm}{39}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Conjugate Priors}{40}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Key Examples}{40}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Bayesian Estimators}{40}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Python Implementation}{40}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercises}{41}{section.10.7}%
+\contentsline {chapter}{\numberline {11}Non-Parametric Methods}{43}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Motivating Example}{43}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Why Non-Parametric?}{43}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Sign Test}{44}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Wilcoxon Signed-Rank Test}{44}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Mann--Whitney / Wilcoxon Rank-Sum Test}{44}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Kruskal--Wallis Test}{44}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Kolmogorov--Smirnov Test}{44}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Kernel Density Estimation}{44}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Spearman Correlation}{45}{section.11.9}%
+\contentsline {section}{\numberline {11.10}Python Implementation}{45}{section.11.10}%
+\contentsline {section}{\numberline {11.11}Exercises}{46}{section.11.11}%
+\contentsline {chapter}{Formula Sheet}{47}{appendix*.3}%
+\contentsline {section}{\numberline {.1}Common Probability Distributions}{47}{section.Alph0.1}%
+\contentsline {section}{\numberline {.2}Estimation Formulas}{47}{section.Alph0.2}%
+\contentsline {section}{\numberline {.3}Confidence Intervals}{47}{section.Alph0.3}%
+\contentsline {section}{\numberline {.4}Test Statistics}{48}{section.Alph0.4}%
+\contentsline {chapter}{Statistical Tables}{49}{appendix*.4}%

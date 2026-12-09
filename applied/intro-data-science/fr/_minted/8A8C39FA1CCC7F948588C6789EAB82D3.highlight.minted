@@ -1,0 +1,25 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{fetch\PYGZus{}20newsgroups}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.feature\PYGZus{}extraction.text}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TfidfVectorizer}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.naive\PYGZus{}bayes}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{MultinomialNB}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.pipeline}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Pipeline}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{classification\PYGZus{}report}
+
+\PYG{c+c1}{\PYGZsh{} Sous\PYGZhy{}ensemble de 4 cat\PYGZbs{}\PYGZsq{}egories}
+\PYG{n}{categories} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}sci.space\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}comp.graphics\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}rec.sport.baseball\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}talk.politics.misc\PYGZsq{}}\PYG{p}{]}
+
+\PYG{n}{train} \PYG{o}{=} \PYG{n}{fetch\PYGZus{}20newsgroups}\PYG{p}{(}\PYG{n}{subset}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}train\PYGZsq{}}\PYG{p}{,} \PYG{n}{categories}\PYG{o}{=}\PYG{n}{categories}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{test} \PYG{o}{=} \PYG{n}{fetch\PYGZus{}20newsgroups}\PYG{p}{(}\PYG{n}{subset}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}test\PYGZsq{}}\PYG{p}{,} \PYG{n}{categories}\PYG{o}{=}\PYG{n}{categories}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Pipeline : TF\PYGZhy{}IDF + Naive Bayes}
+\PYG{n}{pipeline} \PYG{o}{=} \PYG{n}{Pipeline}\PYG{p}{([}
+    \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}tfidf\PYGZsq{}}\PYG{p}{,} \PYG{n}{TfidfVectorizer}\PYG{p}{(}\PYG{n}{max\PYGZus{}features}\PYG{o}{=}\PYG{l+m+mi}{5000}\PYG{p}{,} \PYG{n}{stop\PYGZus{}words}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}english\PYGZsq{}}\PYG{p}{)),}
+    \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}clf\PYGZsq{}}\PYG{p}{,} \PYG{n}{MultinomialNB}\PYG{p}{())}
+\PYG{p}{])}
+
+\PYG{n}{pipeline}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{train}\PYG{o}{.}\PYG{n}{data}\PYG{p}{,} \PYG{n}{train}\PYG{o}{.}\PYG{n}{target}\PYG{p}{)}
+\PYG{n}{y\PYGZus{}pred} \PYG{o}{=} \PYG{n}{pipeline}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{test}\PYG{o}{.}\PYG{n}{data}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{classification\PYGZus{}report}\PYG{p}{(}\PYG{n}{test}\PYG{o}{.}\PYG{n}{target}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{,}
+                            \PYG{n}{target\PYGZus{}names}\PYG{o}{=}\PYG{n}{train}\PYG{o}{.}\PYG{n}{target\PYGZus{}names}\PYG{p}{))}
+\end{MintedVerbatim}

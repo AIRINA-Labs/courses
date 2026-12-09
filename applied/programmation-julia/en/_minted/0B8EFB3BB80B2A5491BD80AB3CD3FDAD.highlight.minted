@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Grid search}
+\PYG{n}{r\PYGZus{}ntrees}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{range}\PYG{p}{(}\PYG{n}{rf}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:n\PYGZus{}trees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{lower}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{upper}\PYG{o}{=}\PYG{l+m+mi}{200}\PYG{p}{)}
+\PYG{n}{r\PYGZus{}depth}\PYG{+w}{  }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{range}\PYG{p}{(}\PYG{n}{rf}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:max\PYGZus{}depth}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{lower}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{upper}\PYG{o}{=}\PYG{l+m+mi}{20}\PYG{p}{)}
+
+\PYG{n}{tuned\PYGZus{}rf}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{TunedModel}\PYG{p}{(}\PYG{n}{model}\PYG{o}{=}\PYG{n}{rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{ranges}\PYG{o}{=}\PYG{p}{[}\PYG{n}{r\PYGZus{}ntrees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{r\PYGZus{}depth}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{tuning}\PYG{o}{=}\PYG{n}{Grid}\PYG{p}{(}\PYG{n}{resolution}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{resampling}\PYG{o}{=}\PYG{n}{CV}\PYG{p}{(}\PYG{n}{nfolds}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{measure}\PYG{o}{=}\PYG{n}{accuracy}\PYG{p}{)}
+\PYG{n}{mach\PYGZus{}tuned}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{machine}\PYG{p}{(}\PYG{n}{tuned\PYGZus{}rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{X}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y}\PYG{p}{)}
+\PYG{n}{fit!}\PYG{p}{(}\PYG{n}{mach\PYGZus{}tuned}\PYG{p}{)}
+
+\PYG{n}{best}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{fitted\PYGZus{}params}\PYG{p}{(}\PYG{n}{mach\PYGZus{}tuned}\PYG{p}{)}\PYG{o}{.}\PYG{n}{best\PYGZus{}model}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Best: n\PYGZus{}trees=}\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{best}\PYG{o}{.}\PYG{n}{n\PYGZus{}trees}\PYG{p}{)}\PYG{l+s}{, max\PYGZus{}depth=}\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{best}\PYG{o}{.}\PYG{n}{max\PYGZus{}depth}\PYG{p}{)}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Random search (faster for large search spaces)}
+\PYG{n}{tuned\PYGZus{}rand}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{TunedModel}\PYG{p}{(}\PYG{n}{model}\PYG{o}{=}\PYG{n}{rf}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{ranges}\PYG{o}{=}\PYG{p}{[}\PYG{n}{r\PYGZus{}ntrees}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{r\PYGZus{}depth}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{tuning}\PYG{o}{=}\PYG{n}{RandomSearch}\PYG{p}{(}\PYG{n}{rng}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{n}\PYG{o}{=}\PYG{l+m+mi}{50}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{resampling}\PYG{o}{=}\PYG{n}{CV}\PYG{p}{(}\PYG{n}{nfolds}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{measure}\PYG{o}{=}\PYG{n}{accuracy}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,145 @@
+\indexentry{Anaconda|hyperpage}{1}
+\indexentry{Jupyter|hyperpage}{2}
+\indexentry{VS Code|hyperpage}{3}
+\indexentry{Python|hyperpage}{6}
+\indexentry{print|hyperpage}{6}
+\indexentry{comment|hyperpage}{7}
+\indexentry{variable|hyperpage}{11}
+\indexentry{dynamic typing|hyperpage}{12}
+\indexentry{types|hyperpage}{12}
+\indexentry{if|hyperpage}{21}
+\indexentry{elif|hyperpage}{21}
+\indexentry{else|hyperpage}{21}
+\indexentry{condition|hyperpage}{21}
+\indexentry{phase transition|hyperpage}{21}
+\indexentry{comparison operator|hyperpage}{22}
+\indexentry{logical operator|hyperpage}{22}
+\indexentry{while|hyperpage}{23}
+\indexentry{loop|hyperpage}{23}
+\indexentry{convergence|hyperpage}{23}
+\indexentry{Heron's method|hyperpage}{23}
+\indexentry{for|hyperpage}{23}
+\indexentry{range|hyperpage}{23}
+\indexentry{nested loop|hyperpage}{24}
+\indexentry{break|hyperpage}{25}
+\indexentry{continue|hyperpage}{25}
+\indexentry{radioactive decay|hyperpage}{26}
+\indexentry{Fibonacci|hyperpage}{27}
+\indexentry{random walk|hyperpage}{27}
+\indexentry{DRY|hyperpage}{29}
+\indexentry{function|hyperpage}{29}
+\indexentry{modularity|hyperpage}{29}
+\indexentry{def|hyperpage}{29}
+\indexentry{return|hyperpage}{29}
+\indexentry{docstring|hyperpage}{30}
+\indexentry{default argument|hyperpage}{31}
+\indexentry{keyword argument|hyperpage}{31}
+\indexentry{scope|hyperpage}{32}
+\indexentry{local variable|hyperpage}{32}
+\indexentry{global variable|hyperpage}{32}
+\indexentry{lambda|hyperpage}{32}
+\indexentry{recursion|hyperpage}{35}
+\indexentry{Newton's method|hyperpage}{35}
+\indexentry{list|hyperpage}{37}
+\indexentry{indexing|hyperpage}{37}
+\indexentry{slicing|hyperpage}{38}
+\indexentry{append|hyperpage}{38}
+\indexentry{pop|hyperpage}{38}
+\indexentry{sort|hyperpage}{38}
+\indexentry{list comprehension|hyperpage}{39}
+\indexentry{tuple|hyperpage}{39}
+\indexentry{dictionary|hyperpage}{40}
+\indexentry{periodic table|hyperpage}{40}
+\indexentry{set|hyperpage}{41}
+\indexentry{NumPy|hyperpage}{45}
+\indexentry{np.array|hyperpage}{46}
+\indexentry{np.zeros|hyperpage}{46}
+\indexentry{np.ones|hyperpage}{46}
+\indexentry{np.linspace|hyperpage}{46}
+\indexentry{np.arange|hyperpage}{46}
+\indexentry{element-wise operation|hyperpage}{47}
+\indexentry{broadcasting|hyperpage}{47}
+\indexentry{broadcasting|hyperpage}{47}
+\indexentry{np.sin|hyperpage}{48}
+\indexentry{np.cos|hyperpage}{48}
+\indexentry{np.exp|hyperpage}{48}
+\indexentry{np.log|hyperpage}{48}
+\indexentry{np.sqrt|hyperpage}{48}
+\indexentry{np.mean|hyperpage}{49}
+\indexentry{np.std|hyperpage}{49}
+\indexentry{np.min|hyperpage}{49}
+\indexentry{np.max|hyperpage}{49}
+\indexentry{np.dot|hyperpage}{49}
+\indexentry{matrix multiplication|hyperpage}{49}
+\indexentry{np.random|hyperpage}{50}
+\indexentry{Monte Carlo|hyperpage}{51}
+\indexentry{Matplotlib|hyperpage}{55}
+\indexentry{plt.plot|hyperpage}{55}
+\indexentry{plt.scatter|hyperpage}{56}
+\indexentry{plt.hist|hyperpage}{57}
+\indexentry{plt.bar|hyperpage}{57}
+\indexentry{subplots|hyperpage}{58}
+\indexentry{customization|hyperpage}{59}
+\indexentry{plt.savefig|hyperpage}{60}
+\indexentry{Pandas|hyperpage}{65}
+\indexentry{Series|hyperpage}{65}
+\indexentry{DataFrame|hyperpage}{65}
+\indexentry{read\_csv|hyperpage}{66}
+\indexentry{tips (dataset)|hyperpage}{66}
+\indexentry{head|hyperpage}{66}
+\indexentry{info|hyperpage}{66}
+\indexentry{describe|hyperpage}{66}
+\indexentry{shape|hyperpage}{66}
+\indexentry{loc|hyperpage}{67}
+\indexentry{iloc|hyperpage}{67}
+\indexentry{Boolean mask|hyperpage}{68}
+\indexentry{filtering|hyperpage}{68}
+\indexentry{groupby|hyperpage}{69}
+\indexentry{aggregation|hyperpage}{69}
+\indexentry{plot (Pandas)|hyperpage}{70}
+\indexentry{SettingWithCopyWarning|hyperpage}{71}
+\indexentry{R (language)|hyperpage}{73}
+\indexentry{CRAN|hyperpage}{73}
+\indexentry{vector (R)|hyperpage}{73}
+\indexentry{c() (R)|hyperpage}{73}
+\indexentry{data.frame (R)|hyperpage}{75}
+\indexentry{mean (R)|hyperpage}{75}
+\indexentry{sd (R)|hyperpage}{75}
+\indexentry{var (R)|hyperpage}{75}
+\indexentry{median (R)|hyperpage}{75}
+\indexentry{summary (R)|hyperpage}{75}
+\indexentry{t.test (R)|hyperpage}{76}
+\indexentry{cor.test (R)|hyperpage}{76}
+\indexentry{t-test|hyperpage}{76}
+\indexentry{lm() (R)|hyperpage}{77}
+\indexentry{linear regression|hyperpage}{77}
+\indexentry{plot (R)|hyperpage}{77}
+\indexentry{hist (R)|hyperpage}{77}
+\indexentry{boxplot (R)|hyperpage}{77}
+\indexentry{R indexing|hyperpage}{78}
+\indexentry{statistical power|hyperpage}{79}
+\indexentry{SciPy|hyperpage}{81}
+\indexentry{scipy.optimize|hyperpage}{81}
+\indexentry{curve\_fit|hyperpage}{81}
+\indexentry{minimize|hyperpage}{81}
+\indexentry{scipy.integrate|hyperpage}{83}
+\indexentry{quad|hyperpage}{83}
+\indexentry{quad|hyperpage}{83}
+\indexentry{scipy.linalg|hyperpage}{84}
+\indexentry{solve|hyperpage}{84}
+\indexentry{eig|hyperpage}{84}
+\indexentry{scipy.stats|hyperpage}{85}
+\indexentry{scipy.interpolate|hyperpage}{85}
+\indexentry{interp1d|hyperpage}{85}
+\indexentry{PEP 8|hyperpage}{89}
+\indexentry{code style|hyperpage}{89}
+\indexentry{docstring|hyperpage}{90}
+\indexentry{documentation|hyperpage}{90}
+\indexentry{NumPy style|hyperpage}{91}
+\indexentry{assert|hyperpage}{92}
+\indexentry{testing|hyperpage}{92}
+\indexentry{Git|hyperpage}{93}
+\indexentry{version control|hyperpage}{93}
+\indexentry{venv|hyperpage}{94}
+\indexentry{virtual environment|hyperpage}{94}
+\indexentry{project structure|hyperpage}{95}

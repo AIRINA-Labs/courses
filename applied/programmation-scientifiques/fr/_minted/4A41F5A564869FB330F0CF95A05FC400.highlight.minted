@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{nom\PYGZus{}fonction}\PYG{p}{(}\PYG{n}{parametre1}\PYG{p}{,} \PYG{n}{parametre2}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Docstring : description de la fonction.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{c+c1}{\PYGZsh{} corps de la fonction}
+    \PYG{k}{return} \PYG{n}{resultat}
+\end{MintedVerbatim}

@@ -1,0 +1,179 @@
+\begin{theindex}
+
+  \item .dockerignore, \hyperpage{76}
+  \item .dvcignore, \hyperpage{26}
+  \item .gitignore, \hyperpage{22}
+
+  \indexspace
+
+  \item Accelerate, \hyperpage{62}
+  \item Airflow, \hyperpage{44}
+  \item AllReduce, \hyperpage{59}
+  \item AMP, \hyperpage{63}
+  \item archivage, \hyperpage{128}
+
+  \indexspace
+
+  \item CI/CD
+    \subitem comparaison, \hyperpage{140}
+  \item ClearML, \hyperpage{39}
+  \item Conda, \hyperpage{15}
+  \item conteneur, \hyperpage{70}
+  \item conteneurisation
+    \subitem comparaison, \hyperpage{139}
+  \item contr\^ole de version
+    \subitem comparaison, \hyperpage{138}
+  \item crise de la reproductibilit\'e, \hyperpage{123}
+  \item cycle de vie ML, \hyperpage{5}
+
+  \indexspace
+
+  \item d\'eploiement, \hyperpage{81}
+    \subitem comparaison, \hyperpage{140}
+    \subitem patterns, \hyperpage{81}
+  \item datasheet, \hyperpage{127}
+  \item datasheets for datasets, \hyperpage{128}
+  \item DDP, \hyperpage{59}
+  \item Delta Lake, \hyperpage{27}
+  \item dette technique, \hyperpage{1}, \hyperpage{5}
+  \item DevOps, \hyperpage{3}
+  \item DistributedDataParallel, \hyperpage{59}
+  \item Docker, \hyperpage{69}
+    \subitem concepts, \hyperpage{70}
+    \subitem conteneur, \hyperpage{70}
+    \subitem image, \hyperpage{70}
+    \subitem layer, \hyperpage{70}
+    \subitem multi-stage build, \hyperpage{73}
+    \subitem registry, \hyperpage{70}, \hyperpage{78}
+    \subitem volume, \hyperpage{70}
+  \item Docker Compose, \hyperpage{74}
+  \item Dockerfile, \hyperpage{70}
+    \subitem ML, \hyperpage{71}
+  \item DVC, \hyperpage{24}, \hyperpage{47}
+    \subitem commandes, \hyperpage{24}
+    \subitem pipelines, \hyperpage{25}, \hyperpage{47}
+
+  \indexspace
+
+  \item ELT, \hyperpage{43}
+  \item entra\^inement distribu\'e, \hyperpage{57}
+  \item environnement virtuel, \hyperpage{13}
+  \item environnements, \hyperpage{13}
+    \subitem comparaison, \hyperpage{137}
+  \item ETL, \hyperpage{43}
+
+  \indexspace
+
+  \item FastAPI, \hyperpage{82}
+  \item Feast, \hyperpage{50}
+  \item feature engineering, \hyperpage{49}
+  \item feature store, \hyperpage{49}
+
+  \indexspace
+
+  \item Git, \hyperpage{22}
+    \subitem branches, \hyperpage{22}
+    \subitem workflow ML, \hyperpage{23}
+  \item Git LFS, \hyperpage{27}
+  \item graine al\'eatoire, \hyperpage{125}
+
+  \indexspace
+
+  \item Hydra, \hyperpage{37}
+  \item hyperparam\`etres, \hyperpage{64}
+
+  \indexspace
+
+  \item inf\'erence batch, \hyperpage{81}
+  \item inf\'erence en ligne, \hyperpage{81}
+  \item inf\'erence streaming, \hyperpage{81}
+
+  \indexspace
+
+  \item LakeFS, \hyperpage{27}
+  \item Luigi, \hyperpage{45}
+
+  \indexspace
+
+  \item MLflow, \hyperpage{32}
+    \subitem Model Registry, \hyperpage{34}
+    \subitem Tracking API, \hyperpage{32}
+  \item MLOps, \hyperpage{1}, \hyperpage{3}
+    \subitem introduction, \hyperpage{3}
+    \subitem niveaux de maturit\'e, \hyperpage{4}
+  \item model card, \hyperpage{127}
+  \item monitoring
+    \subitem comparaison, \hyperpage{141}
+
+  \indexspace
+
+  \item NCCL, \hyperpage{59}
+  \item Neptune, \hyperpage{39}
+  \item NeurIPS
+    \subitem checklist, \hyperpage{130}
+
+  \indexspace
+
+  \item Optuna, \hyperpage{64}
+  \item orchestration, \hyperpage{44}
+    \subitem comparaison, \hyperpage{139}
+  \item outils MLOps
+    \subitem comparaison, \hyperpage{137}
+
+  \indexspace
+
+  \item Papers with Code, \hyperpage{128}
+  \item parall\'elisme de donn\'ees, \hyperpage{57}
+  \item parall\'elisme de mod\`ele, \hyperpage{57}
+  \item pip-tools, \hyperpage{15}
+  \item pipeline de donn\'ees, \hyperpage{43}
+  \item pipelines de donn\'ees, \hyperpage{43}
+  \item Poetry, \hyperpage{16}
+  \item pr\'ecision mixte, \hyperpage{63}
+  \item Prefect, \hyperpage{45}
+  \item Pydantic, \hyperpage{82}
+
+  \indexspace
+
+  \item r\'ep\'etabilit\'e, \hyperpage{124}
+  \item r\'eplicabilit\'e, \hyperpage{124}
+  \item reproductibilit\'e, \hyperpage{123}
+    \subitem checklist, \hyperpage{130}
+    \subitem crise, \hyperpage{123}
+    \subitem d\'efinition, \hyperpage{124}
+    \subitem graines al\'eatoires, \hyperpage{125}
+    \subitem niveaux, \hyperpage{124}
+  \item REST API, \hyperpage{82}
+
+  \indexspace
+
+  \item s\'erialisation, \hyperpage{87}
+  \item serving, \hyperpage{89}
+  \item SGD parall\`ele, \hyperpage{58}
+  \item Streamlit, \hyperpage{86}
+  \item suivi d'exp\'eriences
+    \subitem comparaison, \hyperpage{138}
+
+  \indexspace
+
+  \item training-serving skew, \hyperpage{49}
+
+  \indexspace
+
+  \item uv, \hyperpage{18}
+
+  \indexspace
+
+  \item venv, \hyperpage{14}
+
+  \indexspace
+
+  \item Weights \& Biases, \hyperpage{35}
+    \subitem API, \hyperpage{35}
+    \subitem Sweeps, \hyperpage{37}
+
+  \indexspace
+
+  \item Zenodo, \hyperpage{128}
+
+\end{theindex}

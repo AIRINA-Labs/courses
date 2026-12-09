@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+GD Intercept: 4.215, GD Slope: 2.770
+Final MSE: 0.9225
+\end{MintedVerbatim}

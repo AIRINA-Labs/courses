@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{kmapper}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{km}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{make\PYGZus{}circles}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.cluster}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DBSCAN}
+
+\PYG{c+c1}{\PYGZsh{} Données: deux cercles concentriques}
+\PYG{n}{X}\PYG{p}{,} \PYG{n}{y} \PYG{o}{=} \PYG{n}{make\PYGZus{}circles}\PYG{p}{(}\PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{500}\PYG{p}{,} \PYG{n}{noise}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{n}{factor}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Initialiser Mapper}
+\PYG{n}{mapper} \PYG{o}{=} \PYG{n}{km}\PYG{o}{.}\PYG{n}{KeplerMapper}\PYG{p}{(}\PYG{n}{verbose}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Fonction filtre: projection sur la première coordonnée}
+\PYG{n}{lens} \PYG{o}{=} \PYG{n}{mapper}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{projection}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} Construire le graphe Mapper}
+\PYG{n}{graph} \PYG{o}{=} \PYG{n}{mapper}\PYG{o}{.}\PYG{n}{map}\PYG{p}{(}
+    \PYG{n}{lens}\PYG{p}{,} \PYG{n}{X}\PYG{p}{,}
+    \PYG{n}{cover}\PYG{o}{=}\PYG{n}{km}\PYG{o}{.}\PYG{n}{Cover}\PYG{p}{(}\PYG{n}{n\PYGZus{}cubes}\PYG{o}{=}\PYG{l+m+mi}{15}\PYG{p}{,} \PYG{n}{perc\PYGZus{}overlap}\PYG{o}{=}\PYG{l+m+mf}{0.4}\PYG{p}{),}
+    \PYG{n}{clusterer}\PYG{o}{=}\PYG{n}{DBSCAN}\PYG{p}{(}\PYG{n}{eps}\PYG{o}{=}\PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{n}{min\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Visualisation HTML}
+\PYG{n}{mapper}\PYG{o}{.}\PYG{n}{visualize}\PYG{p}{(}
+    \PYG{n}{graph}\PYG{p}{,}
+    \PYG{n}{path\PYGZus{}html}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}mapper\PYGZus{}circles.html\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{title}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Mapper: Cercles Concentriques\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{color\PYGZus{}values}\PYG{o}{=}\PYG{n}{y}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Nombre de noeuds: }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{graph}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}nodes\PYGZsq{}}\PYG{p}{])}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Nombre d\PYGZsq{}arêtes: }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{graph}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}links\PYGZsq{}}\PYG{p}{])}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,113 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Rappels de Probabilit\'es}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Espaces de probabilit\'e}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Variables al\'eatoires}{6}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Esp\'erance et int\'egration}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Espaces $L^p$ et in\'egalit\'es}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Esp\'erance conditionnelle}{7}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Ind\'ependance}{8}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Modes de convergence}{8}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Lois des grands nombres}{9}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Lemme de Borel--Cantelli}{9}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Fonctions caract\'eristiques}{9}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Exercices}{10}{section.1.11}%
+\contentsline {chapter}{\numberline {2}Processus Stochastiques --- D\'efinitions}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}D\'efinition d'un processus stochastique}{11}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Classification des processus}{12}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Filtrations}{12}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Processus adapt\'es et pr\'evisibles}{13}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Temps d'arr\^et}{13}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Lois de dimension finie}{14}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Th\'eor\`eme de Kolmogorov--\v {C}entsov}{15}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Processus gaussiens}{15}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Stationnarit\'e et ergodicit\'e}{15}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Exercices}{15}{section.2.10}%
+\contentsline {chapter}{\numberline {3}Cha\^ines de Markov \`a Temps Discret}{17}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Propri\'et\'e de Markov}{17}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Propri\'et\'e de Markov forte}{18}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Classification des \'etats}{18}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Mesures stationnaires}{19}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Th\'eor\`eme ergodique}{19}{section.3.5}%
+\contentsline {section}{\numberline {3.6}R\'eversibilit\'e}{20}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Exemples fondamentaux}{20}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Temps d'atteinte et probl\`eme de la ruine du joueur}{21}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Exercices}{21}{section.3.9}%
+\contentsline {chapter}{\numberline {4}Cha\^ines de Markov \`a Temps Continu}{23}{chapter.4}%
+\contentsline {section}{\numberline {4.1}D\'efinition et propri\'et\'e de Markov}{23}{section.4.1}%
+\contentsline {section}{\numberline {4.2}G\'en\'erateur infinit\'esimal}{23}{section.4.2}%
+\contentsline {section}{\numberline {4.3}\'Equations de Kolmogorov}{24}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Mesures stationnaires et convergence}{25}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Processus de naissance et de mort}{25}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Explosion et r\'egularit\'e}{26}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Propri\'et\'e de Markov forte}{26}{section.4.7}%
+\contentsline {section}{\numberline {4.8}R\'eversibilit\'e en temps continu}{26}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Exercices}{26}{section.4.9}%
+\contentsline {chapter}{\numberline {5}Processus de Poisson}{29}{chapter.5}%
+\contentsline {section}{\numberline {5.1}D\'efinition axiomatique}{29}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Propri\'et\'es fondamentales}{30}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Construction comme CMTC}{30}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Propri\'et\'e de Markov et absence de m\'emoire}{30}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Op\'erations sur le processus de Poisson}{31}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Superposition}{31}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Am\'ecissage (thinning)}{31}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Statistiques d'ordre}{31}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}Processus de Poisson compos\'e}{31}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Processus de Poisson non homog\`ene}{32}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Processus de Poisson comme martingale}{32}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercices}{32}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Martingales --- Temps Discret}{33}{chapter.6}%
+\contentsline {section}{\numberline {6.1}D\'efinitions}{33}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Transform\'ee de martingale}{34}{section.6.2}%
+\contentsline {section}{\numberline {6.3}In\'egalit\'es fondamentales}{34}{section.6.3}%
+\contentsline {section}{\numberline {6.4}D\'ecomposition de Doob}{34}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Th\'eor\`emes de convergence}{35}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Th\'eor\`eme d'arr\^et optionnel}{35}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Applications}{36}{section.6.7}%
+\contentsline {subsection}{\numberline {6.7.1}Ruine du joueur revisit\'ee}{36}{subsection.6.7.1}%
+\contentsline {subsection}{\numberline {6.7.2}Loi du logarithme it\'er\'e --- premier pas}{36}{subsection.6.7.2}%
+\contentsline {section}{\numberline {6.8}Crochet pr\'evisible}{36}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercices}{37}{section.6.9}%
+\contentsline {chapter}{\numberline {7}Martingales --- Temps Continu}{39}{chapter.7}%
+\contentsline {section}{\numberline {7.1}D\'efinitions}{39}{section.7.1}%
+\contentsline {section}{\numberline {7.2}R\'egularit\'e des trajectoires}{40}{section.7.2}%
+\contentsline {section}{\numberline {7.3}In\'egalit\'es de Doob en temps continu}{40}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Variation quadratique}{40}{section.7.4}%
+\contentsline {section}{\numberline {7.5}D\'ecomposition de Doob--Meyer}{41}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Th\'eor\`emes d'arr\^et en temps continu}{41}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Repr\'esentation des martingales}{42}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Th\'eor\`eme de Girsanov}{42}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Convergence en temps continu}{42}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Exercices}{42}{section.7.10}%
+\contentsline {chapter}{\numberline {8}Mouvement Brownien}{45}{chapter.8}%
+\contentsline {section}{\numberline {8.1}D\'efinition}{45}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Existence~: construction de L\'evy--Ciesielski}{46}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Propri\'et\'es fondamentales}{47}{section.8.3}%
+\contentsline {section}{\numberline {8.4}R\'egularit\'e des trajectoires}{48}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Loi du logarithme it\'er\'e}{49}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Principe de r\'eflexion et loi du maximum}{49}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Mouvement brownien et \'equations aux d\'eriv\'ees partielles}{50}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Temps locaux}{51}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Exercices}{51}{section.8.9}%
+\contentsline {chapter}{\numberline {9}Int\'egrale Stochastique d'It\^o}{53}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Motivation}{53}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Construction pour les processus \'etag\'es}{54}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Extension aux processus $L^2$}{55}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Propri\'et\'es de l'int\'egrale d'It\^o}{55}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Extension aux int\'egrandes localement $L^2$}{56}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Int\'egrale de Stratonovich}{56}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exemples de calcul}{56}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercices}{57}{section.9.8}%
+\contentsline {chapter}{\numberline {10}Calcul d'It\^o et \'Equations Diff\'erentielles Stochastiques}{59}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Construction de l'int\'egrale d'It\^o}{59}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Formule d'It\^o}{60}{section.10.2}%
+\contentsline {section}{\numberline {10.3}\'Equations diff\'erentielles stochastiques}{61}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Mouvement brownien g\'eom\'etrique}{62}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Processus d'Ornstein--Uhlenbeck}{62}{section.10.5}%
+\contentsline {section}{\numberline {10.6}\'Equation de Langevin}{63}{section.10.6}%
+\contentsline {chapter}{\numberline {11}Applications}{65}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Formule de Black--Scholes}{65}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Th\'eor\`eme de Feynman--Kac}{66}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Filtrage de Kalman}{67}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Applications en biologie}{67}{section.11.4}%
+\contentsline {section}{\numberline {11.5}M\'ethodes de Monte Carlo pour les EDS}{68}{section.11.5}%

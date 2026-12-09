@@ -1,0 +1,15 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{redis}
+
+\PYG{n}{r} \PYG{o}{=} \PYG{n}{redis}\PYG{o}{.}\PYG{n}{Redis}\PYG{p}{(}\PYG{n}{host}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}localhost\PYGZsq{}}\PYG{p}{,} \PYG{n}{port}\PYG{o}{=}\PYG{l+m+mi}{6379}\PYG{p}{,} \PYG{n}{db}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{)}
+\PYG{n}{r}\PYG{o}{.}\PYG{n}{set}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}user:1001:name\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Alice\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{r}\PYG{o}{.}\PYG{n}{set}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}user:1001:email\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}alice@example.com\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{r}\PYG{o}{.}\PYG{n}{expire}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}user:1001:name\PYGZsq{}}\PYG{p}{,} \PYG{l+m+mi}{3600}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} TTL de 1 heure}
+
+\PYG{n}{name} \PYG{o}{=} \PYG{n}{r}\PYG{o}{.}\PYG{n}{get}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}user:1001:name\PYGZsq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} b\PYGZsq{}Alice\PYGZsq{}}
+
+\PYG{c+c1}{\PYGZsh{} Structures avancees}
+\PYG{n}{r}\PYG{o}{.}\PYG{n}{hset}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}user:1002\PYGZsq{}}\PYG{p}{,} \PYG{n}{mapping}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}name\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Bob\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}25\PYGZsq{}}\PYG{p}{\PYGZcb{})}
+\PYG{n}{r}\PYG{o}{.}\PYG{n}{lpush}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}queue:jobs\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}task\PYGZus{}42\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{r}\PYG{o}{.}\PYG{n}{zadd}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}leaderboard\PYGZsq{}}\PYG{p}{,} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}Alice\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1500}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Bob\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1200}\PYG{p}{\PYGZcb{})}
+\end{MintedVerbatim}

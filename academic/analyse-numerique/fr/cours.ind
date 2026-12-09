@@ -1,0 +1,105 @@
+\begin{theindex}
+
+  \item A-stabilit\'e, \hyperpage{41}
+  \item algorithme QR, \hyperpage{47}
+
+  \indexspace
+
+  \item bissection, \hyperpage{5}
+
+  \indexspace
+
+  \item Cholesky, \hyperpage{12}
+  \item conditionnement, \hyperpage{2}
+  \item conditionnement matriciel, \hyperpage{2}
+
+  \indexspace
+
+  \item d\'erivation num\'erique, \hyperpage{31}
+
+  \indexspace
+
+  \item epsilon machine, \hyperpage{1}
+  \item \'equations normales, \hyperpage{28}
+  \item erreur absolue, \hyperpage{2}
+  \item erreur relative, \hyperpage{2}
+  \item Euler
+    \subitem explicite, \hyperpage{39}
+    \subitem implicite, \hyperpage{40}
+
+  \indexspace
+
+  \item factorisation LU, \hyperpage{11}
+
+  \indexspace
+
+  \item Gauss--Seidel, \hyperpage{16}
+  \item Gerschgorin, \hyperpage{45}
+  \item gradient conjugu\'e, \hyperpage{16}
+
+  \indexspace
+
+  \item Hessenberg, \hyperpage{47}
+
+  \indexspace
+
+  \item IEEE 754, \hyperpage{1}
+
+  \indexspace
+
+  \item Jacobi, \hyperpage{16}
+
+  \indexspace
+
+  \item Lagrange, \hyperpage{22}
+  \item LU, \hyperpage{11}
+
+  \indexspace
+
+  \item moindres carr\'es, \hyperpage{27}
+
+  \indexspace
+
+  \item Newton, \hyperpage{6}
+    \subitem interpolation, \hyperpage{22}
+  \item Newton--Cotes, \hyperpage{32}
+  \item nombre flottant, \hyperpage{1}
+
+  \indexspace
+
+  \item pivot partiel, \hyperpage{12}
+  \item point fixe, \hyperpage{7}
+  \item polyn\^omes orthogonaux, \hyperpage{28}
+  \item puissance inverse, \hyperpage{46}
+  \item puissance it\'er\'ee, \hyperpage{46}
+
+  \indexspace
+
+  \item quadrature de Gauss, \hyperpage{35}
+
+  \indexspace
+
+  \item Richardson, \hyperpage{33}
+  \item Runge--Kutta, \hyperpage{40}
+
+  \indexspace
+
+  \item s\'ecante, \hyperpage{7}
+  \item Simpson, \hyperpage{32}
+  \item SOR, \hyperpage{16}
+  \item spline, \hyperpage{23}
+  \item stabilit\'e, \hyperpage{2}
+  \item SVD, \hyperpage{48}
+
+  \indexspace
+
+  \item Tchebychev
+    \subitem approximation, \hyperpage{28}
+    \subitem noeuds, \hyperpage{23}
+  \item trap\`eze, \hyperpage{32}
+
+  \indexspace
+
+  \item Wilkinson, \hyperpage{47}
+
+\end{theindex}

@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+
+\PYG{n}{env} \PYG{o}{=} \PYG{n}{gym}\PYG{o}{.}\PYG{n}{make}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}CliffWalking\PYGZhy{}v0\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{Q\PYGZus{}ql}\PYG{p}{,} \PYG{n}{pi\PYGZus{}ql}\PYG{p}{,} \PYG{n}{rewards\PYGZus{}ql} \PYG{o}{=} \PYG{n}{q\PYGZus{}learning}\PYG{p}{(}\PYG{n}{env}\PYG{p}{,} \PYG{n}{n\PYGZus{}episodes}\PYG{o}{=}\PYG{l+m+mi}{5000}\PYG{p}{)}
+\PYG{n}{Q\PYGZus{}sa}\PYG{p}{,} \PYG{n}{pi\PYGZus{}sa}\PYG{p}{,} \PYG{n}{rewards\PYGZus{}sa} \PYG{o}{=} \PYG{n}{sarsa}\PYG{p}{(}\PYG{n}{env}\PYG{p}{,} \PYG{n}{n\PYGZus{}episodes}\PYG{o}{=}\PYG{l+m+mi}{5000}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Lissage par moyenne glissante}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{smooth}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{window}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{):}
+    \PYG{k}{return} \PYG{n}{np}\PYG{o}{.}\PYG{n}{convolve}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{window}\PYG{p}{)}\PYG{o}{/}\PYG{n}{window}\PYG{p}{,} \PYG{n}{mode}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}valid\PYGZsq{}}\PYG{p}{)}
+
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{figure}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{))}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{smooth}\PYG{p}{(}\PYG{n}{rewards\PYGZus{}ql}\PYG{p}{),} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Q\PYGZhy{}Learning\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{smooth}\PYG{p}{(}\PYG{n}{rewards\PYGZus{}sa}\PYG{p}{),} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}SARSA\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{xlabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Episode\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{ylabel}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Recompense cumulee (lissee)\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}CliffWalking: Q\PYGZhy{}Learning vs SARSA\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{math}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{aire\PYGZus{}cercle}\PYG{p}{(}\PYG{n}{rayon}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Calcule l\PYGZsq{}aire d\PYGZsq{}un cercle.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{if} \PYG{n}{rayon} \PYG{o}{\PYGZlt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+        \PYG{k}{raise} \PYG{n+ne}{ValueError}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Le rayon doit \PYGZbs{}\PYGZca{}etre positif.\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{math}\PYG{o}{.}\PYG{n}{pi} \PYG{o}{*} \PYG{n}{rayon}\PYG{o}{**}\PYG{l+m+mi}{2}
+
+\PYG{c+c1}{\PYGZsh{} Tests}
+\PYG{k}{assert} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{aire\PYGZus{}cercle}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{math}\PYG{o}{.}\PYG{n}{pi}\PYG{p}{)} \PYG{o}{\PYGZlt{}} \PYG{l+m+mf}{1e\PYGZhy{}10}
+\PYG{k}{assert} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{aire\PYGZus{}cercle}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{0}\PYG{p}{)} \PYG{o}{\PYGZlt{}} \PYG{l+m+mf}{1e\PYGZhy{}10}
+\PYG{k}{assert} \PYG{n+nb}{abs}\PYG{p}{(}\PYG{n}{aire\PYGZus{}cercle}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{4} \PYG{o}{*} \PYG{n}{math}\PYG{o}{.}\PYG{n}{pi}\PYG{p}{)} \PYG{o}{\PYGZlt{}} \PYG{l+m+mf}{1e\PYGZhy{}10}
+
+\PYG{c+c1}{\PYGZsh{} Test de l\PYGZsq{}exception}
+\PYG{k}{try}\PYG{p}{:}
+    \PYG{n}{aire\PYGZus{}cercle}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{k}{assert} \PYG{k+kc}{False}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Aurait d\PYGZbs{}\PYGZca{}u lever une erreur\PYGZdq{}}
+\PYG{k}{except} \PYG{n+ne}{ValueError}\PYG{p}{:}
+    \PYG{k}{pass}  \PYG{c+c1}{\PYGZsh{} C\PYGZsq{}est le comportement attendu}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Tous les tests sont pass}\PYG{l+s+se}{\PYGZbs{}\PYGZsq{}}\PYG{l+s+s2}{es !\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

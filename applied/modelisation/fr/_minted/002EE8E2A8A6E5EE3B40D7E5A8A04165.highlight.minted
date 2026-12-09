@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{gillespie\PYGZus{}production\PYGZus{}degradation}\PYG{p}{(}\PYG{n}{k1}\PYG{p}{,} \PYG{n}{k2}\PYG{p}{,} \PYG{n}{n0}\PYG{p}{,} \PYG{n}{t\PYGZus{}max}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Simulation de Gillespie pour production\PYGZhy{}degradation.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{t}\PYG{p}{,} \PYG{n}{n} \PYG{o}{=} \PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{n}{n0}
+    \PYG{n}{times}\PYG{p}{,} \PYG{n}{states} \PYG{o}{=} \PYG{p}{[}\PYG{n}{t}\PYG{p}{],} \PYG{p}{[}\PYG{n}{n}\PYG{p}{]}
+    \PYG{k}{while} \PYG{n}{t} \PYG{o}{\PYGZlt{}} \PYG{n}{t\PYGZus{}max}\PYG{p}{:}
+        \PYG{n}{a1} \PYG{o}{=} \PYG{n}{k1}           \PYG{c+c1}{\PYGZsh{} propension production}
+        \PYG{n}{a2} \PYG{o}{=} \PYG{n}{k2} \PYG{o}{*} \PYG{n}{n}       \PYG{c+c1}{\PYGZsh{} propension degradation}
+        \PYG{n}{a0} \PYG{o}{=} \PYG{n}{a1} \PYG{o}{+} \PYG{n}{a2}
+        \PYG{k}{if} \PYG{n}{a0} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{:}
+            \PYG{k}{break}
+        \PYG{n}{tau} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{exponential}\PYG{p}{(}\PYG{l+m+mf}{1.0} \PYG{o}{/} \PYG{n}{a0}\PYG{p}{)}
+        \PYG{n}{t} \PYG{o}{+=} \PYG{n}{tau}
+        \PYG{k}{if} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{uniform}\PYG{p}{()} \PYG{o}{\PYGZlt{}} \PYG{n}{a1} \PYG{o}{/} \PYG{n}{a0}\PYG{p}{:}
+            \PYG{n}{n} \PYG{o}{+=} \PYG{l+m+mi}{1}         \PYG{c+c1}{\PYGZsh{} production}
+        \PYG{k}{else}\PYG{p}{:}
+            \PYG{n}{n} \PYG{o}{\PYGZhy{}=} \PYG{l+m+mi}{1}         \PYG{c+c1}{\PYGZsh{} degradation}
+        \PYG{n}{times}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{t}\PYG{p}{)}
+        \PYG{n}{states}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{(}\PYG{n}{times}\PYG{p}{),} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{(}\PYG{n}{states}\PYG{p}{)}
+\end{MintedVerbatim}

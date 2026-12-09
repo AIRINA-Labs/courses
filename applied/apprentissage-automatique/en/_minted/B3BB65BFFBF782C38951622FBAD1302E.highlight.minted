@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Find optimal alpha via cost\PYGZhy{}complexity pruning}
+\PYG{n}{path} \PYG{o}{=} \PYG{n}{tree\PYGZus{}full}\PYG{o}{.}\PYG{n}{cost\PYGZus{}complexity\PYGZus{}pruning\PYGZus{}path}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{)}
+\PYG{n}{ccp\PYGZus{}alphas} \PYG{o}{=} \PYG{n}{path}\PYG{o}{.}\PYG{n}{ccp\PYGZus{}alphas}
+
+\PYG{c+c1}{\PYGZsh{} Train a tree for each alpha and evaluate via CV}
+\PYG{n}{cv\PYGZus{}scores} \PYG{o}{=} \PYG{p}{[]}
+\PYG{k}{for} \PYG{n}{alpha} \PYG{o+ow}{in} \PYG{n}{ccp\PYGZus{}alphas}\PYG{p}{:}
+    \PYG{n}{clf} \PYG{o}{=} \PYG{n}{DecisionTreeClassifier}\PYG{p}{(}\PYG{n}{ccp\PYGZus{}alpha}\PYG{o}{=}\PYG{n}{alpha}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+    \PYG{n}{scores} \PYG{o}{=} \PYG{n}{cross\PYGZus{}val\PYGZus{}score}\PYG{p}{(}\PYG{n}{clf}\PYG{p}{,} \PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{cv}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+    \PYG{n}{cv\PYGZus{}scores}\PYG{o}{.}\PYG{n}{append}\PYG{p}{(}\PYG{n}{scores}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{())}
+
+\PYG{n}{best\PYGZus{}idx} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{n}{cv\PYGZus{}scores}\PYG{p}{)}
+\PYG{n}{best\PYGZus{}alpha} \PYG{o}{=} \PYG{n}{ccp\PYGZus{}alphas}\PYG{p}{[}\PYG{n}{best\PYGZus{}idx}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Best ccp\PYGZus{}alpha: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{best\PYGZus{}alpha}\PYG{l+s+si}{:}\PYG{l+s+s2}{.5f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Best CV accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{cv\PYGZus{}scores}\PYG{p}{[}\PYG{n}{best\PYGZus{}idx}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Final model}
+\PYG{n}{tree\PYGZus{}ccp} \PYG{o}{=} \PYG{n}{DecisionTreeClassifier}\PYG{p}{(}
+    \PYG{n}{ccp\PYGZus{}alpha}\PYG{o}{=}\PYG{n}{best\PYGZus{}alpha}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{tree\PYGZus{}ccp}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Test accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tree\PYGZus{}ccp}\PYG{o}{.}\PYG{n}{score}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}test}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Number of leaves: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tree\PYGZus{}ccp}\PYG{o}{.}\PYG{n}{get\PYGZus{}n\PYGZus{}leaves}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

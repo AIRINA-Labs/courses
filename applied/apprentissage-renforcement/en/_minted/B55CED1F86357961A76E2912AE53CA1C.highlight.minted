@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn.functional}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{F}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{cql\PYGZus{}loss}\PYG{p}{(}\PYG{n}{q\PYGZus{}net}\PYG{p}{,} \PYG{n}{states}\PYG{p}{,} \PYG{n}{actions}\PYG{p}{,} \PYG{n}{rewards}\PYG{p}{,} \PYG{n}{next\PYGZus{}states}\PYG{p}{,}
+             \PYG{n}{dones}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}CQL loss: standard TD + conservative regularizer.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{c+c1}{\PYGZsh{} Standard TD loss}
+    \PYG{k}{with} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{no\PYGZus{}grad}\PYG{p}{():}
+        \PYG{n}{q\PYGZus{}next} \PYG{o}{=} \PYG{n}{q\PYGZus{}net}\PYG{p}{(}\PYG{n}{next\PYGZus{}states}\PYG{p}{)}\PYG{o}{.}\PYG{n}{max}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)[}\PYG{l+m+mi}{0}\PYG{p}{]}
+        \PYG{n}{targets} \PYG{o}{=} \PYG{n}{rewards} \PYG{o}{+} \PYG{n}{gamma} \PYG{o}{*} \PYG{n}{q\PYGZus{}next} \PYG{o}{*} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{dones}\PYG{p}{)}
+    \PYG{n}{q\PYGZus{}vals} \PYG{o}{=} \PYG{n}{q\PYGZus{}net}\PYG{p}{(}\PYG{n}{states}\PYG{p}{)}\PYG{o}{.}\PYG{n}{gather}\PYG{p}{(}
+        \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{actions}\PYG{o}{.}\PYG{n}{unsqueeze}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}\PYG{o}{.}\PYG{n}{squeeze}\PYG{p}{()}
+    \PYG{n}{td\PYGZus{}loss} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{mse\PYGZus{}loss}\PYG{p}{(}\PYG{n}{q\PYGZus{}vals}\PYG{p}{,} \PYG{n}{targets}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} CQL regularizer: push down Q for random actions}
+    \PYG{n}{batch\PYGZus{}size} \PYG{o}{=} \PYG{n}{states}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}
+    \PYG{n}{random\PYGZus{}actions} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randint}\PYG{p}{(}
+        \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{q\PYGZus{}net}\PYG{o}{.}\PYG{n}{net}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{o}{.}\PYG{n}{out\PYGZus{}features}\PYG{p}{,}
+        \PYG{p}{(}\PYG{n}{batch\PYGZus{}size}\PYG{p}{,} \PYG{n}{n\PYGZus{}samples}\PYG{p}{))}
+    \PYG{n}{q\PYGZus{}all} \PYG{o}{=} \PYG{n}{q\PYGZus{}net}\PYG{p}{(}\PYG{n}{states}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} (B, A)}
+    \PYG{n}{logsumexp} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{logsumexp}\PYG{p}{(}\PYG{n}{q\PYGZus{}all}\PYG{p}{,} \PYG{n}{dim}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+    \PYG{n}{q\PYGZus{}data} \PYG{o}{=} \PYG{n}{q\PYGZus{}vals}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+    \PYG{n}{cql\PYGZus{}reg} \PYG{o}{=} \PYG{n}{alpha} \PYG{o}{*} \PYG{p}{(}\PYG{n}{logsumexp} \PYG{o}{\PYGZhy{}} \PYG{n}{q\PYGZus{}data}\PYG{p}{)}
+
+    \PYG{k}{return} \PYG{n}{td\PYGZus{}loss} \PYG{o}{+} \PYG{n}{cql\PYGZus{}reg}
+\end{MintedVerbatim}

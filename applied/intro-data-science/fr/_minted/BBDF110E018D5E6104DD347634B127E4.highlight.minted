@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} CSV (le plus courant)}
+\PYG{c+c1}{\PYGZsh{} df = pd.read\PYGZus{}csv(\PYGZsq{}donnees.csv\PYGZsq{})}
+\PYG{c+c1}{\PYGZsh{} df = pd.read\PYGZus{}csv(\PYGZsq{}donnees.csv\PYGZsq{}, sep=\PYGZsq{};\PYGZsq{}, encoding=\PYGZsq{}utf\PYGZhy{}8\PYGZsq{})}
+
+\PYG{c+c1}{\PYGZsh{} Depuis Seaborn (jeux de données intégrés)}
+\PYG{n}{tips} \PYG{o}{=} \PYG{n}{sns}\PYG{o}{.}\PYG{n}{load\PYGZus{}dataset}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}tips\PYGZsq{}}\PYG{p}{)}   \PYG{c+c1}{\PYGZsh{} pourboires au restaurant}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Dimensions : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{tips}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tips}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{))}
+\end{MintedVerbatim}

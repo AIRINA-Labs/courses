@@ -1,0 +1,27 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Image de base NVIDIA CUDA}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{l+s}{nvidia/cuda:12.1.0\PYGZhy{}cudnn8\PYGZhy{}runtime\PYGZhy{}ubuntu22.04}
+
+\PYG{k}{ENV}\PYG{+w}{ }\PYG{n+nv}{DEBIAN\PYGZus{}FRONTEND}\PYG{o}{=}noninteractive\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{n+nv}{PYTHONDONTWRITEBYTECODE}\PYG{o}{=}\PYG{l+m}{1}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{n+nv}{PYTHONUNBUFFERED}\PYG{o}{=}\PYG{l+m}{1}
+
+\PYG{c}{\PYGZsh{} Installer Python}
+\PYG{k}{RUN}\PYG{+w}{ }apt\PYGZhy{}get\PYG{+w}{ }update\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }apt\PYGZhy{}get\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}y\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}install\PYGZhy{}recommends\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }python3.11\PYG{+w}{ }python3\PYGZhy{}pip\PYG{+w}{ }python3.11\PYGZhy{}venv\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }ln\PYG{+w}{ }\PYGZhy{}s\PYG{+w}{ }/usr/bin/python3.11\PYG{+w}{ }/usr/bin/python\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{    }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }rm\PYG{+w}{ }\PYGZhy{}rf\PYG{+w}{ }/var/lib/apt/lists/*
+
+\PYG{k}{WORKDIR}\PYG{+w}{ }\PYG{l+s}{/app}
+
+\PYG{k}{COPY}\PYG{+w}{ }requirements.txt\PYG{+w}{ }.
+\PYG{k}{RUN}\PYG{+w}{ }pip\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}cache\PYGZhy{}dir\PYG{+w}{ }\PYGZhy{}r\PYG{+w}{ }requirements.txt
+
+\PYG{k}{COPY}\PYG{+w}{ }src/\PYG{+w}{ }./src/
+\PYG{k}{COPY}\PYG{+w}{ }configs/\PYG{+w}{ }./configs/
+
+\PYG{k}{RUN}\PYG{+w}{ }useradd\PYG{+w}{ }\PYGZhy{}\PYGZhy{}create\PYGZhy{}home\PYG{+w}{ }mluser\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }chown\PYG{+w}{ }\PYGZhy{}R\PYG{+w}{ }mluser:mluser\PYG{+w}{ }/app
+\PYG{k}{USER}\PYG{+w}{ }\PYG{l+s}{mluser}
+
+\PYG{k}{CMD}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}python\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}src/train.py\PYGZdq{}}\PYG{p}{]}
+\end{MintedVerbatim}

@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Unlimited depth \PYGZhy{}\PYGZgt{} memorizes training data}
+\PYG{n}{dt\PYGZus{}overfit} \PYG{o}{=} \PYG{n}{DecisionTreeClassifier}\PYG{p}{()}  \PYG{c+c1}{\PYGZsh{} no max\PYGZus{}depth}
+\PYG{n}{dt\PYGZus{}overfit}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Train acc (overfit): }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{dt\PYGZus{}overfit}\PYG{o}{.}\PYG{n}{score}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}train}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Test acc (overfit):  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{dt\PYGZus{}overfit}\PYG{o}{.}\PYG{n}{score}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{y\PYGZus{}test}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} 1.000 vs 0.72 \PYGZhy{}\PYGZgt{} overfitting!}
+\end{MintedVerbatim}

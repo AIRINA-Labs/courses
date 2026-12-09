@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Nuage de points avec droite de r\PYGZbs{}\PYGZsq{}egression}
+\PYG{n+nf}{plot}\PYG{p}{(}\PYG{n}{experience}\PYG{o}{\PYGZdl{}}\PYG{n}{dose}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{experience}\PYG{o}{\PYGZdl{}}\PYG{n}{effet}\PYG{p}{,}
+\PYG{+w}{     }\PYG{n}{xlab}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Dose (mg)\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{ylab}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Effet\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{     }\PYG{n}{main}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Relation dose\PYGZhy{}effet\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{pch}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m}{19}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{col}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}blue\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nf}{abline}\PYG{p}{(}\PYG{n}{modele}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{col}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}red\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{lwd}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m}{2}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Histogramme}
+\PYG{n+nf}{hist}\PYG{p}{(}\PYG{n+nf}{rnorm}\PYG{p}{(}\PYG{l+m}{1000}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{breaks}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m}{30}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{col}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}lightblue\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{     }\PYG{n}{main}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Distribution normale simul\PYGZbs{}\PYGZsq{}ee\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{     }\PYG{n}{xlab}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Valeur\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Bo\PYGZbs{}\PYGZca{}ite `a moustaches}
+\PYG{n+nf}{boxplot}\PYG{p}{(}\PYG{n}{traitement}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{controle}\PYG{p}{,}
+\PYG{+w}{        }\PYG{n}{names}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nf}{c}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Traitement\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Contr\PYGZbs{}\PYGZca{}ole\PYGZdq{}}\PYG{p}{),}
+\PYG{+w}{        }\PYG{n}{col}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nf}{c}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}coral\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}lightgreen\PYGZdq{}}\PYG{p}{),}
+\PYG{+w}{        }\PYG{n}{main}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}Comparaison des groupes\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

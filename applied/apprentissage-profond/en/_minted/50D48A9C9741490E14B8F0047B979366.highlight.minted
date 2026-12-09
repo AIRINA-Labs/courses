@@ -1,0 +1,30 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch.nn.functional}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{F}
+
+\PYG{k}{class}\PYG{+w}{ }\PYG{n+nc}{GradCAM}\PYG{p}{:}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{model}\PYG{p}{,} \PYG{n}{target\PYGZus{}layer}\PYG{p}{):}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{model} \PYG{o}{=} \PYG{n}{model}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{gradients} \PYG{o}{=} \PYG{k+kc}{None}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{activations} \PYG{o}{=} \PYG{k+kc}{None}
+        \PYG{n}{target\PYGZus{}layer}\PYG{o}{.}\PYG{n}{register\PYGZus{}forward\PYGZus{}hook}\PYG{p}{(}
+            \PYG{k}{lambda} \PYG{n}{m}\PYG{p}{,} \PYG{n}{i}\PYG{p}{,} \PYG{n}{o}\PYG{p}{:} \PYG{n+nb}{setattr}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}activations\PYGZsq{}}\PYG{p}{,} \PYG{n}{o}\PYG{o}{.}\PYG{n}{detach}\PYG{p}{()))}
+        \PYG{n}{target\PYGZus{}layer}\PYG{o}{.}\PYG{n}{register\PYGZus{}full\PYGZus{}backward\PYGZus{}hook}\PYG{p}{(}
+            \PYG{k}{lambda} \PYG{n}{m}\PYG{p}{,} \PYG{n}{gi}\PYG{p}{,} \PYG{n}{go}\PYG{p}{:} \PYG{n+nb}{setattr}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}gradients\PYGZsq{}}\PYG{p}{,} \PYG{n}{go}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{o}{.}\PYG{n}{detach}\PYG{p}{()))}
+
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf+fm}{\PYGZus{}\PYGZus{}call\PYGZus{}\PYGZus{}}\PYG{p}{(}\PYG{n+nb+bp}{self}\PYG{p}{,} \PYG{n}{x}\PYG{p}{,} \PYG{n}{class\PYGZus{}idx}\PYG{o}{=}\PYG{k+kc}{None}\PYG{p}{):}
+        \PYG{n}{output} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{model}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+        \PYG{k}{if} \PYG{n}{class\PYGZus{}idx} \PYG{o+ow}{is} \PYG{k+kc}{None}\PYG{p}{:}
+            \PYG{n}{class\PYGZus{}idx} \PYG{o}{=} \PYG{n}{output}\PYG{o}{.}\PYG{n}{argmax}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)}
+        \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{model}\PYG{o}{.}\PYG{n}{zero\PYGZus{}grad}\PYG{p}{()}
+        \PYG{n}{one\PYGZus{}hot} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{zeros\PYGZus{}like}\PYG{p}{(}\PYG{n}{output}\PYG{p}{)}
+        \PYG{n}{one\PYGZus{}hot}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{class\PYGZus{}idx}\PYG{p}{]} \PYG{o}{=} \PYG{l+m+mi}{1}
+        \PYG{n}{output}\PYG{o}{.}\PYG{n}{backward}\PYG{p}{(}\PYG{n}{gradient}\PYG{o}{=}\PYG{n}{one\PYGZus{}hot}\PYG{p}{)}
+
+        \PYG{n}{weights} \PYG{o}{=} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{gradients}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{dim}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{],} \PYG{n}{keepdim}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+        \PYG{n}{cam} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{relu}\PYG{p}{((}\PYG{n}{weights} \PYG{o}{*} \PYG{n+nb+bp}{self}\PYG{o}{.}\PYG{n}{activations}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{keepdim}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{))}
+        \PYG{n}{cam} \PYG{o}{=} \PYG{n}{F}\PYG{o}{.}\PYG{n}{interpolate}\PYG{p}{(}\PYG{n}{cam}\PYG{p}{,} \PYG{n}{size}\PYG{o}{=}\PYG{n}{x}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{2}\PYG{p}{:],}
+                           \PYG{n}{mode}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}bilinear\PYGZsq{}}\PYG{p}{,} \PYG{n}{align\PYGZus{}corners}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+        \PYG{n}{cam} \PYG{o}{=} \PYG{n}{cam} \PYG{o}{/} \PYG{p}{(}\PYG{n}{cam}\PYG{o}{.}\PYG{n}{max}\PYG{p}{()} \PYG{o}{+} \PYG{l+m+mf}{1e\PYGZhy{}8}\PYG{p}{)}
+        \PYG{k}{return} \PYG{n}{cam}\PYG{o}{.}\PYG{n}{squeeze}\PYG{p}{()}\PYG{o}{.}\PYG{n}{detach}\PYG{p}{()}\PYG{o}{.}\PYG{n}{numpy}\PYG{p}{()}
+\end{MintedVerbatim}

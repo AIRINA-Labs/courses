@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+k= 1: CV accuracy = 0.914 (+/\PYGZhy{} 0.049)
+k= 3: CV accuracy = 0.929 (+/\PYGZhy{} 0.048)
+k= 5: CV accuracy = 0.943 (+/\PYGZhy{} 0.040)
+k= 7: CV accuracy = 0.943 (+/\PYGZhy{} 0.040)
+k= 9: CV accuracy = 0.929 (+/\PYGZhy{} 0.048)
+k=15: CV accuracy = 0.914 (+/\PYGZhy{} 0.049)
+k=25: CV accuracy = 0.900 (+/\PYGZhy{} 0.056)
+
+Best k = 5
+\end{MintedVerbatim}

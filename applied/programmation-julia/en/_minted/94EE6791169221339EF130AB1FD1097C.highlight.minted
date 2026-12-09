@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} String macros}
+\PYG{l+s+sa}{r}\PYG{l+s+sr}{\PYGZdq{}pattern\PYGZdq{}}\PYG{+w}{    }\PYG{c}{\PYGZsh{} Regex}
+\PYG{l+s+sa}{v}\PYG{l+s}{\PYGZdq{}1.10\PYGZdq{}}\PYG{+w}{       }\PYG{c}{\PYGZsh{} VersionNumber}
+\PYG{l+s+sa}{raw}\PYG{l+s}{\PYGZdq{}no \PYGZbs{}n escaping\PYGZdq{}}\PYG{+w}{  }\PYG{c}{\PYGZsh{} raw string}
+
+\PYG{c}{\PYGZsh{} A practical macro: @elapsed}
+\PYG{n}{t}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n+nd}{@elapsed}\PYG{+w}{ }\PYG{k}{begin}
+\PYG{+w}{    }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{1000}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{1000}\PYG{p}{)}
+\PYG{+w}{    }\PYG{n}{B}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{A}\PYG{o}{\PYGZsq{}}
+\PYG{k}{end}
+\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Matrix multiply took }\PYG{l+s+si}{\PYGZdl{}t}\PYG{l+s}{ seconds\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

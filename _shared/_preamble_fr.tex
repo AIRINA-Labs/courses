@@ -1,0 +1,67 @@
+% ============================================================================
+% courses/_preamble_fr.tex — Étiquettes françaises (théorèmes + encadrés)
+% À charger APRÈS _preamble.tex sur les fichiers de cours en français.
+% Doit être suivi de \setmainlanguage{french} dans le cours.
+% ============================================================================
+
+
+% ─── Environnements de théorèmes (compteurs par type, par chapitre) ─────────
+\theoremstyle{plain}
+\newtheorem{theoreme}{Th\'eor\`eme}[chapter]
+\newtheorem{proposition}[theoreme]{Proposition}
+\newtheorem{lemme}[theoreme]{Lemme}
+\newtheorem{corollaire}[theoreme]{Corollaire}
+
+\theoremstyle{definition}
+\newtheorem{definition}{D\'efinition}[chapter]
+\newtheorem{exemple}[definition]{Exemple}
+
+\theoremstyle{remark}
+\newtheorem{remarque}{Remarque}[chapter]
+
+\newtheorem{exercice}{Exercice}[chapter]
+
+
+% ─── Encadrés tcolorbox (5 catégories visuelles, étiquettes françaises) ─────
+
+% 1. Formules clés — encadré de synthèse (bleu profond)
+\newtcolorbox{formules}[1][]{
+  colback=PFsteelblue!5, colframe=PFsteelblue, coltitle=white,
+  title=\textbf{Formules cl\'es}, fonttitle=\bfseries, breakable, #1
+}
+
+% 2. Intuition — or chaud ; abrite aussi « bonne pratique »
+\newtcolorbox{intuition}[1][]{
+  colback=PFgoldenrod!6, colframe=PFgoldenrod, coltitle=PFdeepblue,
+  title=\textbf{Intuition}, fonttitle=\bfseries, breakable, #1
+}
+\newtcolorbox{bonnepratique}[1][]{
+  colback=PFgoldenrod!6, colframe=PFgoldenrod, coltitle=PFdeepblue,
+  title=\textbf{Bonne pratique}, fonttitle=\bfseries, breakable, #1
+}
+
+% 3. Famille Attention / Anti-pattern — rouge sobre (une seule identité visuelle)
+\newtcolorbox{attention}[1][]{
+  colback=PFmaroon!5, colframe=PFmaroon, coltitle=white,
+  title=\textbf{Attention}, fonttitle=\bfseries, breakable, #1
+}
+\newtcolorbox{antipattern}[1][]{
+  colback=PFmaroon!5, colframe=PFmaroon, coltitle=white,
+  title=\textbf{Anti-pattern}, fonttitle=\bfseries, breakable, #1
+}
+
+% 4. Algorithme — turquoise froid
+\newtcolorbox{algorithme}[1][]{
+  colback=PFteal!5, colframe=PFteal, coltitle=white,
+  title=\textbf{Algorithme}, fonttitle=\bfseries, breakable, #1
+}
+
+% 5. Encadrés Code / Sortie — ardoise neutre, faible poids visuel
+\newtcolorbox{codeblock}[1][]{
+  colback=PFgray!5, colframe=PFgray!60, coltitle=PFgray,
+  title=\textbf{Code}, fonttitle=\bfseries, breakable, #1
+}
+\newtcolorbox{codeoutput}[1][]{
+  colback=PFgray!3, colframe=PFgray!40, coltitle=PFgray,
+  title=\textbf{Sortie}, fonttitle=\bfseries, breakable, #1
+}

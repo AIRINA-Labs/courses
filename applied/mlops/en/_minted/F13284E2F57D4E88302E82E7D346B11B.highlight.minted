@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Create an environment}
+conda\PYG{+w}{ }create\PYG{+w}{ }\PYGZhy{}n\PYG{+w}{ }ml\PYGZhy{}project\PYG{+w}{ }\PYG{n+nv}{python}\PYG{o}{=}\PYG{l+m}{3}.11
+
+\PYG{c+c1}{\PYGZsh{} Activate}
+conda\PYG{+w}{ }activate\PYG{+w}{ }ml\PYGZhy{}project
+
+\PYG{c+c1}{\PYGZsh{} Install packages}
+conda\PYG{+w}{ }install\PYG{+w}{ }numpy\PYG{+w}{ }pandas\PYG{+w}{ }scikit\PYGZhy{}learn
+conda\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}c\PYG{+w}{ }pytorch\PYG{+w}{ }pytorch\PYG{+w}{ }torchvision\PYG{+w}{  }\PYG{c+c1}{\PYGZsh{} PyTorch channel}
+
+\PYG{c+c1}{\PYGZsh{} Export the environment}
+conda\PYG{+w}{ }env\PYG{+w}{ }\PYG{n+nb}{export}\PYG{+w}{ }\PYGZgt{}\PYG{+w}{ }environment.yml
+
+\PYG{c+c1}{\PYGZsh{} Export without OS\PYGZhy{}specific dependencies}
+conda\PYG{+w}{ }env\PYG{+w}{ }\PYG{n+nb}{export}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}from\PYGZhy{}history\PYG{+w}{ }\PYGZgt{}\PYG{+w}{ }environment.yml
+
+\PYG{c+c1}{\PYGZsh{} Recreate the environment}
+conda\PYG{+w}{ }env\PYG{+w}{ }create\PYG{+w}{ }\PYGZhy{}f\PYG{+w}{ }environment.yml
+
+\PYG{c+c1}{\PYGZsh{} List environments}
+conda\PYG{+w}{ }env\PYG{+w}{ }list
+
+\PYG{c+c1}{\PYGZsh{} Remove an environment}
+conda\PYG{+w}{ }env\PYG{+w}{ }remove\PYG{+w}{ }\PYGZhy{}n\PYG{+w}{ }ml\PYGZhy{}project
+\end{MintedVerbatim}

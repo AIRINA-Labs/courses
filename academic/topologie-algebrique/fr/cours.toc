@@ -1,0 +1,164 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Table des notations}{8}{chapter*.2}%
+\contentsline {chapter}{Préface}{10}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Rappels de topologie et motivations}{12}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Espaces topologiques, continuité, homéomorphismes}{12}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Connexité et connexité par arcs}{13}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Compacité et espaces de Hausdorff}{14}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Homotopie entre applications}{15}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Rétractes et rétractes par déformation}{16}{section.1.5}%
+\contentsline {section}{\numberline {1.6}CW-complexes}{17}{section.1.6}%
+\contentsline {section}{\numberline {1.7}La catégorie homotopique}{19}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Motivations : pourquoi des invariants algébriques ?}{20}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercices}{21}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Le groupe fondamental --- définition et premières propriétés}{22}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Chemins et lacets}{22}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Homotopie de chemins}{23}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Structure de groupe sur les classes de lacets}{24}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Fonctorialité du groupe fondamental}{26}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Changement de point base}{27}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Invariance homotopique de $\pi _1$}{28}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Premiers calculs}{29}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1}Espaces simplement connexes}{29}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2}Le groupe fondamental du cercle}{29}{subsection.2.7.2}%
+\contentsline {section}{\numberline {2.8}Applications du groupe fondamental}{31}{section.2.8}%
+\contentsline {subsection}{\numberline {2.8.1}Théorème de Brouwer en dimension 2}{31}{subsection.2.8.1}%
+\contentsline {subsection}{\numberline {2.8.2}Théorème de Borsuk--Ulam en dimension 1}{32}{subsection.2.8.2}%
+\contentsline {subsection}{\numberline {2.8.3}Application à l'algèbre : théorème fondamental de l'algèbre}{33}{subsection.2.8.3}%
+\contentsline {section}{\numberline {2.9}Le groupe fondamental du produit}{33}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Espaces simplement connexes et relèvement}{34}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercices}{35}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Théorème de Van Kampen}{37}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Produit libre de groupes}{37}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Produit libre amalgamé}{38}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Énoncé du théorème de Van Kampen}{39}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Preuve du théorème de Van Kampen}{40}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Applications}{41}{section.3.5}%
+\contentsline {subsection}{\numberline {3.5.1}Bouquet de cercles}{41}{subsection.3.5.1}%
+\contentsline {subsection}{\numberline {3.5.2}Plan projectif réel}{42}{subsection.3.5.2}%
+\contentsline {subsection}{\numberline {3.5.3}Surfaces orientables de genre $g$}{42}{subsection.3.5.3}%
+\contentsline {subsection}{\numberline {3.5.4}Bouteille de Klein}{43}{subsection.3.5.4}%
+\contentsline {subsection}{\numberline {3.5.5}Attachement de cellules et CW-complexes}{44}{subsection.3.5.5}%
+\contentsline {section}{\numberline {3.6}Exercices}{45}{section.3.6}%
+\contentsline {section}{Résumé du chapitre}{46}{section*.4}%
+\contentsline {chapter}{\numberline {4}Revêtements et groupe fondamental}{47}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Définitions et premiers exemples}{47}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Relèvement des chemins}{49}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Relèvement des homotopies}{49}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Action de monodromie}{50}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Classification des revêtements connexes}{52}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Revêtement universel}{54}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Transformations de revêtement}{55}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Revêtements réguliers}{56}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Applications complémentaires}{58}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercices}{58}{section.4.10}%
+\contentsline {section}{Résumé du chapitre}{60}{section*.5}%
+\contentsline {chapter}{\numberline {5}Homologie singulière --- Définition et propriétés}{61}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Le simplexe standard et les simplexes singuliers}{62}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Chaînes singulières et opérateur bord}{63}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Le complexe de chaînes singulières}{65}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Cycles, bords et groupes d'homologie}{65}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Fonctorialité de l'homologie}{66}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Invariance homotopique}{67}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Homologie réduite}{69}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Calculs fondamentaux}{70}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Homologie relative}{71}{section.5.9}%
+\contentsline {section}{\numberline {5.10}Commentaires historiques et perspectives}{72}{section.5.10}%
+\contentsline {section}{\numberline {5.11}Exercices}{72}{section.5.11}%
+\contentsline {section}{Résumé du chapitre}{73}{section*.6}%
+\contentsline {chapter}{\numberline {6}Suites exactes longues et excision}{74}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Suites exactes courtes de complexes de chaînes}{74}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Le morphisme de connexion}{75}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Théorème de la suite exacte longue}{76}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Suite exacte longue de la paire}{77}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Théorème d'excision}{78}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Subdivision barycentrique}{79}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Preuve du théorème d'excision}{79}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Théorème de Mayer--Vietoris (mention)}{80}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Équivalence entre homologie relative et homologie réduite du quotient}{81}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Applications}{81}{section.6.10}%
+\contentsline {subsection}{\numberline {6.10.1}Calcul de $H_n(S^n)$ par excision}{81}{subsection.6.10.1}%
+\contentsline {subsection}{\numberline {6.10.2}Degré d'une application}{82}{subsection.6.10.2}%
+\contentsline {subsection}{\numberline {6.10.3}Théorème du point fixe de Brouwer}{83}{subsection.6.10.3}%
+\contentsline {subsection}{\numberline {6.10.4}Invariance du domaine}{83}{subsection.6.10.4}%
+\contentsline {subsection}{\numberline {6.10.5}Théorème de Borsuk--Ulam}{84}{subsection.6.10.5}%
+\contentsline {section}{\numberline {6.11}Exercices}{85}{section.6.11}%
+\contentsline {section}{\numberline {6.12}Remarques complémentaires}{86}{section.6.12}%
+\contentsline {section}{Résumé du chapitre}{86}{section*.7}%
+\contentsline {chapter}{\numberline {7}Théorème de Mayer-Vietoris}{88}{chapter.7}%
+\contentsline {section}{Introduction}{88}{section*.8}%
+\contentsline {section}{\numberline {7.1}Rappels : excision et suites exactes}{88}{section.7.1}%
+\contentsline {section}{\numberline {7.2}La suite exacte de Mayer-Vietoris}{89}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Preuve du théorème de Mayer-Vietoris}{90}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Version réduite}{91}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Applications}{91}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Homologie des sphères}{91}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Homologie du tore}{92}{subsection.7.5.2}%
+\contentsline {subsection}{\numberline {7.5.3}Homologie des surfaces orientables}{93}{subsection.7.5.3}%
+\contentsline {subsection}{\numberline {7.5.4}Homologie de l'espace projectif réel}{94}{subsection.7.5.4}%
+\contentsline {subsection}{\numberline {7.5.5}Homologie de la bouteille de Klein}{94}{subsection.7.5.5}%
+\contentsline {section}{\numberline {7.6}Formule de Künneth}{95}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Caractéristique d'Euler}{96}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Exercices}{98}{section.7.8}%
+\contentsline {section}{Résumé du chapitre}{99}{section*.10}%
+\contentsline {chapter}{\numberline {8}Cohomologie Singulière et Cup-Produit}{100}{chapter.8}%
+\contentsline {section}{Introduction}{100}{section*.11}%
+\contentsline {section}{\numberline {8.1}Cochaînes et opérateur cobord}{100}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Groupes de cohomologie}{101}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Théorème des coefficients universels}{102}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Cup-produit}{103}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Propriétés du cup-produit}{104}{section.8.5}%
+\contentsline {section}{\numberline {8.6}L'anneau de cohomologie}{104}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Calculs de l'anneau de cohomologie}{105}{section.8.7}%
+\contentsline {subsection}{\numberline {8.7.1}Cohomologie de la sphère~$S^n$}{105}{subsection.8.7.1}%
+\contentsline {subsection}{\numberline {8.7.2}Cohomologie du tore}{105}{subsection.8.7.2}%
+\contentsline {subsection}{\numberline {8.7.3}Cohomologie de l'espace projectif réel}{106}{subsection.8.7.3}%
+\contentsline {subsection}{\numberline {8.7.4}Cohomologie de l'espace projectif complexe}{106}{subsection.8.7.4}%
+\contentsline {section}{\numberline {8.8}Cross-product et formule de Künneth en cohomologie}{107}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Applications : distinction par le cup-produit}{108}{section.8.9}%
+\contentsline {section}{\numberline {8.10}Connexion avec la cohomologie de de~Rham}{109}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Exercices}{110}{section.8.11}%
+\contentsline {section}{Résumé du chapitre}{111}{section*.12}%
+\contentsline {chapter}{\numberline {9}Dualité de Poincaré}{112}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Variétés topologiques}{112}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Orientabilité et classes fondamentales}{113}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Cup-produit et cap-produit}{114}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Théorème de dualité de Poincaré}{116}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Esquisse de la preuve}{116}{subsection.9.4.1}%
+\contentsline {section}{\numberline {9.5}Applications}{117}{section.9.5}%
+\contentsline {subsection}{\numberline {9.5.1}Dualité pour les variétés classiques}{117}{subsection.9.5.1}%
+\contentsline {subsection}{\numberline {9.5.2}Caractéristique d'Euler des variétés de dimension impaire}{117}{subsection.9.5.2}%
+\contentsline {subsection}{\numberline {9.5.3}Forme d'intersection en dimension~$4$}{117}{subsection.9.5.3}%
+\contentsline {section}{\numberline {9.6}Dualité de Poincaré--Lefschetz}{118}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercices}{119}{section.9.7}%
+\contentsline {section}{Résumé du chapitre}{120}{section*.13}%
+\contentsline {chapter}{\numberline {10}Groupes d'homotopie supérieurs --- Introduction}{121}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Définitions et premières propriétés}{121}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Fonctorialité et invariance homotopique}{122}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Suite exacte longue de la paire}{123}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Suite exacte de la fibration}{124}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Calculs fondamentaux}{124}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Groupes d'homotopie des sphères}{124}{subsection.10.5.1}%
+\contentsline {section}{\numberline {10.6}Théorème de Hurewicz}{126}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Théorème de Whitehead}{127}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Exercices}{128}{section.10.8}%
+\contentsline {section}{Résumé du chapitre}{129}{section*.14}%
+\contentsline {chapter}{\numberline {11}Théorie de l'obstruction et applications}{130}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Le problème d'extension}{130}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Classes d'obstruction}{131}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Applications classiques}{132}{section.11.3}%
+\contentsline {subsection}{\numberline {11.3.1}Théorème de Borsuk--Ulam}{132}{subsection.11.3.1}%
+\contentsline {subsection}{\numberline {11.3.2}Théorème de Lusternik--Schnirelman}{133}{subsection.11.3.2}%
+\contentsline {subsection}{\numberline {11.3.3}Classes caractéristiques}{133}{subsection.11.3.3}%
+\contentsline {section}{\numberline {11.4}Espaces d'Eilenberg--MacLane}{134}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Cohomologie et classes d'homotopie}{135}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Ouvertures}{136}{section.11.6}%
+\contentsline {subsection}{\numberline {11.6.1}Homotopie stable et spectres}{136}{subsection.11.6.1}%
+\contentsline {subsection}{\numberline {11.6.2}Connexions avec la physique mathématique}{136}{subsection.11.6.2}%
+\contentsline {section}{\numberline {11.7}Exercices}{136}{section.11.7}%
+\contentsline {section}{Résumé du chapitre}{137}{section*.15}%
+\contentsline {chapter}{\numberline {A}Rappels d'algèbre homologique}{138}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Complexes de chaînes}{138}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Suites exactes}{139}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Formule de Künneth}{139}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Foncteurs dérivés}{140}{section.A.4}%

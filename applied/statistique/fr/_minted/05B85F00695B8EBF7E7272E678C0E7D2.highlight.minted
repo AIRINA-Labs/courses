@@ -1,0 +1,62 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Test sur la moyenne (sigma inconnu) \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{c+c1}{\PYGZsh{} H0: mu = 50, H1: mu != 50}
+\PYG{n}{data} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mf}{48.2}\PYG{p}{,} \PYG{l+m+mf}{47.5}\PYG{p}{,} \PYG{l+m+mf}{49.1}\PYG{p}{,} \PYG{l+m+mf}{46.8}\PYG{p}{,} \PYG{l+m+mf}{50.3}\PYG{p}{,} \PYG{l+m+mf}{48.7}\PYG{p}{,} \PYG{l+m+mf}{47.9}\PYG{p}{,} \PYG{l+m+mf}{49.5}\PYG{p}{,}
+                 \PYG{l+m+mf}{46.2}\PYG{p}{,} \PYG{l+m+mf}{48.8}\PYG{p}{,} \PYG{l+m+mf}{49.0}\PYG{p}{,} \PYG{l+m+mf}{47.3}\PYG{p}{,} \PYG{l+m+mf}{48.1}\PYG{p}{,} \PYG{l+m+mf}{50.1}\PYG{p}{,} \PYG{l+m+mf}{47.0}\PYG{p}{,}
+                 \PYG{l+m+mf}{49.4}\PYG{p}{,} \PYG{l+m+mf}{48.6}\PYG{p}{,} \PYG{l+m+mf}{46.5}\PYG{p}{,} \PYG{l+m+mf}{49.8}\PYG{p}{,} \PYG{l+m+mf}{47.2}\PYG{p}{,} \PYG{l+m+mf}{48.3}\PYG{p}{,} \PYG{l+m+mf}{49.7}\PYG{p}{,}
+                 \PYG{l+m+mf}{47.8}\PYG{p}{,} \PYG{l+m+mf}{48.5}\PYG{p}{,} \PYG{l+m+mf}{46.9}\PYG{p}{])}
+\PYG{n}{n} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+\PYG{n}{mu0} \PYG{o}{=} \PYG{l+m+mi}{50}
+\PYG{n}{xbar} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}
+\PYG{n}{s} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{std}\PYG{p}{(}\PYG{n}{data}\PYG{p}{,} \PYG{n}{ddof}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n}{t\PYGZus{}obs} \PYG{o}{=} \PYG{p}{(}\PYG{n}{xbar} \PYG{o}{\PYGZhy{}} \PYG{n}{mu0}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{s} \PYG{o}{/} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{n}\PYG{p}{))}
+\PYG{n}{p\PYGZus{}value} \PYG{o}{=} \PYG{l+m+mi}{2} \PYG{o}{*} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{t}\PYG{o}{.}\PYG{n}{cdf}\PYG{p}{(}\PYG{n}{t\PYGZus{}obs}\PYG{p}{,} \PYG{n}{df}\PYG{o}{=}\PYG{n}{n}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} bilateral, t\PYGZus{}obs \PYGZlt{} 0}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}t\PYGZus{}obs = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{t\PYGZus{}obs}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p\PYGZhy{}valeur = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Avec scipy}
+\PYG{n}{t\PYGZus{}stat}\PYG{p}{,} \PYG{n}{p\PYGZus{}val} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{ttest\PYGZus{}1samp}\PYG{p}{(}\PYG{n}{data}\PYG{p}{,} \PYG{n}{mu0}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}scipy: t = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{t\PYGZus{}stat}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, p = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}val}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{k}{if} \PYG{n}{p\PYGZus{}val} \PYG{o}{\PYGZlt{}} \PYG{l+m+mf}{0.05}\PYG{p}{:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Conclusion: on rejette H0 au niveau 5\PYGZpc{}.\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{else}\PYG{p}{:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Conclusion: on ne rejette pas H0 au niveau 5\PYGZpc{}.\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Calcul de puissance \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.stats}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{norm}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{power\PYGZus{}z\PYGZus{}test}\PYG{p}{(}\PYG{n}{mu\PYGZus{}true}\PYG{p}{,} \PYG{n}{mu0}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{,} \PYG{n}{n}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Puissance d\PYGZsq{}un test z bilateral.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{z\PYGZus{}alpha} \PYG{o}{=} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{alpha}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{)}
+    \PYG{n}{delta} \PYG{o}{=} \PYG{p}{(}\PYG{n}{mu\PYGZus{}true} \PYG{o}{\PYGZhy{}} \PYG{n}{mu0}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{sigma} \PYG{o}{/} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{n}\PYG{p}{))}
+    \PYG{n}{power} \PYG{o}{=} \PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{cdf}\PYG{p}{(}\PYG{n}{z\PYGZus{}alpha} \PYG{o}{\PYGZhy{}} \PYG{n}{delta}\PYG{p}{)} \PYG{o}{+} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{cdf}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{n}{z\PYGZus{}alpha} \PYG{o}{\PYGZhy{}} \PYG{n}{delta}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{power}
+
+\PYG{n}{mu\PYGZus{}values} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{l+m+mi}{44}\PYG{p}{,} \PYG{l+m+mi}{56}\PYG{p}{,} \PYG{l+m+mi}{200}\PYG{p}{)}
+\PYG{n}{powers} \PYG{o}{=} \PYG{p}{[}\PYG{n}{power\PYGZus{}z\PYGZus{}test}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{,} \PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mf}{4.5}\PYG{p}{,} \PYG{l+m+mi}{25}\PYG{p}{)} \PYG{k}{for} \PYG{n}{mu} \PYG{o+ow}{in} \PYG{n}{mu\PYGZus{}values}\PYG{p}{]}
+
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{figure}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{))}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{mu\PYGZus{}values}\PYG{p}{,} \PYG{n}{powers}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}b\PYGZhy{}\PYGZsq{}}\PYG{p}{,} \PYG{n}{lw}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{axhline}\PYG{p}{(}\PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}red\PYGZsq{}}\PYG{p}{,} \PYG{n}{linestyle}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}\PYGZhy{}\PYGZhy{}\PYGZsq{}}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+sa}{r}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}\PYGZbs{}alpha=0.05\PYGZdl{}\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{axvline}\PYG{p}{(}\PYG{l+m+mi}{50}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}gray\PYGZsq{}}\PYG{p}{,} \PYG{n}{linestyle}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}:\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{xlabel}\PYG{p}{(}\PYG{l+s+sa}{r}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}\PYGZbs{}mu\PYGZdl{} (vraie valeur)\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{ylabel}\PYG{p}{(}\PYG{l+s+sa}{r}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}\PYGZbs{}pi(\PYGZbs{}mu)\PYGZdl{} (puissance)\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Fonction puissance du test z bilateral\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ch06\PYGZus{}puissance.pdf\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} \PYGZhy{}\PYGZhy{}\PYGZhy{} Taille d\PYGZsq{}echantillon pour puissance cible \PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{sample\PYGZus{}size\PYGZus{}z}\PYG{p}{(}\PYG{n}{mu\PYGZus{}alt}\PYG{p}{,} \PYG{n}{mu0}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{n}{power}\PYG{o}{=}\PYG{l+m+mf}{0.8}\PYG{p}{):}
+    \PYG{n}{z\PYGZus{}alpha} \PYG{o}{=} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{alpha}\PYG{o}{/}\PYG{l+m+mi}{2}\PYG{p}{)}
+    \PYG{n}{z\PYGZus{}beta} \PYG{o}{=} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{ppf}\PYG{p}{(}\PYG{n}{power}\PYG{p}{)}
+    \PYG{n}{n} \PYG{o}{=} \PYG{p}{((}\PYG{n}{z\PYGZus{}alpha} \PYG{o}{+} \PYG{n}{z\PYGZus{}beta}\PYG{p}{)} \PYG{o}{*} \PYG{n}{sigma} \PYG{o}{/} \PYG{p}{(}\PYG{n}{mu\PYGZus{}alt} \PYG{o}{\PYGZhy{}} \PYG{n}{mu0}\PYG{p}{))}\PYG{o}{**}\PYG{l+m+mi}{2}
+    \PYG{k}{return} \PYG{n+nb}{int}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{ceil}\PYG{p}{(}\PYG{n}{n}\PYG{p}{))}
+
+\PYG{n}{n\PYGZus{}needed} \PYG{o}{=} \PYG{n}{sample\PYGZus{}size\PYGZus{}z}\PYG{p}{(}\PYG{l+m+mi}{48}\PYG{p}{,} \PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mf}{4.5}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Taille pour detecter mu=48 avec puissance 80\PYGZpc{}: n = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n\PYGZus{}needed}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

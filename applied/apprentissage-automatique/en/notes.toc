@@ -1,0 +1,154 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Introduction to Machine Learning}{3}{chapter.1}%
+\contentsline {section}{\numberline {1.1}What is Machine Learning?}{3}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Types of Learning}{3}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Supervised Learning}{4}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Unsupervised Learning}{4}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Reinforcement Learning}{4}{subsection.1.2.3}%
+\contentsline {section}{\numberline {1.3}Mathematical Formalization}{4}{section.1.3}%
+\contentsline {subsection}{\numberline {1.3.1}Hypothesis Space}{4}{subsection.1.3.1}%
+\contentsline {subsection}{\numberline {1.3.2}Loss Function and Risk}{4}{subsection.1.3.2}%
+\contentsline {section}{\numberline {1.4}The Bias-Variance Tradeoff}{5}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Model Evaluation}{6}{section.1.5}%
+\contentsline {subsection}{\numberline {1.5.1}Data Splitting}{6}{subsection.1.5.1}%
+\contentsline {subsection}{\numberline {1.5.2}Cross-Validation}{6}{subsection.1.5.2}%
+\contentsline {subsection}{\numberline {1.5.3}Metrics}{6}{subsection.1.5.3}%
+\contentsline {section}{\numberline {1.6}Implementation: First Model with scikit-learn}{7}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Exercises}{7}{section.1.7}%
+\contentsline {chapter}{\numberline {2}Linear and Polynomial Regression}{9}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Simple Linear Regression}{9}{section.2.1}%
+\contentsline {subsection}{\numberline {2.1.1}Ordinary Least Squares Derivation}{9}{subsection.2.1.1}%
+\contentsline {subsection}{\numberline {2.1.2}Properties of the OLS Estimators}{10}{subsection.2.1.2}%
+\contentsline {section}{\numberline {2.2}Multiple Linear Regression}{10}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Normal Equations}{10}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Geometric Interpretation}{11}{subsection.2.2.2}%
+\contentsline {section}{\numberline {2.3}Polynomial Regression}{11}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Gradient Descent}{12}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Implementation in Python}{13}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}From Scratch}{13}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}Gradient Descent from Scratch}{14}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Using Scikit-Learn}{14}{subsection.2.5.3}%
+\contentsline {section}{\numberline {2.6}Regression Diagram}{16}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Assumptions and Diagnostics}{16}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Exercises}{17}{section.2.8}%
+\contentsline {chapter}{\numberline {3}Classification --- Logistic Regression, k-NN, Naive Bayes}{19}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Logistic Regression}{19}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}The Sigmoid Function and Model Formulation}{19}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Maximum Likelihood Estimation}{20}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Gradient and Update Rule}{20}{subsection.3.1.3}%
+\contentsline {subsection}{\numberline {3.1.4}Softmax Multiclass Extension}{21}{subsection.3.1.4}%
+\contentsline {section}{\numberline {3.2}$k$-Nearest Neighbours}{21}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Naive Bayes}{22}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}Gaussian Naive Bayes}{22}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}Other Naive Bayes Variants}{23}{subsection.3.3.2}%
+\contentsline {section}{\numberline {3.4}Decision Boundaries}{23}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Evaluation Metrics}{23}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Implementation in Python}{24}{section.3.6}%
+\contentsline {subsection}{\numberline {3.6.1}Logistic Regression from Scratch}{24}{subsection.3.6.1}%
+\contentsline {subsection}{\numberline {3.6.2}Scikit-Learn Classifiers}{25}{subsection.3.6.2}%
+\contentsline {section}{\numberline {3.7}Exercises}{26}{section.3.7}%
+\contentsline {chapter}{\numberline {4}Regularization --- Ridge, Lasso, Elastic Net}{29}{chapter.4}%
+\contentsline {section}{\numberline {4.1}The Overfitting Problem}{29}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Ridge Regression (L2 Penalty)}{30}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Bayesian Interpretation}{31}{subsection.4.2.1}%
+\contentsline {section}{\numberline {4.3}Lasso Regression (L1 Penalty)}{31}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Geometric Interpretation}{32}{subsection.4.3.1}%
+\contentsline {section}{\numberline {4.4}Elastic Net}{33}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Regularization Paths}{33}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Cross-Validation for $\lambda $}{33}{subsection.4.5.1}%
+\contentsline {section}{\numberline {4.6}Implementation in Python}{34}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Comparison Summary}{36}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Exercises}{36}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Support Vector Machines}{39}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Maximum Margin Classifier}{39}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Setup and Geometric Motivation}{39}{subsection.5.1.1}%
+\contentsline {section}{\numberline {5.2}Hard-Margin SVM}{40}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Soft-Margin SVM}{41}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Dual Formulation and KKT Conditions}{41}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Lagrangian and Dual}{41}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}KKT Conditions}{42}{subsection.5.4.2}%
+\contentsline {section}{\numberline {5.5}Kernel Trick --- Introduction}{43}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Implementation in Python}{44}{section.5.6}%
+\contentsline {subsection}{\numberline {5.6.1}SVM with scikit-learn}{44}{subsection.5.6.1}%
+\contentsline {subsection}{\numberline {5.6.2}SVM from Scratch (Simplified)}{45}{subsection.5.6.2}%
+\contentsline {section}{\numberline {5.7}Exercises}{46}{section.5.7}%
+\contentsline {chapter}{\numberline {6}Decision Trees}{49}{chapter.6}%
+\contentsline {section}{\numberline {6.1}CART Algorithm}{49}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Splitting Criteria for Classification}{50}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Entropy and Information Gain}{50}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Gini Impurity}{51}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Comparison of Impurity Measures}{51}{subsection.6.2.3}%
+\contentsline {section}{\numberline {6.3}Regression Trees}{52}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Pruning}{52}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Advantages and Limitations}{53}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Tree Diagram}{54}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Implementation in Python}{54}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Exercises}{57}{section.6.8}%
+\contentsline {chapter}{\numberline {7}Ensemble Methods}{59}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Bias--Variance Decomposition for Ensembles}{59}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Bagging (Bootstrap Aggregating)}{60}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Random Forests}{60}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Out-of-Bag Error}{61}{subsection.7.3.1}%
+\contentsline {section}{\numberline {7.4}AdaBoost}{61}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Gradient Boosting}{62}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}XGBoost and LightGBM}{62}{subsection.7.5.1}%
+\contentsline {section}{\numberline {7.6}Bagging vs Boosting: A Visual Comparison}{63}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Comparison of Ensemble Methods}{64}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Implementation in Python}{64}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Exercises}{66}{section.7.9}%
+\contentsline {chapter}{\numberline {8}Unsupervised Learning --- Clustering}{67}{chapter.8}%
+\contentsline {section}{\numberline {8.1}$k$-Means Clustering}{67}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Objective and Algorithm}{67}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}$k$-Means++ Initialisation}{68}{subsection.8.1.2}%
+\contentsline {section}{\numberline {8.2}Gaussian Mixture Models and EM}{69}{section.8.2}%
+\contentsline {subsection}{\numberline {8.2.1}The EM Algorithm}{69}{subsection.8.2.1}%
+\contentsline {section}{\numberline {8.3}DBSCAN}{70}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Hierarchical Clustering}{71}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Cluster Validity Indices}{71}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Implementation in Python}{72}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercises}{73}{section.8.7}%
+\contentsline {chapter}{\numberline {9}Dimensionality Reduction}{75}{chapter.9}%
+\contentsline {section}{\numberline {9.1}The Curse of Dimensionality}{75}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Principal Component Analysis (PCA)}{76}{section.9.2}%
+\contentsline {subsection}{\numberline {9.2.1}Derivation via Variance Maximisation}{76}{subsection.9.2.1}%
+\contentsline {subsection}{\numberline {9.2.2}PCA via Singular Value Decomposition}{76}{subsection.9.2.2}%
+\contentsline {subsection}{\numberline {9.2.3}Scree Plots and Choosing $d$}{77}{subsection.9.2.3}%
+\contentsline {section}{\numberline {9.3}Kernel PCA}{77}{section.9.3}%
+\contentsline {section}{\numberline {9.4}$t$-SNE}{78}{section.9.4}%
+\contentsline {section}{\numberline {9.5}UMAP}{78}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Implementation in Python}{79}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exercises}{81}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Bayesian Learning}{83}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Bayesian Inference}{83}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}MAP vs MLE}{83}{subsection.10.1.1}%
+\contentsline {section}{\numberline {10.2}Conjugate Priors}{84}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Bayesian Linear Regression}{85}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Gaussian Processes}{85}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}Common Kernels}{85}{subsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.4.2}GP Regression}{86}{subsection.10.4.2}%
+\contentsline {section}{\numberline {10.5}Implementation in Python}{86}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Exercises}{88}{section.10.6}%
+\contentsline {chapter}{\numberline {11}Model Selection and Learning Theory}{89}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Information Criteria}{89}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Hyperparameter Tuning}{90}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}Grid Search}{90}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}Random Search}{90}{subsection.11.2.2}%
+\contentsline {subsection}{\numberline {11.2.3}Bayesian Optimisation}{91}{subsection.11.2.3}%
+\contentsline {section}{\numberline {11.3}PAC Learning}{91}{section.11.3}%
+\contentsline {section}{\numberline {11.4}VC Dimension}{91}{section.11.4}%
+\contentsline {section}{\numberline {11.5}The No Free Lunch Theorem}{92}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Learning Curves}{93}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Implementation in Python}{93}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Exercises}{95}{section.11.8}%
+\contentsline {chapter}{\numberline {12}Kernel Methods}{97}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Feature Maps and Kernels}{97}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Mercer's Theorem}{98}{section.12.2}%
+\contentsline {section}{\numberline {12.3}Common Kernels}{98}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Reproducing Kernel Hilbert Spaces}{99}{section.12.4}%
+\contentsline {section}{\numberline {12.5}The Representer Theorem}{99}{section.12.5}%
+\contentsline {section}{\numberline {12.6}Kernel Ridge Regression}{99}{section.12.6}%
+\contentsline {section}{\numberline {12.7}Kernel PCA}{100}{section.12.7}%
+\contentsline {section}{\numberline {12.8}Connection to Gaussian Processes}{100}{section.12.8}%
+\contentsline {section}{\numberline {12.9}Implementation in Python}{100}{section.12.9}%
+\contentsline {section}{\numberline {12.10}Exercises}{103}{section.12.10}%

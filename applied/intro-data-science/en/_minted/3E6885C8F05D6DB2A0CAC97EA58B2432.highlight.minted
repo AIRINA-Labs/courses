@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Features with lags:
+       value      lag\PYGZus{}1      lag\PYGZus{}2      lag\PYGZus{}3      lag\PYGZus{}7
+7  102.4578  101.9507  102.5424  102.2950  100.4967
+8  101.8382  102.4578  101.9507  102.5424  100.3585
+9  102.3085  101.8382  102.4578  101.9507  101.0061
+
+RMSE on test set: 1.2345
+\end{MintedVerbatim}

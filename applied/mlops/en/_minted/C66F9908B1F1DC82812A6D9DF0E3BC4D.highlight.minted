@@ -1,0 +1,49 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}FastAPI with Prometheus metrics.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{prometheus\PYGZus{}client}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{Counter}\PYG{p}{,} \PYG{n}{Histogram}\PYG{p}{,} \PYG{n}{Gauge}\PYG{p}{,} \PYG{n}{generate\PYGZus{}latest}
+\PYG{p}{)}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{fastapi}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{FastAPI}\PYG{p}{,} \PYG{n}{Response}
+
+\PYG{c+c1}{\PYGZsh{} Define metrics}
+\PYG{n}{PREDICTIONS\PYGZus{}TOTAL} \PYG{o}{=} \PYG{n}{Counter}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}ml\PYGZus{}predictions\PYGZus{}total\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Total predictions\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}model\PYGZus{}version\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}prediction\PYGZus{}class\PYGZdq{}}\PYG{p}{],}
+\PYG{p}{)}
+\PYG{n}{PREDICTION\PYGZus{}LATENCY} \PYG{o}{=} \PYG{n}{Histogram}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}ml\PYGZus{}prediction\PYGZus{}latency\PYGZus{}seconds\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Prediction latency in seconds\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{buckets}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{l+m+mf}{0.025}\PYG{p}{,} \PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{l+m+mf}{0.1}\PYG{p}{,} \PYG{l+m+mf}{0.25}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{],}
+\PYG{p}{)}
+\PYG{n}{MODEL\PYGZus{}CONFIDENCE} \PYG{o}{=} \PYG{n}{Histogram}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}ml\PYGZus{}prediction\PYGZus{}confidence\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Prediction confidence score\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{buckets}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mf}{0.6}\PYG{p}{,} \PYG{l+m+mf}{0.7}\PYG{p}{,} \PYG{l+m+mf}{0.8}\PYG{p}{,} \PYG{l+m+mf}{0.9}\PYG{p}{,} \PYG{l+m+mf}{0.95}\PYG{p}{,} \PYG{l+m+mf}{0.99}\PYG{p}{],}
+\PYG{p}{)}
+\PYG{n}{DRIFT\PYGZus{}SCORE} \PYG{o}{=} \PYG{n}{Gauge}\PYG{p}{(}
+    \PYG{l+s+s2}{\PYGZdq{}ml\PYGZus{}drift\PYGZus{}score\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Current drift score (PSI)\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{n}{app} \PYG{o}{=} \PYG{n}{FastAPI}\PYG{p}{()}
+
+\PYG{n+nd}{@app}\PYG{o}{.}\PYG{n}{post}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}/predict\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{async} \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{predict}\PYG{p}{(}\PYG{n}{request}\PYG{p}{:} \PYG{n}{PredictionRequest}\PYG{p}{):}
+    \PYG{k}{with} \PYG{n}{PREDICTION\PYGZus{}LATENCY}\PYG{o}{.}\PYG{n}{time}\PYG{p}{():}
+        \PYG{n}{result} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{request}\PYG{o}{.}\PYG{n}{features}\PYG{p}{)}
+    \PYG{n}{PREDICTIONS\PYGZus{}TOTAL}\PYG{o}{.}\PYG{n}{labels}\PYG{p}{(}
+        \PYG{n}{model\PYGZus{}version}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}1.0.0\PYGZdq{}}\PYG{p}{,}
+        \PYG{n}{prediction\PYGZus{}class}\PYG{o}{=}\PYG{n+nb}{str}\PYG{p}{(}\PYG{n}{result}\PYG{o}{.}\PYG{n}{label}\PYG{p}{),}
+    \PYG{p}{)}\PYG{o}{.}\PYG{n}{inc}\PYG{p}{()}
+    \PYG{n}{MODEL\PYGZus{}CONFIDENCE}\PYG{o}{.}\PYG{n}{observe}\PYG{p}{(}\PYG{n}{result}\PYG{o}{.}\PYG{n}{confidence}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{result}
+
+\PYG{n+nd}{@app}\PYG{o}{.}\PYG{n}{get}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}/metrics\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{async} \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{metrics}\PYG{p}{():}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Prometheus metrics endpoint.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{n}{Response}\PYG{p}{(}
+        \PYG{n}{content}\PYG{o}{=}\PYG{n}{generate\PYGZus{}latest}\PYG{p}{(),}
+        \PYG{n}{media\PYGZus{}type}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}text/plain\PYGZdq{}}\PYG{p}{,}
+    \PYG{p}{)}
+\end{MintedVerbatim}

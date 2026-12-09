@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{e1}\PYG{p}{.}\PYG{n}{nom}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{etudiant1}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{e2}\PYG{p}{.}\PYG{n}{nom}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{etudiant2}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{e1}\PYG{p}{.}\PYG{n}{filiere}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{n}{e1}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{n}{e2}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e1}\PYG{p}{.}\PYG{n}{filiere}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{e2}\PYG{p}{.}\PYG{n}{filiere}
+\PYG{+w}{                  }\PYG{k}{AND}\PYG{+w}{ }\PYG{n}{e1}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{o}{\PYGZlt{}}\PYG{+w}{ }\PYG{n}{e2}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{p}{;}
+\end{MintedVerbatim}

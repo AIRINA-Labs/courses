@@ -1,0 +1,41 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.api}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{VAR}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.vector\PYGZus{}ar.vecm}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{coint\PYGZus{}johansen}
+
+\PYG{c+c1}{\PYGZsh{} Simuler un VAR(1) bivarié}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{500}
+\PYG{n}{A} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([[}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mf}{0.3}\PYG{p}{],} \PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{l+m+mf}{0.6}\PYG{p}{]])}
+\PYG{n}{Y} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{n}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{n}\PYG{p}{):}
+    \PYG{n}{Y}\PYG{p}{[}\PYG{n}{t}\PYG{p}{]} \PYG{o}{=} \PYG{n}{A} \PYG{o}{@} \PYG{n}{Y}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{multivariate\PYGZus{}normal}\PYG{p}{([}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{l+m+mi}{0}\PYG{p}{],}
+                                      \PYG{p}{[[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mf}{0.3}\PYG{p}{],[}\PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{]])}
+
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(}\PYG{n}{Y}\PYG{p}{,} \PYG{n}{columns}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Y1\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Y2\PYGZsq{}}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} Ajuster VAR}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{VAR}\PYG{p}{(}\PYG{n}{df}\PYG{p}{)}
+\PYG{n}{results} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{maxlags}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{n}{ic}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}bic\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{results}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} Causalité de Granger}
+\PYG{n}{granger} \PYG{o}{=} \PYG{n}{results}\PYG{o}{.}\PYG{n}{test\PYGZus{}causality}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}Y1\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}Y2\PYGZsq{}}\PYG{p}{,} \PYG{n}{kind}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}f\PYGZsq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Granger Y2 \PYGZhy{}\PYGZgt{} Y1: p\PYGZhy{}value = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{granger}\PYG{o}{.}\PYG{n}{pvalue}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} IRF}
+\PYG{n}{irf} \PYG{o}{=} \PYG{n}{results}\PYG{o}{.}\PYG{n}{irf}\PYG{p}{(}\PYG{l+m+mi}{20}\PYG{p}{)}
+\PYG{n}{irf}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{orth}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}ch09\PYGZus{}irf.pdf\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Coïntégration (Johansen) sur données simulées I(1)}
+\PYG{n}{rw1} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{cumsum}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{n}\PYG{p}{))}
+\PYG{n}{rw2} \PYG{o}{=} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{rw1} \PYG{o}{+} \PYG{n}{np}\PYG{o}{.}\PYG{n}{cumsum}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{n}{n}\PYG{p}{))}
+\PYG{n}{data\PYGZus{}coint} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{column\PYGZus{}stack}\PYG{p}{([}\PYG{n}{rw1}\PYG{p}{,} \PYG{n}{rw2}\PYG{p}{])}
+\PYG{n}{joh} \PYG{o}{=} \PYG{n}{coint\PYGZus{}johansen}\PYG{p}{(}\PYG{n}{data\PYGZus{}coint}\PYG{p}{,} \PYG{n}{det\PYGZus{}order}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{k\PYGZus{}ar\PYGZus{}diff}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Johansen trace stats:\PYGZdq{}}\PYG{p}{,} \PYG{n}{joh}\PYG{o}{.}\PYG{n}{lr1}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Critical values (90\PYGZpc{}, 95\PYGZpc{}, 99\PYGZpc{}):\PYGZdq{}}\PYG{p}{,} \PYG{n}{joh}\PYG{o}{.}\PYG{n}{cvt}\PYG{p}{)}
+\end{MintedVerbatim}

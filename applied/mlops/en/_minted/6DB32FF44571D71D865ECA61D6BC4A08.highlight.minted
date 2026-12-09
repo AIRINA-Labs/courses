@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Initialise a repository}
+git\PYG{+w}{ }init
+
+\PYG{c+c1}{\PYGZsh{} Stage and commit}
+git\PYG{+w}{ }add\PYG{+w}{ }src/\PYG{+w}{ }configs/
+git\PYG{+w}{ }commit\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Add training pipeline\PYGZdq{}}
+
+\PYG{c+c1}{\PYGZsh{} Create a feature branch}
+git\PYG{+w}{ }checkout\PYG{+w}{ }\PYGZhy{}b\PYG{+w}{ }experiment/new\PYGZhy{}feature\PYGZhy{}engineering
+
+\PYG{c+c1}{\PYGZsh{} Merge back}
+git\PYG{+w}{ }checkout\PYG{+w}{ }main
+git\PYG{+w}{ }merge\PYG{+w}{ }experiment/new\PYGZhy{}feature\PYGZhy{}engineering
+
+\PYG{c+c1}{\PYGZsh{} Tag a release (e.g., after a successful model)}
+git\PYG{+w}{ }tag\PYG{+w}{ }\PYGZhy{}a\PYG{+w}{ }v1.0.0\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Baseline model, accuracy 0.87\PYGZdq{}}
+\end{MintedVerbatim}

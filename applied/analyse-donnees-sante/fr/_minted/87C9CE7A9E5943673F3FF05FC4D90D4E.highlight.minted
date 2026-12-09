@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} La diastolique doit etre inferieure a la systolique}
+\PYG{n}{bp\PYGZus{}errors} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}diastolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZgt{}=} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{]]}
+\PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{bp\PYGZus{}errors}\PYG{p}{)} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ATTENTION : }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{bp\PYGZus{}errors}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ lignes ou diastolique \PYGZgt{}= systolique\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} L\PYGZsq{}indicateur de grossesse ne doit etre a 1 que pour les patientes}
+\PYG{n}{preg\PYGZus{}errors} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}pregnant\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{\PYGZam{}} \PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}sex\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}M\PYGZdq{}}\PYG{p}{)]}
+\PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{preg\PYGZus{}errors}\PYG{p}{)} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ATTENTION : }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{preg\PYGZus{}errors}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ patients masculins signales comme enceints\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} La date de deces doit etre posterieure a la date d\PYGZsq{}admission}
+\PYG{n}{date\PYGZus{}errors} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}death\PYGZus{}date\PYGZdq{}}\PYG{p}{]} \PYG{o}{\PYGZlt{}} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}admission\PYGZus{}date\PYGZdq{}}\PYG{p}{]]}
+\PYG{k}{if} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{date\PYGZus{}errors}\PYG{p}{)} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}ATTENTION : }\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{date\PYGZus{}errors}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ deces enregistres avant l\PYGZsq{}admission\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

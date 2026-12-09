@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+projet\PYGZus{}synthese/
+    data/
+        raw/          \PYGZsh{} fichiers originaux telecharges
+        cleaned/      \PYGZsh{} donnees traitees
+    notebooks/
+        01\PYGZus{}exploration.ipynb
+        02\PYGZus{}analyse.ipynb
+    figures/
+    rapport.pdf
+\end{MintedVerbatim}

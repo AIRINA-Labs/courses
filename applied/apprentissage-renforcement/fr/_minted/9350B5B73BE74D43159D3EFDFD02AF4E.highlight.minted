@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{gymnasium}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{gym}
+
+\PYG{c+c1}{\PYGZsh{} Construire le modele de transition depuis FrozenLake}
+\PYG{n}{env} \PYG{o}{=} \PYG{n}{gym}\PYG{o}{.}\PYG{n}{make}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}FrozenLake\PYGZhy{}v1\PYGZdq{}}\PYG{p}{,} \PYG{n}{is\PYGZus{}slippery}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{nS} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{observation\PYGZus{}space}\PYG{o}{.}\PYG{n}{n}  \PYG{c+c1}{\PYGZsh{} 16}
+\PYG{n}{nA} \PYG{o}{=} \PYG{n}{env}\PYG{o}{.}\PYG{n}{action\PYGZus{}space}\PYG{o}{.}\PYG{n}{n}       \PYG{c+c1}{\PYGZsh{} 4}
+\PYG{n}{P\PYGZus{}mat} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{nS}\PYG{p}{,} \PYG{n}{nA}\PYG{p}{,} \PYG{n}{nS}\PYG{p}{))}
+\PYG{n}{R\PYGZus{}mat} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{nS}\PYG{p}{,} \PYG{n}{nA}\PYG{p}{,} \PYG{n}{nS}\PYG{p}{))}
+
+\PYG{k}{for} \PYG{n}{s} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{nS}\PYG{p}{):}
+    \PYG{k}{for} \PYG{n}{a} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{nA}\PYG{p}{):}
+        \PYG{k}{for} \PYG{n}{prob}\PYG{p}{,} \PYG{n}{next\PYGZus{}s}\PYG{p}{,} \PYG{n}{reward}\PYG{p}{,} \PYG{n}{done} \PYG{o+ow}{in} \PYG{n}{env}\PYG{o}{.}\PYG{n}{unwrapped}\PYG{o}{.}\PYG{n}{P}\PYG{p}{[}\PYG{n}{s}\PYG{p}{][}\PYG{n}{a}\PYG{p}{]:}
+            \PYG{n}{P\PYGZus{}mat}\PYG{p}{[}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{n}{next\PYGZus{}s}\PYG{p}{]} \PYG{o}{+=} \PYG{n}{prob}
+            \PYG{n}{R\PYGZus{}mat}\PYG{p}{[}\PYG{n}{s}\PYG{p}{,} \PYG{n}{a}\PYG{p}{,} \PYG{n}{next\PYGZus{}s}\PYG{p}{]} \PYG{o}{=} \PYG{n}{reward}
+
+\PYG{n}{V\PYGZus{}star}\PYG{p}{,} \PYG{n}{pi\PYGZus{}star} \PYG{o}{=} \PYG{n}{value\PYGZus{}iteration}\PYG{p}{(}\PYG{n}{P\PYGZus{}mat}\PYG{p}{,} \PYG{n}{R\PYGZus{}mat}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{0.99}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Politique optimale (grille 4x4):\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{actions} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}\PYGZlt{}\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}v\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}\PYGZgt{}\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}\PYGZca{}\PYGZsq{}}\PYG{p}{]}
+\PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{):}
+    \PYG{n+nb}{print}\PYG{p}{([}\PYG{n}{actions}\PYG{p}{[}\PYG{n}{pi\PYGZus{}star}\PYG{p}{[}\PYG{l+m+mi}{4}\PYG{o}{*}\PYG{n}{i} \PYG{o}{+} \PYG{n}{j}\PYG{p}{]]} \PYG{k}{for} \PYG{n}{j} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{)])}
+\end{MintedVerbatim}

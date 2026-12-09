@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Détection}
+\PYG{n}{n\PYGZus{}dup} \PYG{o}{=} \PYG{n}{titanic\PYGZus{}clean}\PYG{o}{.}\PYG{n}{duplicated}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Nombre de doublons : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n\PYGZus{}dup}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Inspection des doublons éventuels}
+\PYG{k}{if} \PYG{n}{n\PYGZus{}dup} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{n}{titanic\PYGZus{}clean}\PYG{o}{.}\PYG{n}{duplicated}\PYG{p}{(}\PYG{n}{keep}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)]}
+          \PYG{o}{.}\PYG{n}{sort\PYGZus{}values}\PYG{p}{(}\PYG{n}{by}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}name\PYGZsq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{head}\PYG{p}{())}
+    \PYG{n}{titanic\PYGZus{}clean} \PYG{o}{=} \PYG{n}{titanic\PYGZus{}clean}\PYG{o}{.}\PYG{n}{drop\PYGZus{}duplicates}\PYG{p}{()}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Après suppression : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{titanic\PYGZus{}clean}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

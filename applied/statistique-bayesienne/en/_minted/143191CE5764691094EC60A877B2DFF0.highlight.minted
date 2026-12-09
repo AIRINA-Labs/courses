@@ -1,0 +1,56 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Mixture of 2 Gaussians}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{200}
+\PYG{n}{z\PYGZus{}true} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{choice}\PYG{p}{([}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{size}\PYG{o}{=}\PYG{n}{n}\PYG{p}{,} \PYG{n}{p}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mf}{0.4}\PYG{p}{,} \PYG{l+m+mf}{0.6}\PYG{p}{])}
+\PYG{n}{data\PYGZus{}mix} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{where}\PYG{p}{(}\PYG{n}{z\PYGZus{}true} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{,}
+                     \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+                     \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{,} \PYG{l+m+mf}{1.5}\PYG{p}{,} \PYG{n}{n}\PYG{p}{))}
+
+\PYG{n}{K} \PYG{o}{=} \PYG{l+m+mi}{2}
+\PYG{n}{T} \PYG{o}{=} \PYG{l+m+mi}{5000}
+\PYG{n}{pi\PYGZus{}samples} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{T}\PYG{p}{,} \PYG{n}{K}\PYG{p}{))}
+\PYG{n}{mu\PYGZus{}mix} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{T}\PYG{p}{,} \PYG{n}{K}\PYG{p}{))}
+\PYG{n}{sigma2\PYGZus{}mix} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{T}\PYG{p}{,} \PYG{n}{K}\PYG{p}{))}
+\PYG{n}{z\PYGZus{}samples} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{T}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),} \PYG{n}{dtype}\PYG{o}{=}\PYG{n+nb}{int}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Initialization}
+\PYG{n}{mu\PYGZus{}mix}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{]}
+\PYG{n}{sigma2\PYGZus{}mix}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{]}
+\PYG{n}{pi\PYGZus{}samples}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{]}
+
+\PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{T}\PYG{p}{):}
+    \PYG{c+c1}{\PYGZsh{} E\PYGZhy{}step: draw z\PYGZus{}i}
+    \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n}\PYG{p}{):}
+        \PYG{n}{probs} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}
+            \PYG{n}{pi\PYGZus{}samples}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]} \PYG{o}{*}
+            \PYG{n}{stats}\PYG{o}{.}\PYG{n}{norm}\PYG{o}{.}\PYG{n}{pdf}\PYG{p}{(}\PYG{n}{data\PYGZus{}mix}\PYG{p}{[}\PYG{n}{i}\PYG{p}{],} \PYG{n}{mu\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{k}\PYG{p}{],}
+                           \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{sigma2\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]))}
+            \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{K}\PYG{p}{)])}
+        \PYG{n}{probs} \PYG{o}{/=} \PYG{n}{probs}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+        \PYG{n}{z\PYGZus{}samples}\PYG{p}{[}\PYG{n}{t}\PYG{p}{,} \PYG{n}{i}\PYG{p}{]} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{choice}\PYG{p}{(}\PYG{n}{K}\PYG{p}{,} \PYG{n}{p}\PYG{o}{=}\PYG{n}{probs}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} M\PYGZhy{}step: draw parameters}
+    \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{K}\PYG{p}{):}
+        \PYG{n}{idx} \PYG{o}{=} \PYG{n}{z\PYGZus{}samples}\PYG{p}{[}\PYG{n}{t}\PYG{p}{]} \PYG{o}{==} \PYG{n}{k}
+        \PYG{n}{nk} \PYG{o}{=} \PYG{n}{idx}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+        \PYG{k}{if} \PYG{n}{nk} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0}\PYG{p}{:}
+            \PYG{n}{xk} \PYG{o}{=} \PYG{n}{data\PYGZus{}mix}\PYG{p}{[}\PYG{n}{idx}\PYG{p}{]}
+            \PYG{n}{prec} \PYG{o}{=} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{l+m+mi}{100} \PYG{o}{+} \PYG{n}{nk}\PYG{o}{/}\PYG{n}{sigma2\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]}
+            \PYG{n}{m} \PYG{o}{=} \PYG{p}{(}\PYG{n}{nk} \PYG{o}{*} \PYG{n}{xk}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()} \PYG{o}{/} \PYG{n}{sigma2\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{k}\PYG{p}{])} \PYG{o}{/} \PYG{n}{prec}
+            \PYG{n}{mu\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{n}{m}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{prec}\PYG{p}{))}
+            \PYG{n}{a} \PYG{o}{=} \PYG{l+m+mi}{1} \PYG{o}{+} \PYG{n}{nk}\PYG{o}{/}\PYG{l+m+mi}{2}
+            \PYG{n}{b} \PYG{o}{=} \PYG{l+m+mi}{1} \PYG{o}{+} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{((}\PYG{n}{xk} \PYG{o}{\PYGZhy{}} \PYG{n}{mu\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{p}{,} \PYG{n}{k}\PYG{p}{])}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}
+            \PYG{n}{sigma2\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]} \PYG{o}{=} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{gamma}\PYG{p}{(}\PYG{n}{a}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{o}{/}\PYG{n}{b}\PYG{p}{)}
+        \PYG{k}{else}\PYG{p}{:}
+            \PYG{n}{mu\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]} \PYG{o}{=} \PYG{n}{mu\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]}
+            \PYG{n}{sigma2\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]} \PYG{o}{=} \PYG{n}{sigma2\PYGZus{}mix}\PYG{p}{[}\PYG{n}{t}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{k}\PYG{p}{]}
+
+    \PYG{n}{counts} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([(}\PYG{n}{z\PYGZus{}samples}\PYG{p}{[}\PYG{n}{t}\PYG{p}{]}\PYG{o}{==}\PYG{n}{k}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+                        \PYG{k}{for} \PYG{n}{k} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{K}\PYG{p}{)])}
+    \PYG{n}{pi\PYGZus{}samples}\PYG{p}{[}\PYG{n}{t}\PYG{p}{]} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{dirichlet}\PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{+} \PYG{n}{counts}\PYG{p}{)}
+
+\PYG{n}{burn} \PYG{o}{=} \PYG{l+m+mi}{1000}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}mu estimates:\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu\PYGZus{}mix}\PYG{p}{[}\PYG{n}{burn}\PYG{p}{:]}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{axis}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{))}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}pi estimates:\PYGZdq{}}\PYG{p}{,} \PYG{n}{pi\PYGZus{}samples}\PYG{p}{[}\PYG{n}{burn}\PYG{p}{:]}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{axis}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{))}
+\end{MintedVerbatim}

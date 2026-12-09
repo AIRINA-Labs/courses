@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Correction FDR de Benjamini\PYGZhy{}Hochberg}
+\PYG{n}{rejected\PYGZus{}fdr}\PYG{p}{,} \PYG{n}{pvals\PYGZus{}corrected\PYGZus{}fdr}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{multipletests}\PYG{p}{(}
+    \PYG{n}{p\PYGZus{}values}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}fdr\PYGZus{}bh\PYGZdq{}}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}FDR (BH) : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{rejected\PYGZus{}fdr}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ resultats significatifs\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

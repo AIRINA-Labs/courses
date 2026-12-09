@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{names} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{([}\PYG{l+s+s1}{\PYGZsq{}  Alice Dupont  \PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}bob martin\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}CHARLIE PETIT\PYGZsq{}}\PYG{p}{])}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{names}\PYG{o}{.}\PYG{n}{str}\PYG{o}{.}\PYG{n}{strip}\PYG{p}{()}\PYG{o}{.}\PYG{n}{str}\PYG{o}{.}\PYG{n}{title}\PYG{p}{())}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{names}\PYG{o}{.}\PYG{n}{str}\PYG{o}{.}\PYG{n}{contains}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}art\PYGZsq{}}\PYG{p}{,} \PYG{n}{case}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{))}
+\end{MintedVerbatim}

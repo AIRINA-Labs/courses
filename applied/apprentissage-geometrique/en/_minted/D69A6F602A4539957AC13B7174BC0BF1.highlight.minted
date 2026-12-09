@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{networkx}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{nx}
+
+\PYG{c+c1}{\PYGZsh{} Create a graph}
+\PYG{n}{G} \PYG{o}{=} \PYG{n}{nx}\PYG{o}{.}\PYG{n}{karate\PYGZus{}club\PYGZus{}graph}\PYG{p}{()}
+\PYG{n}{n} \PYG{o}{=} \PYG{n}{G}\PYG{o}{.}\PYG{n}{number\PYGZus{}of\PYGZus{}nodes}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Normalized Laplacian}
+\PYG{n}{L} \PYG{o}{=} \PYG{n}{nx}\PYG{o}{.}\PYG{n}{normalized\PYGZus{}laplacian\PYGZus{}matrix}\PYG{p}{(}\PYG{n}{G}\PYG{p}{)}\PYG{o}{.}\PYG{n}{toarray}\PYG{p}{()}
+\PYG{n}{L} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{tensor}\PYG{p}{(}\PYG{n}{L}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n}{torch}\PYG{o}{.}\PYG{n}{float}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Spectral decomposition}
+\PYG{n}{eigenvalues}\PYG{p}{,} \PYG{n}{eigenvectors} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{eigh}\PYG{p}{(}\PYG{n}{L}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Smallest eigenvalues: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{eigenvalues}\PYG{p}{[:}\PYG{l+m+mi}{5}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Largest eigenvalue: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{eigenvalues}\PYG{p}{[}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Fourier transform of a signal}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{x\PYGZus{}hat} \PYG{o}{=} \PYG{n}{eigenvectors}\PYG{o}{.}\PYG{n}{T} \PYG{o}{@} \PYG{n}{x}  \PYG{c+c1}{\PYGZsh{} spectral domain}
+\PYG{n}{x\PYGZus{}reconstructed} \PYG{o}{=} \PYG{n}{eigenvectors} \PYG{o}{@} \PYG{n}{x\PYGZus{}hat}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Reconstruction error: }\PYG{l+s+si}{\PYGZob{}}\PYG{p}{(}\PYG{n}{x}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{n}{x\PYGZus{}reconstructed}\PYG{p}{)}\PYG{o}{.}\PYG{n}{norm}\PYG{p}{()}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2e}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

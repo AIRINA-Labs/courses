@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{PostgreSQL}\PYG{p}{:} \PYG{n}{GIN} \PYG{n}{index} \PYG{k}{for} \PYG{n}{full}\PYG{o}{\PYGZhy{}}\PYG{n}{text} \PYG{n}{search}
+\PYG{n}{CREATE} \PYG{n}{INDEX} \PYG{n}{idx\PYGZus{}fts} \PYG{n}{ON} \PYG{n}{articles} \PYG{n}{USING} \PYG{n}{GIN} \PYG{p}{(}\PYG{n}{to\PYGZus{}tsvector}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}english\PYGZsq{}}\PYG{p}{,} \PYG{n}{content}\PYG{p}{));}
+
+\PYG{n}{SELECT} \PYG{n}{title}
+\PYG{n}{FROM} \PYG{n}{articles}
+\PYG{n}{WHERE} \PYG{n}{to\PYGZus{}tsvector}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}english\PYGZsq{}}\PYG{p}{,} \PYG{n}{content}\PYG{p}{)} \PYG{o}{@@} \PYG{n}{to\PYGZus{}tsquery}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}english\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}bayesian \PYGZam{} statistics\PYGZsq{}}\PYG{p}{);}
+\end{MintedVerbatim}

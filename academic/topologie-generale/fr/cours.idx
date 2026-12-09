@@ -1,0 +1,273 @@
+\indexentry{topologie|hyperpage}{10}
+\indexentry{espace topologique|hyperpage}{11}
+\indexentry{ouvert|hyperpage}{11}
+\indexentry{topologie!discrète|hyperpage}{11}
+\indexentry{topologie!indiscrète|hyperpage}{11}
+\indexentry{topologie!cofinie|hyperpage}{11}
+\indexentry{topologie!codénombrable|hyperpage}{12}
+\indexentry{topologie!métrique|hyperpage}{12}
+\indexentry{topologie!de Zariski|hyperpage}{12}
+\indexentry{topologie!plus fine|hyperpage}{12}
+\indexentry{topologie!moins fine|hyperpage}{12}
+\indexentry{topologie!intersection de topologies|hyperpage}{13}
+\indexentry{voisinage|hyperpage}{13}
+\indexentry{système de voisinages|hyperpage}{13}
+\indexentry{ouvert!caractérisation par voisinages|hyperpage}{14}
+\indexentry{intersection infinie d'ouverts|hyperpage}{15}
+\indexentry{séparation!$T_1$|hyperpage}{16}
+\indexentry{topologie engendrée|hyperpage}{17}
+\indexentry{fermé|hyperpage}{18}
+\indexentry{ensemble!ouvert et fermé|hyperpage}{19}
+\indexentry{clopen|hyperpage}{19}
+\indexentry{intérieur|hyperpage}{19}
+\indexentry{adhérence|hyperpage}{20}
+\indexentry{dualité intérieur-adhérence|hyperpage}{21}
+\indexentry{adhérence!caractérisation séquentielle|hyperpage}{21}
+\indexentry{frontière|hyperpage}{21}
+\indexentry{point d'accumulation|hyperpage}{22}
+\indexentry{ensemble dérivé|hyperpage}{22}
+\indexentry{point isolé|hyperpage}{23}
+\indexentry{ensemble dense|hyperpage}{23}
+\indexentry{dense|hyperpage}{23}
+\indexentry{rationnels!denses dans $\R$|hyperpage}{23}
+\indexentry{nulle part dense|hyperpage}{23}
+\indexentry{Kuratowski!axiomes de fermeture|hyperpage}{23}
+\indexentry{Kuratowski!théorème des 14 ensembles|hyperpage}{24}
+\indexentry{adhérence!non séquentielle|hyperpage}{26}
+\indexentry{droite de Sorgenfrey|hyperpage}{26}
+\indexentry{Sorgenfrey|hyperpage}{26}
+\indexentry{Kuratowski!exemple des 14 ensembles|hyperpage}{27}
+\indexentry{topologie codénombrable!suites convergentes|hyperpage}{28}
+\indexentry{base d'une topologie|hyperpage}{31}
+\indexentry{sous-base|hyperpage}{32}
+\indexentry{topologie engendrée|hyperpage}{32}
+\indexentry{droite de Sorgenfrey|hyperpage}{33}
+\indexentry{topologie de l'ordre|hyperpage}{34}
+\indexentry{second dénombrable|hyperpage}{34}
+\indexentry{premier dénombrable|hyperpage}{34}
+\indexentry{espace séparable|hyperpage}{34}
+\indexentry{espace de Lindelöf|hyperpage}{35}
+\indexentry{topologie cofinie|hyperpage}{37}
+\indexentry{application continue|hyperpage}{40}
+\indexentry{composition!d'applications continues|hyperpage}{41}
+\indexentry{homéomorphisme|hyperpage}{41}
+\indexentry{invariant topologique|hyperpage}{42}
+\indexentry{application ouverte|hyperpage}{42}
+\indexentry{application fermée|hyperpage}{42}
+\indexentry{espace compact|hyperpage}{42}
+\indexentry{espace   de Hausdorff|hyperpage}{42}
+\indexentry{plongement topologique|hyperpage}{43}
+\indexentry{embedding|hyperxindexformat{\see{plongement topologique}}}{43}
+\indexentry{propriété topologique|hyperpage}{44}
+\indexentry{lemme de   recollement|hyperpage}{44}
+\indexentry{invariance du domaine|hyperpage}{45}
+\indexentry{espace métrique|hyperpage}{48}
+\indexentry{axiomes de séparation|hyperpage}{48}
+\indexentry{espace T0@espace $T_0$|hyperpage}{48}
+\indexentry{Kolmogorov|hyperpage}{48}
+\indexentry{topologie de Sierpinski@topologie de Sierpi\'nski|hyperpage}{49}
+\indexentry{espace T1@espace $T_1$|hyperpage}{49}
+\indexentry{singleton fermé|hyperpage}{49}
+\indexentry{topologie cofinie|hyperpage}{49}
+\indexentry{espace de Hausdorff|hyperpage}{50}
+\indexentry{espace T2@espace $T_2$|hyperpage}{50}
+\indexentry{unicité des limites|hyperpage}{50}
+\indexentry{diagonale|hyperpage}{50}
+\indexentry{compact!fermé dans Hausdorff|hyperpage}{50}
+\indexentry{espace régulier|hyperpage}{51}
+\indexentry{espace T3@espace $T_3$|hyperpage}{51}
+\indexentry{espace normal|hyperpage}{51}
+\indexentry{espace T4@espace $T_4$|hyperpage}{51}
+\indexentry{compact!Hausdorff implique normal|hyperpage}{52}
+\indexentry{topologie   cofinie!pas T2@pas $T_2$|hyperpage}{52}
+\indexentry{topologie du point particulier|hyperpage}{52}
+\indexentry{droite à double   origine|hyperpage}{53}
+\indexentry{droite de Sorgenfrey|hyperpage}{53}
+\indexentry{plan de   Sorgenfrey|hyperpage}{53}
+\indexentry{espace métrique!est $T_4$|hyperpage}{53}
+\indexentry{espace   de Hausdorff!produit|hyperpage}{53}
+\indexentry{espace T3@espace $T_3$!sous-espace|hyperpage}{53}
+\indexentry{théorème de Heine-Borel|hyperpage}{56}
+\indexentry{compact|hyperpage}{56}
+\indexentry{compact!sous-ensemble|hyperpage}{57}
+\indexentry{propriété de l'intersection   finie|hyperpage}{57}
+\indexentry{FIP|hyperxindexformat{\see{propriété de l'intersection finie}}}{57}
+\indexentry{compact!caractérisation par FIP|hyperpage}{57}
+\indexentry{compact!fermé dans compact|hyperpage}{57}
+\indexentry{compact!fermé dans Hausdorff|hyperpage}{57}
+\indexentry{compact!image continue|hyperpage}{58}
+\indexentry{théorème des bornes atteintes|hyperpage}{58}
+\indexentry{compact!séquentiellement|hyperpage}{58}
+\indexentry{compact!par point d'accumulation|hyperpage}{58}
+\indexentry{Bolzano-Weierstrass|hyperpage}{58}
+\indexentry{compact!dans un espace métrique|hyperpage}{59}
+\indexentry{sous-base|hyperpage}{60}
+\indexentry{théorème d'Alexander|hyperpage}{60}
+\indexentry{théorème de   Tychonoff|hyperpage}{61}
+\indexentry{axiome du choix|hyperpage}{62}
+\indexentry{compactification|hyperpage}{62}
+\indexentry{compactification!d'Alexandroff|hyperpage}{62}
+\indexentry{Alexandroff|hyperpage}{62}
+\indexentry{compactification!de $\R^n$|hyperpage}{63}
+\indexentry{compactification!de   $\N$|hyperpage}{63}
+\indexentry{compact!contre-exemples|hyperpage}{63}
+\indexentry{espace de Cantor|hyperpage}{64}
+\indexentry{compact!de $[0,1]$|hyperpage}{64}
+\indexentry{cube de Hilbert|hyperpage}{64}
+\indexentry{théorème de Dini|hyperpage}{64}
+\indexentry{nombre de Lebesgue|hyperpage}{64}
+\indexentry{connexité|hyperpage}{67}
+\indexentry{espace connexe|hyperpage}{67}
+\indexentry{connexe!espace|hyperpage}{67}
+\indexentry{connexe!caractérisations|hyperpage}{67}
+\indexentry{ouvert-fermé|hyperpage}{67}
+\indexentry{clopen|hyperpage}{67}
+\indexentry{connexe!image continue|hyperpage}{68}
+\indexentry{théorème!des valeurs intermédiaires|hyperpage}{68}
+\indexentry{connexe!réunion|hyperpage}{68}
+\indexentry{connexe!adhérence|hyperpage}{69}
+\indexentry{composante connexe|hyperpage}{69}
+\indexentry{totalement discontinu|hyperpage}{69}
+\indexentry{rationnels!totalement discontinu|hyperpage}{69}
+\indexentry{Cantor!ensemble de|hyperpage}{69}
+\indexentry{espace parfait|hyperpage}{69}
+\indexentry{connexité par arcs|hyperpage}{70}
+\indexentry{chemin|hyperpage}{70}
+\indexentry{connexe par arcs|hyperpage}{70}
+\indexentry{connexe par arcs!implique connexe|hyperpage}{70}
+\indexentry{courbe du topologiste|hyperpage}{70}
+\indexentry{sinus du topologiste|hyperxindexformat{\see{courbe du topologiste}}}{70}
+\indexentry{connexité locale|hyperpage}{71}
+\indexentry{localement connexe|hyperpage}{71}
+\indexentry{localement connexe par arcs|hyperpage}{71}
+\indexentry{connexe par arcs!et localement connexe par arcs|hyperpage}{72}
+\indexentry{connexe!produit|hyperpage}{72}
+\indexentry{connexe!produit arbitraire|hyperpage}{73}
+\indexentry{connexe!dans $\mathbb{R}$|hyperpage}{73}
+\indexentry{groupe linéaire!connexité|hyperpage}{73}
+\indexentry{peigne (espace)|hyperpage}{74}
+\indexentry{topologie produit|hyperpage}{76}
+\indexentry{topologie quotient|hyperpage}{76}
+\indexentry{topologie produit!produit fini|hyperpage}{76}
+\indexentry{projection canonique|hyperpage}{76}
+\indexentry{topologie produit!cas général|hyperpage}{77}
+\indexentry{topologie boîte|hyperpage}{77}
+\indexentry{Tychonoff!topologie de|hyperpage}{77}
+\indexentry{topologie boîte|hyperpage}{77}
+\indexentry{propriété universelle!topologie produit|hyperpage}{77}
+\indexentry{propriété universelle!produit|hyperpage}{77}
+\indexentry{continuité!dans un produit|hyperpage}{78}
+\indexentry{projection!ouverte|hyperpage}{78}
+\indexentry{projection!non fermée|hyperpage}{78}
+\indexentry{lemme du tube|hyperpage}{78}
+\indexentry{tube (lemme du)|hyperpage}{78}
+\indexentry{topologie quotient|hyperpage}{78}
+\indexentry{application quotient|hyperpage}{78}
+\indexentry{application quotient|hyperpage}{79}
+\indexentry{saturé (ensemble)|hyperpage}{79}
+\indexentry{application quotient!conditions|hyperpage}{79}
+\indexentry{propriété universelle!topologie quotient|hyperpage}{79}
+\indexentry{application quotient!composition|hyperpage}{80}
+\indexentry{cercle $S^1$!comme quotient|hyperpage}{80}
+\indexentry{tore!comme quotient|hyperpage}{80}
+\indexentry{Möbius!ruban de|hyperpage}{80}
+\indexentry{Klein!bouteille de|hyperpage}{80}
+\indexentry{espace projectif réel $\mathbb{R}P^2$|hyperpage}{81}
+\indexentry{topologie boîte!défauts|hyperpage}{81}
+\indexentry{topologie boîte!non compacte|hyperpage}{81}
+\indexentry{Tychonoff!théorème de|hyperpage}{81}
+\indexentry{topologie boîte!non connexe|hyperpage}{81}
+\indexentry{topologie somme|hyperpage}{82}
+\indexentry{coproduit topologique|hyperpage}{82}
+\indexentry{réunion disjointe|hyperpage}{82}
+\indexentry{propriété universelle!coproduit|hyperpage}{82}
+\indexentry{convergence!dans un produit|hyperpage}{83}
+\indexentry{cylindre!comme quotient|hyperpage}{83}
+\indexentry{quotient!par un sous-espace|hyperpage}{83}
+\indexentry{cône topologique|hyperpage}{84}
+\indexentry{suspension topologique|hyperpage}{84}
+\indexentry{lemme d'Urysohn|hyperpage}{85}
+\indexentry{théorème de Tietze|hyperpage}{85}
+\indexentry{espace complètement régulier|hyperpage}{85}
+\indexentry{espace de Tychonoff|hyperpage}{85}
+\indexentry{T@$T_{3\frac{1}{2}}$|hyperpage}{85}
+\indexentry{Tychonoff!espace de|hyperpage}{85}
+\indexentry{cube de Tychonoff|hyperpage}{85}
+\indexentry{produit!complète régularité|hyperpage}{85}
+\indexentry{lemme d'Urysohn|hyperpage}{86}
+\indexentry{espace normal|hyperpage}{86}
+\indexentry{rationnels dyadiques|hyperpage}{86}
+\indexentry{espace normal!complètement régulier|hyperpage}{87}
+\indexentry{théorème de Tietze|hyperpage}{87}
+\indexentry{extension!théorème de Tietze|hyperpage}{87}
+\indexentry{partition de l'unité|hyperpage}{89}
+\indexentry{localement fini|hyperpage}{89}
+\indexentry{espace paracompact!partition de l'unité|hyperpage}{89}
+\indexentry{théorème de métrisation d'Urysohn|hyperpage}{90}
+\indexentry{Urysohn!théorème de métrisation|hyperpage}{90}
+\indexentry{base dénombrable|hyperpage}{90}
+\indexentry{Lindelöf!normal|hyperpage}{90}
+\indexentry{espace métrisable|hyperpage}{90}
+\indexentry{Sorgenfrey!plan de|hyperpage}{90}
+\indexentry{espace non normal|hyperpage}{90}
+\indexentry{extension!dans $\mathbf{R}^n$|hyperpage}{91}
+\indexentry{Tietze!espace compact|hyperpage}{91}
+\indexentry{complètement régulier!sous-espace|hyperpage}{91}
+\indexentry{partition de l'unité!dans $\mathbf{R}^n$|hyperpage}{91}
+\indexentry{Sorgenfrey!non normalité du plan|hyperpage}{92}
+\indexentry{topologie algébrique|hyperpage}{93}
+\indexentry{homotopie|hyperpage}{93}
+\indexentry{équivalence d'homotopie|hyperpage}{93}
+\indexentry{espace contractile|hyperpage}{94}
+\indexentry{groupe fondamental|hyperpage}{94}
+\indexentry{pi1@$\pi_1$|hyperpage}{94}
+\indexentry{lacet|hyperpage}{94}
+\indexentry{groupe fondamental!définition|hyperpage}{94}
+\indexentry{groupe fondamental!changement de point base|hyperpage}{94}
+\indexentry{simplement connexe|hyperpage}{94}
+\indexentry{groupe fondamental!du cercle|hyperpage}{95}
+\indexentry{revêtement!de $S^1$|hyperpage}{95}
+\indexentry{degré d'un lacet|hyperpage}{95}
+\indexentry{espace de revêtement|hyperpage}{95}
+\indexentry{revêtement|hyperpage}{95}
+\indexentry{relèvement!des chemins|hyperpage}{95}
+\indexentry{relèvement!des homotopies|hyperpage}{95}
+\indexentry{Brouwer!théorème du point fixe|hyperpage}{96}
+\indexentry{point fixe!Brouwer|hyperpage}{96}
+\indexentry{rétraction|hyperpage}{96}
+\indexentry{Borsuk--Ulam|hyperpage}{96}
+\indexentry{Borsuk--Ulam!dimension $n$|hyperpage}{96}
+\indexentry{groupes d'homotopie!supérieurs|hyperpage}{96}
+\indexentry{pin@$\pi_n$|hyperpage}{96}
+\indexentry{Hopf!fibration de|hyperpage}{96}
+\indexentry{homologie singulière|hyperpage}{97}
+\indexentry{caractéristique d'Euler|hyperpage}{97}
+\indexentry{Poincaré|hyperpage}{97}
+\indexentry{Brouwer!L.E.J.|hyperpage}{97}
+\indexentry{Hurewicz|hyperpage}{97}
+\indexentry{groupe fondamental!du tore|hyperpage}{97}
+\indexentry{van Kampen|hyperpage}{97}
+\indexentry{contre-exemples!répertoire|hyperpage}{101}
+\indexentry{Sorgenfrey!droite de|hyperpage}{101}
+\indexentry{Sorgenfrey!plan de|hyperpage}{101}
+\indexentry{topologie cofinie|hyperpage}{102}
+\indexentry{topologie codénombrable|hyperpage}{102}
+\indexentry{Sierpiński!espace de|hyperpage}{103}
+\indexentry{Cantor!ensemble de|hyperpage}{103}
+\indexentry{courbe du topologiste|hyperpage}{103}
+\indexentry{longue droite|hyperpage}{104}
+\indexentry{droite à double origine|hyperpage}{104}
+\indexentry{bug-eyed line|hyperpage}{104}
+\indexentry{topologie du point particulier|hyperpage}{104}
+\indexentry{Moore!espace de|hyperpage}{105}
+\indexentry{Niemytzki!plan de|hyperpage}{105}
+\indexentry{Tychonoff!planche de|hyperpage}{105}
+\indexentry{Munkres|hyperpage}{106}
+\indexentry{Bourbaki|hyperpage}{106}
+\indexentry{Willard|hyperpage}{106}
+\indexentry{Kelley|hyperpage}{106}
+\indexentry{Dugundji|hyperpage}{106}
+\indexentry{Dixmier|hyperpage}{106}
+\indexentry{Steen|hyperpage}{106}
+\indexentry{Seebach|hyperpage}{106}
+\indexentry{Hatcher|hyperpage}{106}

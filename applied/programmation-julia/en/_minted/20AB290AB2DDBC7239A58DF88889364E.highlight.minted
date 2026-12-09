@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{Pkg}
+\PYG{n}{Pkg}\PYG{o}{.}\PYG{n}{add}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}IJulia\PYGZdq{}}\PYG{p}{)}
+
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{IJulia}
+\PYG{n}{notebook}\PYG{p}{()}\PYG{+w}{   }\PYG{c}{\PYGZsh{} opens Jupyter in the browser with Julia kernel}
+\end{MintedVerbatim}

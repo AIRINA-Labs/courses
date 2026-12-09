@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pymc}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pm}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{arviz}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{az}
+
+\PYG{c+c1}{\PYGZsh{} Données catégorielles (K=4 catégories)}
+\PYG{n}{counts} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mi}{45}\PYG{p}{,} \PYG{l+m+mi}{30}\PYG{p}{,} \PYG{l+m+mi}{15}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{])}
+\PYG{n}{K} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{counts}\PYG{p}{)}
+\PYG{n}{alpha\PYGZus{}prior} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{ones}\PYG{p}{(}\PYG{n}{K}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} Dirichlet(1,...,1) = uniforme}
+
+\PYG{c+c1}{\PYGZsh{} Posterior analytique}
+\PYG{n}{alpha\PYGZus{}post} \PYG{o}{=} \PYG{n}{alpha\PYGZus{}prior} \PYG{o}{+} \PYG{n}{counts}
+\PYG{n}{p\PYGZus{}post\PYGZus{}mean} \PYG{o}{=} \PYG{n}{alpha\PYGZus{}post} \PYG{o}{/} \PYG{n}{alpha\PYGZus{}post}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Posterior Dirichlet:\PYGZdq{}}\PYG{p}{,} \PYG{n}{alpha\PYGZus{}post}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Moyenne posterior:\PYGZdq{}}\PYG{p}{,} \PYG{n}{p\PYGZus{}post\PYGZus{}mean}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Vérification PyMC}
+\PYG{k}{with} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Model}\PYG{p}{()} \PYG{k}{as} \PYG{n}{model\PYGZus{}dir}\PYG{p}{:}
+    \PYG{n}{p} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Dirichlet}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}p\PYGZdq{}}\PYG{p}{,} \PYG{n}{a}\PYG{o}{=}\PYG{n}{alpha\PYGZus{}prior}\PYG{p}{)}
+    \PYG{n}{obs} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Multinomial}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}obs\PYGZdq{}}\PYG{p}{,} \PYG{n}{n}\PYG{o}{=}\PYG{n}{counts}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(),}
+                         \PYG{n}{p}\PYG{o}{=}\PYG{n}{p}\PYG{p}{,} \PYG{n}{observed}\PYG{o}{=}\PYG{n}{counts}\PYG{p}{)}
+    \PYG{n}{trace} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{l+m+mi}{3000}\PYG{p}{,} \PYG{n}{random\PYGZus{}seed}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{az}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{(}\PYG{n}{trace}\PYG{p}{,} \PYG{n}{var\PYGZus{}names}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}p\PYGZdq{}}\PYG{p}{]))}
+\end{MintedVerbatim}

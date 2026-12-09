@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Dimensions : (20640, 9)
+
+Statistiques descriptives :
+          MedInc  HouseAge  AveRooms  ...  Latitude  Longitude  MedHouseVal
+count  20640.00  20640.00  20640.00  ...  20640.00   20640.00     20640.00
+mean       3.87     28.64      5.43  ...     35.63    \PYGZhy{}119.57         2.07
+std        1.90     12.59      2.47  ...      2.14       2.00         1.15
+min        0.50      1.00      0.85  ...     32.54    \PYGZhy{}124.35         0.15
+25\PYGZpc{}        2.56     18.00      4.44  ...     33.93    \PYGZhy{}121.80         1.20
+50\PYGZpc{}        3.53     29.00      5.23  ...     34.26    \PYGZhy{}118.49         1.80
+75\PYGZpc{}        4.74     37.00      6.05  ...     37.71    \PYGZhy{}118.01         2.65
+max       15.00     52.00    141.91  ...     41.95    \PYGZhy{}114.31         5.00
+\end{MintedVerbatim}

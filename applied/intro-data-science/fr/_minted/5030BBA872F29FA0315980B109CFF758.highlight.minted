@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} R\PYGZbs{}\PYGZsq{}e\PYGZhy{}\PYGZbs{}\PYGZsq{}echantillonnage annuel}
+\PYG{n}{annual} \PYG{o}{=} \PYG{n}{ts}\PYG{o}{.}\PYG{n}{resample}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}YE\PYGZsq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Moyenne annuelle (5 premi\PYGZbs{}`eres ann}\PYG{l+s+se}{\PYGZbs{}\PYGZsq{}}\PYG{l+s+s2}{ees) :\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{annual}\PYG{o}{.}\PYG{n}{head}\PYG{p}{()}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}
+
+\PYG{c+c1}{\PYGZsh{} Moyenne mobile sur 12 mois}
+\PYG{n}{rolling\PYGZus{}12} \PYG{o}{=} \PYG{n}{ts}\PYG{o}{.}\PYG{n}{rolling}\PYG{p}{(}\PYG{n}{window}\PYG{o}{=}\PYG{l+m+mi}{12}\PYG{p}{)}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Moyenne mobile 12 mois (derni\PYGZbs{}`eres valeurs) :\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{rolling\PYGZus{}12}\PYG{o}{.}\PYG{n}{tail}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{))}
+\end{MintedVerbatim}

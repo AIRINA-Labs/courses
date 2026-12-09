@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{WITH}\PYG{+w}{ }\PYG{n}{Classement}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{filiere}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}\PYG{p}{,}
+\PYG{+w}{           }\PYG{n}{ROW\PYGZus{}NUMBER}\PYG{p}{()}\PYG{+w}{ }\PYG{n}{OVER}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{               }\PYG{n}{PARTITION}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{filiere}
+\PYG{+w}{               }\PYG{k}{ORDER}\PYG{+w}{ }\PYG{k}{BY}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{note}\PYG{+w}{ }\PYG{k}{DESC}
+\PYG{+w}{           }\PYG{p}{)}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{rn}
+\PYG{+w}{    }\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Etudiants}\PYG{+w}{ }\PYG{n}{e}
+\PYG{+w}{    }\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Inscriptions}\PYG{+w}{ }\PYG{n}{i}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{e}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{i}\PYG{p}{.}\PYG{n}{id\PYGZus{}etudiant}
+\PYG{p}{)}
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{nom}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{filiere}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{note}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Classement}
+\PYG{k}{WHERE}\PYG{+w}{ }\PYG{n}{rn}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{l+m+mi}{1}\PYG{p}{;}
+\end{MintedVerbatim}

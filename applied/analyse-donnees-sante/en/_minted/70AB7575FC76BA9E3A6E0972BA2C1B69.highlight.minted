@@ -1,0 +1,28 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Example: COVID\PYGZhy{}19 cumulative cases per country at 3 time points}
+\PYG{n}{dates\PYGZus{}to\PYGZus{}plot} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}2020\PYGZhy{}06\PYGZhy{}01\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2021\PYGZhy{}01\PYGZhy{}01\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2021\PYGZhy{}06\PYGZhy{}01\PYGZdq{}}\PYG{p}{]}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{18}\PYG{p}{,} \PYG{l+m+mi}{7}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{ax}\PYG{p}{,} \PYG{n}{date\PYGZus{}str} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{axes}\PYG{p}{,} \PYG{n}{dates\PYGZus{}to\PYGZus{}plot}\PYG{p}{):}
+    \PYG{n}{date\PYGZus{}col} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{(}\PYG{n}{date\PYGZus{}str}\PYG{p}{)}\PYG{o}{.}\PYG{n}{strftime}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZpc{}\PYGZhy{}m/}\PYG{l+s+si}{\PYGZpc{}\PYGZhy{}d}\PYG{l+s+s2}{/\PYGZpc{}y\PYGZdq{}}\PYG{p}{)}
+    \PYG{k}{if} \PYG{n}{date\PYGZus{}col} \PYG{o+ow}{in} \PYG{n}{africa}\PYG{o}{.}\PYG{n}{columns}\PYG{p}{:}
+        \PYG{n}{data\PYGZus{}col} \PYG{o}{=} \PYG{n}{africa}\PYG{p}{[}\PYG{n}{date\PYGZus{}col}\PYG{p}{]}
+    \PYG{k}{else}\PYG{p}{:}
+        \PYG{c+c1}{\PYGZsh{} Find nearest date}
+        \PYG{n}{all\PYGZus{}dates} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{(}\PYG{n}{africa}\PYG{o}{.}\PYG{n}{columns}\PYG{p}{,} \PYG{n}{errors}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}coerce\PYGZdq{}}\PYG{p}{)}
+        \PYG{n}{nearest} \PYG{o}{=} \PYG{n}{all\PYGZus{}dates}\PYG{p}{[}\PYG{n}{all\PYGZus{}dates} \PYG{o}{\PYGZlt{}=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{(}\PYG{n}{date\PYGZus{}str}\PYG{p}{)][}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}
+        \PYG{n}{data\PYGZus{}col} \PYG{o}{=} \PYG{n}{africa}\PYG{p}{[}\PYG{n}{nearest}\PYG{o}{.}\PYG{n}{strftime}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZpc{}\PYGZhy{}m/}\PYG{l+s+si}{\PYGZpc{}\PYGZhy{}d}\PYG{l+s+s2}{/\PYGZpc{}y\PYGZdq{}}\PYG{p}{)]}
+
+    \PYG{n}{temp} \PYG{o}{=} \PYG{n}{africa\PYGZus{}map}\PYG{o}{.}\PYG{n}{copy}\PYG{p}{()}
+    \PYG{n}{temp} \PYG{o}{=} \PYG{n}{temp}\PYG{o}{.}\PYG{n}{merge}\PYG{p}{(}\PYG{n}{data\PYGZus{}col}\PYG{o}{.}\PYG{n}{reset\PYGZus{}index}\PYG{p}{(),} \PYG{n}{left\PYGZus{}on}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{,}
+                       \PYG{n}{right\PYGZus{}on}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Country/Region\PYGZdq{}}\PYG{p}{,} \PYG{n}{how}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}left\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{temp}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{column}\PYG{o}{=}\PYG{n}{data\PYGZus{}col}\PYG{o}{.}\PYG{n}{name}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Reds\PYGZdq{}}\PYG{p}{,} \PYG{n}{legend}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,}
+              \PYG{n}{edgecolor}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}black\PYGZdq{}}\PYG{p}{,} \PYG{n}{linewidth}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{,}
+              \PYG{n}{missing\PYGZus{}kwds}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}color\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}lightgrey\PYGZdq{}}\PYG{p}{\PYGZcb{})}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{n}{date\PYGZus{}str}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}axis\PYGZus{}off}\PYG{p}{()}
+
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{suptitle}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}COVID\PYGZhy{}19 cumulative cases in Africa\PYGZdq{}}\PYG{p}{,} \PYG{n}{fontsize}\PYG{o}{=}\PYG{l+m+mi}{14}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

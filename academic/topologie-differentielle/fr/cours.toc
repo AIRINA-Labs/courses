@@ -1,0 +1,145 @@
+\babel@toc {french}{}\relax 
+\contentsline {chapter}{Table des notations}{7}{chapter*.2}%
+\contentsline {chapter}{Préface}{8}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Variétés différentielles --- Définitions et exemples}{9}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Rappels topologiques}{9}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Cartes locales et atlas}{10}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Structure différentiable}{11}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Exemples fondamentaux}{12}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}L'espace euclidien $\mathbb {R}^n$ et ses ouverts}{12}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Les sphères $S^n$}{12}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}Espaces projectifs}{13}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}Le tore}{14}{subsection.1.4.4}%
+\contentsline {subsection}{\numberline {1.4.5}Groupes de Lie classiques}{15}{subsection.1.4.5}%
+\contentsline {subsection}{\numberline {1.4.6}Grassmanniennes}{16}{subsection.1.4.6}%
+\contentsline {section}{\numberline {1.5}Variétés avec bord}{16}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Partitions de l'unité}{17}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Exercices}{19}{section.1.7}%
+\contentsline {chapter}{\numberline {2}Applications lisses et difféomorphismes}{21}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Applications lisses entre variétés}{21}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Difféomorphismes}{23}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Théorème d'inversion locale}{23}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Théorème des fonctions implicites}{24}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Immersions et submersions}{25}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Théorème de rang constant}{27}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Exemples d'applications lisses}{28}{section.2.7}%
+\contentsline {subsection}{\numberline {2.7.1}Projections et inclusions}{28}{subsection.2.7.1}%
+\contentsline {subsection}{\numberline {2.7.2}L'application de Hopf}{28}{subsection.2.7.2}%
+\contentsline {subsection}{\numberline {2.7.3}Difféomorphismes locaux}{29}{subsection.2.7.3}%
+\contentsline {section}{\numberline {2.8}Diagrammes commutatifs et catégorie $C^\infty $}{29}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercices}{30}{section.2.9}%
+\contentsline {chapter}{\numberline {3}Fibrés tangents et cotangents}{32}{chapter.3}%
+\contentsline {section}{\numberline {3.1}L'espace tangent en un point}{32}{section.3.1}%
+\contentsline {subsection}{\numberline {3.1.1}Définition via les dérivations}{32}{subsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.1.2}Définition via les classes d'équivalence de courbes}{33}{subsection.3.1.2}%
+\contentsline {subsection}{\numberline {3.1.3}Équivalence des définitions}{34}{subsection.3.1.3}%
+\contentsline {section}{\numberline {3.2}Différentielle d'une application lisse}{34}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Le fibré tangent}{36}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Le fibré cotangent}{37}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Champs de vecteurs}{39}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Le crochet de Lie}{39}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Flot d'un champ de vecteurs}{41}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercices}{43}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Sous-variétés et théorème de la valeur régulière}{45}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Immersions, submersions, plongements}{45}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Sous-variétés}{47}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Le théorème de la valeur régulière}{48}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Applications fondamentales}{48}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}La sphère $S^{n-1}$}{48}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Le groupe orthogonal $O(n)$}{49}{subsection.4.4.2}%
+\contentsline {subsection}{\numberline {4.4.3}Le groupe spécial linéaire $\SL (n, \mathbb {R})$}{50}{subsection.4.4.3}%
+\contentsline {subsection}{\numberline {4.4.4}Préimages dans $\mathbb {R}^n \to \mathbb {R}^m$}{50}{subsection.4.4.4}%
+\contentsline {subsection}{\numberline {4.4.5}Le théorème de Sard}{51}{subsection.4.4.5}%
+\contentsline {section}{\numberline {4.5}Espace tangent d'une sous-variété}{51}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Théorème du rang constant}{52}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Sous-variétés à bord}{53}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Voisinage tubulaire}{53}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Exercices}{54}{section.4.9}%
+\contentsline {chapter}{\numberline {5}Transversalité}{57}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Intersection transverse}{57}{section.5.1}%
+\contentsline {subsection}{\numberline {5.1.1}Définition pour une application}{57}{subsection.5.1.1}%
+\contentsline {subsection}{\numberline {5.1.2}Exemples et non-exemples}{58}{subsection.5.1.2}%
+\contentsline {section}{\numberline {5.2}Théorème de transversalité}{59}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Transversalité et stabilité}{60}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Théorème de transversalité de Thom}{61}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Applications de la transversalité}{62}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Nombre d'intersection}{62}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Nombre d'intersection modulo 2}{64}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Nombre d'auto-intersection}{64}{subsection.5.5.3}%
+\contentsline {subsection}{\numberline {5.5.4}Lien avec le théorème de Lefschetz}{64}{subsection.5.5.4}%
+\contentsline {section}{\numberline {5.6}Exercices}{65}{section.5.6}%
+\contentsline {chapter}{\numberline {6}Formes différentielles et intégration sur les variétés}{66}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Algèbre extérieure}{66}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Formes différentielles}{68}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Différentielle extérieure}{68}{section.6.3}%
+\contentsline {subsection}{\numberline {6.3.1}Formes fermées et formes exactes}{70}{subsection.6.3.1}%
+\contentsline {section}{\numberline {6.4}Tiré en arrière}{70}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Produit intérieur et dérivée de Lie}{71}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Orientation}{73}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Intégration des formes différentielles}{75}{section.6.7}%
+\contentsline {subsection}{\numberline {6.7.1}Intégration sur un ouvert de $\mathbb {R}^n$}{75}{subsection.6.7.1}%
+\contentsline {subsection}{\numberline {6.7.2}Intégration sur une variété orientée}{75}{subsection.6.7.2}%
+\contentsline {section}{\numberline {6.8}Formes à support compact}{76}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Vers le théorème de Stokes}{77}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercices}{77}{section.6.10}%
+\contentsline {chapter}{\numberline {7}Théorème de Stokes}{80}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Chaînes singulières lisses}{80}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Intégration de formes sur des chaînes}{82}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Le théorème de Stokes}{83}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Cas classiques en $\mathbb {R}^2$ et $\mathbb {R}^3$}{84}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Cohomologie de de Rham}{86}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Lemme de Poincaré}{88}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Invariance homotopique}{89}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Degré d'une application via l'intégration}{91}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Dualité de Poincaré}{92}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Exercices}{92}{section.7.10}%
+\contentsline {chapter}{\numberline {8}Théorème de Sard}{94}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Valeurs critiques et valeurs régulières}{94}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Ensembles de mesure nulle}{95}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Théorème de Sard}{96}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Applications du théorème de Sard}{98}{section.8.4}%
+\contentsline {subsection}{\numberline {8.4.1}Existence de valeurs régulières}{98}{subsection.8.4.1}%
+\contentsline {subsection}{\numberline {8.4.2}Théorème de non-rétraction}{98}{subsection.8.4.2}%
+\contentsline {subsection}{\numberline {8.4.3}Théorème du point fixe de Brouwer}{99}{subsection.8.4.3}%
+\contentsline {subsection}{\numberline {8.4.4}Théorème de Brown}{100}{subsection.8.4.4}%
+\contentsline {subsection}{\numberline {8.4.5}Applications transverses}{100}{subsection.8.4.5}%
+\contentsline {section}{\numberline {8.5}Compléments}{101}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Exercices}{101}{section.8.6}%
+\contentsline {chapter}{\numberline {9}Théorie de Morse --- Introduction}{103}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Fonctions de Morse}{103}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Le lemme de Morse}{104}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Densité des fonctions de Morse}{106}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Sous-niveaux et attachement de cellules}{106}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Décomposition en anses}{107}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Inégalités de Morse}{108}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Exemples fondamentaux}{109}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Complexe de Morse et connexion avec la topologie algébrique}{111}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Exercices}{111}{section.9.9}%
+\contentsline {chapter}{\numberline {10}Degré d'une application lisse et applications}{113}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Degré modulo 2}{113}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Degré orienté}{114}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Calcul du degré via les formes différentielles}{115}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Applications du degré}{116}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}Théorème de Brouwer via le degré}{116}{subsection.10.4.1}%
+\contentsline {subsection}{\numberline {10.4.2}Théorème de la sphère chevelue}{116}{subsection.10.4.2}%
+\contentsline {subsection}{\numberline {10.4.3}Théorème de Borsuk--Ulam}{117}{subsection.10.4.3}%
+\contentsline {subsection}{\numberline {10.4.4}Théorème du point fixe de Lefschetz}{117}{subsection.10.4.4}%
+\contentsline {section}{\numberline {10.5}Nombre d'intersection comme degré}{118}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Exercices}{118}{section.10.6}%
+\contentsline {chapter}{\numberline {11}Théorème de Whitney et plongements}{120}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Rappels : plongements et immersions}{120}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Théorème de Whitney : version faible}{121}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Théorème de Whitney : version forte}{121}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Théorème d'approximation de Whitney}{122}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Isotopie et plongements}{123}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Applications et exemples}{124}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Classification des surfaces lisses compactes}{124}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Aperçu : variétés exotiques}{125}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Exercices}{126}{section.11.9}%
+\contentsline {chapter}{\numberline {A}Rappels d'analyse}{128}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Théorème d'inversion locale}{128}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Théorème de Cauchy--Lipschitz}{129}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Mesure de Lebesgue et ensembles de mesure nulle}{129}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Partition de l'unité}{130}{section.A.4}%
+\contentsline {section}{\numberline {A.5}Rappels de topologie différentielle de base}{130}{section.A.5}%
+\contentsline {section}{\numberline {A.6}Lemme de Hadamard}{131}{section.A.6}%

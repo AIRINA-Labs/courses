@@ -1,0 +1,265 @@
+% ============================================================
+% MLOPS ET RECHERCHE REPRODUCTIBLE — Notes de cours (Master)
+% Version fran\c{c}aise — Compilation: xelatex -shell-escape (3 passes)
+% ============================================================
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encodage et langue (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{french}
+
+% --- Mise en page ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Math\'ematiques ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphiques ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tableaux ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Couleurs et bo\^ites ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\definecolor{dockerblue}{RGB}{13,183,237}
+\definecolor{gitred}{RGB}{240,80,51}
+\definecolor{mlflowblue}{RGB}{0,137,207}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Liens ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliographie et index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+% ============================================================
+% Environnements th\'eor\`emes
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{D\'efinition}[chapter]
+\newtheorem{exemple}[definition]{Exemple}
+\newtheorem{exercice}{Exercice}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theoreme}[definition]{Th\'eor\`eme}
+
+\theoremstyle{remark}
+\newtheorem{remarque}[definition]{Remarque}
+
+% ============================================================
+% Bo\^ites color\'ees
+% ============================================================
+\newtcolorbox{formules}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Formules cl\'es},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bonnepratique}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Bonne pratique},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Sortie},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{toolbox}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Bo\^ite \`a outils},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{cheatsheet}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Aide-m\'emoire},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{miniprojet}[1][]{colback=Lavender!30,colframe=DarkOrchid,
+  title=\textbf{Mini-projet},fonttitle=\bfseries,breakable,#1}
+
+% ============================================================
+% Commandes
+% ============================================================
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+\newcommand{\pkg}[1]{\texttt{#1}}
+
+% ============================================================
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+% --- Page de titre ---
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  % Charcoal background
+  \definecolor{charcoal}{RGB}{34,38,46}
+  \definecolor{accent}{RGB}{255,120,60}
+  \definecolor{greenok}{RGB}{90,180,120}
+  \fill[charcoal] (current page.south west) rectangle (current page.north east);
+  % Top accent bar
+  \fill[accent] (current page.north west) rectangle ([yshift=-0.5cm]current page.north east);
+  % Pipeline diagram mid-page
+  \begin{scope}[shift={([yshift=0cm]current page.center)},
+    stage/.style={rectangle, rounded corners=4pt, draw=white!60, fill=charcoal!60!black, line width=0.8pt, minimum width=2.8cm, minimum height=1.3cm, align=center, font=\small\bfseries, text=white},
+    arr/.style={-{Latex[length=5pt]}, line width=1.4pt, draw=accent},
+    lbl/.style={font=\scriptsize\itshape, text=white!70},
+  ]
+    \node[stage] (ing) at (-7.5,0) {01\\[1pt]Ingest};
+    \node[stage] (tr)  at (-3.8,0) {02\\[1pt]Train};
+    \node[stage] (ev)  at (0,0)    {03\\[1pt]Eval};
+    \node[stage] (dp)  at (3.8,0)  {04\\[1pt]Deploy};
+    \node[stage] (mn)  at (7.5,0)  {05\\[1pt]Monitor};
+    \draw[arr] (ing) -- (tr);
+    \draw[arr] (tr)  -- (ev);
+    \draw[arr] (ev)  -- (dp);
+    \draw[arr] (dp)  -- (mn);
+    % Feedback loop (dashed) monitor -> train
+    \draw[-{Latex[length=5pt]}, dashed, line width=1pt, draw=greenok]
+      (mn) .. controls (7.5,-3) and (-3.8,-3.5) .. (tr);
+    \node[lbl, text=greenok] at (3.5,-2.6) {feedback: drift $\Rightarrow$ retrain};
+    % Stage labels below
+    \node[lbl] at (-7.5,-1.2) {sources, versioning};
+    \node[lbl] at (-3.8,-1.2) {MLflow runs, seeds};
+    \node[lbl] at (0,-1.2)    {metrics, tests};
+    \node[lbl] at (3.8,-1.2)  {canary, blue/green};
+    \node[lbl] at (7.5,-1.2)  {latence, p99, drift};
+    % CI/CD tag
+    \node[rectangle, rounded corners=2pt, draw=accent, fill=accent!25, font=\scriptsize\bfseries, text=white]
+      at (-6,2) {CI};
+    \node[rectangle, rounded corners=2pt, draw=accent, fill=accent!25, font=\scriptsize\bfseries, text=white]
+      at (6,2) {CD};
+    \draw[accent!60, line width=0.4pt, dashed] (-5.3,2) -- (5.3,2);
+  \end{scope}
+  % Title (upper left)
+  \node[anchor=north west, text=white, font=\Huge\bfseries]
+    at ([xshift=1.5cm,yshift=-2cm]current page.north west) {MLOps};
+  \node[anchor=north west, text=accent, font=\Large\itshape]
+    at ([xshift=1.5cm,yshift=-3.3cm]current page.north west) {Notes de Cours};
+  % Bottom block with author
+  \fill[charcoal!80!black] ([yshift=0cm]current page.south west) rectangle ([yshift=3.5cm]current page.south east);
+  \draw[accent, line width=1pt] ([yshift=3.5cm]current page.south west) -- ([yshift=3.5cm]current page.south east);
+  \node[anchor=south west, text=white, font=\Large\itshape]
+    at ([xshift=1.5cm,yshift=2.4cm]current page.south west) {Yaé Ulrich Gaba};
+  \node[anchor=south west, text=accent, font=\normalsize]
+    at ([xshift=1.5cm,yshift=1.8cm]current page.south west) {Master M2 --- 2025--2026};
+  \node[anchor=south east, text width=12cm, align=right, text=white!85!black, font=\small\itshape]
+    at ([xshift=-1.5cm,yshift=1.9cm]current page.south east)
+    {<<\,L'intelligence artificielle est la nouvelle \'electricit\'e.\,>>\\[2pt]--- Andrew Ng};
+  \node[anchor=south east, text=white!60, font=\small]
+    at ([xshift=-1.5cm,yshift=0.6cm]current page.south east) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+
+
+
+\mainmatter
+
+% --- Pr\'eface ---
+\input{chapitres/preface}
+
+% --- Chapitres ---
+\input{chapitres/ch01_introduction}
+\input{chapitres/ch02_environnements}
+\input{chapitres/ch03_version_control}
+\input{chapitres/ch04_suivi_experiences}
+\input{chapitres/ch05_pipelines}
+\input{chapitres/ch06_entrainement}
+\input{chapitres/ch07_docker}
+\input{chapitres/ch08_deploiement}
+\input{chapitres/ch09_cicd}
+\input{chapitres/ch10_monitoring}
+\input{chapitres/ch11_reproductibilite}
+
+% --- Annexes ---
+\appendix
+\input{chapitres/appendix_tools}
+
+% --- Bibliographie ---
+\bibliographystyle{plainnat}
+\begin{thebibliography}{20}
+
+\bibitem{huyen2022}
+C.~Huyen.
+\newblock \emph{Designing Machine Learning Systems}.
+\newblock O'Reilly Media, 2022.
+
+\bibitem{kleppmann2017}
+M.~Kleppmann.
+\newblock \emph{Designing Data-Intensive Applications}.
+\newblock O'Reilly Media, 2017.
+
+\bibitem{gift2021}
+N.~Gift, A.~Deza.
+\newblock \emph{Practical MLOps}.
+\newblock O'Reilly Media, 2021.
+
+\bibitem{treveil2020}
+M.~Treveil et~al.
+\newblock \emph{Introducing MLOps}.
+\newblock O'Reilly Media, 2020.
+
+\bibitem{mlflow2024}
+MLflow Documentation.
+\newblock \url{https://mlflow.org/docs/latest/index.html}, 2024.
+
+\bibitem{dvc2024}
+DVC Documentation.
+\newblock \url{https://dvc.org/doc}, 2024.
+
+\bibitem{wandb2024}
+Weights \& Biases Documentation.
+\newblock \url{https://docs.wandb.ai/}, 2024.
+
+\bibitem{docker2024}
+Docker Documentation.
+\newblock \url{https://docs.docker.com/}, 2024.
+
+\bibitem{fastapi2024}
+FastAPI Documentation.
+\newblock \url{https://fastapi.tiangolo.com/}, 2024.
+
+\bibitem{sculley2015}
+D.~Sculley et~al.
+\newblock Hidden Technical Debt in Machine Learning Systems.
+\newblock \emph{NeurIPS}, 2015.
+
+\bibitem{paleyes2022}
+A.~Paleyes, R.~Urma, N.~Lawrence.
+\newblock Challenges in Deploying Machine Learning: a Survey of Case Studies.
+\newblock \emph{ACM Computing Surveys}, 2022.
+
+\bibitem{pineau2021}
+J.~Pineau et~al.
+\newblock Improving Reproducibility in Machine Learning Research.
+\newblock \emph{JMLR}, 22(164):1--20, 2021.
+
+\end{thebibliography}
+
+\printindex
+\end{document}

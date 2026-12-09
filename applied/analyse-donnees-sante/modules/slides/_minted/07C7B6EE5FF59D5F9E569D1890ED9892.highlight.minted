@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Unadjusted: coffee appears to predict heart disease}
+\PYG{n}{r}\PYG{p}{,} \PYG{n}{p} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{pearsonr}\PYG{p}{(}\PYG{n}{coffee}\PYG{p}{,} \PYG{n}{heart\PYGZus{}disease\PYGZus{}risk}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} r = 0.35, p \PYGZlt{} 0.001 \PYGZhy{}\PYGZhy{} significant!}
+
+\PYG{c+c1}{\PYGZsh{} Adjusted: coffee effect disappears when controlling for smoking}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{add\PYGZus{}constant}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}coffee\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}smoking\PYGZdq{}}\PYG{p}{]])}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{OLS}\PYG{p}{(}\PYG{n}{df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}hd\PYGZus{}risk\PYGZdq{}}\PYG{p}{],} \PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{()}
+\PYG{c+c1}{\PYGZsh{} Coffee p = 0.72 (not significant)}
+\PYG{c+c1}{\PYGZsh{} Smoking p \PYGZlt{} 0.001 (the real cause)}
+\end{MintedVerbatim}

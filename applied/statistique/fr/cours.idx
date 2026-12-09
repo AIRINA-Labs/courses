@@ -1,0 +1,92 @@
+\indexentry{population|hyperpage}{1}
+\indexentry{echantillon@\'echantillon|hyperpage}{1}
+\indexentry{variable!qualitative|hyperpage}{1}
+\indexentry{variable!quantitative|hyperpage}{1}
+\indexentry{moyenne|hyperpage}{2}
+\indexentry{mediane@m\'ediane|hyperpage}{2}
+\indexentry{mode|hyperpage}{2}
+\indexentry{variance|hyperpage}{2}
+\indexentry{ecart-type@\'ecart-type|hyperpage}{2}
+\indexentry{etendue@\'etendue|hyperpage}{2}
+\indexentry{ecart interquartile@\'ecart interquartile|hyperpage}{2}
+\indexentry{coefficient de variation|hyperpage}{2}
+\indexentry{asymetrie@asym\'etrie|hyperpage}{2}
+\indexentry{skewness|hyperpage}{2}
+\indexentry{kurtosis|hyperpage}{3}
+\indexentry{aplatissement|hyperpage}{3}
+\indexentry{histogramme|hyperpage}{3}
+\indexentry{boite a moustaches@bo\^ite \`a moustaches|hyperpage}{3}
+\indexentry{fonction de repartition empirique@fonction de r\'epartition empirique|hyperpage}{4}
+\indexentry{covariance|hyperpage}{4}
+\indexentry{correlation@corr\'elation|hyperpage}{4}
+\indexentry{modele statistique@mod\`ele statistique|hyperpage}{7}
+\indexentry{modele parametrique@mod\`ele param\'etrique|hyperpage}{8}
+\indexentry{identifiabilite@identifiabilit\'e|hyperpage}{8}
+\indexentry{echantillon aleatoire@\'echantillon al\'eatoire|hyperpage}{8}
+\indexentry{statistique|hyperpage}{8}
+\indexentry{statistique exhaustive|hyperpage}{8}
+\indexentry{statistique suffisante|hyperpage}{8}
+\indexentry{Fisher--Neyman|hyperpage}{8}
+\indexentry{loi des grands nombres|hyperpage}{9}
+\indexentry{theoreme central limite@th\'eor\`eme central limite|hyperpage}{9}
+\indexentry{Glivenko--Cantelli|hyperpage}{10}
+\indexentry{estimateur|hyperpage}{13}
+\indexentry{methode des moments@m\'ethode des moments|hyperpage}{14}
+\indexentry{vraisemblance|hyperpage}{14}
+\indexentry{EMV|hyperpage}{14}
+\indexentry{maximum de vraisemblance|hyperpage}{14}
+\indexentry{invariance de l'EMV|hyperpage}{15}
+\indexentry{information de Fisher|hyperpage}{16}
+\indexentry{biais|hyperpage}{19}
+\indexentry{EQM|hyperpage}{20}
+\indexentry{erreur quadratique moyenne|hyperpage}{20}
+\indexentry{convergence|hyperpage}{21}
+\indexentry{consistance|hyperpage}{21}
+\indexentry{score|hyperpage}{21}
+\indexentry{Cramer-Rao@Cram\'er--Rao|hyperpage}{21}
+\indexentry{efficacite@efficacit\'e|hyperpage}{22}
+\indexentry{UMVUE|hyperpage}{22}
+\indexentry{Rao--Blackwell|hyperpage}{22}
+\indexentry{Lehmann--Scheff\'e|hyperpage}{22}
+\indexentry{intervalle de confiance|hyperpage}{25}
+\indexentry{quantite pivotale@quantit\'e pivotale|hyperpage}{26}
+\indexentry{hypothese nulle@hypoth\`ese nulle|hyperpage}{31}
+\indexentry{hypothese alternative@hypoth\`ese alternative|hyperpage}{31}
+\indexentry{erreur de type I|hyperpage}{32}
+\indexentry{erreur de type II|hyperpage}{32}
+\indexentry{test statistique|hyperpage}{32}
+\indexentry{p-valeur@$p$-valeur|hyperpage}{32}
+\indexentry{puissance|hyperpage}{33}
+\indexentry{Neyman--Pearson|hyperpage}{33}
+\indexentry{rapport de vraisemblance|hyperpage}{34}
+\indexentry{Wilks|hyperpage}{34}
+\indexentry{test z@test $z$|hyperpage}{37}
+\indexentry{test t@test $t$|hyperpage}{38}
+\indexentry{test chi2@test $\chi^2$|hyperpage}{39}
+\indexentry{test d'adequation@test d'ad\'equation|hyperpage}{39}
+\indexentry{test d'independance@test d'ind\'ependance|hyperpage}{39}
+\indexentry{test F@test $F$|hyperpage}{39}
+\indexentry{regression lineaire@r\'egression lin\'eaire!simple|hyperpage}{43}
+\indexentry{moindres carres@moindres carr\'es|hyperpage}{44}
+\indexentry{Gauss--Markov|hyperpage}{44}
+\indexentry{decomposition de la variance@d\'ecomposition de la variance|hyperpage}{44}
+\indexentry{R2@$R^2$|hyperpage}{44}
+\indexentry{residus@r\'esidus|hyperpage}{45}
+\indexentry{regression lineaire@r\'egression lin\'eaire!multiple|hyperpage}{49}
+\indexentry{matrice de projection|hyperpage}{50}
+\indexentry{R2 ajuste@$R^2$ ajust\'e|hyperpage}{50}
+\indexentry{ANOVA|hyperpage}{51}
+\indexentry{statistique bayesienne@statistique bay\'esienne|hyperpage}{55}
+\indexentry{Bayes|hyperpage}{56}
+\indexentry{prieur conjugue@prieur conjugu\'e|hyperpage}{56}
+\indexentry{prieur non informatif|hyperpage}{56}
+\indexentry{intervalle de credibilite@intervalle de cr\'edibilit\'e|hyperpage}{57}
+\indexentry{test des signes|hyperpage}{62}
+\indexentry{Wilcoxon!rangs signes@rangs sign\'es|hyperpage}{62}
+\indexentry{Mann--Whitney|hyperpage}{62}
+\indexentry{Wilcoxon!deux echantillons@deux \'echantillons|hyperpage}{62}
+\indexentry{Kruskal--Wallis|hyperpage}{63}
+\indexentry{Kolmogorov--Smirnov|hyperpage}{63}
+\indexentry{estimation a noyau@estimation \`a noyau|hyperpage}{63}
+\indexentry{KDE|hyperpage}{63}
+\indexentry{Spearman|hyperpage}{64}

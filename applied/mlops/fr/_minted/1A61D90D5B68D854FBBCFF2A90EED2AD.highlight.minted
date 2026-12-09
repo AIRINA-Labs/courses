@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.report}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Report}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.metric\PYGZus{}preset}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DataDriftPreset}
+
+\PYG{n}{report} \PYG{o}{=} \PYG{n}{Report}\PYG{p}{(}\PYG{n}{metrics}\PYG{o}{=}\PYG{p}{[}\PYG{n}{DataDriftPreset}\PYG{p}{()])}
+\PYG{n}{report}\PYG{o}{.}\PYG{n}{run}\PYG{p}{(}
+    \PYG{n}{reference\PYGZus{}data}\PYG{o}{=}\PYG{n}{ref\PYGZus{}df}\PYG{p}{,}
+    \PYG{n}{current\PYGZus{}data}\PYG{o}{=}\PYG{n}{cur\PYGZus{}df}\PYG{p}{,}
+\PYG{p}{)}
+\PYG{n}{report}\PYG{o}{.}\PYG{n}{save\PYGZus{}html}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}drift\PYGZus{}report.html\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

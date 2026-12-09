@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Détection}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{titanic}\PYG{o}{.}\PYG{n}{isnull}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sort\PYGZus{}values}\PYG{p}{(}\PYG{n}{ascending}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{5}\PYG{p}{))}
+
+\PYG{c+c1}{\PYGZsh{} Stratégie 1 : supprimer la colonne deck (trop de manquants)}
+\PYG{n}{titanic\PYGZus{}clean} \PYG{o}{=} \PYG{n}{titanic}\PYG{o}{.}\PYG{n}{drop}\PYG{p}{(}\PYG{n}{columns}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}deck\PYGZsq{}}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} Stratégie 2 : remplir age par la médiane par classe}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{titanic\PYGZus{}clean}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}pclass\PYGZsq{}}\PYG{p}{)[}\PYG{l+s+s1}{\PYGZsq{}age\PYGZsq{}}\PYG{p}{]} \PYGZbs{}
+    \PYG{o}{.}\PYG{n}{transform}\PYG{p}{(}\PYG{k}{lambda} \PYG{n}{x}\PYG{p}{:} \PYG{n}{x}\PYG{o}{.}\PYG{n}{fillna}\PYG{p}{(}\PYG{n}{x}\PYG{o}{.}\PYG{n}{median}\PYG{p}{()))}
+
+\PYG{c+c1}{\PYGZsh{} Stratégie 3 : remplir embarked par le mode}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}embarked\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{fillna}\PYG{p}{(}
+    \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}embarked\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{mode}\PYG{p}{()[}\PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{inplace}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}embark\PYGZus{}town\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{fillna}\PYG{p}{(}
+    \PYG{n}{titanic\PYGZus{}clean}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}embark\PYGZus{}town\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{mode}\PYG{p}{()[}\PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{inplace}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Manquants restants : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{titanic\PYGZus{}clean}\PYG{o}{.}\PYG{n}{isnull}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

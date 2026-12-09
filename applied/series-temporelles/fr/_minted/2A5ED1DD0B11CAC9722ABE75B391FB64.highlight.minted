@@ -1,0 +1,50 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{matplotlib.pyplot}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{plt}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.arima.model}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{ARIMA}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.statespace.sarimax}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{SARIMAX}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.tsa.stattools}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{adfuller}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.graphics.tsaplots}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{plot\PYGZus{}acf}\PYG{p}{,} \PYG{n}{plot\PYGZus{}pacf}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pmdarima}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pm}
+
+\PYG{c+c1}{\PYGZsh{} Charger AirPassengers}
+\PYG{n}{url} \PYG{o}{=} \PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}https://raw.githubusercontent.com/jbrownlee/Datasets/\PYGZsq{}}
+       \PYG{l+s+s1}{\PYGZsq{}master/airline\PYGZhy{}passengers.csv\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{df} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{n}{url}\PYG{p}{,} \PYG{n}{parse\PYGZus{}dates}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Month\PYGZsq{}}\PYG{p}{],} \PYG{n}{index\PYGZus{}col}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Month\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{y} \PYG{o}{=} \PYG{n}{df}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}Passengers\PYGZsq{}}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Log\PYGZhy{}transformation (stabilise la variance)}
+\PYG{n}{y\PYGZus{}log} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{y}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Test ADF}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ADF sur log(y):\PYGZdq{}}\PYG{p}{,} \PYG{n}{adfuller}\PYG{p}{(}\PYG{n}{y\PYGZus{}log}\PYG{p}{)[}\PYG{l+m+mi}{1}\PYG{p}{])}  \PYG{c+c1}{\PYGZsh{} \PYGZgt{} 0.05 =\PYGZgt{} non stat.}
+\PYG{n}{y\PYGZus{}diff} \PYG{o}{=} \PYG{n}{y\PYGZus{}log}\PYG{o}{.}\PYG{n}{diff}\PYG{p}{()}\PYG{o}{.}\PYG{n}{dropna}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}ADF sur diff(log(y)):\PYGZdq{}}\PYG{p}{,} \PYG{n}{adfuller}\PYG{p}{(}\PYG{n}{y\PYGZus{}diff}\PYG{p}{)[}\PYG{l+m+mi}{1}\PYG{p}{])}  \PYG{c+c1}{\PYGZsh{} \PYGZlt{} 0.05 =\PYGZgt{} stat.}
+
+\PYG{c+c1}{\PYGZsh{} SARIMA automatique}
+\PYG{n}{auto\PYGZus{}model} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{auto\PYGZus{}arima}\PYG{p}{(}\PYG{n}{y\PYGZus{}log}\PYG{p}{,} \PYG{n}{seasonal}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{m}\PYG{o}{=}\PYG{l+m+mi}{12}\PYG{p}{,}
+                           \PYG{n}{stepwise}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{trace}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{auto\PYGZus{}model}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} Ajustement SARIMA(0,1,1)(0,1,1)[12]}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{SARIMAX}\PYG{p}{(}\PYG{n}{y\PYGZus{}log}\PYG{p}{,} \PYG{n}{order}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{),}
+                \PYG{n}{seasonal\PYGZus{}order}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{l+m+mi}{12}\PYG{p}{))}
+\PYG{n}{results} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{disp}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{results}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+
+\PYG{c+c1}{\PYGZsh{} Prévision}
+\PYG{n}{forecast} \PYG{o}{=} \PYG{n}{results}\PYG{o}{.}\PYG{n}{get\PYGZus{}forecast}\PYG{p}{(}\PYG{n}{steps}\PYG{o}{=}\PYG{l+m+mi}{24}\PYG{p}{)}
+\PYG{n}{pred} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{forecast}\PYG{o}{.}\PYG{n}{predicted\PYGZus{}mean}\PYG{p}{)}
+\PYG{n}{ci} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{forecast}\PYG{o}{.}\PYG{n}{conf\PYGZus{}int}\PYG{p}{())}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{12}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{))}
+\PYG{n}{y}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Observé\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{pred}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{,} \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}Prévision\PYGZsq{}}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}red\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{fill\PYGZus{}between}\PYG{p}{(}\PYG{n}{ci}\PYG{o}{.}\PYG{n}{index}\PYG{p}{,} \PYG{n}{ci}\PYG{o}{.}\PYG{n}{iloc}\PYG{p}{[:,}\PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{ci}\PYG{o}{.}\PYG{n}{iloc}\PYG{p}{[:,}\PYG{l+m+mi}{1}\PYG{p}{],}
+                \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}red\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}SARIMA — AirPassengers\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}ch05\PYGZus{}arima.pdf\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

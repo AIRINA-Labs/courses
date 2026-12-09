@@ -1,0 +1,22 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Install Poetry}
+curl\PYG{+w}{ }\PYGZhy{}sSL\PYG{+w}{ }https://install.python\PYGZhy{}poetry.org\PYG{+w}{ }\PYG{p}{|}\PYG{+w}{ }python3\PYG{+w}{ }\PYGZhy{}
+
+\PYG{c+c1}{\PYGZsh{} Create a new project}
+poetry\PYG{+w}{ }new\PYG{+w}{ }ml\PYGZhy{}project
+\PYG{n+nb}{cd}\PYG{+w}{ }ml\PYGZhy{}project
+
+\PYG{c+c1}{\PYGZsh{} Add dependencies}
+poetry\PYG{+w}{ }add\PYG{+w}{ }numpy\PYG{+w}{ }pandas\PYG{+w}{ }scikit\PYGZhy{}learn
+poetry\PYG{+w}{ }add\PYG{+w}{ }\PYGZhy{}\PYGZhy{}group\PYG{+w}{ }dev\PYG{+w}{ }pytest\PYG{+w}{ }black\PYG{+w}{ }mypy
+
+\PYG{c+c1}{\PYGZsh{} Install dependencies}
+poetry\PYG{+w}{ }install
+
+\PYG{c+c1}{\PYGZsh{} Run in the environment}
+poetry\PYG{+w}{ }run\PYG{+w}{ }python\PYG{+w}{ }train.py
+poetry\PYG{+w}{ }run\PYG{+w}{ }pytest\PYG{+w}{ }tests/
+
+\PYG{c+c1}{\PYGZsh{} Export to requirements.txt (compatibility)}
+poetry\PYG{+w}{ }\PYG{n+nb}{export}\PYG{+w}{ }\PYGZhy{}f\PYG{+w}{ }requirements.txt\PYG{+w}{ }\PYGZhy{}o\PYG{+w}{ }requirements.txt
+\end{MintedVerbatim}

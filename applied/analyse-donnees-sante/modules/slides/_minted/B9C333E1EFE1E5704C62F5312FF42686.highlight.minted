@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{geopandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{gpd}
+
+\PYG{c+c1}{\PYGZsh{} Built\PYGZhy{}in world map}
+\PYG{n}{world} \PYG{o}{=} \PYG{n}{gpd}\PYG{o}{.}\PYG{n}{read\PYGZus{}file}\PYG{p}{(}
+    \PYG{n}{gpd}\PYG{o}{.}\PYG{n}{datasets}\PYG{o}{.}\PYG{n}{get\PYGZus{}path}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}naturalearth\PYGZus{}lowres\PYGZdq{}}\PYG{p}{))}
+\PYG{n}{africa\PYGZus{}map} \PYG{o}{=} \PYG{n}{world}\PYG{p}{[}\PYG{n}{world}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}Africa\PYGZdq{}}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Choropleth: color regions by a variable}
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{))}
+\PYG{n}{africa\PYGZus{}map}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{column}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}pop\PYGZus{}est\PYGZdq{}}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}YlOrRd\PYGZdq{}}\PYG{p}{,}
+                \PYG{n}{legend}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{edgecolor}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}black\PYGZdq{}}\PYG{p}{,}
+                \PYG{n}{linewidth}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Population in African countries\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}axis\PYGZus{}off}\PYG{p}{()}
+\end{MintedVerbatim}

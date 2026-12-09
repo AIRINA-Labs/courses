@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Structure recommand\PYGZbs{}\PYGZsq{}ee pour un projet scientifique}
+\PYG{c+c1}{\PYGZsh{}}
+\PYG{c+c1}{\PYGZsh{} mon\PYGZus{}projet/}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} README.md              \PYGZsh{} Description du projet}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} requirements.txt       \PYGZsh{} D\PYGZbs{}\PYGZsq{}ependances}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} .gitignore             \PYGZsh{} Fichiers `a ignorer}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} src/}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} \PYGZus{}\PYGZus{}init\PYGZus{}\PYGZus{}.py}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} analyse.py         \PYGZsh{} Fonctions d\PYGZsq{}analyse}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} visualisation.py   \PYGZsh{} Fonctions de trac\PYGZbs{}\PYGZsq{}e}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} tests/}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} test\PYGZus{}analyse.py    \PYGZsh{} Tests unitaires}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} data/}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} mesures.csv        \PYGZsh{} Donn\PYGZbs{}\PYGZsq{}ees brutes}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} notebooks/}
+\PYG{c+c1}{\PYGZsh{} |   |\PYGZhy{}\PYGZhy{} exploration.ipynb  \PYGZsh{} Carnets Jupyter}
+\PYG{c+c1}{\PYGZsh{} |\PYGZhy{}\PYGZhy{} resultats/}
+\PYG{c+c1}{\PYGZsh{}     |\PYGZhy{}\PYGZhy{} figures/            \PYGZsh{} Graphiques g\PYGZbs{}\PYGZsq{}en\PYGZbs{}\PYGZsq{}er\PYGZbs{}\PYGZsq{}es}
+\end{MintedVerbatim}

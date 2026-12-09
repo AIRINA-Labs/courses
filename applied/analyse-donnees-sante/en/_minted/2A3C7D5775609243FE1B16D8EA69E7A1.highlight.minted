@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{tn}\PYG{p}{,} \PYG{n}{fp}\PYG{p}{,} \PYG{n}{fn}\PYG{p}{,} \PYG{n}{tp} \PYG{o}{=} \PYG{n}{cm}\PYG{o}{.}\PYG{n}{ravel}\PYG{p}{()}
+\PYG{n}{sensitivity} \PYG{o}{=} \PYG{n}{tp} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tp} \PYG{o}{+} \PYG{n}{fn}\PYG{p}{)}    \PYG{c+c1}{\PYGZsh{} true positive rate (recall)}
+\PYG{n}{specificity} \PYG{o}{=} \PYG{n}{tn} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tn} \PYG{o}{+} \PYG{n}{fp}\PYG{p}{)}    \PYG{c+c1}{\PYGZsh{} true negative rate}
+\PYG{n}{ppv} \PYG{o}{=} \PYG{n}{tp} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tp} \PYG{o}{+} \PYG{n}{fp}\PYG{p}{)}            \PYG{c+c1}{\PYGZsh{} positive predictive value (precision)}
+\PYG{n}{npv} \PYG{o}{=} \PYG{n}{tn} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tn} \PYG{o}{+} \PYG{n}{fn}\PYG{p}{)}            \PYG{c+c1}{\PYGZsh{} negative predictive value}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Sensitivity (recall): }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sensitivity}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  \PYGZhy{}\PYGZgt{} Of those WITH diabetes, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{sensitivity}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ were correctly identified\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Specificity:          }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{specificity}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  \PYGZhy{}\PYGZgt{} Of those WITHOUT diabetes, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{specificity}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ were correctly identified\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}PPV (precision):      }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ppv}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  \PYGZhy{}\PYGZgt{} Of those PREDICTED positive, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ppv}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ actually have diabetes\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}NPV:                  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{npv}\PYG{l+s+si}{:}\PYG{l+s+s2}{.3f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  \PYGZhy{}\PYGZgt{} Of those PREDICTED negative, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{npv}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1\PYGZpc{}}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ are truly disease\PYGZhy{}free\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

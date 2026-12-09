@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Taux de survie global : 0.384
+
+Survie par classe :
+pclass
+1    0.630
+2    0.473
+3    0.242
+Name: survived, dtype: float64
+
+Survie par sexe :
+sex
+female    0.742
+male      0.189
+Name: survived, dtype: float64
+\end{MintedVerbatim}

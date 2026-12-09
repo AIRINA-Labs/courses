@@ -1,0 +1,126 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Introduction et Motivations}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Qu'est-ce qu'un point fixe~?}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Contexte historique}{5}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Les origines~: Picard et Banach}{5}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Le th\'eor\`eme de Brouwer}{6}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Extensions en dimension infinie}{6}{subsection.1.2.3}%
+\contentsline {subsection}{\numberline {1.2.4}Approche par l'ordre}{6}{subsection.1.2.4}%
+\contentsline {section}{\numberline {1.3}Exemples \'el\'ementaires}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Formulation comme \'equation fonctionnelle}{7}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}\'Equations int\'egrales}{7}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}\'Equations diff\'erentielles}{7}{subsection.1.4.2}%
+\contentsline {subsection}{\numberline {1.4.3}\'Equations aux d\'eriv\'ees partielles}{7}{subsection.1.4.3}%
+\contentsline {subsection}{\numberline {1.4.4}\'Equilibres de Nash}{7}{subsection.1.4.4}%
+\contentsline {section}{\numberline {1.5}Trois familles de th\'eor\`emes}{7}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Rappels et pr\'eliminaires}{8}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Espaces m\'etriques}{8}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Espaces de Banach}{8}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}Convexit\'e}{9}{subsection.1.6.3}%
+\contentsline {section}{\numberline {1.7}It\'eration de Picard}{9}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Le th\'eor\`eme du point fixe en dimension 1}{9}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Degr\'e topologique~: aper\c {c}u}{9}{section.1.9}%
+\contentsline {section}{\numberline {1.10}Plan du cours}{10}{section.1.10}%
+\contentsline {section}{\numberline {1.11}Exercices}{10}{section.1.11}%
+\contentsline {chapter}{\numberline {2}Principe de Contraction de Banach et G\'en\'eralisations}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Le th\'eor\`eme fondamental}{13}{section.2.1}%
+\contentsline {section}{\numberline {2.2}N\'ecessit\'e des hypoth\`eses}{14}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Vitesse de convergence}{15}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Applications classiques}{15}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Th\'eor\`eme de Picard--Lindel\"of}{15}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}\'Equations int\'egrales de Fredholm}{16}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Th\'eor\`eme d'inversion locale}{16}{subsection.2.4.3}%
+\contentsline {section}{\numberline {2.5}G\'en\'eralisations directes}{16}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Contractions sur un ferm\'e}{16}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}It\'er\'ee contractante}{16}{subsection.2.5.2}%
+\contentsline {subsection}{\numberline {2.5.3}Principe de Banach avec param\`etre}{17}{subsection.2.5.3}%
+\contentsline {section}{\numberline {2.6}Th\'eor\`eme de Banach--Caccioppoli g\'en\'eralis\'e}{17}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Applications non expansives}{17}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Contractions g\'en\'eralis\'ees de Boyd--Wong}{18}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Contractions de Meir--Keeler}{18}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Th\'eor\`eme de point fixe de Matkowski}{19}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Exercices}{19}{section.2.11}%
+\contentsline {chapter}{\numberline {3}Extensions M\'etriques}{21}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Introduction}{21}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Th\'eor\`eme d'Edelstein}{21}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Contractions de Kannan}{22}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Contractions de Chatterjea}{23}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Contraction de \'Ciri\'c}{23}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Th\'eor\`eme de Caristi}{24}{section.3.6}%
+\contentsline {section}{\numberline {3.7}\'Equivalence de Caristi et du principe variationnel d'Ekeland}{25}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Contractions de Zamfirescu}{25}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Caract\'erisation de Subrahmanyam}{26}{section.3.9}%
+\contentsline {section}{\numberline {3.10}Exercices}{26}{section.3.10}%
+\contentsline {chapter}{\numberline {4}Espaces M\'etriques G\'en\'eralis\'es}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Introduction}{27}{section.4.1}%
+\contentsline {section}{\numberline {4.2}$b$-Espaces m\'etriques}{27}{section.4.2}%
+\contentsline {subsection}{\numberline {4.2.1}Principe de contraction dans les $b$-espaces m\'etriques}{28}{subsection.4.2.1}%
+\contentsline {section}{\numberline {4.3}Espaces m\'etriques partiels}{29}{section.4.3}%
+\contentsline {section}{\numberline {4.4}$G$-Espaces m\'etriques}{29}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Espaces m\'etriques rectangulaires}{30}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Espaces m\'etriques modul\'es}{31}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Comparaison des g\'en\'eralisations}{31}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Exercices}{31}{section.4.8}%
+\contentsline {chapter}{\numberline {5}Th\'eor\`eme de Brouwer}{33}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Introduction et \'enonc\'e}{33}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Le lemme de non-r\'etraction}{34}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Preuve par le lemme de Sperner}{34}{section.5.3}%
+\contentsline {subsection}{\numberline {5.3.1}Le lemme de Sperner}{34}{subsection.5.3.1}%
+\contentsline {subsection}{\numberline {5.3.2}Preuve du th\'eor\`eme de Brouwer via Sperner}{35}{subsection.5.3.2}%
+\contentsline {section}{\numberline {5.4}Preuve analytique}{35}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Cons\'equences du th\'eor\`eme de Brouwer}{35}{section.5.5}%
+\contentsline {subsection}{\numberline {5.5.1}Th\'eor\`eme du point fixe pour les simplexes}{35}{subsection.5.5.1}%
+\contentsline {subsection}{\numberline {5.5.2}Th\'eor\`eme de Borsuk--Ulam (dimension 1)}{35}{subsection.5.5.2}%
+\contentsline {subsection}{\numberline {5.5.3}Th\'eor\`eme du sandwich au jambon}{36}{subsection.5.5.3}%
+\contentsline {section}{\numberline {5.6}Contre-exemples~: n\'ecessit\'e des hypoth\`eses}{36}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Le degr\'e topologique de Brouwer}{36}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Th\'eor\`eme du point fixe de Lefschetz}{37}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercices}{37}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Th\'eor\`eme de Schauder et Variantes}{39}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation}{39}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Op\'erateurs compacts}{39}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Th\'eor\`eme de Schauder}{40}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Version de Schauder--Tychonoff}{41}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Th\'eor\`eme de Leray--Schauder}{41}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Mesure de non-compacit\'e et th\'eor\`eme de Darbo}{41}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Th\'eor\`eme de Sadovskii}{42}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Th\'eor\`eme de Krasnoselskii}{42}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Applications}{43}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercices}{43}{section.6.10}%
+\contentsline {chapter}{\numberline {7}Th\'eor\`eme de Kakutani et Correspondances}{45}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Correspondances et semi-continuit\'e}{45}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Th\'eor\`eme de Kakutani}{46}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Extension de Glicksberg--Fan}{47}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Application~: \'equilibre de Nash}{47}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Th\'eor\`emes minimax}{48}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Exercices}{48}{section.7.6}%
+\contentsline {chapter}{\numberline {8}Points Fixes dans les Ensembles Ordonn\'es}{49}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Rappels sur les ensembles ordonn\'es}{49}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Th\'eor\`eme de Knaster--Tarski}{50}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Th\'eor\`eme de Bourbaki--Witt}{50}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Application \`a l'analyse formelle de concepts}{51}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Points fixes et op\'erateurs de fermeture}{51}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Exercices}{52}{section.8.6}%
+\contentsline {chapter}{\numberline {9}Applications}{53}{chapter.9}%
+\contentsline {section}{\numberline {9.1}\'Equations diff\'erentielles ordinaires~: Picard-Lindel\"of}{53}{section.9.1}%
+\contentsline {section}{\numberline {9.2}\'Equations int\'egrales de Fredholm}{54}{section.9.2}%
+\contentsline {section}{\numberline {9.3}\'Equations int\'egrales de Volterra}{55}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Th\'eor\`eme des fonctions implicites}{55}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Compl\'ements~: m\'ethode de Newton et points fixes}{56}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Exercices}{56}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Th\'eor\`eme de Markov-Kakutani}{57}{chapter.10}%
+\contentsline {section}{\numberline {10.1}\'Enonc\'e et preuve du th\'eor\`eme}{57}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Groupes moyennables}{58}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Exemples de groupes non moyennables}{59}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Variantes et g\'en\'eralisations}{59}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Exercices}{59}{section.10.5}%
+\contentsline {chapter}{\numberline {11}Points Fixes Al\'eatoires}{61}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Op\'erateurs al\'eatoires}{61}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Th\'eor\`eme de s\'election mesurable}{62}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Th\'eor\`eme de point fixe al\'eatoire de Banach}{62}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Point fixe al\'eatoire de Schauder}{62}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Applications en analyse stochastique}{63}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Th\'eor\`eme d'Itoh}{63}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Exercices}{64}{section.11.7}%
+\contentsline {chapter}{Index}{65}{section*.14}%

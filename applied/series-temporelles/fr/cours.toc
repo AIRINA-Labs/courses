@@ -1,0 +1,120 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{vii}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Introduction aux S\'eries Temporelles}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Exemple motivant}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}D\'efinitions fondamentales}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Composantes d'une s\'erie temporelle}{1}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Op\'erateur retard et diff\'erence}{2}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Exemples de s\'eries temporelles}{2}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Visualisation}{2}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Impl\'ementation}{3}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exercices}{4}{section.1.8}%
+\contentsline {chapter}{\numberline {2}Stationnarit\'e et Autocovariance}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Exemple motivant}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Stationnarit\'e stricte et faible}{5}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Fonction d'autocovariance}{6}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Estimation de l'autocovariance}{6}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Autocorr\'elation partielle}{7}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Tests de stationnarit\'e}{7}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Impl\'ementation}{7}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Exercices}{8}{section.2.8}%
+\contentsline {chapter}{\numberline {3}Mod\`eles AR, MA, ARMA}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Exemple motivant}{9}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Processus autor\'egressifs AR$(p)$}{9}{section.3.2}%
+\contentsline {section}{\numberline {3.3}\'Equations de Yule--Walker}{10}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Processus moyenne mobile MA$(q)$}{10}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Processus ARMA$(p,q)$}{11}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Signatures ACF/PACF}{11}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Impl\'ementation}{11}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercices}{12}{section.3.8}%
+\contentsline {chapter}{\numberline {4}Identification, Estimation et Diagnostic}{13}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Exemple motivant}{13}{section.4.1}%
+\contentsline {section}{\numberline {4.2}La m\'ethodologie de Box--Jenkins}{13}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Identification}{14}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Examen de l'ACF et de la PACF}{14}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Crit\`eres d'information}{14}{subsection.4.3.2}%
+\contentsline {section}{\numberline {4.4}Estimation}{14}{section.4.4}%
+\contentsline {subsection}{\numberline {4.4.1}Maximum de vraisemblance}{14}{subsection.4.4.1}%
+\contentsline {subsection}{\numberline {4.4.2}Moindres carr\'es conditionnels}{15}{subsection.4.4.2}%
+\contentsline {section}{\numberline {4.5}Diagnostic}{15}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Analyse des r\'esidus}{15}{subsection.4.5.1}%
+\contentsline {section}{\numberline {4.6}Impl\'ementation}{15}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Exercices}{16}{section.4.7}%
+\contentsline {chapter}{\numberline {5}Mod\`eles ARIMA et Diff\'erenciation}{19}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Exemple motivant}{19}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Processus int\'egr\'es}{19}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Mod\`ele ARIMA$(p,d,q)$}{19}{section.5.3}%
+\contentsline {section}{\numberline {5.4}SARIMA : saisonnalit\'e}{20}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Strat\'egie de diff\'erenciation}{20}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Exemple num\'erique : AirPassengers}{21}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Impl\'ementation}{21}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Exercices}{22}{section.5.8}%
+\contentsline {chapter}{\numberline {6}Mod\`eles GARCH et Volatilit\'e Conditionnelle}{23}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Exemple motivant}{23}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Faits stylis\'es des rendements financiers}{23}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Mod\`ele ARCH}{24}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Mod\`ele GARCH}{24}{section.6.4}%
+\contentsline {section}{\numberline {6.5}IGARCH}{24}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Extensions}{25}{section.6.6}%
+\contentsline {subsection}{\numberline {6.6.1}EGARCH}{25}{subsection.6.6.1}%
+\contentsline {subsection}{\numberline {6.6.2}GJR-GARCH}{25}{subsection.6.6.2}%
+\contentsline {section}{\numberline {6.7}Estimation}{25}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Tests d'effet ARCH}{25}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Impl\'ementation}{25}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercices}{26}{section.6.10}%
+\contentsline {chapter}{\numberline {7}Analyse Spectrale}{27}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Exemple motivant}{27}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Densit\'e spectrale}{27}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Spectres de processus classiques}{28}{section.7.3}%
+\contentsline {section}{\numberline {7.4}P\'eriodogramme}{28}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Estimation spectrale}{29}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}Fen\^etre spectrale (lissage)}{29}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}M\'ethode param\'etrique}{29}{subsection.7.5.2}%
+\contentsline {section}{\numberline {7.6}Impl\'ementation}{29}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Exercices}{30}{section.7.7}%
+\contentsline {chapter}{\numberline {8}Mod\`eles \`a Espace d'\'Etats et Filtre de Kalman}{31}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Exemple motivant}{31}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Mod\`ele lin\'eaire gaussien \`a espace d'\'etats}{31}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Filtre de Kalman}{32}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Lisseur de Kalman}{32}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Vraisemblance par le filtre de Kalman}{32}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Impl\'ementation}{33}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercices}{34}{section.8.7}%
+\contentsline {chapter}{\numberline {9}S\'eries Temporelles Multivari\'ees --- VAR et Co\"int\'egration}{35}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Exemple motivant}{35}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Processus vectoriels stationnaires}{35}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Mod\`ele VAR$(p)$}{36}{section.9.3}%
+\contentsline {subsection}{\numberline {9.3.1}Estimation}{36}{subsection.9.3.1}%
+\contentsline {section}{\numberline {9.4}Causalit\'e de Granger}{36}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Fonctions de r\'eponse impulsionnelle}{36}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Co\"int\'egration}{36}{section.9.6}%
+\contentsline {subsection}{\numberline {9.6.1}Test de Johansen}{37}{subsection.9.6.1}%
+\contentsline {section}{\numberline {9.7}Impl\'ementation}{37}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Exercices}{38}{section.9.8}%
+\contentsline {chapter}{\numberline {10}Pr\'evision et Intervalles de Confiance}{39}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Exemple motivant}{39}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Pr\'evision optimale}{39}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Pr\'evision ARMA}{40}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Intervalles de pr\'evision}{40}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Pr\'evision ARIMA}{40}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Crit\`eres d'\'evaluation}{41}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Test de Diebold--Mariano}{41}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Impl\'ementation}{41}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Exercices}{42}{section.10.9}%
+\contentsline {chapter}{\numberline {11}Applications : Finance, \'Economie, M\'et\'eorologie}{45}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Exemple motivant}{45}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Finance : Mod\'elisation de la volatilit\'e}{45}{section.11.2}%
+\contentsline {subsection}{\numberline {11.2.1}Valeur \`a risque (VaR)}{45}{subsection.11.2.1}%
+\contentsline {subsection}{\numberline {11.2.2}Application}{46}{subsection.11.2.2}%
+\contentsline {section}{\numberline {11.3}\'Economie : Pr\'evision macro\'economique}{46}{section.11.3}%
+\contentsline {subsection}{\numberline {11.3.1}PIB et indicateurs avanc\'es}{46}{subsection.11.3.1}%
+\contentsline {section}{\numberline {11.4}M\'et\'eorologie : Temp\'eratures et saisonnalit\'e}{47}{section.11.4}%
+\contentsline {section}{\numberline {11.5}R\'esum\'e m\'ethodologique}{48}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Exercices}{48}{section.11.6}%
+\contentsline {chapter}{Formulaire}{51}{appendix*.3}%
+\contentsline {section}{\numberline {.1}Processus ARMA}{51}{section.Alph0.1}%
+\contentsline {section}{\numberline {.2}Autocovariance et autocorr\'elation}{51}{section.Alph0.2}%
+\contentsline {section}{\numberline {.3}Crit\`eres d'information}{51}{section.Alph0.3}%
+\contentsline {section}{\numberline {.4}GARCH}{51}{section.Alph0.4}%
+\contentsline {section}{\numberline {.5}Filtre de Kalman}{52}{section.Alph0.5}%
+\contentsline {section}{\numberline {.6}VAR}{52}{section.Alph0.6}%

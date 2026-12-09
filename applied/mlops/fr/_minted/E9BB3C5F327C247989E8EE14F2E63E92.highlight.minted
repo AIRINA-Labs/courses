@@ -1,0 +1,13 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} 1. Activer l\PYGZsq{}integration Zenodo\PYGZhy{}GitHub}
+\PYG{c+c1}{\PYGZsh{}    \PYGZhy{}\PYGZgt{} https://zenodo.org/account/settings/github/}
+
+\PYG{c+c1}{\PYGZsh{} 2. Creer une release GitHub}
+git\PYG{+w}{ }tag\PYG{+w}{ }\PYGZhy{}a\PYG{+w}{ }v1.0.0\PYG{+w}{ }\PYGZhy{}m\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}Camera\PYGZhy{}ready version for NeurIPS 2025\PYGZdq{}}
+git\PYG{+w}{ }push\PYG{+w}{ }origin\PYG{+w}{ }v1.0.0
+
+\PYG{c+c1}{\PYGZsh{} 3. Zenodo cree automatiquement un DOI pour la release}
+
+\PYG{c+c1}{\PYGZsh{} 4. Ajouter le badge DOI dans le README}
+\PYG{c+c1}{\PYGZsh{} [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXX.svg)]}
+\end{MintedVerbatim}

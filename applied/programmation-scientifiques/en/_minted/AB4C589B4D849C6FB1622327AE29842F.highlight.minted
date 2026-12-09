@@ -1,0 +1,4 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Access the documentation}
+\PYG{n}{help}\PYG{p}{(}\PYG{n}{kinetic\PYGZus{}energy}\PYG{p}{)}
+\end{MintedVerbatim}

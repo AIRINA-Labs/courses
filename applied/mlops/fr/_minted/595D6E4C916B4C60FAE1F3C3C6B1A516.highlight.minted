@@ -1,0 +1,59 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{wandb}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{load\PYGZus{}wine}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{train\PYGZus{}test\PYGZus{}split}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.ensemble}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{GradientBoostingClassifier}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{,} \PYG{n}{f1\PYGZus{}score}
+
+\PYG{c+c1}{\PYGZsh{} Initialiser W\PYGZam{}B}
+\PYG{n}{wandb}\PYG{o}{.}\PYG{n}{init}\PYG{p}{(}
+    \PYG{n}{project}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}wine\PYGZhy{}classification\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}gradient\PYGZhy{}boosting\PYGZhy{}v1\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{config}\PYG{o}{=}\PYG{p}{\PYGZob{}}
+        \PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}estimators\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{150}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}learning\PYGZus{}rate\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mf}{0.1}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}max\PYGZus{}depth\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{5}\PYG{p}{,}
+        \PYG{l+s+s2}{\PYGZdq{}random\PYGZus{}state\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{42}\PYG{p}{,}
+    \PYG{p}{\PYGZcb{}}
+\PYG{p}{)}
+\PYG{n}{config} \PYG{o}{=} \PYG{n}{wandb}\PYG{o}{.}\PYG{n}{config}
+
+\PYG{c+c1}{\PYGZsh{} Charger les donn\PYGZbs{}\PYGZsq{}ees}
+\PYG{n}{X}\PYG{p}{,} \PYG{n}{y} \PYG{o}{=} \PYG{n}{load\PYGZus{}wine}\PYG{p}{(}\PYG{n}{return\PYGZus{}X\PYGZus{}y}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{X\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}test} \PYG{o}{=} \PYG{n}{train\PYGZus{}test\PYGZus{}split}\PYG{p}{(}
+    \PYG{n}{X}\PYG{p}{,} \PYG{n}{y}\PYG{p}{,} \PYG{n}{test\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{n}{config}\PYG{o}{.}\PYG{n}{random\PYGZus{}state}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Entra\PYGZbs{}\PYGZca{}iner le mod\PYGZbs{}`ele}
+\PYG{n}{model} \PYG{o}{=} \PYG{n}{GradientBoostingClassifier}\PYG{p}{(}
+    \PYG{n}{n\PYGZus{}estimators}\PYG{o}{=}\PYG{n}{config}\PYG{o}{.}\PYG{n}{n\PYGZus{}estimators}\PYG{p}{,}
+    \PYG{n}{learning\PYGZus{}rate}\PYG{o}{=}\PYG{n}{config}\PYG{o}{.}\PYG{n}{learning\PYGZus{}rate}\PYG{p}{,}
+    \PYG{n}{max\PYGZus{}depth}\PYG{o}{=}\PYG{n}{config}\PYG{o}{.}\PYG{n}{max\PYGZus{}depth}\PYG{p}{,}
+    \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{n}{config}\PYG{o}{.}\PYG{n}{random\PYGZus{}state}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Suivi \PYGZbs{}\PYGZsq{}epoque par \PYGZbs{}\PYGZsq{}epoque (staged\PYGZus{}predict)}
+\PYG{n}{model}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{i}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred\PYGZus{}staged} \PYG{o+ow}{in} \PYG{n+nb}{enumerate}\PYG{p}{(}
+    \PYG{n}{model}\PYG{o}{.}\PYG{n}{staged\PYGZus{}predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{)}
+\PYG{p}{):}
+    \PYG{n}{acc} \PYG{o}{=} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred\PYGZus{}staged}\PYG{p}{)}
+    \PYG{n}{wandb}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}epoch\PYGZdq{}}\PYG{p}{:} \PYG{n}{i}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{:} \PYG{n}{acc}\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} M\PYGZbs{}\PYGZsq{}etriques finales}
+\PYG{n}{y\PYGZus{}pred} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{)}
+\PYG{n}{final\PYGZus{}acc} \PYG{o}{=} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{)}
+\PYG{n}{final\PYGZus{}f1} \PYG{o}{=} \PYG{n}{f1\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{,} \PYG{n}{average}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}weighted\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{wandb}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}final\PYGZus{}accuracy\PYGZdq{}}\PYG{p}{:} \PYG{n}{final\PYGZus{}acc}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}final\PYGZus{}f1\PYGZdq{}}\PYG{p}{:} \PYG{n}{final\PYGZus{}f1}\PYG{p}{,}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Enregistrer le mod\PYGZbs{}`ele comme artefact}
+\PYG{n}{artifact} \PYG{o}{=} \PYG{n}{wandb}\PYG{o}{.}\PYG{n}{Artifact}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}wine\PYGZhy{}model\PYGZdq{}}\PYG{p}{,} \PYG{n+nb}{type}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}model\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{artifact}\PYG{o}{.}\PYG{n}{add\PYGZus{}file}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}models/model.pkl\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{wandb}\PYG{o}{.}\PYG{n}{log\PYGZus{}artifact}\PYG{p}{(}\PYG{n}{artifact}\PYG{p}{)}
+
+\PYG{n}{wandb}\PYG{o}{.}\PYG{n}{finish}\PYG{p}{()}
+\end{MintedVerbatim}

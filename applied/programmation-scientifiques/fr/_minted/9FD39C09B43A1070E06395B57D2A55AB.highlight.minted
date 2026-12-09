@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{energie\PYGZus{}cinetique}\PYG{p}{(}\PYG{n}{masse}\PYG{p}{,} \PYG{n}{vitesse}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{l+s+sd}{    Calcule l\PYGZsq{}\PYGZbs{}\PYGZsq{}energie cin\PYGZbs{}\PYGZsq{}etique d\PYGZsq{}un objet.}
+
+\PYG{l+s+sd}{    Parameters}
+\PYG{l+s+sd}{    \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{l+s+sd}{    masse : float}
+\PYG{l+s+sd}{        Masse de l\PYGZsq{}objet en kilogrammes (kg).}
+\PYG{l+s+sd}{    vitesse : float}
+\PYG{l+s+sd}{        Vitesse de l\PYGZsq{}objet en m\PYGZbs{}`etres par seconde (m/s).}
+
+\PYG{l+s+sd}{    Returns}
+\PYG{l+s+sd}{    \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{l+s+sd}{    float}
+\PYG{l+s+sd}{        \PYGZbs{}\PYGZsq{}Energie cin\PYGZbs{}\PYGZsq{}etique en joules (J).}
+
+\PYG{l+s+sd}{    Examples}
+\PYG{l+s+sd}{    \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{l+s+sd}{    \PYGZgt{}\PYGZgt{}\PYGZgt{} energie\PYGZus{}cinetique(2.0, 3.0)}
+\PYG{l+s+sd}{    9.0}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{masse} \PYG{o}{*} \PYG{n}{vitesse}\PYG{o}{**}\PYG{l+m+mi}{2}
+\end{MintedVerbatim}

@@ -1,0 +1,129 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Bayesian Paradigm}{7}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Introduction and motivation}{7}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Axiomatic foundations}{8}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Subjective probability}{8}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Savage's axioms}{8}{subsection.1.2.2}%
+\contentsline {section}{\numberline {1.3}Bayes' theorem}{8}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Choice of the prior distribution}{9}{section.1.4}%
+\contentsline {subsection}{\numberline {1.4.1}Types of priors}{9}{subsection.1.4.1}%
+\contentsline {subsection}{\numberline {1.4.2}Reference prior}{9}{subsection.1.4.2}%
+\contentsline {section}{\numberline {1.5}Fundamental examples}{10}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Asymptotic properties}{10}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Likelihood principle}{11}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Python implementation}{11}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercises}{12}{section.1.9}%
+\contentsline {chapter}{\numberline {2}Prior and Posterior --- Conjugate Families}{15}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Exponential family}{15}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Table of conjugate families}{16}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Detailed examples}{17}{section.2.3}%
+\contentsline {subsection}{\numberline {2.3.1}Bernoulli--Beta}{17}{subsection.2.3.1}%
+\contentsline {subsection}{\numberline {2.3.2}Poisson--Gamma}{17}{subsection.2.3.2}%
+\contentsline {subsection}{\numberline {2.3.3}Normal--Normal (known variance)}{17}{subsection.2.3.3}%
+\contentsline {subsection}{\numberline {2.3.4}Normal--Inverse-Gamma (known mean)}{18}{subsection.2.3.4}%
+\contentsline {subsection}{\numberline {2.3.5}Normal--Normal-Inverse-Gamma (general case)}{18}{subsection.2.3.5}%
+\contentsline {subsection}{\numberline {2.3.6}Multinomial--Dirichlet}{18}{subsection.2.3.6}%
+\contentsline {section}{\numberline {2.4}Non-conjugate priors}{18}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Hyperpriors and hierarchical priors}{19}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Prior sensitivity}{19}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Python implementation}{19}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Exercises}{20}{section.2.8}%
+\contentsline {chapter}{\numberline {3}Bayesian Estimation and Loss Functions}{23}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Bayesian decision theory}{23}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Classical loss functions}{24}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Quadratic loss}{24}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Absolute value loss}{25}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Maximum a posteriori (MAP)}{25}{subsection.3.2.3}%
+\contentsline {section}{\numberline {3.3}Credible intervals}{25}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Bayesian vs.\ frequentist comparison}{26}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Point estimation: examples}{26}{section.3.5}%
+\contentsline {section}{\numberline {3.6}LINEX loss and asymmetric estimation}{27}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Bayesian shrinkage}{27}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Python implementation}{27}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Exercises}{29}{section.3.9}%
+\contentsline {chapter}{\numberline {4}Bayesian Hypothesis Testing}{31}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Bayesian formulation of testing}{31}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Interpreting the Bayes factor}{32}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Testing a point hypothesis}{32}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Bayesian decision rule}{33}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Computing the Bayes factor}{33}{section.4.5}%
+\contentsline {subsection}{\numberline {4.5.1}Conjugate case}{33}{subsection.4.5.1}%
+\contentsline {subsection}{\numberline {4.5.2}Savage--Dickey method}{33}{subsection.4.5.2}%
+\contentsline {subsection}{\numberline {4.5.3}Numerical approximations}{33}{subsection.4.5.3}%
+\contentsline {section}{\numberline {4.6}Bayesian information criteria}{34}{section.4.6}%
+\contentsline {section}{\numberline {4.7}ROPE and practical equivalence}{34}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Comparison with $p$-values}{34}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Python implementation}{35}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Exercises}{37}{section.4.10}%
+\contentsline {chapter}{\numberline {5}Bayesian Prediction}{39}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Prior predictive distribution}{39}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Posterior predictive distribution}{40}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Posterior predictive checking}{41}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Prediction intervals}{41}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Bayesian vs.\ plug-in prediction}{41}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Python implementation}{42}{section.5.6}%
+\contentsline {section}{\numberline {5.7}Exercises}{44}{section.5.7}%
+\contentsline {chapter}{\numberline {6}Hierarchical Models}{45}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Motivation and structure}{45}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Normal hierarchical model}{46}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Foundational example: eight schools}{46}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Inference in hierarchical models}{46}{section.6.4}%
+\contentsline {subsection}{\numberline {6.4.1}Full conditionals}{46}{subsection.6.4.1}%
+\contentsline {subsection}{\numberline {6.4.2}Estimating between-group variance}{46}{subsection.6.4.2}%
+\contentsline {section}{\numberline {6.5}Hierarchical model for binomial data}{47}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Parameterization and MCMC convergence}{47}{section.6.6}%
+\contentsline {section}{\numberline {6.7}General multilevel models}{47}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Python implementation}{47}{section.6.8}%
+\contentsline {section}{\numberline {6.9}Exercises}{49}{section.6.9}%
+\contentsline {chapter}{\numberline {7}MCMC --- Metropolis-Hastings}{51}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Markov chain background}{51}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Metropolis--Hastings algorithm}{52}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Special cases}{52}{section.7.3}%
+\contentsline {subsection}{\numberline {7.3.1}Metropolis algorithm (symmetric)}{52}{subsection.7.3.1}%
+\contentsline {subsection}{\numberline {7.3.2}Independence sampler}{53}{subsection.7.3.2}%
+\contentsline {section}{\numberline {7.4}Calibration and adaptation}{53}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Convergence diagnostics}{53}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Python implementation}{54}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Exercises}{56}{section.7.7}%
+\contentsline {chapter}{\numberline {8}Gibbs Sampler}{59}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Full conditional distributions}{59}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Gibbs sampling algorithm}{60}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Fundamental examples}{60}{section.8.3}%
+\contentsline {subsection}{\numberline {8.3.1}Bivariate normal model}{60}{subsection.8.3.1}%
+\contentsline {subsection}{\numberline {8.3.2}Normal model with unknown mean and variance}{61}{subsection.8.3.2}%
+\contentsline {subsection}{\numberline {8.3.3}Mixture model}{61}{subsection.8.3.3}%
+\contentsline {section}{\numberline {8.4}Gibbs variants}{61}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Data augmentation}{62}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Python implementation}{62}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Exercises}{65}{section.8.7}%
+\contentsline {chapter}{\numberline {9}Variational Inference}{67}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Motivation and problem setup}{67}{section.9.1}%
+\contentsline {section}{\numberline {9.2}KL divergence and the ELBO}{68}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Mean-field approximation}{68}{section.9.3}%
+\contentsline {section}{\numberline {9.4}CAVI --- Coordinate Ascent Variational Inference}{69}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Stochastic Variational Inference (SVI)}{69}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Reparameterization trick}{70}{section.9.6}%
+\contentsline {section}{\numberline {9.7}Comparison with MCMC}{70}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Extensions: normalizing flows}{70}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Key formulas}{70}{section.9.9}%
+\contentsline {section}{\numberline {9.10}Exercises}{71}{section.9.10}%
+\contentsline {chapter}{\numberline {10}Bayesian Nonparametrics}{73}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Motivation}{73}{section.10.1}%
+\contentsline {section}{\numberline {10.2}The Dirichlet process}{73}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Stick-breaking construction}{74}{section.10.3}%
+\contentsline {section}{\numberline {10.4}The Chinese restaurant process}{74}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Dirichlet process Gaussian mixture model (DP-GMM)}{75}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Gaussian processes as function-space priors}{76}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Other nonparametric processes}{76}{section.10.7}%
+\contentsline {section}{\numberline {10.8}Key formulas}{76}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Exercises}{77}{section.10.9}%
+\contentsline {chapter}{\numberline {11}Applications}{79}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Bayesian clinical trials}{79}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Bayesian A/B testing}{80}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Bayesian optimization}{80}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Bayesian neural networks}{81}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Applications in astronomy}{81}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Applications in ecology}{82}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Key formulas}{82}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Exercises}{82}{section.11.8}%

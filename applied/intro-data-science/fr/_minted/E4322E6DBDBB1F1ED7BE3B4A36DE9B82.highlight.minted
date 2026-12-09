@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+        date  annee  mois jour\PYGZus{}semaine
+0 1949\PYGZhy{}01\PYGZhy{}01   1949     1     Saturday
+1 1949\PYGZhy{}02\PYGZhy{}01   1949     2     Tuesday
+2 1949\PYGZhy{}03\PYGZhy{}01   1949     3     Tuesday
+3 1949\PYGZhy{}04\PYGZhy{}01   1949     4     Friday
+4 1949\PYGZhy{}05\PYGZhy{}01   1949     5     Sunday
+\end{MintedVerbatim}

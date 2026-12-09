@@ -1,0 +1,1212 @@
+\indexentry{analyse fonctionnelle|hyperpage}{11}
+\indexentry{espace vectoriel normé|hyperpage}{11}
+\indexentry{espace de Banach|hyperpage}{11}
+\indexentry{Banach, Stefan|hyperpage}{11}
+\indexentry{Théorie des opérations linéaires|hyperpage}{11}
+\indexentry{Hahn, Hans|hyperpage}{11}
+\indexentry{Schauder, Juliusz|hyperpage}{11}
+\indexentry{école de Lwów|hyperpage}{11}
+\indexentry{norme|hyperpage}{12}
+\indexentry{norme!séparation|hyperpage}{12}
+\indexentry{norme!homogénéité|hyperpage}{12}
+\indexentry{inégalité triangulaire|hyperpage}{12}
+\indexentry{distance|hyperpage}{12}
+\indexentry{espace métrique|hyperpage}{12}
+\indexentry{boule ouverte|hyperpage}{12}
+\indexentry{boule fermée|hyperpage}{12}
+\indexentry{sphère unité|hyperpage}{12}
+\indexentry{boule unité fermée|hyperpage}{12}
+\indexentry{semi-norme|hyperpage}{12}
+\indexentry{espace!Rn@$\R^n$|hyperpage}{12}
+\indexentry{norme!$\ell^p$ sur $\K^n$|hyperpage}{12}
+\indexentry{norme!$\ell^1$|hyperpage}{13}
+\indexentry{norme!euclidienne|hyperpage}{13}
+\indexentry{norme!sup|hyperpage}{13}
+\indexentry{espace!$\ell^p$|hyperpage}{13}
+\indexentry{ell-p@$\ell^p$|hyperpage}{13}
+\indexentry{espace!$c_0$|hyperpage}{13}
+\indexentry{espace!$C(K)$|hyperpage}{14}
+\indexentry{C(K)@$C(K)$|hyperpage}{14}
+\indexentry{compact|hyperpage}{14}
+\indexentry{norme!uniforme|hyperpage}{14}
+\indexentry{espace!$L^p$|hyperpage}{14}
+\indexentry{Lp@$L^p$|hyperpage}{14}
+\indexentry{espace mesuré|hyperpage}{14}
+\indexentry{inégalité de Hölder!discrète|hyperpage}{14}
+\indexentry{exposants conjugués|hyperpage}{14}
+\indexentry{inégalité de Young|hyperpage}{14}
+\indexentry{inégalité de Minkowski!discrète|hyperpage}{14}
+\indexentry{convergence!dans un e.v.n.|hyperpage}{15}
+\indexentry{suite de Cauchy|hyperpage}{15}
+\indexentry{série!dans un e.v.n.|hyperpage}{15}
+\indexentry{série!convergente|hyperpage}{15}
+\indexentry{série!absolument convergente|hyperpage}{16}
+\indexentry{continuité!des opérations vectorielles|hyperpage}{16}
+\indexentry{espace vectoriel topologique|hyperpage}{16}
+\indexentry{inégalité triangulaire inversée|hyperpage}{16}
+\indexentry{normes équivalentes|hyperpage}{16}
+\indexentry{normes équivalentes!sur $\K^n$|hyperpage}{16}
+\indexentry{partie bornée|hyperpage}{17}
+\indexentry{partie dense|hyperpage}{17}
+\indexentry{sous-espace!dense|hyperpage}{17}
+\indexentry{borné|hyperpage}{17}
+\indexentry{séparable|hyperpage}{17}
+\indexentry{espace!$\ell^p$!séparabilité|hyperpage}{17}
+\indexentry{espace de Banach|hyperpage}{17}
+\indexentry{Banach, Stefan|hyperpage}{17}
+\indexentry{complet|hyperpage}{17}
+\indexentry{espace!$\ell^p$!complétude|hyperpage}{17}
+\indexentry{complétude!de $\ell^p$|hyperpage}{17}
+\indexentry{espace!$C(K)$!complétude|hyperpage}{18}
+\indexentry{complétude!de $C(K)$|hyperpage}{18}
+\indexentry{convergence uniforme!et continuité|hyperpage}{18}
+\indexentry{espace!$c_0$!complétude|hyperpage}{19}
+\indexentry{espace!$c$|hyperpage}{19}
+\indexentry{sous-espace!fermé!et complétude|hyperpage}{19}
+\indexentry{espace!$C^k$|hyperpage}{19}
+\indexentry{C-k@$C^k([a,b])$|hyperpage}{19}
+\indexentry{dérivation!des limites uniformes|hyperpage}{19}
+\indexentry{décroissance rapide|hyperpage}{19}
+\indexentry{espace!$s$|hyperpage}{19}
+\indexentry{espace de Fréchet|hyperpage}{19}
+\indexentry{normes équivalentes!en dimension finie|hyperpage}{20}
+\indexentry{dimension finie!équivalence des normes|hyperpage}{20}
+\indexentry{compact!en dimension finie|hyperpage}{20}
+\indexentry{Heine-Borel, théorème de|hyperpage}{20}
+\indexentry{dimension finie!complétude|hyperpage}{20}
+\indexentry{normes équivalentes!et complétude|hyperpage}{20}
+\indexentry{boule unité fermée!compacité|hyperpage}{21}
+\indexentry{dimension finie!compacité de la boule|hyperpage}{21}
+\indexentry{compacité séquentielle|hyperpage}{21}
+\indexentry{Riesz, lemme de|hyperpage}{21}
+\indexentry{lemme de Riesz (géométrie)|hyperpage}{21}
+\indexentry{sous-espace!propre fermé|hyperpage}{22}
+\indexentry{dimension finie!sous-espace fermé|hyperpage}{22}
+\indexentry{sous-espace!non fermé|hyperpage}{22}
+\indexentry{compacité!dans $\K^n$|hyperpage}{22}
+\indexentry{Heine-Borel, théorème de|hyperpage}{22}
+\indexentry{application linéaire continue|hyperpage}{22}
+\indexentry{opérateur!borné|hyperpage}{22}
+\indexentry{lipschitzien|hyperpage}{23}
+\indexentry{norme!d'opérateur|hyperpage}{23}
+\indexentry{opérateur!norme|hyperpage}{23}
+\indexentry{L(E,F)@$\mathcal{L}(E,F)$|hyperpage}{23}
+\indexentry{dual!topologique|hyperpage}{23}
+\indexentry{E'@$E'$|hyperpage}{23}
+\indexentry{L(E,F)@$\mathcal{L}(E,F)$!complétude|hyperpage}{23}
+\indexentry{complétude!de $\mathcal{L}(E,F)$|hyperpage}{23}
+\indexentry{dual!topologique!complétude|hyperpage}{24}
+\indexentry{opérateur!composition|hyperpage}{24}
+\indexentry{algèbre de Banach|hyperpage}{24}
+\indexentry{algèbre de Banach|hyperpage}{24}
+\indexentry{dual!de $\ell^p$|hyperpage}{24}
+\indexentry{forme linéaire|hyperpage}{24}
+\indexentry{décalage à droite|hyperpage}{25}
+\indexentry{décalage à gauche|hyperpage}{25}
+\indexentry{opérateur!de décalage|hyperpage}{25}
+\indexentry{série de Neumann|hyperpage}{25}
+\indexentry{Neumann, série de|hyperpage}{25}
+\indexentry{isomorphisme!stabilité|hyperpage}{25}
+\indexentry{groupe des inversibles|hyperpage}{25}
+\indexentry{suite de Cauchy!extraction de sous-suite|hyperpage}{26}
+\indexentry{suite de Cauchy!et sous-suite convergente|hyperpage}{26}
+\indexentry{complétude!caractérisation par les séries|hyperpage}{26}
+\indexentry{série!absolument convergente!et complétude|hyperpage}{26}
+\indexentry{espace!$\ell^p$!complétude (preuve alternative)|hyperpage}{27}
+\indexentry{espace quotient|hyperpage}{27}
+\indexentry{norme!quotient|hyperpage}{27}
+\indexentry{complétion|hyperpage}{28}
+\indexentry{isométrie|hyperpage}{28}
+\indexentry{complétion!existence et unicité|hyperpage}{28}
+\indexentry{complétion!propriété universelle|hyperpage}{28}
+\indexentry{complétion!exemples|hyperpage}{29}
+\indexentry{Sobolev, espace de|hyperpage}{29}
+\indexentry{norme!vérification|hyperpage}{29}
+\indexentry{espace!non complet|hyperpage}{29}
+\indexentry{sous-espace!fermé|hyperpage}{29}
+\indexentry{normes équivalentes|hyperpage}{29}
+\indexentry{opérateur!exemple|hyperpage}{30}
+\indexentry{décalage à droite|hyperpage}{30}
+\indexentry{série!d'opérateurs|hyperpage}{30}
+\indexentry{série de Neumann|hyperpage}{30}
+\indexentry{complétion!construction explicite|hyperpage}{30}
+\indexentry{espace!$\ell^p$!inclusions|hyperpage}{30}
+\indexentry{série de Neumann!application|hyperpage}{30}
+\indexentry{dual!de $c_0$|hyperpage}{31}
+\indexentry{totalement borné|hyperpage}{31}
+\indexentry{compacité!et totale bornitude|hyperpage}{31}
+\indexentry{totalement borné|hyperpage}{31}
+\indexentry{Weierstrass, théorème de!approximation|hyperpage}{31}
+\indexentry{Weierstrass, théorème de|hyperpage}{31}
+\indexentry{norme!d'opérateur!caractérisation|hyperpage}{31}
+\indexentry{espace de Hilbert|hyperpage}{33}
+\indexentry{mécanique quantique|hyperpage}{33}
+\indexentry{traitement du signal|hyperpage}{33}
+\indexentry{équations aux dérivées partielles|hyperpage}{33}
+\indexentry{Hilbert, David|hyperpage}{33}
+\indexentry{équation intégrale|hyperpage}{33}
+\indexentry{von Neumann, John|hyperpage}{33}
+\indexentry{théorie spectrale|hyperpage}{34}
+\indexentry{Brezis, Haïm|hyperpage}{34}
+\indexentry{produit scalaire|hyperpage}{34}
+\indexentry{produit scalaire!linéarité|hyperpage}{34}
+\indexentry{produit scalaire!symétrie hermitienne|hyperpage}{34}
+\indexentry{produit scalaire!positivité|hyperpage}{34}
+\indexentry{produit scalaire!caractère défini|hyperpage}{34}
+\indexentry{espace préhilbertien|hyperpage}{34}
+\indexentry{convention!linéarité du produit scalaire|hyperpage}{34}
+\indexentry{inégalité de Cauchy-Schwarz|hyperpage}{34}
+\indexentry{Cauchy-Schwarz, inégalité de|hyperpage}{34}
+\indexentry{norme!associée au produit scalaire|hyperpage}{35}
+\indexentry{identité de polarisation|hyperpage}{35}
+\indexentry{polarisation, identité de|hyperpage}{35}
+\indexentry{identité du parallélogramme|hyperpage}{36}
+\indexentry{parallélogramme, identité du|hyperpage}{36}
+\indexentry{Jordan-von Neumann, théorème de|hyperpage}{36}
+\indexentry{espace de Hilbert|hyperpage}{37}
+\indexentry{Hilbert, David|hyperpage}{37}
+\indexentry{espace!$\ell^2$|hyperpage}{37}
+\indexentry{ell-2@$\ell^2$|hyperpage}{37}
+\indexentry{espace!$L^2$|hyperpage}{37}
+\indexentry{L2@$L^2$|hyperpage}{37}
+\indexentry{espace!$\C^n$!comme espace de Hilbert|hyperpage}{37}
+\indexentry{espace de Sobolev|hyperpage}{37}
+\indexentry{Sobolev, espace de|hyperpage}{37}
+\indexentry{H1@$H^1$|hyperpage}{37}
+\indexentry{EDP elliptique|hyperpage}{37}
+\indexentry{espace!$L^p$!non hilbertien pour $p \neq 2$|hyperpage}{38}
+\indexentry{série de Fourier|hyperpage}{38}
+\indexentry{espace!$L^2([0,2\pi])$|hyperpage}{38}
+\indexentry{analyse harmonique|hyperpage}{38}
+\indexentry{espace de Hardy|hyperpage}{38}
+\indexentry{Hardy, espace de|hyperpage}{38}
+\indexentry{H2@$H^2(\mathbb{D})$|hyperpage}{38}
+\indexentry{orthogonalité|hyperpage}{38}
+\indexentry{perp@$\perp$|hyperpage}{38}
+\indexentry{orthogonal!sous-espace fermé|hyperpage}{38}
+\indexentry{produit scalaire!continuité|hyperpage}{39}
+\indexentry{Pythagore, théorème de|hyperpage}{39}
+\indexentry{théorème de Pythagore|hyperpage}{39}
+\indexentry{projection!sur un convexe fermé|hyperpage}{39}
+\indexentry{convexe fermé!projection|hyperpage}{39}
+\indexentry{convexe|hyperpage}{39}
+\indexentry{PC@$P_C$|hyperpage}{39}
+\indexentry{projection!caractérisation|hyperpage}{40}
+\indexentry{projection!sur un sous-espace fermé|hyperpage}{40}
+\indexentry{sous-espace!fermé!projection|hyperpage}{40}
+\indexentry{somme directe orthogonale|hyperpage}{40}
+\indexentry{projection orthogonale!propriétés|hyperpage}{41}
+\indexentry{idempotent|hyperpage}{41}
+\indexentry{auto-adjoint|hyperpage}{41}
+\indexentry{biorthogonal|hyperpage}{41}
+\indexentry{Riesz, théorème de représentation de|hyperpage}{42}
+\indexentry{théorème de représentation de Riesz|hyperpage}{42}
+\indexentry{isomorphisme isométrique antilinéaire|hyperpage}{42}
+\indexentry{noyau|hyperpage}{42}
+\indexentry{identification $H \simeq H'$|hyperpage}{42}
+\indexentry{triplet de Gelfand|hyperpage}{42}
+\indexentry{réflexivité|hyperpage}{43}
+\indexentry{espace de Hilbert!réflexif|hyperpage}{43}
+\indexentry{Riesz, théorème de représentation de!application|hyperpage}{43}
+\indexentry{Lax-Milgram, théorème de|hyperpage}{43}
+\indexentry{théorème de Lax-Milgram|hyperpage}{43}
+\indexentry{forme sesquilinéaire|hyperpage}{43}
+\indexentry{coercivité|hyperpage}{43}
+\indexentry{système orthonormal|hyperpage}{44}
+\indexentry{famille orthonormale|hyperpage}{44}
+\indexentry{base hilbertienne|hyperpage}{44}
+\indexentry{base orthonormale complète|hyperpage}{44}
+\indexentry{coefficients de Fourier|hyperpage}{44}
+\indexentry{Fourier, coefficients de|hyperpage}{44}
+\indexentry{inégalité de Bessel|hyperpage}{45}
+\indexentry{Bessel, inégalité de|hyperpage}{45}
+\indexentry{théorème de Parseval|hyperpage}{45}
+\indexentry{Parseval, théorème de|hyperpage}{45}
+\indexentry{identité de Parseval|hyperpage}{45}
+\indexentry{Parseval, théorème de!cas non séparable|hyperpage}{45}
+\indexentry{isomorphisme!avec $\ell^2$|hyperpage}{46}
+\indexentry{base hilbertienne!critères de complétude|hyperpage}{46}
+\indexentry{système orthonormal!complétude|hyperpage}{46}
+\indexentry{système total|hyperpage}{46}
+\indexentry{Parseval, identité de!généralisée|hyperpage}{46}
+\indexentry{espace séparable|hyperpage}{47}
+\indexentry{séparable|hyperpage}{47}
+\indexentry{base hilbertienne!dénombrable|hyperpage}{47}
+\indexentry{espace de Hilbert!séparable|hyperpage}{47}
+\indexentry{Gram-Schmidt, procédé de|hyperpage}{47}
+\indexentry{base de Fourier|hyperpage}{47}
+\indexentry{Fourier, base de|hyperpage}{47}
+\indexentry{Weierstrass, théorème de!trigonométrique|hyperpage}{47}
+\indexentry{polynômes de Hermite|hyperpage}{47}
+\indexentry{Hermite, polynômes de|hyperpage}{47}
+\indexentry{oscillateur harmonique|hyperpage}{47}
+\indexentry{Gram-Schmidt, procédé de|hyperpage}{47}
+\indexentry{polynômes de Legendre|hyperpage}{48}
+\indexentry{Legendre, polynômes de|hyperpage}{48}
+\indexentry{Legendre, polynômes de|hyperpage}{48}
+\indexentry{Fischer-Riesz, théorème de|hyperpage}{48}
+\indexentry{théorème de Fischer-Riesz|hyperpage}{48}
+\indexentry{inégalité de Cauchy-Schwarz!intégrale|hyperpage}{48}
+\indexentry{convergence monotone, théorème de|hyperpage}{49}
+\indexentry{convergence dominée, théorème de|hyperpage}{49}
+\indexentry{Fischer-Riesz, théorème de!cas $L^p$|hyperpage}{49}
+\indexentry{densité!dans $L^2$|hyperpage}{49}
+\indexentry{support compact|hyperpage}{49}
+\indexentry{fonction lisse à support compact|hyperpage}{49}
+\indexentry{fonction en escalier|hyperpage}{49}
+\indexentry{Lusin, théorème de|hyperpage}{49}
+\indexentry{convolution|hyperpage}{50}
+\indexentry{noyau régularisant|hyperpage}{50}
+\indexentry{somme directe hilbertienne|hyperpage}{50}
+\indexentry{somme directe hilbertienne!de copies de $\C$|hyperpage}{50}
+\indexentry{décomposition orthogonale|hyperpage}{50}
+\indexentry{théorie des opérateurs|hyperpage}{51}
+\indexentry{opérateur!adjoint|hyperpage}{51}
+\indexentry{adjoint|hyperpage}{51}
+\indexentry{adjoint!propriétés|hyperpage}{51}
+\indexentry{opérateur!de multiplication|hyperpage}{52}
+\indexentry{adjoint!de l'opérateur de multiplication|hyperpage}{52}
+\indexentry{opérateur!de multiplication|hyperpage}{52}
+\indexentry{opérateur!intégral|hyperpage}{52}
+\indexentry{noyau intégral|hyperpage}{52}
+\indexentry{Hilbert-Schmidt, opérateur de|hyperpage}{52}
+\indexentry{opérateur!de Hilbert-Schmidt|hyperpage}{52}
+\indexentry{opérateur!auto-adjoint|hyperpage}{52}
+\indexentry{opérateur!normal|hyperpage}{52}
+\indexentry{opérateur!unitaire|hyperpage}{52}
+\indexentry{opérateur!positif|hyperpage}{52}
+\indexentry{auto-adjoint|hyperpage}{52}
+\indexentry{hermitien|hyperpage}{52}
+\indexentry{normal|hyperpage}{52}
+\indexentry{unitaire|hyperpage}{52}
+\indexentry{positif|hyperpage}{52}
+\indexentry{auto-adjoint!spectre réel|hyperpage}{52}
+\indexentry{noyau!et image de l'adjoint|hyperpage}{53}
+\indexentry{spectre!d'un opérateur auto-adjoint|hyperpage}{53}
+\indexentry{auto-adjoint!spectre|hyperpage}{53}
+\indexentry{valeur propre|hyperpage}{53}
+\indexentry{espace propre|hyperpage}{54}
+\indexentry{théorie spectrale|hyperpage}{54}
+\indexentry{théorème spectral|hyperpage}{54}
+\indexentry{mesure spectrale|hyperpage}{54}
+\indexentry{produit scalaire!vérification|hyperpage}{54}
+\indexentry{identité du parallélogramme!contre-exemple|hyperpage}{54}
+\indexentry{projection!calcul explicite|hyperpage}{54}
+\indexentry{projection!contraction|hyperpage}{55}
+\indexentry{contraction|hyperpage}{55}
+\indexentry{Gram-Schmidt, procédé de|hyperpage}{55}
+\indexentry{Legendre, polynômes de|hyperpage}{55}
+\indexentry{adjoint!calcul|hyperpage}{55}
+\indexentry{décalage à droite|hyperpage}{55}
+\indexentry{Lax-Milgram, théorème de!application|hyperpage}{55}
+\indexentry{espace de Hilbert!non séparable|hyperpage}{55}
+\indexentry{opérateur!compact|hyperpage}{55}
+\indexentry{compact!opérateur|hyperpage}{55}
+\indexentry{Pythagore, théorème de!séries|hyperpage}{56}
+\indexentry{Riesz, théorème de représentation de!application|hyperpage}{56}
+\indexentry{projection!formule explicite|hyperpage}{56}
+\indexentry{matrice de Gram|hyperpage}{56}
+\indexentry{noyau reproduisant|hyperpage}{56}
+\indexentry{espace de Hilbert à noyau reproduisant|hyperpage}{56}
+\indexentry{noyau défini positif|hyperpage}{56}
+\indexentry{Szego, noyau de@Szeg\H{o}, noyau de|hyperpage}{56}
+\indexentry{somme directe hilbertienne!exercice|hyperpage}{57}
+\indexentry{opérateur!borné inférieurement|hyperpage}{57}
+\indexentry{borné inférieurement|hyperpage}{57}
+\indexentry{projection!sur un convexe!propriétés|hyperpage}{57}
+\indexentry{opérateur monotone|hyperpage}{57}
+\indexentry{fermement non expansif|hyperpage}{57}
+\indexentry{produit scalaire!continuité|hyperpage}{57}
+\indexentry{sous-espace!dense|hyperpage}{57}
+\indexentry{adjoint!et matrice|hyperpage}{58}
+\indexentry{transposée conjuguée|hyperpage}{58}
+\indexentry{matrice hermitienne|hyperpage}{58}
+\indexentry{opérateur!unitaire!caractérisation|hyperpage}{58}
+\indexentry{Parseval, identité de!calcul explicite|hyperpage}{58}
+\indexentry{alternative de Fredholm|hyperpage}{58}
+\indexentry{Fredholm, alternative de|hyperpage}{58}
+\indexentry{opérateur!compact|hyperpage}{58}
+\indexentry{opérateur linéaire continu|hyperpage}{59}
+\indexentry{L(E,F)@$\mathcal{L}(E,F)$|hyperpage}{59}
+\indexentry{opérateur compact|hyperpage}{59}
+\indexentry{théorie spectrale|hyperpage}{59}
+\indexentry{opérateur!adjoint|hyperpage}{59}
+\indexentry{opérateur linéaire borné|(hyperpage}{60}
+\indexentry{opérateur linéaire borné!définition|hyperpage}{60}
+\indexentry{opérateur linéaire borné!continuité|hyperpage}{60}
+\indexentry{application lipschitzienne|hyperpage}{60}
+\indexentry{norme!d'opérateur|hyperpage}{60}
+\indexentry{L(E,F)@$\mathcal{L}(E,F)$!complétude|hyperpage}{60}
+\indexentry{espace dual!complétude|hyperpage}{61}
+\indexentry{E'@$E'$|hyperpage}{61}
+\indexentry{opérateur linéaire borné!composition|hyperpage}{61}
+\indexentry{algèbre de Banach|hyperpage}{61}
+\indexentry{algèbre de Banach!unitaire|hyperpage}{61}
+\indexentry{GL(E)@$GL(E)$|hyperpage}{61}
+\indexentry{opérateur linéaire borné|)hyperpage}{61}
+\indexentry{opérateur compact|(hyperpage}{61}
+\indexentry{opérateur compact!définition|hyperpage}{61}
+\indexentry{K(E,F)@$\mathcal{K}(E,F)$|hyperpage}{61}
+\indexentry{opérateur compact!caractérisation séquentielle|hyperpage}{62}
+\indexentry{opérateur compact!propriétés|hyperpage}{62}
+\indexentry{opérateur!de rang fini|hyperpage}{62}
+\indexentry{Bolzano-Weierstrass, théorème de|hyperpage}{62}
+\indexentry{procédé diagonal|hyperpage}{62}
+\indexentry{opérateur compact!idéal bilatère|hyperpage}{63}
+\indexentry{opérateur intégral!compact|hyperpage}{63}
+\indexentry{Ascoli, théorème d'|hyperpage}{63}
+\indexentry{opérateur diagonal|hyperpage}{63}
+\indexentry{série de Neumann|(hyperpage}{63}
+\indexentry{série de Neumann|hyperpage}{63}
+\indexentry{GL(E)@$GL(E)$!ouverture|hyperpage}{64}
+\indexentry{inversion!continuité|hyperpage}{64}
+\indexentry{perturbation!de l'identité|hyperpage}{64}
+\indexentry{série de Neumann|)hyperpage}{64}
+\indexentry{spectre|(hyperpage}{64}
+\indexentry{résolvante|(hyperpage}{64}
+\indexentry{spectre!définition|hyperpage}{64}
+\indexentry{résolvante!ensemble|hyperpage}{64}
+\indexentry{ensemble résolvant|hyperpage}{64}
+\indexentry{résolvante!opérateur|hyperpage}{64}
+\indexentry{spectre!ponctuel|hyperpage}{65}
+\indexentry{spectre!continu|hyperpage}{65}
+\indexentry{spectre!résiduel|hyperpage}{65}
+\indexentry{valeur propre|hyperpage}{65}
+\indexentry{résolvante!propriétés|hyperpage}{65}
+\indexentry{identité de la résolvante|hyperpage}{65}
+\indexentry{résolvante!analyticité|hyperpage}{65}
+\indexentry{spectre!compacité|hyperpage}{65}
+\indexentry{spectre!non-vacuité|hyperpage}{65}
+\indexentry{Liouville, théorème de|hyperpage}{66}
+\indexentry{rayon spectral!définition|hyperpage}{66}
+\indexentry{rayon spectral!formule de Gelfand|hyperpage}{66}
+\indexentry{Gelfand, formule de|hyperpage}{66}
+\indexentry{Hadamard, formule de|hyperpage}{66}
+\indexentry{suite sous-multiplicative|hyperpage}{67}
+\indexentry{Fekete, lemme de|hyperpage}{67}
+\indexentry{opérateur de décalage!spectre|hyperpage}{67}
+\indexentry{shift à droite|hyperpage}{67}
+\indexentry{shift à gauche|hyperpage}{67}
+\indexentry{spectre|)hyperpage}{67}
+\indexentry{résolvante|)hyperpage}{67}
+\indexentry{opérateur!adjoint|(hyperpage}{67}
+\indexentry{espace de Hilbert|hyperpage}{67}
+\indexentry{opérateur!adjoint!existence|hyperpage}{67}
+\indexentry{Riesz, théorème de représentation de|hyperpage}{67}
+\indexentry{T*@$T^*$|hyperpage}{67}
+\indexentry{Riesz, théorème de représentation de|hyperpage}{67}
+\indexentry{opérateur!adjoint!propriétés|hyperpage}{68}
+\indexentry{opérateur!adjoint!composition|hyperpage}{68}
+\indexentry{identité $C^*$|hyperpage}{68}
+\indexentry{noyau!et image de l'adjoint|hyperpage}{68}
+\indexentry{identité $C^*$|hyperpage}{68}
+\indexentry{opérateur!adjoint|)hyperpage}{68}
+\indexentry{opérateur!normal|(hyperpage}{68}
+\indexentry{opérateur!auto-adjoint|(hyperpage}{68}
+\indexentry{opérateur!unitaire|(hyperpage}{68}
+\indexentry{opérateur!normal!définition|hyperpage}{68}
+\indexentry{opérateur!auto-adjoint!définition|hyperpage}{69}
+\indexentry{opérateur hermitien|hyperxindexformat{\see{opérateur auto-adjoint}}}{69}
+\indexentry{opérateur!unitaire!définition|hyperpage}{69}
+\indexentry{projection orthogonale|hyperpage}{69}
+\indexentry{décomposition en parties réelle et imaginaire|hyperpage}{69}
+\indexentry{opérateur!normal!caractérisation|hyperpage}{69}
+\indexentry{identité de polarisation|hyperpage}{69}
+\indexentry{opérateur!auto-adjoint!valeurs propres|hyperpage}{69}
+\indexentry{opérateur!auto-adjoint!spectre|hyperpage}{69}
+\indexentry{spectre!d'un opérateur auto-adjoint|hyperpage}{69}
+\indexentry{opérateur!auto-adjoint!norme et spectre|hyperpage}{70}
+\indexentry{opérateur!positif|hyperpage}{70}
+\indexentry{opérateur!unitaire!caractérisation|hyperpage}{71}
+\indexentry{opérateur!normal|)hyperpage}{71}
+\indexentry{opérateur!auto-adjoint|)hyperpage}{71}
+\indexentry{opérateur!unitaire|)hyperpage}{71}
+\indexentry{norme!d'opérateur!calcul|hyperpage}{71}
+\indexentry{opérateur de Volterra|hyperpage}{71}
+\indexentry{opérateur de décalage!pondéré|hyperpage}{72}
+\indexentry{perturbation!d'un opérateur inversible|hyperpage}{72}
+\indexentry{opérateur compact!sur $\ell^2$|hyperpage}{72}
+\indexentry{opérateur!normal!exercice|hyperpage}{72}
+\indexentry{opérateur de multiplication!spectre|hyperpage}{72}
+\indexentry{identité $C^*$!exercice|hyperpage}{73}
+\indexentry{projection orthogonale!exercice|hyperpage}{73}
+\indexentry{Hahn-Banach, théorème de|(hyperpage}{75}
+\indexentry{séparation de convexes|hyperpage}{75}
+\indexentry{hyperplan|hyperpage}{75}
+\indexentry{dualité|hyperpage}{75}
+\indexentry{espace réflexif|hyperpage}{75}
+\indexentry{Zorn, lemme de|hyperpage}{75}
+\indexentry{Hahn-Banach, théorème de!forme analytique réelle|(hyperpage}{76}
+\indexentry{fonctionnelle sous-linéaire|hyperpage}{76}
+\indexentry{semi-norme|hyperpage}{76}
+\indexentry{Hahn-Banach, théorème de!forme analytique réelle|hyperpage}{76}
+\indexentry{Zorn, lemme de|hyperpage}{77}
+\indexentry{Hahn-Banach, théorème de!forme analytique réelle|)hyperpage}{77}
+\indexentry{Hahn-Banach, théorème de!forme analytique complexe|(hyperpage}{77}
+\indexentry{forme linéaire!passage réel-complexe|hyperpage}{77}
+\indexentry{Hahn-Banach, théorème de!forme analytique complexe|hyperpage}{77}
+\indexentry{Hahn-Banach, théorème de!prolongement isométrique|hyperpage}{78}
+\indexentry{prolongement!de formes linéaires|hyperpage}{78}
+\indexentry{dual!séparation des points|hyperpage}{78}
+\indexentry{norme!expression duale|hyperpage}{78}
+\indexentry{Hahn-Banach, théorème de!forme analytique complexe|)hyperpage}{78}
+\indexentry{séparation de convexes|(hyperpage}{79}
+\indexentry{Hahn-Banach, théorème de!forme géométrique|(hyperpage}{79}
+\indexentry{hyperplan!définition|hyperpage}{79}
+\indexentry{hyperplan!fermé|hyperpage}{79}
+\indexentry{fonctionnelle de Minkowski|hyperpage}{79}
+\indexentry{jauge|hyperxindexformat{\see{fonctionnelle de Minkowski}}}{79}
+\indexentry{ensemble convexe|hyperpage}{79}
+\indexentry{fonctionnelle de Minkowski!propriétés|hyperpage}{79}
+\indexentry{ensemble convexe!ouvert|hyperpage}{79}
+\indexentry{séparation!point et convexe|hyperpage}{79}
+\indexentry{séparation!stricte|hyperpage}{80}
+\indexentry{séparation!de deux convexes|hyperpage}{80}
+\indexentry{séparation!cas complexe|hyperpage}{81}
+\indexentry{séparation de convexes|)hyperpage}{81}
+\indexentry{Hahn-Banach, théorème de!forme géométrique|)hyperpage}{81}
+\indexentry{dual!de $\ell^p$|(hyperpage}{81}
+\indexentry{dual!de $\ell^p$|hyperpage}{81}
+\indexentry{Hölder, inégalité de|hyperpage}{81}
+\indexentry{dual!de $\ell^\infty$|hyperpage}{82}
+\indexentry{ba(N)@$\operatorname{ba}(\N)$|hyperpage}{82}
+\indexentry{limite de Banach|hyperpage}{82}
+\indexentry{bidual|(hyperpage}{82}
+\indexentry{injection canonique|(hyperpage}{82}
+\indexentry{bidual!définition|hyperpage}{82}
+\indexentry{injection canonique!définition|hyperpage}{82}
+\indexentry{E''@$E''$|hyperpage}{82}
+\indexentry{injection canonique!isométrie|hyperpage}{82}
+\indexentry{injection canonique|)hyperpage}{83}
+\indexentry{espace réflexif|(hyperpage}{83}
+\indexentry{espace réflexif!définition|hyperpage}{83}
+\indexentry{espace réflexif!exemples|hyperpage}{83}
+\indexentry{c0@$c_0$|hyperpage}{83}
+\indexentry{espace réflexif!propriétés|hyperpage}{83}
+\indexentry{topologie faible-*|hyperpage}{83}
+\indexentry{faible-*|hyperxindexformat{\see{topologie faible-*}}}{83}
+\indexentry{sigma(E',E)@$\sigma(E',E)$|hyperpage}{83}
+\indexentry{topologie faible-*!comparaison|hyperpage}{83}
+\indexentry{Banach-Alaoglu, théorème de|hyperpage}{84}
+\indexentry{boule unité!compacité faible-*|hyperpage}{84}
+\indexentry{Tychonov, théorème de|hyperpage}{84}
+\indexentry{Banach-Alaoglu, théorème de!et réflexivité|hyperpage}{84}
+\indexentry{Eberlein-Smulian, théorème d'@Eberlein-\v{S}mulian, théorème d'|hyperpage}{84}
+\indexentry{espace réflexif|)hyperpage}{84}
+\indexentry{bidual|)hyperpage}{84}
+\indexentry{Hahn-Banach, théorème de!exercice|hyperpage}{84}
+\indexentry{limite de Banach!invariance|hyperpage}{85}
+\indexentry{annihilateur|hyperpage}{85}
+\indexentry{sous-espace!de codimension finie|hyperpage}{85}
+\indexentry{enveloppe convexe!fermée|hyperpage}{85}
+\indexentry{c0@$c_0$!non-réflexivité|hyperpage}{85}
+\indexentry{fonctionnelle de Minkowski!exercice|hyperpage}{86}
+\indexentry{topologie faible-*!métrisabilité|hyperpage}{86}
+\indexentry{dual!de $L^p$|hyperpage}{86}
+\indexentry{Radon-Nikodym, théorème de|hyperpage}{86}
+\indexentry{séparation de convexes!applications|hyperpage}{86}
+\indexentry{Mazur, théorème de|hyperpage}{87}
+\indexentry{bidual!exercice|hyperpage}{87}
+\indexentry{espace réflexif!exercice|hyperpage}{87}
+\indexentry{James, théorème de|hyperpage}{87}
+\indexentry{Hahn-Banach, théorème de|)hyperpage}{87}
+\indexentry{principe de borne uniforme|hyperpage}{89}
+\indexentry{Banach, Stefan|hyperpage}{89}
+\indexentry{Steinhaus, Hugo|hyperpage}{89}
+\indexentry{théorème!de Baire|hyperpage}{89}
+\indexentry{théorème!de Baire|(hyperpage}{89}
+\indexentry{espace!de Baire|hyperpage}{89}
+\indexentry{espace!métrique|hyperpage}{90}
+\indexentry{ensemble!nulle part dense|hyperpage}{90}
+\indexentry{ensemble!rare|hyperpage}{90}
+\indexentry{ensemble!maigre|hyperpage}{90}
+\indexentry{première catégorie|hyperpage}{90}
+\indexentry{ensemble!résiduel|hyperpage}{90}
+\indexentry{deuxième catégorie|hyperpage}{90}
+\indexentry{rationnels|hyperpage}{90}
+\indexentry{ensemble!de Cantor|hyperpage}{90}
+\indexentry{théorème!de Baire|hyperpage}{90}
+\indexentry{espace!métrique complet|hyperpage}{90}
+\indexentry{ouvert dense|hyperpage}{90}
+\indexentry{ensemble!nulle part dense|hyperpage}{90}
+\indexentry{suite!de Cauchy|hyperpage}{91}
+\indexentry{espace!localement compact|hyperpage}{91}
+\indexentry{Hausdorff|hyperpage}{91}
+\indexentry{deuxième catégorie|hyperpage}{91}
+\indexentry{théorème!d'Alexandrov|hyperpage}{91}
+\indexentry{$G_\delta$|hyperpage}{91}
+\indexentry{ensemble!$G_\delta$|hyperpage}{91}
+\indexentry{fonction!nulle part dérivable|hyperpage}{92}
+\indexentry{théorème!de Banach-Steinhaus|(hyperpage}{92}
+\indexentry{principe de borne uniforme|hyperpage}{92}
+\indexentry{Banach-Steinhaus|hyperpage}{92}
+\indexentry{espace!de Banach|hyperpage}{92}
+\indexentry{espace!vectoriel normé|hyperpage}{92}
+\indexentry{borné!ponctuellement|hyperpage}{92}
+\indexentry{borné!uniformément|hyperpage}{92}
+\indexentry{fermé|hyperpage}{92}
+\indexentry{complétude!nécessité dans Banach-Steinhaus|hyperpage}{93}
+\indexentry{$c_{00}$|hyperpage}{93}
+\indexentry{convergence!forte d'opérateurs|hyperpage}{93}
+\indexentry{fonctionnelle!linéaire|(hyperpage}{94}
+\indexentry{convergence!faible-$*$|hyperpage}{94}
+\indexentry{topologie!faible-$*$|hyperpage}{94}
+\indexentry{faible-$*$|hyperpage}{94}
+\indexentry{$\ell^\infty$|hyperpage}{94}
+\indexentry{borné!ponctuellement|hyperpage}{94}
+\indexentry{borné!ponctuellement|hyperpage}{94}
+\indexentry{convergence!forte d'opérateurs|(hyperpage}{95}
+\indexentry{convergence!uniforme d'opérateurs|(hyperpage}{95}
+\indexentry{convergence!en norme d'opérateurs|hyperpage}{95}
+\indexentry{convergence!forte d'opérateurs|hyperpage}{95}
+\indexentry{Banach-Steinhaus!pour les suites d'opérateurs|hyperpage}{95}
+\indexentry{séries de Fourier|(hyperpage}{96}
+\indexentry{du Bois-Reymond, théorème de|(hyperpage}{96}
+\indexentry{noyau!de Dirichlet|(hyperpage}{96}
+\indexentry{coefficients de Fourier|hyperpage}{96}
+\indexentry{sommes partielles de Fourier|hyperpage}{96}
+\indexentry{tore|hyperpage}{96}
+\indexentry{somme partielle de Fourier|hyperpage}{96}
+\indexentry{noyau!de Dirichlet|hyperpage}{97}
+\indexentry{noyau!de Dirichlet!norme $L^1$|hyperpage}{97}
+\indexentry{somme harmonique|hyperpage}{97}
+\indexentry{du Bois-Reymond, théorème de|hyperpage}{98}
+\indexentry{divergence!des séries de Fourier|hyperpage}{98}
+\indexentry{$\mathcal{C}(\mathbb{T})$|hyperpage}{98}
+\indexentry{espace!de Banach!$\mathcal{C}(\mathbb{T})$|hyperpage}{98}
+\indexentry{Carleson, théorème de|hyperpage}{98}
+\indexentry{condensation de Banach-Steinhaus|(hyperpage}{98}
+\indexentry{théorème!de condensation|hyperpage}{99}
+\indexentry{ensemble!$G_\delta$ dense|hyperpage}{99}
+\indexentry{ensemble!résiduel|hyperpage}{99}
+\indexentry{séries de Fourier!divergence générique|hyperpage}{99}
+\indexentry{générique|hyperpage}{99}
+\indexentry{principe de borne uniforme!pour les familles|(hyperpage}{100}
+\indexentry{forme bilinéaire!borne uniforme|hyperpage}{100}
+\indexentry{forme bilinéaire|hyperpage}{100}
+\indexentry{$\ell^2$|hyperpage}{100}
+\indexentry{principe de borne uniforme!pour les opérateurs bornés|hyperpage}{101}
+\indexentry{phénomène de Gibbs|(hyperpage}{101}
+\indexentry{noyau!de Dirichlet|hyperpage}{101}
+\indexentry{noyau!de Fejér|hyperpage}{101}
+\indexentry{Fejér, noyau de|hyperpage}{101}
+\indexentry{noyau!de Fejér!propriétés|hyperpage}{101}
+\indexentry{approximation de l'identité|hyperpage}{101}
+\indexentry{théorème!de Fejér|hyperpage}{102}
+\indexentry{moyennes de Cesàro|hyperpage}{102}
+\indexentry{phénomène de Gibbs|hyperpage}{102}
+\indexentry{dépassement de Gibbs|hyperpage}{102}
+\indexentry{théorème!de Baire!exercice|hyperpage}{103}
+\indexentry{fonction!semi-continue|hyperpage}{103}
+\indexentry{dual!borne uniforme|hyperpage}{103}
+\indexentry{séries de Fourier!divergence|hyperpage}{104}
+\indexentry{$\ell^p$!borne uniforme|hyperpage}{104}
+\indexentry{matrice!infinie|hyperpage}{104}
+\indexentry{convergence!faible vs forte|hyperpage}{104}
+\indexentry{convergence!faible|hyperpage}{104}
+\indexentry{Banach-Steinhaus!espace non séparable|hyperpage}{104}
+\indexentry{polynômes de Bernstein|hyperpage}{104}
+\indexentry{convergence!non uniforme|hyperpage}{105}
+\indexentry{opérateur!de rang fini|hyperpage}{105}
+\indexentry{théorème!de Banach-Steinhaus|)hyperpage}{105}
+\indexentry{théorème!de Baire|)hyperpage}{105}
+\indexentry{séries de Fourier|)hyperpage}{105}
+\indexentry{du Bois-Reymond, théorème de|)hyperpage}{105}
+\indexentry{noyau!de Dirichlet|)hyperpage}{105}
+\indexentry{fonctionnelle!linéaire|)hyperpage}{105}
+\indexentry{convergence!forte d'opérateurs|)hyperpage}{105}
+\indexentry{convergence!uniforme d'opérateurs|)hyperpage}{105}
+\indexentry{condensation de Banach-Steinhaus|)hyperpage}{105}
+\indexentry{phénomène de Gibbs|)hyperpage}{105}
+\indexentry{principe de borne uniforme!pour les familles|)hyperpage}{105}
+\indexentry{théorème!de l'application ouverte|hyperpage}{107}
+\indexentry{Banach-Schauder, théorème de|hyperpage}{107}
+\indexentry{théorème!du graphe fermé|hyperpage}{107}
+\indexentry{théorème!de Baire|hyperpage}{107}
+\indexentry{théorème!de l'application ouverte|(hyperpage}{108}
+\indexentry{application!ouverte|(hyperpage}{108}
+\indexentry{application!ouverte|hyperpage}{108}
+\indexentry{ouverte, application|hyperpage}{108}
+\indexentry{lemme!d'ouverture approchée|hyperpage}{108}
+\indexentry{théorème!de Baire|hyperpage}{108}
+\indexentry{théorème!de l'application ouverte|hyperpage}{109}
+\indexentry{Banach-Schauder, théorème de|hyperpage}{109}
+\indexentry{surjectif|hyperpage}{109}
+\indexentry{complétude!nécessité dans l'application ouverte|hyperpage}{110}
+\indexentry{isomorphisme!de Banach|(hyperpage}{110}
+\indexentry{isomorphisme!de Banach|hyperpage}{110}
+\indexentry{théorème!de l'isomorphisme de Banach|hyperpage}{110}
+\indexentry{normes!équivalentes|hyperpage}{111}
+\indexentry{$L^p$!comparaison des normes|hyperpage}{111}
+\indexentry{supplémentaire!topologique|hyperpage}{111}
+\indexentry{sous-espace!fermé|hyperpage}{111}
+\indexentry{projection|hyperpage}{111}
+\indexentry{théorème!du graphe fermé|(hyperpage}{112}
+\indexentry{graphe!fermé|(hyperpage}{112}
+\indexentry{graphe!d'un opérateur|hyperpage}{112}
+\indexentry{opérateur!non borné|hyperpage}{112}
+\indexentry{domaine|hyperpage}{112}
+\indexentry{graphe|hyperpage}{112}
+\indexentry{opérateur!fermé|hyperpage}{112}
+\indexentry{opérateur!de dérivation|hyperpage}{112}
+\indexentry{opérateur!non fermé|hyperpage}{112}
+\indexentry{théorème!du graphe fermé|hyperpage}{112}
+\indexentry{espace!de Banach!produit|hyperpage}{113}
+\indexentry{sous-espace!fermé|hyperpage}{113}
+\indexentry{projection|hyperpage}{113}
+\indexentry{graphe!fermé!domaine|hyperpage}{113}
+\indexentry{graphe!fermé!critère séquentiel|hyperpage}{113}
+\indexentry{opérateur!de multiplication|hyperpage}{114}
+\indexentry{opérateur!de multiplication|hyperpage}{114}
+\indexentry{opérateur!non borné|(hyperpage}{114}
+\indexentry{opérateur!fermable|hyperpage}{114}
+\indexentry{fermable|hyperpage}{114}
+\indexentry{fermeture!d'un opérateur|hyperpage}{114}
+\indexentry{opérateur!fermable!caractérisation|hyperpage}{114}
+\indexentry{norme!du graphe|hyperpage}{114}
+\indexentry{isométrie|hyperpage}{115}
+\indexentry{opérateur!fermé!à domaine fermé|hyperpage}{115}
+\indexentry{théorème!de l'image fermée|(hyperpage}{115}
+\indexentry{image!fermée|(hyperpage}{115}
+\indexentry{image|hyperpage}{115}
+\indexentry{conoyau|hyperpage}{115}
+\indexentry{théorème!de l'image fermée|hyperpage}{115}
+\indexentry{Hahn-Banach, théorème de|hyperpage}{116}
+\indexentry{constante de surjection|hyperpage}{116}
+\indexentry{minoré!opérateur|hyperpage}{116}
+\indexentry{principe de factorisation|(hyperpage}{117}
+\indexentry{factorisation|(hyperpage}{117}
+\indexentry{factorisation!principe de|hyperpage}{117}
+\indexentry{espace!de Fréchet|(hyperpage}{117}
+\indexentry{théorème!du graphe fermé!généralisé|(hyperpage}{117}
+\indexentry{Fréchet, espace de|hyperpage}{117}
+\indexentry{espace!de Fréchet|hyperpage}{118}
+\indexentry{semi-norme|hyperpage}{118}
+\indexentry{métrique!d'un espace de Fréchet|hyperpage}{118}
+\indexentry{$\mathcal{C}^\infty$|hyperpage}{118}
+\indexentry{$\mathcal{C}(\R)$|hyperpage}{118}
+\indexentry{convergence!uniforme sur les compacts|hyperpage}{118}
+\indexentry{$\omega$|hyperpage}{118}
+\indexentry{localement convexe|hyperpage}{118}
+\indexentry{théorème!de l'application ouverte!pour les espaces de Fréchet|hyperpage}{118}
+\indexentry{théorème!du graphe fermé!pour les espaces de Fréchet|hyperpage}{118}
+\indexentry{espace!webbed|hyperpage}{119}
+\indexentry{De Wilde|hyperpage}{119}
+\indexentry{ultrabornologique|hyperpage}{119}
+\indexentry{application!ouverte!quotient|hyperpage}{119}
+\indexentry{graphe!fermé!exercice|hyperpage}{119}
+\indexentry{$\ell^p$!isomorphisme|hyperpage}{119}
+\indexentry{application!ouverte!image d'un opérateur|hyperpage}{119}
+\indexentry{graphe!fermé!convergence de suites|hyperpage}{120}
+\indexentry{opérateur!involutif|hyperpage}{120}
+\indexentry{image!fermée!de codimension finie|hyperpage}{120}
+\indexentry{codimension!finie|hyperpage}{120}
+\indexentry{théorème!de Hellinger-Toeplitz|hyperpage}{120}
+\indexentry{Hellinger-Toeplitz|hyperpage}{120}
+\indexentry{espace!de Hilbert|hyperpage}{120}
+\indexentry{opérateur!symétrique|hyperpage}{120}
+\indexentry{inverse!automatique|hyperpage}{120}
+\indexentry{factorisation!application|hyperpage}{120}
+\indexentry{problème des trois espaces|hyperpage}{120}
+\indexentry{espace!de Fréchet!quotient|hyperpage}{121}
+\indexentry{espace!webbed|hyperpage}{121}
+\indexentry{De Wilde|hyperpage}{121}
+\indexentry{théorème!de l'application ouverte|)hyperpage}{121}
+\indexentry{application!ouverte|)hyperpage}{121}
+\indexentry{isomorphisme!de Banach|)hyperpage}{121}
+\indexentry{théorème!du graphe fermé|)hyperpage}{121}
+\indexentry{graphe!fermé|)hyperpage}{121}
+\indexentry{opérateur!non borné|)hyperpage}{121}
+\indexentry{théorème!de l'image fermée|)hyperpage}{121}
+\indexentry{image!fermée|)hyperpage}{121}
+\indexentry{principe de factorisation|)hyperpage}{121}
+\indexentry{factorisation|)hyperpage}{121}
+\indexentry{espace!de Fréchet|)hyperpage}{121}
+\indexentry{théorème!du graphe fermé!généralisé|)hyperpage}{121}
+\indexentry{espace dual!topologique|hyperpage}{123}
+\indexentry{lp@$\ell^p$|hyperpage}{123}
+\indexentry{c0@$c_0$|hyperpage}{123}
+\indexentry{injection canonique|hyperpage}{123}
+\indexentry{bidual|hyperpage}{123}
+\indexentry{réflexivité|hyperpage}{123}
+\indexentry{James, Robert C.|hyperpage}{123}
+\indexentry{Eberlein--Smulian@Eberlein--\v{S}mulian|hyperpage}{123}
+\indexentry{Milman--Pettis|hyperpage}{123}
+\indexentry{dual topologique|(hyperpage}{123}
+\indexentry{espace vectoriel normé|hyperpage}{123}
+\indexentry{E'@$E'$|hyperpage}{123}
+\indexentry{forme linéaire!continue|hyperpage}{123}
+\indexentry{espace de Banach|hyperpage}{124}
+\indexentry{crochet de dualité|hyperpage}{124}
+\indexentry{crochet de dualité|hyperpage}{124}
+\indexentry{théorème!de Hahn-Banach|(hyperpage}{124}
+\indexentry{Hahn-Banach|hyperxindexformat{\see{théorème de Hahn-Banach}}}{124}
+\indexentry{théorème!de Hahn-Banach!forme analytique|hyperpage}{124}
+\indexentry{séparation!d'un point|hyperpage}{124}
+\indexentry{dual topologique!sépare les points|hyperpage}{124}
+\indexentry{norme!via le dual|hyperpage}{124}
+\indexentry{théorème!de Hahn-Banach|)hyperpage}{124}
+\indexentry{lp@$\ell^p$!dual de|(hyperpage}{125}
+\indexentry{exposant conjugué|hyperpage}{125}
+\indexentry{lp@$\ell^p$!dual de|hyperpage}{125}
+\indexentry{isométrie!isomorphe|hyperpage}{125}
+\indexentry{inégalité!de Hölder|hyperpage}{125}
+\indexentry{vecteur canonique|hyperpage}{125}
+\indexentry{vecteur canonique|hyperpage}{126}
+\indexentry{lp@$\ell^p$!dual de|)hyperpage}{126}
+\indexentry{c0@$c_0$!dual de|(hyperpage}{126}
+\indexentry{c0@$c_0$!définition|hyperpage}{127}
+\indexentry{c0@$c_0$!dual de|hyperpage}{127}
+\indexentry{base canonique|hyperpage}{127}
+\indexentry{linfty@$\ell^\infty$!dual de|hyperpage}{128}
+\indexentry{ba(N)@$\mathrm{ba}(\N)$|hyperpage}{128}
+\indexentry{c0@$c_0$!dual de|)hyperpage}{128}
+\indexentry{Lp@$L^p$!dual de|(hyperpage}{128}
+\indexentry{théorème!de Riesz (représentation dans $L^p$)|hyperpage}{128}
+\indexentry{Riesz, Frigyes|hyperpage}{128}
+\indexentry{sigma-fini@$\sigma$-fini|hyperpage}{128}
+\indexentry{théorème!de Radon-Nikodym|hyperpage}{128}
+\indexentry{sigma-finitude@$\sigma$-finitude|hyperpage}{128}
+\indexentry{Lp@$L^p$!dual de|)hyperpage}{128}
+\indexentry{bidual|(hyperpage}{128}
+\indexentry{injection canonique|(hyperpage}{128}
+\indexentry{bidual!définition|hyperpage}{128}
+\indexentry{injection canonique!définition|hyperpage}{128}
+\indexentry{évaluation|hyperpage}{128}
+\indexentry{injection canonique!isométrie|hyperpage}{129}
+\indexentry{théorème!de Hahn-Banach|hyperpage}{129}
+\indexentry{injection canonique!caractère naturel|hyperpage}{129}
+\indexentry{catégorie, théorie des|hyperpage}{129}
+\indexentry{injection canonique|)hyperpage}{129}
+\indexentry{bidual|)hyperpage}{129}
+\indexentry{réflexivité|(hyperpage}{129}
+\indexentry{espace réflexif|(hyperpage}{129}
+\indexentry{espace réflexif!définition|hyperpage}{129}
+\indexentry{espace réflexif!versus isomorphe au bidual|hyperpage}{129}
+\indexentry{espace de James|hyperpage}{129}
+\indexentry{espace!de dimension finie!réflexif|hyperpage}{130}
+\indexentry{espace de Hilbert!réflexif|hyperpage}{130}
+\indexentry{théorème!de Riesz (représentation hilbertienne)|hyperpage}{130}
+\indexentry{lp@$\ell^p$!réflexif|hyperpage}{130}
+\indexentry{Lp@$L^p$!réflexif|hyperpage}{130}
+\indexentry{lp@$\ell^p$!réflexif|hyperpage}{130}
+\indexentry{l1@$\ell^1$!non réflexif|hyperpage}{130}
+\indexentry{linfty@$\ell^\infty$!non séparable|hyperpage}{130}
+\indexentry{compacité!faible|hyperpage}{130}
+\indexentry{c0@$c_0$!non réflexif|hyperpage}{131}
+\indexentry{théorème!de James|hyperpage}{131}
+\indexentry{James, Robert C.|hyperpage}{131}
+\indexentry{compacité!faible|hyperpage}{131}
+\indexentry{James, Robert C.!théorème de|hyperpage}{131}
+\indexentry{théorème!d'Eberlein--Smulian@d'Eberlein--\v{S}mulian|hyperpage}{132}
+\indexentry{Eberlein, William Frederick|hyperpage}{132}
+\indexentry{Smulian@\v{S}mulian, Vitold|hyperpage}{132}
+\indexentry{compacité!faible!relative|hyperpage}{132}
+\indexentry{compacité!séquentielle|hyperpage}{132}
+\indexentry{Megginson|hyperpage}{132}
+\indexentry{espace réflexif!sous-espace fermé|hyperpage}{132}
+\indexentry{espace réflexif!quotient|hyperpage}{133}
+\indexentry{espace quotient!réflexif|hyperpage}{133}
+\indexentry{projection canonique|hyperpage}{133}
+\indexentry{annulateur|hyperpage}{133}
+\indexentry{espace réflexif!dual réflexif|hyperpage}{133}
+\indexentry{théorème!de Milman-Pettis|hyperpage}{134}
+\indexentry{Milman, David|hyperpage}{134}
+\indexentry{Pettis, Billy James|hyperpage}{134}
+\indexentry{espace!uniformément convexe|hyperpage}{134}
+\indexentry{convexité uniforme|hyperpage}{134}
+\indexentry{convexité uniforme!définition|hyperpage}{134}
+\indexentry{lp@$\ell^p$!uniformément convexe|hyperpage}{134}
+\indexentry{inégalités!de Clarkson|hyperpage}{134}
+\indexentry{topologie!faible-*|hyperpage}{134}
+\indexentry{convexité stricte|hyperpage}{134}
+\indexentry{lemme!de Bishop-Phelps|hyperpage}{134}
+\indexentry{lp@$\ell^p$!réflexif|hyperpage}{135}
+\indexentry{inégalités!de Clarkson|hyperpage}{135}
+\indexentry{espace réflexif|)hyperpage}{135}
+\indexentry{réflexivité|)hyperpage}{135}
+\indexentry{exercice!dual sépare les points|hyperpage}{135}
+\indexentry{exercice!dual d'un sous-espace|hyperpage}{135}
+\indexentry{annulateur|hyperpage}{135}
+\indexentry{exercice!réflexif implique norme atteinte|hyperpage}{135}
+\indexentry{exercice!$c_0$ n'est dual d'aucun espace|hyperpage}{135}
+\indexentry{exercice!réflexif et séparable|hyperpage}{135}
+\indexentry{exercice!calcul de normes duales|hyperpage}{136}
+\indexentry{exercice!quotient de $\ell^1$|hyperpage}{136}
+\indexentry{exercice!convexité uniforme|hyperpage}{136}
+\indexentry{convexité stricte|hyperpage}{136}
+\indexentry{exercice!théorème de James appliqué à $\ell^1$|hyperpage}{136}
+\indexentry{exercice!bidual et réflexivité|hyperpage}{136}
+\indexentry{topologie!faible|(hyperpage}{137}
+\indexentry{EDP|hyperpage}{137}
+\indexentry{calcul des variations|hyperpage}{137}
+\indexentry{optimisation|hyperpage}{137}
+\indexentry{théorème!de Banach-Alaoglu|hyperpage}{137}
+\indexentry{théorème!de Goldstine|hyperpage}{137}
+\indexentry{théorème!de Kakutani|hyperpage}{137}
+\indexentry{théorème!de Mazur|hyperpage}{137}
+\indexentry{topologie!faible!définition|(hyperpage}{138}
+\indexentry{topologie!faible|hyperpage}{138}
+\indexentry{sigma(E,E')@$\sigma(E,E')$|hyperpage}{138}
+\indexentry{topologie!initiale|hyperpage}{138}
+\indexentry{topologie!faible!base de voisinages|hyperpage}{138}
+\indexentry{topologie!faible!séparée|hyperpage}{138}
+\indexentry{Hausdorff|hyperpage}{138}
+\indexentry{topologie!faible!comparaison avec la norme|hyperpage}{138}
+\indexentry{topologie!forte|hyperpage}{138}
+\indexentry{convergence faible|(hyperpage}{139}
+\indexentry{convergence faible!définition|hyperpage}{139}
+\indexentry{weakto@$\weakto$|hyperpage}{139}
+\indexentry{convergence faible!versus convergence forte|hyperpage}{139}
+\indexentry{convergence faible!unicité|hyperpage}{139}
+\indexentry{convergence faible!bornée|hyperpage}{139}
+\indexentry{théorème!de Banach-Steinhaus|hyperpage}{139}
+\indexentry{théorème!de Banach-Steinhaus|hyperpage}{139}
+\indexentry{principe de borne uniforme|hyperpage}{139}
+\indexentry{norme!semi-continuité inférieure faible|hyperpage}{140}
+\indexentry{semi-continuité inférieure|hyperpage}{140}
+\indexentry{convergence faible!dans $\ell^p$|hyperpage}{140}
+\indexentry{convergence faible!dans $L^p$|hyperpage}{140}
+\indexentry{convergence faible|)hyperpage}{140}
+\indexentry{topologie!faible!définition|)hyperpage}{140}
+\indexentry{topologie!faible-*|(hyperpage}{140}
+\indexentry{topologie!faible-*!définition|hyperpage}{140}
+\indexentry{sigma(E',E)@$\sigma(E',E)$|hyperpage}{140}
+\indexentry{topologie!faible-*!base de voisinages|hyperpage}{140}
+\indexentry{convergence faible-*|hyperpage}{141}
+\indexentry{weakstarto@$\weakstarto$|hyperpage}{141}
+\indexentry{topologie!faible-*!comparaison|hyperpage}{141}
+\indexentry{topologie!faible-*!versus topologie faible|hyperpage}{141}
+\indexentry{théorème!de Banach-Alaoglu|(hyperpage}{141}
+\indexentry{théorème!de Banach-Alaoglu|hyperpage}{141}
+\indexentry{Banach, Stefan|hyperpage}{141}
+\indexentry{Alaoglu, Leonidas|hyperpage}{141}
+\indexentry{espace produit|hyperpage}{142}
+\indexentry{topologie!produit|hyperpage}{142}
+\indexentry{théorème!de Tychonoff|hyperpage}{142}
+\indexentry{convergence!simple|hyperpage}{142}
+\indexentry{théorème!de Banach-Alaoglu!cas séparable|hyperpage}{143}
+\indexentry{métrisabilité!de la topologie faible-*|hyperpage}{143}
+\indexentry{argument diagonal|hyperpage}{143}
+\indexentry{théorème!de Banach-Alaoglu!séquentiel|hyperpage}{143}
+\indexentry{théorème!de Banach (Alaoglu séquentiel)|hyperpage}{143}
+\indexentry{théorème!de Banach-Alaoglu|)hyperpage}{143}
+\indexentry{théorème!de Goldstine|(hyperpage}{143}
+\indexentry{Goldstine, Herman Heine|hyperpage}{143}
+\indexentry{convexe!fermé faible-*|hyperpage}{143}
+\indexentry{théorème!de Hahn-Banach!forme géométrique|hyperpage}{143}
+\indexentry{injection canonique!image dense|hyperpage}{144}
+\indexentry{théorème!de Goldstine|)hyperpage}{144}
+\indexentry{théorème!de Kakutani|(hyperpage}{144}
+\indexentry{Kakutani, Shizuo|hyperpage}{144}
+\indexentry{espace réflexif!caractérisation de Kakutani|hyperpage}{144}
+\indexentry{théorème!de Kakutani|)hyperpage}{145}
+\indexentry{théorème!de Mazur|(hyperpage}{145}
+\indexentry{Mazur, Stanisław|hyperpage}{145}
+\indexentry{convexe!fermé = faiblement fermé|hyperpage}{145}
+\indexentry{théorème!de Hahn-Banach!forme géométrique (séparation stricte)|hyperpage}{145}
+\indexentry{théorème!de Mazur!pour les suites|hyperpage}{145}
+\indexentry{enveloppe convexe|hyperpage}{145}
+\indexentry{théorème!de Mazur!aspect constructif|hyperpage}{146}
+\indexentry{EDP|hyperpage}{146}
+\indexentry{calcul des variations|hyperpage}{146}
+\indexentry{théorème!de Mazur|)hyperpage}{146}
+\indexentry{calcul des variations|(hyperpage}{146}
+\indexentry{méthode directe|(hyperpage}{146}
+\indexentry{méthode directe!du calcul des variations|hyperpage}{146}
+\indexentry{Tonelli, Leonida|hyperpage}{146}
+\indexentry{méthode directe!théorème|hyperpage}{146}
+\indexentry{coercivité|hyperpage}{146}
+\indexentry{semi-continuité inférieure!faible|hyperpage}{146}
+\indexentry{fonctionnelle intégrale|hyperpage}{147}
+\indexentry{espace de Sobolev|hyperpage}{147}
+\indexentry{inégalité!de Poincaré|hyperpage}{147}
+\indexentry{p-laplacien@$p$-laplacien|hyperpage}{147}
+\indexentry{semi-continuité inférieure!convexe forte implique faible|hyperpage}{147}
+\indexentry{calcul des variations|)hyperpage}{148}
+\indexentry{méthode directe|)hyperpage}{148}
+\indexentry{métrisabilité!de la topologie faible|hyperpage}{148}
+\indexentry{topologie!faible!métrisabilité|hyperpage}{148}
+\indexentry{topologie!faible!formes linéaires continues|hyperpage}{148}
+\indexentry{topologie!faible-*!formes linéaires continues|hyperpage}{149}
+\indexentry{exercice!base de voisinages faibles|hyperpage}{149}
+\indexentry{exercice!suite faiblement convergente bornée|hyperpage}{149}
+\indexentry{exercice!boule non faiblement fermée|hyperpage}{149}
+\indexentry{exercice!application de Banach-Alaoglu|hyperpage}{149}
+\indexentry{exercice!faible-* versus faible|hyperpage}{149}
+\indexentry{exercice!application de Mazur|hyperpage}{150}
+\indexentry{exercice!semi-continuité inférieure de la norme|hyperpage}{150}
+\indexentry{exercice!application de Goldstine|hyperpage}{150}
+\indexentry{exercice!minimisation et EDP|hyperpage}{150}
+\indexentry{exercice!réflexivité et suites minimisantes|hyperpage}{150}
+\indexentry{exercice!propriété de Schur|hyperpage}{151}
+\indexentry{propriété de Schur|hyperpage}{151}
+\indexentry{Schur, Issai|hyperpage}{151}
+\indexentry{argument de blocs|hyperpage}{151}
+\indexentry{exercice!topologie faible et produit|hyperpage}{151}
+\indexentry{topologie!faible-*|)hyperpage}{151}
+\indexentry{topologie!faible|)hyperpage}{151}
+\indexentry{opérateur compact|hyperpage}{153}
+\indexentry{opérateur compact!définition|hyperpage}{153}
+\indexentry{compact|hyperxindexformat{\see{opérateur compact}}}{153}
+\indexentry{opérateur compact!caractérisation séquentielle|hyperpage}{154}
+\indexentry{K(E,F)@$\mathcal{K}(E,F)$|hyperpage}{154}
+\indexentry{opérateur!de rang fini|hyperpage}{154}
+\indexentry{opérateur intégral|hyperpage}{154}
+\indexentry{opérateur intégral!noyau de Hilbert--Schmidt|hyperpage}{154}
+\indexentry{Hilbert--Schmidt!opérateur de|hyperpage}{154}
+\indexentry{injection de Sobolev|hyperpage}{154}
+\indexentry{Rellich--Kondrachov (théorème de)|hyperpage}{154}
+\indexentry{opérateur diagonal compact|hyperpage}{154}
+\indexentry{opérateur compact!propriétés|hyperpage}{154}
+\indexentry{opérateur compact!fermeture dans L(E)|hyperpage}{155}
+\indexentry{opérateur compact!espace fermé|hyperpage}{155}
+\indexentry{opérateur compact!limite d'opérateurs de rang fini|hyperpage}{156}
+\indexentry{propriété d'approximation|hyperpage}{156}
+\indexentry{Fredholm!alternative de|hyperpage}{156}
+\indexentry{alternative de Fredholm|hyperpage}{156}
+\indexentry{Riesz!lemme de|hyperpage}{156}
+\indexentry{noyaux itérés|hyperpage}{157}
+\indexentry{Fredholm!indice de|hyperpage}{157}
+\indexentry{Schauder!théorème de|hyperpage}{157}
+\indexentry{Fredholm!alternative de!interprétation duale|hyperpage}{158}
+\indexentry{Riesz--Schauder (théorie de)|hyperpage}{158}
+\indexentry{spectre!opérateur compact|hyperpage}{158}
+\indexentry{valeur propre!opérateur compact|hyperpage}{158}
+\indexentry{multiplicité!algébrique finie|hyperpage}{158}
+\indexentry{spectre!dénombrable|hyperpage}{158}
+\indexentry{opérateur compact!auto-adjoint|hyperpage}{159}
+\indexentry{théorème spectral!opérateurs compacts|hyperpage}{159}
+\indexentry{opérateur auto-adjoint!norme|hyperpage}{159}
+\indexentry{identité du parallélogramme|hyperpage}{160}
+\indexentry{valeur propre!extrémale|hyperpage}{160}
+\indexentry{théorème spectral!décomposition|hyperpage}{161}
+\indexentry{décomposition spectrale|hyperpage}{161}
+\indexentry{base hilbertienne!de vecteurs propres|hyperpage}{162}
+\indexentry{Courant--Fischer (théorème de)|hyperpage}{162}
+\indexentry{min-max|hyperpage}{162}
+\indexentry{Hilbert--Schmidt!théorème de|hyperpage}{162}
+\indexentry{Hilbert--Schmidt!opérateur de|hyperpage}{162}
+\indexentry{norme de Hilbert--Schmidt|hyperpage}{162}
+\indexentry{Hilbert--Schmidt!noyau|hyperpage}{163}
+\indexentry{Fredholm!équation intégrale de|hyperpage}{164}
+\indexentry{équation intégrale|hyperpage}{164}
+\indexentry{Fredholm!noyau symétrique|hyperpage}{164}
+\indexentry{exercice!opérateur compact|hyperpage}{165}
+\indexentry{exercice!opérateur de Volterra|hyperpage}{165}
+\indexentry{Volterra!opérateur de|hyperpage}{165}
+\indexentry{exercice!alternative de Fredholm|hyperpage}{165}
+\indexentry{exercice!théorème de Mercer|hyperpage}{165}
+\indexentry{Mercer (théorème de)|hyperpage}{165}
+\indexentry{exercice!opérateur à trace|hyperpage}{165}
+\indexentry{opérateur à trace|hyperpage}{165}
+\indexentry{calcul fonctionnel!continu|hyperpage}{167}
+\indexentry{opérateur auto-adjoint!calcul fonctionnel|hyperpage}{167}
+\indexentry{calcul fonctionnel!continu!théorème|hyperpage}{167}
+\indexentry{rayon spectral|hyperpage}{168}
+\indexentry{Weierstrass!théorème de|hyperpage}{168}
+\indexentry{calcul fonctionnel!positivité|hyperpage}{168}
+\indexentry{mesure spectrale|hyperpage}{169}
+\indexentry{résolution de l'identité|hyperpage}{169}
+\indexentry{mesure spectrale!définition|hyperpage}{169}
+\indexentry{mesure spectrale!mesure associée|hyperpage}{169}
+\indexentry{résolution de l'identité!définition|hyperpage}{169}
+\indexentry{théorème spectral!opérateurs bornés|hyperpage}{169}
+\indexentry{théorème spectral!mesure spectrale|hyperpage}{169}
+\indexentry{Riesz!théorème de représentation|hyperpage}{170}
+\indexentry{calcul fonctionnel!borélien|hyperpage}{171}
+\indexentry{calcul fonctionnel!borélien!définition|hyperpage}{171}
+\indexentry{convergence dominée spectrale|hyperpage}{171}
+\indexentry{projecteur spectral|hyperpage}{171}
+\indexentry{opérateur positif|hyperpage}{172}
+\indexentry{racine carrée!d'un opérateur|hyperpage}{172}
+\indexentry{opérateur positif!définition|hyperpage}{172}
+\indexentry{racine carrée!existence et unicité|hyperpage}{172}
+\indexentry{module d'un opérateur|hyperpage}{172}
+\indexentry{valeur absolue!d'un opérateur|hyperxindexformat{\see{module d'un opérateur}}}{172}
+\indexentry{décomposition polaire|hyperpage}{173}
+\indexentry{décomposition polaire!théorème|hyperpage}{173}
+\indexentry{isométrie partielle|hyperpage}{173}
+\indexentry{opérateur non borné|hyperpage}{173}
+\indexentry{opérateur non borné!définition|hyperpage}{173}
+\indexentry{domaine d'un opérateur|hyperpage}{173}
+\indexentry{graphe d'un opérateur|hyperpage}{174}
+\indexentry{opérateur fermé|hyperpage}{174}
+\indexentry{opérateur fermable|hyperpage}{174}
+\indexentry{opérateur de dérivation|hyperpage}{174}
+\indexentry{opérateur auto-adjoint!non borné|hyperpage}{174}
+\indexentry{opérateur adjoint!non borné|hyperpage}{174}
+\indexentry{opérateur symétrique|hyperpage}{174}
+\indexentry{opérateur auto-adjoint!non borné!définition|hyperpage}{174}
+\indexentry{opérateur symétrique!vs auto-adjoint|hyperpage}{175}
+\indexentry{opérateur auto-adjoint!critère|hyperpage}{175}
+\indexentry{laplacien|hyperpage}{175}
+\indexentry{opérateur!laplacien|hyperpage}{175}
+\indexentry{opérateur!dérivée|hyperpage}{176}
+\indexentry{extensions auto-adjointes|hyperpage}{176}
+\indexentry{théorème spectral!opérateurs non bornés|hyperpage}{176}
+\indexentry{Cayley!transformée de|hyperpage}{176}
+\indexentry{mécanique quantique|hyperpage}{176}
+\indexentry{mécanique quantique!postulats|hyperpage}{177}
+\indexentry{réduction du paquet d'ondes|hyperpage}{177}
+\indexentry{opérateur!position|hyperpage}{177}
+\indexentry{opérateur!impulsion|hyperpage}{177}
+\indexentry{relation de commutation canonique|hyperpage}{177}
+\indexentry{oscillateur harmonique|hyperpage}{177}
+\indexentry{Hamiltonien|hyperpage}{177}
+\indexentry{Hermite!fonctions de|hyperpage}{177}
+\indexentry{exercice!spectre auto-adjoint|hyperpage}{177}
+\indexentry{exercice!projecteur spectral|hyperpage}{177}
+\indexentry{exercice!calcul fonctionnel|hyperpage}{178}
+\indexentry{exercice!racine carrée|hyperpage}{178}
+\indexentry{exercice!décomposition polaire|hyperpage}{178}
+\indexentry{exercice!critère auto-adjoint|hyperpage}{178}
+\indexentry{Nelson (critère de)|hyperpage}{178}
+\indexentry{exercice!opérateur de multiplication|hyperpage}{178}
+\indexentry{opérateur de multiplication|hyperpage}{178}
+\indexentry{exercice!Stone (théorème de)|hyperpage}{178}
+\indexentry{Stone!théorème de|hyperpage}{178}
+\indexentry{espace Lp@espace $L^p$|hyperpage}{179}
+\indexentry{norme Lp@norme $L^p$|hyperpage}{179}
+\indexentry{exposants conjugués|hyperpage}{180}
+\indexentry{Young!inégalité de|hyperpage}{180}
+\indexentry{Jensen!inégalité de|hyperpage}{180}
+\indexentry{Hölder!inégalité de|hyperpage}{180}
+\indexentry{Minkowski!inégalité de|hyperpage}{181}
+\indexentry{Riesz--Fischer (théorème de)|hyperpage}{181}
+\indexentry{espace Lp@espace $L^p$!complétude|hyperpage}{181}
+\indexentry{Fatou!lemme de|hyperpage}{182}
+\indexentry{convergence dominée|hyperpage}{182}
+\indexentry{densité!de Cc dans Lp@de $C_c^\infty$ dans $L^p$|hyperpage}{182}
+\indexentry{fonctions test|hyperpage}{182}
+\indexentry{Lusin (théorème de)|hyperpage}{182}
+\indexentry{Urysohn!lemme d'|hyperpage}{182}
+\indexentry{convolution!régularisation|hyperpage}{182}
+\indexentry{approximation de l'identité|hyperpage}{182}
+\indexentry{convolution|hyperpage}{183}
+\indexentry{approximation de l'identité|hyperpage}{183}
+\indexentry{convolution!définition|hyperpage}{183}
+\indexentry{Young!inégalité de convolution|hyperpage}{183}
+\indexentry{approximation de l'identité!définition|hyperpage}{183}
+\indexentry{Minkowski!inégalité intégrale|hyperpage}{184}
+\indexentry{dual!de Lp@de $L^p$|hyperpage}{184}
+\indexentry{espace Lp@espace $L^p$!dualité|hyperpage}{184}
+\indexentry{Riesz!théorème de représentation pour $L^p$|hyperpage}{184}
+\indexentry{Radon--Nikodym (théorème de)|hyperpage}{185}
+\indexentry{différentiation de Lebesgue|hyperpage}{185}
+\indexentry{dual!de L infini@de $L^\infty$|hyperpage}{185}
+\indexentry{espace Linfini@espace $L^\infty$!dual|hyperpage}{185}
+\indexentry{réflexif!L infini@$L^\infty$ non|hyperpage}{185}
+\indexentry{espace L2@espace $L^2$!espace de Hilbert|hyperpage}{185}
+\indexentry{base hilbertienne!exemples dans $L^2$|hyperpage}{186}
+\indexentry{système trigonométrique|hyperpage}{186}
+\indexentry{Hermite!polynômes de|hyperpage}{186}
+\indexentry{Legendre!polynômes de|hyperpage}{186}
+\indexentry{Radon--Nikodym (théorème de)|hyperpage}{186}
+\indexentry{Radon--Nikodym (théorème de)!énoncé|hyperpage}{186}
+\indexentry{dérivée de Radon--Nikodym|hyperpage}{186}
+\indexentry{Von Neumann!lemme de|hyperpage}{186}
+\indexentry{Riesz--Thorin (théorème de)|hyperpage}{187}
+\indexentry{interpolation|hyperpage}{187}
+\indexentry{Riesz--Thorin (théorème de)!énoncé|hyperpage}{187}
+\indexentry{interpolation complexe|hyperpage}{187}
+\indexentry{trois droites!théorème des|hyperpage}{187}
+\indexentry{transformée de Fourier|hyperpage}{188}
+\indexentry{transformée de Fourier!sur $L^1$|hyperpage}{188}
+\indexentry{Riemann--Lebesgue (lemme de)|hyperpage}{188}
+\indexentry{Plancherel (théorème de)|hyperpage}{188}
+\indexentry{transformée de Fourier!sur $L^2$|hyperpage}{188}
+\indexentry{Schwartz!espace de|hyperpage}{188}
+\indexentry{Parseval!formule de|hyperpage}{188}
+\indexentry{Hausdorff--Young (inégalité de)|hyperpage}{188}
+\indexentry{exercice!Hölder|hyperpage}{189}
+\indexentry{exercice!inclusion Lp|hyperpage}{189}
+\indexentry{exercice!Lp non réflexif|hyperpage}{189}
+\indexentry{exercice!convergence dans Lp|hyperpage}{189}
+\indexentry{exercice!convolution|hyperpage}{189}
+\indexentry{exercice!Riesz--Thorin application|hyperpage}{189}
+\indexentry{exercice!séparabilité Lp|hyperpage}{189}
+\indexentry{exercice!convergence faible Lp|hyperpage}{189}
+\indexentry{convergence faible!dans $L^p$|hyperpage}{189}
+\indexentry{algèbre de Banach|hyperpage}{191}
+\indexentry{algèbre de Banach!définition|hyperpage}{191}
+\indexentry{algèbre de Banach!unitaire|hyperpage}{191}
+\indexentry{algèbre!des opérateurs bornés|hyperpage}{192}
+\indexentry{algèbre!C(K)@$C(K)$|hyperpage}{192}
+\indexentry{algèbre!l1(Z)@$\ell^1(\Z)$|hyperpage}{192}
+\indexentry{convolution!sur $\ell^1(\Z)$|hyperpage}{192}
+\indexentry{algèbre!L1(G)@$L^1(G)$|hyperpage}{192}
+\indexentry{disque algébrique|hyperpage}{192}
+\indexentry{spectre!dans une algèbre de Banach|hyperpage}{192}
+\indexentry{rayon spectral!formule du|hyperpage}{192}
+\indexentry{spectre!définition algébrique|hyperpage}{192}
+\indexentry{résolvante|hyperpage}{192}
+\indexentry{spectre!compact non vide|hyperpage}{192}
+\indexentry{Neumann!série de|hyperpage}{192}
+\indexentry{Liouville!théorème de|hyperpage}{193}
+\indexentry{rayon spectral!formule|hyperpage}{193}
+\indexentry{Fekete!lemme de|hyperpage}{193}
+\indexentry{Banach--Steinhaus|hyperpage}{193}
+\indexentry{Gelfand!théorie de|hyperpage}{193}
+\indexentry{algèbre de Banach!commutative|hyperpage}{193}
+\indexentry{caractère!d'une algèbre de Banach|hyperpage}{193}
+\indexentry{caractère!automatiquement continu|hyperpage}{194}
+\indexentry{Gelfand!espace de|hyperpage}{194}
+\indexentry{spectre de Gelfand|hyperpage}{194}
+\indexentry{Gelfand!espace de!compact|hyperpage}{194}
+\indexentry{Banach--Alaoglu (théorème de)|hyperpage}{194}
+\indexentry{Gelfand--Mazur (théorème de)|hyperpage}{194}
+\indexentry{Gelfand!transformée de|hyperpage}{194}
+\indexentry{Gelfand!transformée de!propriétés|hyperpage}{194}
+\indexentry{C*-algèbre@$C^*$-algèbre|hyperpage}{195}
+\indexentry{C*-algèbre@$C^*$-algèbre!définition|hyperpage}{195}
+\indexentry{involution|hyperpage}{195}
+\indexentry{axiome C*@axiome $C^*$|hyperpage}{195}
+\indexentry{C*-algèbre@$C^*$-algèbre!exemples|hyperpage}{195}
+\indexentry{C*-algèbre@$C^*$-algèbre!éléments auto-adjoints|hyperpage}{195}
+\indexentry{Gelfand--Naimark!théorème commutatif|hyperpage}{196}
+\indexentry{Stone--Weierstrass!théorème de|hyperpage}{196}
+\indexentry{Gelfand--Naimark!interprétation|hyperpage}{196}
+\indexentry{calcul fonctionnel!dans les C*-algèbres@dans les $C^*$-algèbres|hyperpage}{197}
+\indexentry{état!sur une C*-algèbre@sur une $C^*$-algèbre|hyperpage}{197}
+\indexentry{forme positive|hyperpage}{197}
+\indexentry{forme positive!définition|hyperpage}{197}
+\indexentry{état!définition|hyperpage}{197}
+\indexentry{état!propriétés|hyperpage}{197}
+\indexentry{Cauchy--Schwarz!pour les états|hyperpage}{197}
+\indexentry{GNS (construction)|hyperpage}{198}
+\indexentry{Gelfand--Naimark--Segal|hyperpage}{198}
+\indexentry{GNS (construction)!théorème|hyperpage}{198}
+\indexentry{GNS (construction)!preuve|hyperpage}{198}
+\indexentry{Gelfand--Naimark!théorème abstrait|hyperpage}{199}
+\indexentry{mécanique quantique!C*-algèbres@et $C^*$-algèbres|hyperpage}{199}
+\indexentry{observable|hyperpage}{199}
+\indexentry{théorie quantique des champs|hyperpage}{200}
+\indexentry{exercice!spectre|hyperpage}{200}
+\indexentry{exercice!rayon spectral|hyperpage}{200}
+\indexentry{exercice!Gelfand--Mazur|hyperpage}{200}
+\indexentry{Gelfand--Mazur (théorème de)|hyperpage}{200}
+\indexentry{exercice!transformée de Gelfand|hyperpage}{200}
+\indexentry{exercice!C*-algèbre|hyperpage}{200}
+\indexentry{exercice!GNS|hyperpage}{200}
+\indexentry{exercice!état pur|hyperpage}{200}
+\indexentry{état!pur|hyperpage}{200}
+\indexentry{exercice!Wiener (théorème de)|hyperpage}{200}
+\indexentry{Wiener!théorème de|hyperpage}{200}
+\indexentry{Baire (théorème de)|hyperpage}{204}
+\indexentry{Zorn (lemme de)|hyperpage}{204}
+\indexentry{axiome du choix|hyperpage}{204}
+\indexentry{Hamel!base de|hyperpage}{204}
+\indexentry{Hahn--Banach (théorème de)|hyperpage}{204}
+\indexentry{Tychonoff (théorème de)|hyperpage}{204}
+\indexentry{Banach--Alaoglu (théorème de)|hyperpage}{204}
+\indexentry{Lebesgue!mesure de|hyperpage}{205}
+\indexentry{mesure de Lebesgue|hyperpage}{205}
+\indexentry{convergence dominée|hyperpage}{205}
+\indexentry{Lebesgue!théorème de convergence dominée|hyperpage}{205}
+\indexentry{Fubini (théorème de)|hyperpage}{205}
+\indexentry{Tonelli (théorème de)|hyperpage}{205}
+\indexentry{convergence monotone|hyperpage}{206}
+\indexentry{Fatou!lemme de|hyperpage}{206}
+\indexentry{Stone--Weierstrass!théorème de|hyperpage}{206}
+\indexentry{Ascoli--Arzelà (théorème d')|hyperpage}{206}

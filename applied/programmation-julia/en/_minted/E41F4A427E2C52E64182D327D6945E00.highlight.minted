@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} macOS / Linux}
+curl\PYG{+w}{ }\PYGZhy{}fsSL\PYG{+w}{ }https://install.julialang.org\PYG{+w}{ }\PYG{p}{|}\PYG{+w}{ }sh
+
+\PYG{c+c1}{\PYGZsh{} Windows (PowerShell)}
+winget\PYG{+w}{ }install\PYG{+w}{ }julia\PYG{+w}{ }\PYGZhy{}s\PYG{+w}{ }msstore
+\end{MintedVerbatim}

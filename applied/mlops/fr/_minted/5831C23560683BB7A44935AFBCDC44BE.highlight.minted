@@ -1,0 +1,49 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.test\PYGZus{}suite}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TestSuite}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.test\PYGZus{}preset}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{DataDriftTestPreset}\PYG{p}{,}
+    \PYG{n}{DataStabilityTestPreset}\PYG{p}{,}
+    \PYG{n}{NoTargetPerformanceTestPreset}\PYG{p}{,}
+\PYG{p}{)}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.tests}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{TestColumnDrift}\PYG{p}{,}
+    \PYG{n}{TestShareOfDriftedColumns}\PYG{p}{,}
+    \PYG{n}{TestMeanInNSigmas}\PYG{p}{,}
+\PYG{p}{)}
+
+
+\PYG{c+c1}{\PYGZsh{} Suite de tests pour la CI}
+\PYG{n}{test\PYGZus{}suite} \PYG{o}{=} \PYG{n}{TestSuite}\PYG{p}{(}\PYG{n}{tests}\PYG{o}{=}\PYG{p}{[}
+    \PYG{c+c1}{\PYGZsh{} Preset : tester le drift sur toutes les colonnes}
+    \PYG{n}{DataDriftTestPreset}\PYG{p}{(),}
+
+    \PYG{c+c1}{\PYGZsh{} Tests specifiques}
+    \PYG{n}{TestColumnDrift}\PYG{p}{(}\PYG{n}{column\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}income\PYGZdq{}}\PYG{p}{,} \PYG{n}{stattest}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}ks\PYGZdq{}}\PYG{p}{),}
+    \PYG{n}{TestShareOfDriftedColumns}\PYG{p}{(}\PYG{n}{lt}\PYG{o}{=}\PYG{l+m+mf}{0.3}\PYG{p}{),}  \PYG{c+c1}{\PYGZsh{} \PYGZlt{} 30\PYGZpc{} de drift}
+    \PYG{n}{TestMeanInNSigmas}\PYG{p}{(}\PYG{n}{column\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{,} \PYG{n}{n}\PYG{o}{=}\PYG{l+m+mi}{2}\PYG{p}{),}
+\PYG{p}{])}
+
+\PYG{n}{test\PYGZus{}suite}\PYG{o}{.}\PYG{n}{run}\PYG{p}{(}
+    \PYG{n}{reference\PYGZus{}data}\PYG{o}{=}\PYG{n}{reference\PYGZus{}data}\PYG{p}{,}
+    \PYG{n}{current\PYGZus{}data}\PYG{o}{=}\PYG{n}{current\PYGZus{}data}\PYG{p}{,}
+    \PYG{n}{column\PYGZus{}mapping}\PYG{o}{=}\PYG{n}{column\PYGZus{}mapping}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Verifier si les tests passent}
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{test\PYGZus{}suite}\PYG{o}{.}\PYG{n}{as\PYGZus{}dict}\PYG{p}{()}
+\PYG{n}{all\PYGZus{}passed} \PYG{o}{=} \PYG{n+nb}{all}\PYG{p}{(}
+    \PYG{n}{t}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}status\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}SUCCESS\PYGZdq{}}
+    \PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n}{result}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}tests\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{)}
+
+\PYG{k}{if} \PYG{o+ow}{not} \PYG{n}{all\PYGZus{}passed}\PYG{p}{:}
+    \PYG{n}{failed} \PYG{o}{=} \PYG{p}{[}
+        \PYG{n}{t}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{]} \PYG{k}{for} \PYG{n}{t} \PYG{o+ow}{in} \PYG{n}{result}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}tests\PYGZdq{}}\PYG{p}{]}
+        \PYG{k}{if} \PYG{n}{t}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}status\PYGZdq{}}\PYG{p}{]} \PYG{o}{==} \PYG{l+s+s2}{\PYGZdq{}FAIL\PYGZdq{}}
+    \PYG{p}{]}
+    \PYG{k}{raise} \PYG{n+ne}{RuntimeError}\PYG{p}{(}
+        \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Tests de drift echoues : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{failed}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}
+    \PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Tous les tests de monitoring sont passes.\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

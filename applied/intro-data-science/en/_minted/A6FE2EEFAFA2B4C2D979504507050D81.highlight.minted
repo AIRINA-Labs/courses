@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Scores per fold: [0.9667 0.9667 0.9333 0.9667 1.0000]
+Mean: 0.9667
+Std: 0.0211
+\end{MintedVerbatim}

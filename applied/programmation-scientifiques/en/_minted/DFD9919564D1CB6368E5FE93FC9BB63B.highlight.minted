@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Create variables}
+\PYG{n}{mass} \PYG{o}{=} \PYG{l+m+mf}{75.0}          \PYG{c+c1}{\PYGZsh{} decimal number (float)}
+\PYG{n}{age} \PYG{o}{=} \PYG{l+m+mi}{20}             \PYG{c+c1}{\PYGZsh{} integer (int)}
+\PYG{n}{name} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}Alice\PYGZdq{}}       \PYG{c+c1}{\PYGZsh{} string (str)}
+\PYG{n}{is\PYGZus{}student} \PYG{o}{=} \PYG{k+kc}{True}    \PYG{c+c1}{\PYGZsh{} boolean (bool)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Name: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{name}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, Age: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{age}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Mass: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mass}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ kg\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Student: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{is\PYGZus{}student}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

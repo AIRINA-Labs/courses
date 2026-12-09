@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{optimizers} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}SGD\PYGZdq{}}\PYG{p}{:}          \PYG{n}{optim}\PYG{o}{.}\PYG{n}{SGD}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}SGD+Momentum\PYGZdq{}}\PYG{p}{:} \PYG{n}{optim}\PYG{o}{.}\PYG{n}{SGD}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{,} \PYG{n}{momentum}\PYG{o}{=}\PYG{l+m+mf}{0.9}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Adam\PYGZdq{}}\PYG{p}{:}         \PYG{n}{optim}\PYG{o}{.}\PYG{n}{Adam}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}AdamW\PYGZdq{}}\PYG{p}{:}        \PYG{n}{optim}\PYG{o}{.}\PYG{n}{AdamW}\PYG{p}{(}\PYG{n}{model}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{n}{lr}\PYG{o}{=}\PYG{l+m+mf}{1e\PYGZhy{}3}\PYG{p}{,}
+                                \PYG{n}{weight\PYGZus{}decay}\PYG{o}{=}\PYG{l+m+mf}{0.01}\PYG{p}{),}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{k}{for} \PYG{n}{name}\PYG{p}{,} \PYG{n}{opt} \PYG{o+ow}{in} \PYG{n}{optimizers}\PYG{o}{.}\PYG{n}{items}\PYG{p}{():}
+    \PYG{n}{model\PYGZus{}copy} \PYG{o}{=} \PYG{n}{MLP}\PYG{p}{()}\PYG{o}{.}\PYG{n}{to}\PYG{p}{(}\PYG{n}{DEVICE}\PYG{p}{)}
+    \PYG{n}{opt} \PYG{o}{=} \PYG{n+nb}{type}\PYG{p}{(}\PYG{n}{opt}\PYG{p}{)(}\PYG{n}{model\PYGZus{}copy}\PYG{o}{.}\PYG{n}{parameters}\PYG{p}{(),} \PYG{o}{**}\PYG{n}{opt}\PYG{o}{.}\PYG{n}{defaults}\PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} Entraîner 10 époques, enregistrer loss et accuracy}
+    \PYG{n}{history} \PYG{o}{=} \PYG{n}{train\PYGZus{}and\PYGZus{}eval}\PYG{p}{(}\PYG{n}{model\PYGZus{}copy}\PYG{p}{,} \PYG{n}{opt}\PYG{p}{,} \PYG{n}{train\PYGZus{}loader}\PYG{p}{,}
+                             \PYG{n}{test\PYGZus{}loader}\PYG{p}{,} \PYG{n}{epochs}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{name}\PYG{l+s+si}{:}\PYG{l+s+s2}{15s}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ | Final Acc: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{history}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}test\PYGZus{}acc\PYGZsq{}}\PYG{p}{][}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

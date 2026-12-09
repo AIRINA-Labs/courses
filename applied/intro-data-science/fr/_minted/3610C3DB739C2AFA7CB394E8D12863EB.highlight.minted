@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.feature\PYGZus{}extraction.text}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{TfidfVectorizer}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{n}{tfidf} \PYG{o}{=} \PYG{n}{TfidfVectorizer}\PYG{p}{()}
+\PYG{n}{X\PYGZus{}tfidf} \PYG{o}{=} \PYG{n}{tfidf}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{documents}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Vocabulaire :\PYGZdq{}}\PYG{p}{,} \PYG{n}{tfidf}\PYG{o}{.}\PYG{n}{get\PYGZus{}feature\PYGZus{}names\PYGZus{}out}\PYG{p}{())}
+\PYG{n+nb}{print}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Matrice TF\PYGZhy{}IDF (arrondie) :\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{n}{X\PYGZus{}tfidf}\PYG{o}{.}\PYG{n}{toarray}\PYG{p}{(),} \PYG{l+m+mi}{2}\PYG{p}{))}
+\end{MintedVerbatim}

@@ -1,0 +1,34 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{torch}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{compute\PYGZus{}hks}\PYG{p}{(}\PYG{n}{eigenvalues}\PYG{p}{,} \PYG{n}{eigenvectors}\PYG{p}{,} \PYG{n}{time\PYGZus{}scales}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Calcul du Heat Kernel Signature.}
+
+\PYG{l+s+sd}{    Args:}
+\PYG{l+s+sd}{        eigenvalues: (K,) valeurs propres du laplacien}
+\PYG{l+s+sd}{        eigenvectors: (N, K) vecteurs propres}
+\PYG{l+s+sd}{        time\PYGZus{}scales: (T,) echelles de temps}
+\PYG{l+s+sd}{    Returns:}
+\PYG{l+s+sd}{        hks: (N, T) descripteurs HKS}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{c+c1}{\PYGZsh{} eigenvalues: (K,), eigenvectors: (N, K), time\PYGZus{}scales: (T,)}
+    \PYG{c+c1}{\PYGZsh{} exp(\PYGZhy{}lambda\PYGZus{}k * t): (K, T)}
+    \PYG{n}{exp\PYGZus{}vals} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}
+        \PYG{o}{\PYGZhy{}}\PYG{n}{eigenvalues}\PYG{o}{.}\PYG{n}{unsqueeze}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{)} \PYG{o}{*} \PYG{n}{time\PYGZus{}scales}\PYG{o}{.}\PYG{n}{unsqueeze}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)}
+    \PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} phi\PYGZus{}k(p)\PYGZca{}2: (N, K)}
+    \PYG{n}{phi\PYGZus{}sq} \PYG{o}{=} \PYG{n}{eigenvectors} \PYG{o}{**} \PYG{l+m+mi}{2}
+    \PYG{c+c1}{\PYGZsh{} HKS(p, t) = sum\PYGZus{}k exp(\PYGZhy{}lambda\PYGZus{}k * t) * phi\PYGZus{}k(p)\PYGZca{}2}
+    \PYG{n}{hks} \PYG{o}{=} \PYG{n}{phi\PYGZus{}sq} \PYG{o}{@} \PYG{n}{exp\PYGZus{}vals}  \PYG{c+c1}{\PYGZsh{} (N, T)}
+    \PYG{k}{return} \PYG{n}{hks}
+
+\PYG{c+c1}{\PYGZsh{} Exemple avec 100 valeurs propres et 16 echelles}
+\PYG{n}{eigenvalues} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{)}
+\PYG{n}{eigenvectors} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{l+m+mi}{500}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} 500 sommets}
+\PYG{n}{eigenvectors}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{linalg}\PYG{o}{.}\PYG{n}{qr}\PYG{p}{(}\PYG{n}{eigenvectors}\PYG{p}{)}
+\PYG{n}{time\PYGZus{}scales} \PYG{o}{=} \PYG{n}{torch}\PYG{o}{.}\PYG{n}{logspace}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{16}\PYG{p}{)}
+
+\PYG{n}{hks} \PYG{o}{=} \PYG{n}{compute\PYGZus{}hks}\PYG{p}{(}\PYG{n}{eigenvalues}\PYG{p}{,} \PYG{n}{eigenvectors}\PYG{p}{[:,} \PYG{p}{:}\PYG{l+m+mi}{100}\PYG{p}{],} \PYG{n}{time\PYGZus{}scales}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Descripteurs HKS: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{hks}\PYG{o}{.}\PYG{n}{shape}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}  \PYG{c+c1}{\PYGZsh{} (500, 16)}
+\end{MintedVerbatim}

@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Merge with Africa map}
+\PYG{c+c1}{\PYGZsh{} Match country names (some need manual fixing)}
+\PYG{n}{name\PYGZus{}map} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}United Republic of Tanzania\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Tanzania\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Democratic Republic of the Congo\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Dem. Rep. Congo\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Central African Republic\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Central African Rep.\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}South Sudan\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}S. Sudan\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Côte d\PYGZsq{}Ivoire\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Côte d\PYGZsq{}Ivoire\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Equatorial Guinea\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Eq. Guinea\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{\PYGZcb{}}
+\PYG{n}{malaria\PYGZus{}latest}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{malaria\PYGZus{}latest}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{replace}\PYG{p}{(}\PYG{n}{name\PYGZus{}map}\PYG{p}{)}
+
+\PYG{n}{africa\PYGZus{}malaria} \PYG{o}{=} \PYG{n}{africa\PYGZus{}map}\PYG{o}{.}\PYG{n}{merge}\PYG{p}{(}\PYG{n}{malaria\PYGZus{}latest}\PYG{p}{,} \PYG{n}{left\PYGZus{}on}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{,}
+                                   \PYG{n}{right\PYGZus{}on}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{,} \PYG{n}{how}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}left\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

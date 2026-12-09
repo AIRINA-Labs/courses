@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Ridge  alpha=1.2328  Test MSE=254.31
+Lasso  alpha=0.2310  Non\PYGZhy{}zero: 12/50  Test MSE=218.47
+ElasticNet alpha=0.1274  l1\PYGZus{}ratio=0.9  Test MSE=215.83
+\end{MintedVerbatim}

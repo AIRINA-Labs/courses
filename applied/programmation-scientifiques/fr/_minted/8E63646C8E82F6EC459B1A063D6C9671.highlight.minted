@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Conversion Celsius \PYGZhy{}\PYGZgt{} Fahrenheit}
+\PYG{n}{celsius} \PYG{o}{=} \PYG{l+m+mi}{100}
+\PYG{n}{fahrenheit} \PYG{o}{=} \PYG{p}{(}\PYG{l+m+mi}{9}\PYG{o}{/}\PYG{l+m+mi}{5}\PYG{p}{)} \PYG{o}{*} \PYG{n}{celsius} \PYG{o}{+} \PYG{l+m+mi}{32}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{celsius}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{°C = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{fahrenheit}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{°F\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Conversion Fahrenheit \PYGZhy{}\PYGZgt{} Celsius}
+\PYG{n}{fahrenheit} \PYG{o}{=} \PYG{l+m+mi}{72}
+\PYG{n}{celsius} \PYG{o}{=} \PYG{p}{(}\PYG{l+m+mi}{5}\PYG{o}{/}\PYG{l+m+mi}{9}\PYG{p}{)} \PYG{o}{*} \PYG{p}{(}\PYG{n}{fahrenheit} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{32}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{fahrenheit}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{°F = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{celsius}\PYG{l+s+si}{:}\PYG{l+s+s2}{.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{°C\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Table de conversion}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{\PYGZhy{}\PYGZhy{}\PYGZhy{} Table de conversion \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}°C\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}6}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{  }\PYG{l+s+si}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}°F\PYGZsq{}}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}6}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{c} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{101}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{):}
+    \PYG{n}{f} \PYG{o}{=} \PYG{p}{(}\PYG{l+m+mi}{9}\PYG{o}{/}\PYG{l+m+mi}{5}\PYG{p}{)} \PYG{o}{*} \PYG{n}{c} \PYG{o}{+} \PYG{l+m+mi}{32}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{c}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}6}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f}\PYG{l+s+si}{:}\PYG{l+s+s2}{\PYGZgt{}6.1f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

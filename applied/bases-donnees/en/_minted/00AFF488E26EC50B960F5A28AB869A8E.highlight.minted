@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{PostgreSQL}\PYG{p}{:} \PYG{n}{observing} \PYG{n}{MVCC}
+\PYG{n}{BEGIN}\PYG{p}{;}
+\PYG{n}{SELECT} \PYG{n}{xmin}\PYG{p}{,} \PYG{n}{xmax}\PYG{p}{,} \PYG{o}{*} \PYG{n}{FROM} \PYG{n}{accounts} \PYG{n}{WHERE} \PYG{n+nb}{id} \PYG{o}{=} \PYG{l+m+mi}{1}\PYG{p}{;}
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{xmin} \PYG{o}{=} \PYG{n}{ID} \PYG{n}{of} \PYG{n}{the} \PYG{n}{transaction} \PYG{n}{that} \PYG{n}{created} \PYG{n}{this} \PYG{n}{version}
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{xmax} \PYG{o}{=} \PYG{n}{ID} \PYG{n}{of} \PYG{n}{the} \PYG{n}{transaction} \PYG{n}{that} \PYG{n}{deleted} \PYG{n}{it} \PYG{p}{(}\PYG{l+m+mi}{0} \PYG{k}{if} \PYG{n}{active}\PYG{p}{)}
+\PYG{n}{COMMIT}\PYG{p}{;}
+\end{MintedVerbatim}

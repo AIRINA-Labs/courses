@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} Nothing — the absence of a value (like None in Python)}
+\PYG{k}{function}\PYG{+w}{ }\PYG{n}{maybe\PYGZus{}find}\PYG{p}{(}\PYG{n}{collection}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{target}\PYG{p}{)}
+\PYG{+w}{    }\PYG{k}{for}\PYG{+w}{ }\PYG{n}{item}\PYG{+w}{ }\PYG{k}{in}\PYG{+w}{ }\PYG{n}{collection}
+\PYG{+w}{        }\PYG{n}{item}\PYG{+w}{ }\PYG{o}{==}\PYG{+w}{ }\PYG{n}{target}\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }\PYG{k}{return}\PYG{+w}{ }\PYG{n}{item}
+\PYG{+w}{    }\PYG{k}{end}
+\PYG{+w}{    }\PYG{k}{return}\PYG{+w}{ }\PYG{n+nb}{nothing}
+\PYG{k}{end}
+
+\PYG{n}{result}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{maybe\PYGZus{}find}\PYG{p}{([}\PYG{l+m+mi}{1}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{],}\PYG{+w}{ }\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{n}{isnothing}\PYG{p}{(}\PYG{n}{result}\PYG{p}{)}\PYG{+w}{       }\PYG{c}{\PYGZsh{} true}
+
+\PYG{c}{\PYGZsh{} Missing — represents missing data (like NA in R)}
+\PYG{n}{data}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{p}{[}\PYG{l+m+mf}{1.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{2.0}\PYG{p}{,}\PYG{+w}{ }\PYG{n+nb}{missing}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{4.0}\PYG{p}{]}
+\PYG{n}{sum}\PYG{p}{(}\PYG{n}{data}\PYG{p}{)}\PYG{+w}{               }\PYG{c}{\PYGZsh{} missing (propagates!)}
+\PYG{n}{sum}\PYG{p}{(}\PYG{n}{skipmissing}\PYG{p}{(}\PYG{n}{data}\PYG{p}{))}\PYG{+w}{  }\PYG{c}{\PYGZsh{} 7.0}
+
+\PYG{c}{\PYGZsh{} Exception handling}
+\PYG{k}{try}
+\PYG{+w}{    }\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{parse}\PYG{p}{(}\PYG{k+kt}{Int}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}not\PYGZus{}a\PYGZus{}number\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{catch}\PYG{+w}{ }\PYG{n}{e}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Error: }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{typeof}\PYG{p}{(}\PYG{n}{e}\PYG{p}{))}\PYG{l+s}{ — }\PYG{l+s+si}{\PYGZdl{}}\PYG{p}{(}\PYG{n}{e}\PYG{o}{.}\PYG{n}{msg}\PYG{p}{)}\PYG{l+s}{\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{finally}
+\PYG{+w}{    }\PYG{n}{println}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}This always runs\PYGZdq{}}\PYG{p}{)}
+\PYG{k}{end}
+\end{MintedVerbatim}

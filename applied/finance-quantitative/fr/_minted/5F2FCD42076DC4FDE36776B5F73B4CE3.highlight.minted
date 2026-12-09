@@ -1,0 +1,39 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{euler\PYGZus{}maruyama}\PYG{p}{(}\PYG{n}{x0}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{N}\PYG{p}{,} \PYG{n}{M}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Schema d\PYGZsq{}Euler\PYGZhy{}Maruyama pour dX = b(X)dt + sigma(X)dW.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{dt} \PYG{o}{=} \PYG{n}{T} \PYG{o}{/} \PYG{n}{N}
+    \PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{full}\PYG{p}{(}\PYG{n}{M}\PYG{p}{,} \PYG{n}{x0}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n+nb}{float}\PYG{p}{)}
+    \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{N}\PYG{p}{):}
+        \PYG{n}{dW} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{dt}\PYG{p}{)} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{standard\PYGZus{}normal}\PYG{p}{(}\PYG{n}{M}\PYG{p}{)}
+        \PYG{n}{X} \PYG{o}{=} \PYG{n}{X} \PYG{o}{+} \PYG{n}{b}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{*}\PYG{n}{dt} \PYG{o}{+} \PYG{n}{sigma}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{*}\PYG{n}{dW}
+    \PYG{k}{return} \PYG{n}{X}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{milstein}\PYG{p}{(}\PYG{n}{x0}\PYG{p}{,} \PYG{n}{b}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{,} \PYG{n}{sigma\PYGZus{}prime}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{N}\PYG{p}{,} \PYG{n}{M}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Schema de Milstein (ordre 1.0 fort).\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{dt} \PYG{o}{=} \PYG{n}{T} \PYG{o}{/} \PYG{n}{N}
+    \PYG{n}{X} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{full}\PYG{p}{(}\PYG{n}{M}\PYG{p}{,} \PYG{n}{x0}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n+nb}{float}\PYG{p}{)}
+    \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{N}\PYG{p}{):}
+        \PYG{n}{dW} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{dt}\PYG{p}{)} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{standard\PYGZus{}normal}\PYG{p}{(}\PYG{n}{M}\PYG{p}{)}
+        \PYG{n}{X} \PYG{o}{=} \PYG{p}{(}\PYG{n}{X} \PYG{o}{+} \PYG{n}{b}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{*}\PYG{n}{dt} \PYG{o}{+} \PYG{n}{sigma}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{*}\PYG{n}{dW}
+             \PYG{o}{+} \PYG{l+m+mf}{0.5}\PYG{o}{*}\PYG{n}{sigma}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{*}\PYG{n}{sigma\PYGZus{}prime}\PYG{p}{(}\PYG{n}{X}\PYG{p}{)}\PYG{o}{*}\PYG{p}{(}\PYG{n}{dW}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{o}{\PYGZhy{}} \PYG{n}{dt}\PYG{p}{))}
+    \PYG{k}{return} \PYG{n}{X}
+
+\PYG{c+c1}{\PYGZsh{} Application au MBG: dS = r*S*dt + sig*S*dW}
+\PYG{n}{r\PYGZus{}val}\PYG{p}{,} \PYG{n}{sig} \PYG{o}{=} \PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{l+m+mf}{0.20}
+\PYG{n}{S0}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{N}\PYG{p}{,} \PYG{n}{M} \PYG{o}{=} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mi}{100000}
+
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{ST\PYGZus{}euler} \PYG{o}{=} \PYG{n}{euler\PYGZus{}maruyama}\PYG{p}{(}\PYG{n}{S0}\PYG{p}{,} \PYG{k}{lambda} \PYG{n}{S}\PYG{p}{:} \PYG{n}{r\PYGZus{}val}\PYG{o}{*}\PYG{n}{S}\PYG{p}{,} \PYG{k}{lambda} \PYG{n}{S}\PYG{p}{:} \PYG{n}{sig}\PYG{o}{*}\PYG{n}{S}\PYG{p}{,}
+                          \PYG{n}{T}\PYG{p}{,} \PYG{n}{N}\PYG{p}{,} \PYG{n}{M}\PYG{p}{)}
+\PYG{n}{ST\PYGZus{}milstein} \PYG{o}{=} \PYG{n}{milstein}\PYG{p}{(}\PYG{n}{S0}\PYG{p}{,} \PYG{k}{lambda} \PYG{n}{S}\PYG{p}{:} \PYG{n}{r\PYGZus{}val}\PYG{o}{*}\PYG{n}{S}\PYG{p}{,} \PYG{k}{lambda} \PYG{n}{S}\PYG{p}{:} \PYG{n}{sig}\PYG{o}{*}\PYG{n}{S}\PYG{p}{,}
+                       \PYG{k}{lambda} \PYG{n}{S}\PYG{p}{:} \PYG{n}{sig}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{N}\PYG{p}{,} \PYG{n}{M}\PYG{p}{)}
+\PYG{c+c1}{\PYGZsh{} Solution exacte}
+\PYG{n}{Z} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{standard\PYGZus{}normal}\PYG{p}{(}\PYG{n}{M}\PYG{p}{)}
+\PYG{n}{ST\PYGZus{}exact} \PYG{o}{=} \PYG{n}{S0} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{((}\PYG{n}{r\PYGZus{}val} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{0.5}\PYG{o}{*}\PYG{n}{sig}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{o}{*}\PYG{n}{T} \PYG{o}{+} \PYG{n}{sig}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{T}\PYG{p}{)}\PYG{o}{*}\PYG{n}{Z}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Euler:    E[S\PYGZus{}T] = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{ST\PYGZus{}euler}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Milstein: E[S\PYGZus{}T] = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{ST\PYGZus{}milstein}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Exact:    E[S\PYGZus{}T] = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{S0}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{r\PYGZus{}val}\PYG{o}{*}\PYG{n}{T}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics.pairwise}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{linear\PYGZus{}kernel}\PYG{p}{,} \PYG{n}{polynomial\PYGZus{}kernel}\PYG{p}{,} \PYG{n}{rbf\PYGZus{}kernel}\PYG{p}{,} \PYG{n}{laplacian\PYGZus{}kernel}
+\PYG{p}{)}
+
+\PYG{n}{X\PYGZus{}small} \PYG{o}{=} \PYG{n}{X\PYGZus{}cls}\PYG{p}{[:}\PYG{l+m+mi}{50}\PYG{p}{]}
+\PYG{n}{kernels\PYGZus{}dict} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}Linear\PYGZdq{}}\PYG{p}{:} \PYG{n}{linear\PYGZus{}kernel}\PYG{p}{(}\PYG{n}{X\PYGZus{}small}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Poly (d=3)\PYGZdq{}}\PYG{p}{:} \PYG{n}{polynomial\PYGZus{}kernel}\PYG{p}{(}\PYG{n}{X\PYGZus{}small}\PYG{p}{,} \PYG{n}{degree}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{,} \PYG{n}{coef0}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}RBF\PYGZdq{}}\PYG{p}{:} \PYG{n}{rbf\PYGZus{}kernel}\PYG{p}{(}\PYG{n}{X\PYGZus{}small}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Laplacian\PYGZdq{}}\PYG{p}{:} \PYG{n}{laplacian\PYGZus{}kernel}\PYG{p}{(}\PYG{n}{X\PYGZus{}small}\PYG{p}{,} \PYG{n}{gamma}\PYG{o}{=}\PYG{l+m+mf}{1.0}\PYG{p}{),}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{4}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{16}\PYG{p}{,} \PYG{l+m+mf}{3.5}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{ax}\PYG{p}{,} \PYG{p}{(}\PYG{n}{name}\PYG{p}{,} \PYG{n}{K}\PYG{p}{)} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{axes}\PYG{p}{,} \PYG{n}{kernels\PYGZus{}dict}\PYG{o}{.}\PYG{n}{items}\PYG{p}{()):}
+    \PYG{n}{im} \PYG{o}{=} \PYG{n}{ax}\PYG{o}{.}\PYG{n}{imshow}\PYG{p}{(}\PYG{n}{K}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}viridis\PYGZdq{}}\PYG{p}{,} \PYG{n}{aspect}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}auto\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{n}{name}\PYG{p}{);} \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xticks}\PYG{p}{([]);} \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}yticks}\PYG{p}{([])}
+    \PYG{n}{plt}\PYG{o}{.}\PYG{n}{colorbar}\PYG{p}{(}\PYG{n}{im}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{,} \PYG{n}{fraction}\PYG{o}{=}\PYG{l+m+mf}{0.046}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}figures/ch12\PYGZus{}kernel\PYGZus{}matrices.pdf\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

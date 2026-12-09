@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Merge WHO malaria data with Africa map}
+\PYG{c+c1}{\PYGZsh{} (requires matching country names!)}
+\PYG{n}{name\PYGZus{}map} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}United Republic of Tanzania\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Tanzania\PYGZdq{}}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}Democratic Republic of the Congo\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}Dem. Rep. Congo\PYGZdq{}}\PYG{p}{,}
+\PYG{p}{\PYGZcb{}}
+\PYG{n}{malaria\PYGZus{}latest}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{]} \PYG{o}{=} \PYG{n}{malaria\PYGZus{}latest}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{]}\PYGZbs{}
+    \PYG{o}{.}\PYG{n}{replace}\PYG{p}{(}\PYG{n}{name\PYGZus{}map}\PYG{p}{)}
+
+\PYG{n}{africa\PYGZus{}malaria} \PYG{o}{=} \PYG{n}{africa\PYGZus{}map}\PYG{o}{.}\PYG{n}{merge}\PYG{p}{(}
+    \PYG{n}{malaria\PYGZus{}latest}\PYG{p}{,} \PYG{n}{left\PYGZus{}on}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}name\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{right\PYGZus{}on}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}country\PYGZdq{}}\PYG{p}{,} \PYG{n}{how}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}left\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{africa\PYGZus{}malaria}\PYG{o}{.}\PYG{n}{plot}\PYG{p}{(}\PYG{n}{column}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}incidence\PYGZus{}per\PYGZus{}1000\PYGZdq{}}\PYG{p}{,}
+                    \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}YlOrRd\PYGZdq{}}\PYG{p}{,} \PYG{n}{legend}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,}
+                    \PYG{n}{missing\PYGZus{}kwds}\PYG{o}{=}\PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}color\PYGZdq{}}\PYG{p}{:} \PYG{l+s+s2}{\PYGZdq{}lightgrey\PYGZdq{}}\PYG{p}{\PYGZcb{})}
+\end{MintedVerbatim}

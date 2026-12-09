@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{SELECT}\PYG{+w}{ }\PYG{n}{s1}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{student1}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{s2}\PYG{p}{.}\PYG{n}{last\PYGZus{}name}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{n}{student2}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{s1}\PYG{p}{.}\PYG{n}{major}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s1}
+\PYG{k}{JOIN}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{n}{s2}\PYG{+w}{ }\PYG{k}{ON}\PYG{+w}{ }\PYG{n}{s1}\PYG{p}{.}\PYG{n}{major}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{s2}\PYG{p}{.}\PYG{n}{major}
+\PYG{+w}{                 }\PYG{k}{AND}\PYG{+w}{ }\PYG{n}{s1}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{+w}{ }\PYG{o}{\PYGZlt{}}\PYG{+w}{ }\PYG{n}{s2}\PYG{p}{.}\PYG{n}{student\PYGZus{}id}\PYG{p}{;}
+\end{MintedVerbatim}

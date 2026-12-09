@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Ajuster la regression logistique avec statsmodels (pour des resultats detailles)}
+\PYG{n}{X} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{add\PYGZus{}constant}\PYG{p}{(}\PYG{n}{pima}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}age\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}bmi\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}glucose\PYGZdq{}}\PYG{p}{]])}
+\PYG{n}{y} \PYG{o}{=} \PYG{n}{pima}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}outcome\PYGZdq{}}\PYG{p}{]}
+
+\PYG{n}{logit\PYGZus{}model} \PYG{o}{=} \PYG{n}{sm}\PYG{o}{.}\PYG{n}{Logit}\PYG{p}{(}\PYG{n}{y}\PYG{p}{,} \PYG{n}{X}\PYG{p}{)}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{logit\PYGZus{}model}\PYG{o}{.}\PYG{n}{summary}\PYG{p}{())}
+\end{MintedVerbatim}

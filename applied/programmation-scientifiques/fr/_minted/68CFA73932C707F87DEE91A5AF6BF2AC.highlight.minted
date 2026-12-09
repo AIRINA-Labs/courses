@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Trouver le premier nombre premier \PYGZgt{} 50}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{51}
+\PYG{k}{while} \PYG{k+kc}{True}\PYG{p}{:}
+    \PYG{n}{est\PYGZus{}premier} \PYG{o}{=} \PYG{k+kc}{True}
+    \PYG{k}{for} \PYG{n}{d} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n+nb}{int}\PYG{p}{(}\PYG{n}{n}\PYG{o}{**}\PYG{l+m+mf}{0.5}\PYG{p}{)} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{):}
+        \PYG{k}{if} \PYG{n}{n} \PYG{o}{\PYGZpc{}} \PYG{n}{d} \PYG{o}{==} \PYG{l+m+mi}{0}\PYG{p}{:}
+            \PYG{n}{est\PYGZus{}premier} \PYG{o}{=} \PYG{k+kc}{False}
+            \PYG{k}{break}       \PYG{c+c1}{\PYGZsh{} inutile de tester d\PYGZsq{}autres diviseurs}
+    \PYG{k}{if} \PYG{n}{est\PYGZus{}premier}\PYG{p}{:}
+        \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Premier nombre premier \PYGZgt{} 50 : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{n}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+        \PYG{k}{break}           \PYG{c+c1}{\PYGZsh{} sortir de la boucle while}
+    \PYG{n}{n} \PYG{o}{+=} \PYG{l+m+mi}{1}
+\end{MintedVerbatim}

@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} configs/config.yaml}
+\PYG{n+nt}{defaults}\PYG{p}{:}
+\PYG{+w}{  }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{model}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{random\PYGZus{}forest}
+\PYG{+w}{  }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{n+nt}{data}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{iris}
+\PYG{+w}{  }\PYG{p+pIndicator}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{\PYGZus{}self\PYGZus{}}
+
+\PYG{n+nt}{training}\PYG{p}{:}
+\PYG{+w}{  }\PYG{n+nt}{seed}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{42}
+\PYG{+w}{  }\PYG{n+nt}{test\PYGZus{}size}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{0.2}
+
+\PYG{c+c1}{\PYGZsh{} configs/model/random\PYGZus{}forest.yaml}
+\PYG{n+nt}{n\PYGZus{}estimators}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{200}
+\PYG{n+nt}{max\PYGZus{}depth}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{10}
+
+\PYG{c+c1}{\PYGZsh{} configs/model/gradient\PYGZus{}boosting.yaml}
+\PYG{n+nt}{n\PYGZus{}estimators}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{300}
+\PYG{n+nt}{learning\PYGZus{}rate}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{0.1}
+\PYG{n+nt}{max\PYGZus{}depth}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{5}
+
+\PYG{c+c1}{\PYGZsh{} configs/data/iris.yaml}
+\PYG{n+nt}{path}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{data/iris.csv}
+\PYG{n+nt}{target\PYGZus{}col}\PYG{p}{:}\PYG{+w}{ }\PYG{l+lScalar+lScalarPlain}{species}
+\end{MintedVerbatim}

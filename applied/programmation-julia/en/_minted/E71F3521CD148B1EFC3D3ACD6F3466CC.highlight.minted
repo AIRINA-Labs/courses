@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{DataFrames}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{RDatasets}
+
+\PYG{n}{mtcars}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dataset}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}datasets\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}mtcars\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Sort by one column}
+\PYG{n}{sort}\PYG{p}{(}\PYG{n}{mtcars}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:MPG}\PYG{p}{)}\PYG{+w}{                    }\PYG{c}{\PYGZsh{} ascending}
+\PYG{n}{sort}\PYG{p}{(}\PYG{n}{mtcars}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:MPG}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rev}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{)}\PYG{+w}{          }\PYG{c}{\PYGZsh{} descending}
+
+\PYG{c}{\PYGZsh{} Sort by multiple columns}
+\PYG{n}{sort}\PYG{p}{(}\PYG{n}{mtcars}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s+ss}{:Cyl}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:MPG}\PYG{p}{])}\PYG{+w}{            }\PYG{c}{\PYGZsh{} Cyl ascending, then MPG ascending}
+\PYG{n}{sort}\PYG{p}{(}\PYG{n}{mtcars}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s+ss}{:Cyl}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{order}\PYG{p}{(}\PYG{l+s+ss}{:MPG}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rev}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{)])}
+
+\PYG{c}{\PYGZsh{} In\PYGZhy{}place sort}
+\PYG{n}{sort!}\PYG{p}{(}\PYG{n}{mtcars}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:HP}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{rev}\PYG{o}{=}\PYG{n+nb}{true}\PYG{p}{)}
+\end{MintedVerbatim}

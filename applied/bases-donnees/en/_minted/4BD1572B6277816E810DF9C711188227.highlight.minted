@@ -1,0 +1,31 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{pymongo}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{MongoClient}
+
+\PYG{n}{client} \PYG{o}{=} \PYG{n}{MongoClient}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}mongodb://localhost:27017/\PYGZsq{}}\PYG{p}{)}
+\PYG{n}{db} \PYG{o}{=} \PYG{n}{client}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}university\PYGZsq{}}\PYG{p}{]}
+\PYG{n}{col} \PYG{o}{=} \PYG{n}{db}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}students\PYGZsq{}}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Insertion}
+\PYG{n}{col}\PYG{o}{.}\PYG{n}{insert\PYGZus{}one}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s1}{\PYGZsq{}last\PYGZus{}name\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Smith\PYGZsq{}}\PYG{p}{,}
+    \PYG{l+s+s1}{\PYGZsq{}first\PYGZus{}name\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Alice\PYGZsq{}}\PYG{p}{,}
+    \PYG{l+s+s1}{\PYGZsq{}grades\PYGZsq{}}\PYG{p}{:} \PYG{p}{[}
+        \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}course\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Databases\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}grade\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{92}\PYG{p}{\PYGZcb{},}
+        \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}course\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}Algorithms\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}grade\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{88}\PYG{p}{\PYGZcb{}}
+    \PYG{p}{],}
+    \PYG{l+s+s1}{\PYGZsq{}address\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}city\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}New York\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}zip\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}10001\PYGZsq{}}\PYG{p}{\PYGZcb{}}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Query with filter and projection}
+\PYG{n}{results} \PYG{o}{=} \PYG{n}{col}\PYG{o}{.}\PYG{n}{find}\PYG{p}{(}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}grades.grade\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}gte\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{90}\PYG{p}{\PYGZcb{}\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}last\PYGZus{}name\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}first\PYGZus{}name\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}\PYGZus{}id\PYGZsq{}}\PYG{p}{:} \PYG{l+m+mi}{0}\PYG{p}{\PYGZcb{}}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Aggregation (equivalent to GROUP BY)}
+\PYG{n}{pipeline} \PYG{o}{=} \PYG{p}{[}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}unwind\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}grades\PYGZsq{}}\PYG{p}{\PYGZcb{},}
+    \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}group\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZus{}id\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}last\PYGZus{}name\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}avg\PYGZus{}grade\PYGZsq{}}\PYG{p}{:} \PYG{p}{\PYGZob{}}\PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}avg\PYGZsq{}}\PYG{p}{:} \PYG{l+s+s1}{\PYGZsq{}\PYGZdl{}grades.grade\PYGZsq{}}\PYG{p}{\PYGZcb{}\PYGZcb{}\PYGZcb{}}
+\PYG{p}{]}
+\PYG{n}{col}\PYG{o}{.}\PYG{n}{aggregate}\PYG{p}{(}\PYG{n}{pipeline}\PYG{p}{)}
+\end{MintedVerbatim}

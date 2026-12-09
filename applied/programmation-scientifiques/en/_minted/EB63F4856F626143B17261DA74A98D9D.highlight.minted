@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{celsius\PYGZus{}to\PYGZus{}kelvin}\PYG{p}{(}\PYG{n}{temp\PYGZus{}c}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Convert a temperature from Celsius to Kelvin.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{n}{temp\PYGZus{}c} \PYG{o}{+} \PYG{l+m+mf}{273.15}
+
+\PYG{c+c1}{\PYGZsh{} Simple tests with assert}
+\PYG{k}{assert} \PYG{n}{celsius\PYGZus{}to\PYGZus{}kelvin}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)} \PYG{o}{==} \PYG{l+m+mf}{273.15}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Error: 0 deg C != 273.15 K\PYGZdq{}}
+\PYG{k}{assert} \PYG{n}{celsius\PYGZus{}to\PYGZus{}kelvin}\PYG{p}{(}\PYG{l+m+mi}{100}\PYG{p}{)} \PYG{o}{==} \PYG{l+m+mf}{373.15}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Error: 100 deg C\PYGZdq{}}
+\PYG{k}{assert} \PYG{n}{celsius\PYGZus{}to\PYGZus{}kelvin}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{273.15}\PYG{p}{)} \PYG{o}{==} \PYG{l+m+mf}{0.0}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}Error: absolute zero\PYGZdq{}}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}All tests passed!\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

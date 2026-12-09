@@ -1,0 +1,210 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}[definition]{Example}
+\newtheorem{exercise}{Exercise}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{corollary}[definition]{Corollary}
+
+\theoremstyle{remark}
+\newtheorem{remark}[definition]{Remark}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{keyformulas}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Key Formulas},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{warning}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Warning},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bestpractice}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Best Practice},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Output},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithm},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newcommand{\indep}{\perp\!\!\!\perp}
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  \definecolor{ored}{HTML}{8B1A1A}
+  \definecolor{onavy}{HTML}{1B2A4A}
+  \definecolor{ogold}{HTML}{D4A843}
+  \definecolor{obg}{HTML}{F5F0E5}
+  \fill[obg] (current page.south west) rectangle (current page.north east);
+  \fill[onavy] ([xshift=-10cm]current page.north east) -- (current page.north east)
+    -- ([yshift=-4cm]current page.north east) -- ([xshift=-7cm,yshift=-4cm]current page.north east) -- cycle;
+  \node[text=white, font=\Huge\bfseries, anchor=east]
+    at ([xshift=-1cm,yshift=-1.8cm]current page.north east) {Operations};
+  \node[text=white, font=\Huge\bfseries, anchor=east]
+    at ([xshift=-1cm,yshift=-2.8cm]current page.north east) {Research};
+  \node[text=ogold, font=\large\scshape, anchor=east]
+    at ([xshift=-1cm,yshift=-3.6cm]current page.north east) {Lecture Notes};
+  \begin{scope}[shift={([xshift=-3.5cm,yshift=-1.0cm]current page.center)}]
+    \draw[onavy!60, line width=0.7pt, -{Latex[length=2.5mm]}] (0,0) -- (7,0) node[right, font=\small]{$x_1$};
+    \draw[onavy!60, line width=0.7pt, -{Latex[length=2.5mm]}] (0,0) -- (0,6.3) node[above, font=\small]{$x_2$};
+    \fill[ored!25, draw=ored, line width=1.2pt]
+      (0,0) -- (5,0) -- (5.5,2) -- (3,5) -- (0,4.5) -- cycle;
+    \node[text=ored, font=\scriptsize\itshape, rotate=-32] at (4.8,3.6) {$a_1^\top x = b_1$};
+    \node[text=ored, font=\scriptsize\itshape, rotate=-14] at (4.0,1.2) {$a_2^\top x = b_2$};
+    \foreach \p in {(0,0), (5,0), (5.5,2), (0,4.5)}{
+      \fill[onavy] \p circle (0.08);
+    }
+    \fill[ogold] (3,5) circle (0.18);
+    \draw[onavy, line width=0.8pt] (3,5) circle (0.18);
+    \node[text=onavy, font=\scriptsize\bfseries, above right] at (3.1,5.1) {$x^\star$};
+    \foreach \t in {1.5, 3.0, 4.5, 6.0}{
+      \draw[onavy!60, dashed, line width=0.5pt] ({\t-0.5},0) -- ({-0.3},{\t+0.3});
+    }
+    \draw[-{Latex[length=3mm]}, ogold!70!black, line width=1.6pt] (5.5,4.0) -- (4.4,5.1);
+    \node[text=ogold!60!black, font=\scriptsize\bfseries, anchor=south west] at (5.0,4.5) {$-c$};
+  \end{scope}
+  \node[text=onavy, font=\Large\itshape, anchor=south west]
+    at ([xshift=1.5cm,yshift=2.9cm]current page.south west) {Yaé Ulrich Gaba};
+  \node[text=onavy!70, font=\large, anchor=south west]
+    at ([xshift=1.5cm,yshift=2.1cm]current page.south west) {Master M1 --- 2025--2026};
+  \node[text=ored!70, font=\small\itshape, align=center, text width=12cm, anchor=south]
+    at ([yshift=1.3cm]current page.south)
+    {Linear programming, simplex, flows, scheduling};
+  \fill[ogold] ([yshift=0.8cm]current page.south west) rectangle ([yshift=0.85cm]current page.south east);
+  \node[text=gray, font=\small, anchor=south east] at ([xshift=-1.5cm,yshift=0.2cm]current page.south east) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+\mainmatter
+
+\input{chapters/preface}
+\input{chapters/ch01_introduction}
+\input{chapters/ch02_linear_programming}
+\input{chapters/ch03_simplex}
+\input{chapters/ch04_duality}
+\input{chapters/ch05_sensitivity}
+\input{chapters/ch06_transportation}
+\input{chapters/ch07_graphs}
+\input{chapters/ch08_flows}
+\input{chapters/ch09_integer}
+\input{chapters/ch10_nonlinear}
+\input{chapters/ch11_simulation}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{hillier} Hillier, F.S. and Lieberman, G.J., \emph{Introduction to Operations Research}, 11th ed., McGraw-Hill, 2021.
+\bibitem{bertsimas} Bertsimas, D. and Tsitsiklis, J.N., \emph{Introduction to Linear Optimization}, Athena Scientific, 1997.
+\bibitem{gondran} Gondran, M. and Minoux, M., \emph{Graphes et Algorithmes}, 4th ed., Lavoisier, 2009.
+\bibitem{ahuja} Ahuja, R.K., Magnanti, T.L. and Orlin, J.B., \emph{Network Flows: Theory, Algorithms, and Applications}, Prentice Hall, 1993.
+\bibitem{nemhauser} Nemhauser, G.L. and Wolsey, L.A., \emph{Integer and Combinatorial Optimization}, Wiley, 1988.
+\bibitem{winston} Winston, W.L., \emph{Operations Research: Applications and Algorithms}, 4th ed., Duxbury, 2004.
+\bibitem{bazaraa} Bazaraa, M.S., Jarvis, J.J. and Sherali, H.D., \emph{Linear Programming and Network Flows}, 4th ed., Wiley, 2010.
+\end{thebibliography}
+\printindex
+\end{document}

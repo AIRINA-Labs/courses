@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{energie\PYGZus{}cinetique}\PYG{p}{(}\PYG{n}{masse}\PYG{p}{,} \PYG{n}{vitesse}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Calcule l\PYGZsq{}énergie cinétique E = 0.5 * m * v².\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{masse} \PYG{o}{*} \PYG{n}{vitesse}\PYG{o}{**}\PYG{l+m+mi}{2}
+
+\PYG{c+c1}{\PYGZsh{} Appel de la fonction}
+\PYG{n}{E} \PYG{o}{=} \PYG{n}{energie\PYGZus{}cinetique}\PYG{p}{(}\PYG{l+m+mf}{2.0}\PYG{p}{,} \PYG{l+m+mf}{3.0}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}E = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{E}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ J\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{reduce\PYGZus{}boundary\PYGZus{}matrix}\PYG{p}{(}\PYG{n}{D}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Standard boundary matrix reduction over F\PYGZus{}2.}
+\PYG{l+s+sd}{    D: list of sets, D[j] = set of nonzero row indices of col j.}
+\PYG{l+s+sd}{    Returns: pairs (birth, death) and essential generators.}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{n} \PYG{o}{=} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{D}\PYG{p}{)}
+    \PYG{n}{pivot\PYGZus{}col} \PYG{o}{=} \PYG{p}{\PYGZob{}\PYGZcb{}}  \PYG{c+c1}{\PYGZsh{} maps pivot row \PYGZhy{}\PYGZgt{} column index}
+    \PYG{n}{pairs} \PYG{o}{=} \PYG{p}{[]}
+
+    \PYG{k}{for} \PYG{n}{j} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n}\PYG{p}{):}
+        \PYG{k}{while} \PYG{n}{D}\PYG{p}{[}\PYG{n}{j}\PYG{p}{]} \PYG{o+ow}{and} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{D}\PYG{p}{[}\PYG{n}{j}\PYG{p}{])} \PYG{o+ow}{in} \PYG{n}{pivot\PYGZus{}col}\PYG{p}{:}
+            \PYG{n}{j\PYGZus{}prime} \PYG{o}{=} \PYG{n}{pivot\PYGZus{}col}\PYG{p}{[}\PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{D}\PYG{p}{[}\PYG{n}{j}\PYG{p}{])]}
+            \PYG{n}{D}\PYG{p}{[}\PYG{n}{j}\PYG{p}{]} \PYG{o}{=} \PYG{n}{D}\PYG{p}{[}\PYG{n}{j}\PYG{p}{]}\PYG{o}{.}\PYG{n}{symmetric\PYGZus{}difference}\PYG{p}{(}\PYG{n}{D}\PYG{p}{[}\PYG{n}{j\PYGZus{}prime}\PYG{p}{])}
+
+        \PYG{k}{if} \PYG{n}{D}\PYG{p}{[}\PYG{n}{j}\PYG{p}{]:}
+            \PYG{n}{i} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{D}\PYG{p}{[}\PYG{n}{j}\PYG{p}{])}
+            \PYG{n}{pivot\PYGZus{}col}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{=} \PYG{n}{j}
+            \PYG{n}{pairs}\PYG{o}{.}\PYG{n}{append}\PYG{p}{((}\PYG{n}{i}\PYG{p}{,} \PYG{n}{j}\PYG{p}{))}
+
+    \PYG{k}{return} \PYG{n}{pairs}
+
+\PYG{c+c1}{\PYGZsh{} Example: hollow triangle [a, b, c] with edges}
+\PYG{c+c1}{\PYGZsh{} Order: a(0), b(1), c(2), ab(3), bc(4), ac(5)}
+\PYG{n}{D} \PYG{o}{=} \PYG{p}{[}\PYG{n+nb}{set}\PYG{p}{(),} \PYG{n+nb}{set}\PYG{p}{(),} \PYG{n+nb}{set}\PYG{p}{(),}
+     \PYG{p}{\PYGZob{}}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{\PYGZcb{},} \PYG{p}{\PYGZob{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{\PYGZcb{},} \PYG{p}{\PYGZob{}}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{\PYGZcb{}]}
+\PYG{n}{pairs} \PYG{o}{=} \PYG{n}{reduce\PYGZus{}boundary\PYGZus{}matrix}\PYG{p}{(}\PYG{n}{D}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Pairs (birth, death):\PYGZdq{}}\PYG{p}{,} \PYG{n}{pairs}\PYG{p}{)}
+\end{MintedVerbatim}

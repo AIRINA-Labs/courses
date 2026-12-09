@@ -1,0 +1,61 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy.stats}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{norm}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{bs\PYGZus{}delta}\PYG{p}{(}\PYG{n}{S}\PYG{p}{,} \PYG{n}{K}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Delta d\PYGZsq{}un call europeen.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{if} \PYG{n}{T} \PYG{o}{\PYGZlt{}} \PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{:}
+        \PYG{k}{return} \PYG{l+m+mf}{1.0} \PYG{k}{if} \PYG{n}{S} \PYG{o}{\PYGZgt{}} \PYG{n}{K} \PYG{k}{else} \PYG{l+m+mf}{0.0}
+    \PYG{n}{d1} \PYG{o}{=} \PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{S}\PYG{o}{/}\PYG{n}{K}\PYG{p}{)} \PYG{o}{+} \PYG{p}{(}\PYG{n}{r} \PYG{o}{+} \PYG{l+m+mf}{0.5}\PYG{o}{*}\PYG{n}{sigma}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{o}{*}\PYG{n}{T}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{sigma}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{T}\PYG{p}{))}
+    \PYG{k}{return} \PYG{n}{norm}\PYG{o}{.}\PYG{n}{cdf}\PYG{p}{(}\PYG{n}{d1}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{bs\PYGZus{}price}\PYG{p}{(}\PYG{n}{S}\PYG{p}{,} \PYG{n}{K}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Prix Black\PYGZhy{}Scholes d\PYGZsq{}un call.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{if} \PYG{n}{T} \PYG{o}{\PYGZlt{}} \PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{S} \PYG{o}{\PYGZhy{}} \PYG{n}{K}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{)}
+    \PYG{n}{d1} \PYG{o}{=} \PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{log}\PYG{p}{(}\PYG{n}{S}\PYG{o}{/}\PYG{n}{K}\PYG{p}{)} \PYG{o}{+} \PYG{p}{(}\PYG{n}{r} \PYG{o}{+} \PYG{l+m+mf}{0.5}\PYG{o}{*}\PYG{n}{sigma}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{o}{*}\PYG{n}{T}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{sigma}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{T}\PYG{p}{))}
+    \PYG{n}{d2} \PYG{o}{=} \PYG{n}{d1} \PYG{o}{\PYGZhy{}} \PYG{n}{sigma}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{T}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{S}\PYG{o}{*}\PYG{n}{norm}\PYG{o}{.}\PYG{n}{cdf}\PYG{p}{(}\PYG{n}{d1}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{K}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{n}{r}\PYG{o}{*}\PYG{n}{T}\PYG{p}{)}\PYG{o}{*}\PYG{n}{norm}\PYG{o}{.}\PYG{n}{cdf}\PYG{p}{(}\PYG{n}{d2}\PYG{p}{)}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{simulate\PYGZus{}delta\PYGZus{}hedge}\PYG{p}{(}\PYG{n}{S0}\PYG{p}{,} \PYG{n}{K}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{,} \PYG{n}{N\PYGZus{}rebal}\PYG{p}{,} \PYG{n}{M}\PYG{o}{=}\PYG{l+m+mi}{10000}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Simule le delta\PYGZhy{}hedging et calcule l\PYGZsq{}erreur de couverture.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{dt} \PYG{o}{=} \PYG{n}{T} \PYG{o}{/} \PYG{n}{N\PYGZus{}rebal}
+    \PYG{n}{errors} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{M}\PYG{p}{)}
+
+    \PYG{k}{for} \PYG{n}{m} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{M}\PYG{p}{):}
+        \PYG{n}{S} \PYG{o}{=} \PYG{n}{S0}
+        \PYG{c+c1}{\PYGZsh{} Portefeuille initial: vente du call, achat de delta*S}
+        \PYG{n}{V0} \PYG{o}{=} \PYG{n}{bs\PYGZus{}price}\PYG{p}{(}\PYG{n}{S}\PYG{p}{,} \PYG{n}{K}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{)}
+        \PYG{n}{delta} \PYG{o}{=} \PYG{n}{bs\PYGZus{}delta}\PYG{p}{(}\PYG{n}{S}\PYG{p}{,} \PYG{n}{K}\PYG{p}{,} \PYG{n}{T}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{)}
+        \PYG{n}{cash} \PYG{o}{=} \PYG{n}{V0} \PYG{o}{\PYGZhy{}} \PYG{n}{delta} \PYG{o}{*} \PYG{n}{S}  \PYG{c+c1}{\PYGZsh{} position cash}
+
+        \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{N\PYGZus{}rebal}\PYG{p}{):}
+            \PYG{n}{tau} \PYG{o}{=} \PYG{n}{T} \PYG{o}{\PYGZhy{}} \PYG{p}{(}\PYG{n}{i}\PYG{o}{+}\PYG{l+m+mi}{1}\PYG{p}{)}\PYG{o}{*}\PYG{n}{dt}
+            \PYG{n}{Z} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{standard\PYGZus{}normal}\PYG{p}{()}
+            \PYG{n}{S\PYGZus{}new} \PYG{o}{=} \PYG{n}{S} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{((}\PYG{n}{r} \PYG{o}{\PYGZhy{}} \PYG{l+m+mf}{0.5}\PYG{o}{*}\PYG{n}{sigma}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{o}{*}\PYG{n}{dt}
+                               \PYG{o}{+} \PYG{n}{sigma}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sqrt}\PYG{p}{(}\PYG{n}{dt}\PYG{p}{)}\PYG{o}{*}\PYG{n}{Z}\PYG{p}{)}
+            \PYG{c+c1}{\PYGZsh{} Cash croît au taux sans risque}
+            \PYG{n}{cash} \PYG{o}{*=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{exp}\PYG{p}{(}\PYG{n}{r} \PYG{o}{*} \PYG{n}{dt}\PYG{p}{)}
+            \PYG{c+c1}{\PYGZsh{} Nouveau delta}
+            \PYG{k}{if} \PYG{n}{tau} \PYG{o}{\PYGZgt{}} \PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{:}
+                \PYG{n}{delta\PYGZus{}new} \PYG{o}{=} \PYG{n}{bs\PYGZus{}delta}\PYG{p}{(}\PYG{n}{S\PYGZus{}new}\PYG{p}{,} \PYG{n}{K}\PYG{p}{,} \PYG{n}{tau}\PYG{p}{,} \PYG{n}{r}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{)}
+            \PYG{k}{else}\PYG{p}{:}
+                \PYG{n}{delta\PYGZus{}new} \PYG{o}{=} \PYG{l+m+mf}{1.0} \PYG{k}{if} \PYG{n}{S\PYGZus{}new} \PYG{o}{\PYGZgt{}} \PYG{n}{K} \PYG{k}{else} \PYG{l+m+mf}{0.0}
+            \PYG{c+c1}{\PYGZsh{} Rebalancement}
+            \PYG{n}{cash} \PYG{o}{\PYGZhy{}=} \PYG{p}{(}\PYG{n}{delta\PYGZus{}new} \PYG{o}{\PYGZhy{}} \PYG{n}{delta}\PYG{p}{)} \PYG{o}{*} \PYG{n}{S\PYGZus{}new}
+            \PYG{n}{delta} \PYG{o}{=} \PYG{n}{delta\PYGZus{}new}
+            \PYG{n}{S} \PYG{o}{=} \PYG{n}{S\PYGZus{}new}
+
+        \PYG{c+c1}{\PYGZsh{} Valeur finale du portefeuille}
+        \PYG{n}{portfolio} \PYG{o}{=} \PYG{n}{cash} \PYG{o}{+} \PYG{n}{delta} \PYG{o}{*} \PYG{n}{S}
+        \PYG{n}{payoff} \PYG{o}{=} \PYG{n+nb}{max}\PYG{p}{(}\PYG{n}{S} \PYG{o}{\PYGZhy{}} \PYG{n}{K}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{)}
+        \PYG{n}{errors}\PYG{p}{[}\PYG{n}{m}\PYG{p}{]} \PYG{o}{=} \PYG{n}{portfolio} \PYG{o}{\PYGZhy{}} \PYG{n}{payoff}
+
+    \PYG{k}{return} \PYG{n}{errors}
+
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{k}{for} \PYG{n}{N} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{252}\PYG{p}{,} \PYG{l+m+mi}{1000}\PYG{p}{]:}
+    \PYG{n}{errs} \PYG{o}{=} \PYG{n}{simulate\PYGZus{}delta\PYGZus{}hedge}\PYG{p}{(}\PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mi}{100}\PYG{p}{,} \PYG{l+m+mf}{1.0}\PYG{p}{,} \PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{l+m+mf}{0.20}\PYG{p}{,} \PYG{n}{N}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}N=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{N}\PYG{l+s+si}{:}\PYG{l+s+s2}{4d}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: mean=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{errs}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}std=}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{np}\PYG{o}{.}\PYG{n}{std}\PYG{p}{(}\PYG{n}{errs}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

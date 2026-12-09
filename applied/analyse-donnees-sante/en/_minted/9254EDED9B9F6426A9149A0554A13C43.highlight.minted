@@ -1,0 +1,32 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Correlation between health indicators}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{42}\PYG{p}{)}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{300}
+\PYG{n}{health} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}BMI\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{27}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Systolic\PYGZus{}BP\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{130}\PYG{p}{,} \PYG{l+m+mi}{18}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Diastolic\PYGZus{}BP\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{82}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Glucose\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{105}\PYG{p}{,} \PYG{l+m+mi}{25}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Cholesterol\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{200}\PYG{p}{,} \PYG{l+m+mi}{40}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}HbA1c\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mf}{5.8}\PYG{p}{,} \PYG{l+m+mf}{1.2}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Heart\PYGZus{}Rate\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{72}\PYG{p}{,} \PYG{l+m+mi}{12}\PYG{p}{,} \PYG{n}{n}\PYG{p}{),}
+    \PYG{l+s+s2}{\PYGZdq{}Age\PYGZdq{}}\PYG{p}{:} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{l+m+mi}{55}\PYG{p}{,} \PYG{l+m+mi}{15}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}\PYG{o}{.}\PYG{n}{clip}\PYG{p}{(}\PYG{l+m+mi}{18}\PYG{p}{,} \PYG{l+m+mi}{90}\PYG{p}{)}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Add realistic correlations}
+\PYG{n}{health}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Systolic\PYGZus{}BP\PYGZdq{}}\PYG{p}{]} \PYG{o}{+=} \PYG{l+m+mf}{0.8} \PYG{o}{*} \PYG{n}{health}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}BMI\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{health}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Glucose\PYGZdq{}}\PYG{p}{]} \PYG{o}{+=} \PYG{l+m+mi}{15} \PYG{o}{*} \PYG{n}{health}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}HbA1c\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{health}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Diastolic\PYGZus{}BP\PYGZdq{}}\PYG{p}{]} \PYG{o}{+=} \PYG{l+m+mf}{0.4} \PYG{o}{*} \PYG{n}{health}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Systolic\PYGZus{}BP\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{health}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}Cholesterol\PYGZdq{}}\PYG{p}{]} \PYG{o}{+=} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{health}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}BMI\PYGZdq{}}\PYG{p}{]}
+
+\PYG{n}{corr} \PYG{o}{=} \PYG{n}{health}\PYG{o}{.}\PYG{n}{corr}\PYG{p}{()}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{9}\PYG{p}{,} \PYG{l+m+mi}{8}\PYG{p}{))}
+\PYG{n}{mask} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{triu}\PYG{p}{(}\PYG{n}{np}\PYG{o}{.}\PYG{n}{ones\PYGZus{}like}\PYG{p}{(}\PYG{n}{corr}\PYG{p}{,} \PYG{n}{dtype}\PYG{o}{=}\PYG{n+nb}{bool}\PYG{p}{))}  \PYG{c+c1}{\PYGZsh{} hide upper triangle}
+\PYG{n}{sns}\PYG{o}{.}\PYG{n}{heatmap}\PYG{p}{(}\PYG{n}{corr}\PYG{p}{,} \PYG{n}{mask}\PYG{o}{=}\PYG{n}{mask}\PYG{p}{,} \PYG{n}{annot}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{fmt}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}.2f\PYGZdq{}}\PYG{p}{,}
+            \PYG{n}{cmap}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}RdBu\PYGZus{}r\PYGZdq{}}\PYG{p}{,} \PYG{n}{center}\PYG{o}{=}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{vmin}\PYG{o}{=\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{vmax}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{,}
+            \PYG{n}{square}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Correlation matrix of health indicators\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

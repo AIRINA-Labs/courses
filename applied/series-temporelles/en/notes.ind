@@ -1,0 +1,124 @@
+\begin{theindex}
+
+  \item ACF, \hyperpage{6}
+  \item AIC, \hyperpage{14}
+  \item AR, \hyperpage{9}
+  \item ARCH, \hyperpage{24}
+  \item ARIMA, \hyperpage{19}
+  \item ARMA, \hyperpage{11}
+  \item autocorrelation, \hyperpage{6}
+  \item autocovariance, \hyperpage{6}
+    \subitem sample, \hyperpage{6}
+
+  \indexspace
+
+  \item Bartlett, \hyperpage{6}
+  \item BIC, \hyperpage{14}
+  \item Box--Jenkins, \hyperpage{13}
+
+  \indexspace
+
+  \item cointegration, \hyperpage{38}
+  \item cross-validation, \hyperpage{43}
+
+  \indexspace
+
+  \item decomposition, \hyperpage{2}
+  \item diagnostics, \hyperpage{15}
+
+  \indexspace
+
+  \item economics, \hyperpage{48}
+  \item EGARCH, \hyperpage{25}
+  \item estimation, \hyperpage{14}
+    \subitem GARCH, \hyperpage{25}
+  \item evaluation, \hyperpage{43}
+
+  \indexspace
+
+  \item finance, \hyperpage{47}
+  \item forecasting, \hyperpage{41}
+
+  \indexspace
+
+  \item GARCH, \hyperpage{24}
+  \item GJR-GARCH, \hyperpage{25}
+  \item Granger causality, \hyperpage{38}
+
+  \indexspace
+
+  \item Herglotz, \hyperpage{6}
+
+  \indexspace
+
+  \item identification, \hyperpage{14}
+  \item IGARCH, \hyperpage{24}
+  \item impulse response function, \hyperpage{38}
+  \item integrated process, \hyperpage{19}
+  \item invertibility, \hyperpage{10}
+
+  \indexspace
+
+  \item Kalman filter, \hyperpage{34}
+  \item Kalman smoother, \hyperpage{34}
+
+  \indexspace
+
+  \item lag operator, \hyperpage{2}
+
+  \indexspace
+
+  \item MA, \hyperpage{10}
+  \item maximum likelihood, \hyperpage{14}
+  \item meteorology, \hyperpage{49}
+
+  \indexspace
+
+  \item PACF, \hyperpage{7}
+  \item periodogram, \hyperpage{30}
+  \item prediction interval, \hyperpage{42}
+
+  \indexspace
+
+  \item random walk, \hyperpage{2}
+
+  \indexspace
+
+  \item SARIMA, \hyperpage{20}
+  \item spectral density, \hyperpage{29}
+  \item spectral estimation, \hyperpage{31}
+  \item state space, \hyperpage{33}
+  \item stationarity
+    \subitem strict, \hyperpage{5}
+    \subitem weak, \hyperpage{5}
+  \item stylised facts, \hyperpage{23}
+
+  \indexspace
+
+  \item test
+    \subitem ARCH, \hyperpage{25}
+    \subitem Dickey--Fuller, \hyperpage{7}
+    \subitem Diebold--Mariano, \hyperpage{43}
+    \subitem Jarque--Bera, \hyperpage{15}
+    \subitem Johansen, \hyperpage{39}
+    \subitem KPSS, \hyperpage{7}
+    \subitem Ljung--Box, \hyperpage{15}
+  \item time series, \hyperpage{1}
+
+  \indexspace
+
+  \item VAR, \hyperpage{38}
+  \item VaR, \hyperpage{47}
+  \item VECM, \hyperpage{39}
+  \item volatility clustering, \hyperpage{23}
+
+  \indexspace
+
+  \item white noise, \hyperpage{1}
+    \subitem strong, \hyperpage{2}
+
+  \indexspace
+
+  \item Yule--Walker, \hyperpage{10}
+
+\end{theindex}

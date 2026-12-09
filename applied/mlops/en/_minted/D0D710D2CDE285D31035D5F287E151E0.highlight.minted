@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Run experiment multiple times for robust evaluation.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{json}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{scipy}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{stats}
+
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{run\PYGZus{}experiment}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{:} \PYG{n+nb}{int}\PYG{p}{,} \PYG{n}{config}\PYG{p}{:} \PYG{n+nb}{dict}\PYG{p}{)} \PYG{o}{\PYGZhy{}\PYGZgt{}} \PYG{n+nb}{dict}\PYG{p}{:}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Run a single experiment with a given seed.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{set\PYGZus{}seed}\PYG{p}{(}\PYG{n}{seed}\PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} ... training code ...}
+    \PYG{k}{return} \PYG{p}{\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{:} \PYG{n}{acc}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}f1\PYGZdq{}}\PYG{p}{:} \PYG{n}{f1}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}auc\PYGZdq{}}\PYG{p}{:} \PYG{n}{auc}\PYG{p}{\PYGZcb{}}
+
+
+\PYG{n}{seeds} \PYG{o}{=} \PYG{p}{[}\PYG{l+m+mi}{42}\PYG{p}{,} \PYG{l+m+mi}{123}\PYG{p}{,} \PYG{l+m+mi}{456}\PYG{p}{,} \PYG{l+m+mi}{789}\PYG{p}{,} \PYG{l+m+mi}{1024}\PYG{p}{]}
+\PYG{n}{results} \PYG{o}{=} \PYG{p}{[}\PYG{n}{run\PYGZus{}experiment}\PYG{p}{(}\PYG{n}{s}\PYG{p}{,} \PYG{n}{config}\PYG{p}{)} \PYG{k}{for} \PYG{n}{s} \PYG{o+ow}{in} \PYG{n}{seeds}\PYG{p}{]}
+
+\PYG{c+c1}{\PYGZsh{} Aggregate results}
+\PYG{k}{for} \PYG{n}{metric} \PYG{o+ow}{in} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}f1\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}auc\PYGZdq{}}\PYG{p}{]:}
+    \PYG{n}{values} \PYG{o}{=} \PYG{p}{[}\PYG{n}{r}\PYG{p}{[}\PYG{n}{metric}\PYG{p}{]} \PYG{k}{for} \PYG{n}{r} \PYG{o+ow}{in} \PYG{n}{results}\PYG{p}{]}
+    \PYG{n}{mean} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{values}\PYG{p}{)}
+    \PYG{n}{std} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{std}\PYG{p}{(}\PYG{n}{values}\PYG{p}{,} \PYG{n}{ddof}\PYG{o}{=}\PYG{l+m+mi}{1}\PYG{p}{)}
+    \PYG{n}{ci} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{t}\PYG{o}{.}\PYG{n}{interval}\PYG{p}{(}
+        \PYG{l+m+mf}{0.95}\PYG{p}{,} \PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{values}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{,}
+        \PYG{n}{loc}\PYG{o}{=}\PYG{n}{mean}\PYG{p}{,} \PYG{n}{scale}\PYG{o}{=}\PYG{n}{stats}\PYG{o}{.}\PYG{n}{sem}\PYG{p}{(}\PYG{n}{values}\PYG{p}{),}
+    \PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{metric}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mean}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ +/\PYGZhy{} }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{std}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZdq{}}
+          \PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}(95\PYGZpc{} CI: [}\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{ci}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{]}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{])\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

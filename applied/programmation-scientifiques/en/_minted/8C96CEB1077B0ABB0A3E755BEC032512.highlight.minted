@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{kinetic\PYGZus{}energy}\PYG{p}{(}\PYG{n}{mass}\PYG{p}{,} \PYG{n}{velocity}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{l+s+sd}{    Compute the kinetic energy of an object.}
+
+\PYG{l+s+sd}{    Parameters}
+\PYG{l+s+sd}{    \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{l+s+sd}{    mass : float}
+\PYG{l+s+sd}{        Mass of the object in kilograms (kg).}
+\PYG{l+s+sd}{    velocity : float}
+\PYG{l+s+sd}{        Velocity of the object in meters per second (m/s).}
+
+\PYG{l+s+sd}{    Returns}
+\PYG{l+s+sd}{    \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{l+s+sd}{    float}
+\PYG{l+s+sd}{        Kinetic energy in joules (J).}
+
+\PYG{l+s+sd}{    Examples}
+\PYG{l+s+sd}{    \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZhy{}}
+\PYG{l+s+sd}{    \PYGZgt{}\PYGZgt{}\PYGZgt{} kinetic\PYGZus{}energy(2.0, 3.0)}
+\PYG{l+s+sd}{    9.0}
+\PYG{l+s+sd}{    \PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{return} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{mass} \PYG{o}{*} \PYG{n}{velocity}\PYG{o}{**}\PYG{l+m+mi}{2}
+\end{MintedVerbatim}

@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Here is a typical Git session in the terminal:}
+\PYG{c+c1}{\PYGZsh{}}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} mkdir my\PYGZus{}project \PYGZam{}\PYGZam{} cd my\PYGZus{}project}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git init}
+\PYG{c+c1}{\PYGZsh{} Initialized empty Git repository in .../my\PYGZus{}project/.git/}
+\PYG{c+c1}{\PYGZsh{}}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} echo \PYGZdq{}print(\PYGZsq{}Hello\PYGZsq{})\PYGZdq{} \PYGZgt{} main.py}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git add main.py}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git commit \PYGZhy{}m \PYGZdq{}First commit: main script\PYGZdq{}}
+\PYG{c+c1}{\PYGZsh{} [master (root\PYGZhy{}commit) a1b2c3d] First commit: main script}
+\PYG{c+c1}{\PYGZsh{}}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} echo \PYGZdq{}\PYGZsh{} My Project\PYGZdq{} \PYGZgt{} README.md}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git add README.md}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git commit \PYGZhy{}m \PYGZdq{}Add README\PYGZdq{}}
+\PYG{c+c1}{\PYGZsh{}}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} git log \PYGZhy{}\PYGZhy{}oneline}
+\PYG{c+c1}{\PYGZsh{} b4e5f6g Add README}
+\PYG{c+c1}{\PYGZsh{} a1b2c3d First commit: main script}
+\end{MintedVerbatim}

@@ -1,0 +1,117 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{v}{chapter*.2}%
+\contentsline {paragraph}{\`A qui s'adresse ce cours.}{v}{section*.3}%
+\contentsline {paragraph}{Ce que vous saurez faire \`a la fin du cours.}{v}{section*.4}%
+\contentsline {paragraph}{Pr\'erequis.}{vi}{section*.5}%
+\contentsline {paragraph}{Logiciels.}{vi}{section*.6}%
+\contentsline {chapter}{\numberline {1}Fondements des mod\`eles de langage}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Qu'est-ce qu'un mod\`ele de langage ?}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Tokenisation}{2}{section.1.2}%
+\contentsline {subsection}{\numberline {1.2.1}Pourquoi des sous-mots ?}{2}{subsection.1.2.1}%
+\contentsline {subsection}{\numberline {1.2.2}Byte Pair Encoding (BPE)}{2}{subsection.1.2.2}%
+\contentsline {subsection}{\numberline {1.2.3}Tokenisation WordPiece}{2}{subsection.1.2.3}%
+\contentsline {section}{\numberline {1.3}Plongements (embeddings)}{3}{section.1.3}%
+\contentsline {section}{\numberline {1.4}La fonction softmax}{3}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Perplexit\'e}{3}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Votre premi\`ere g\'en\'eration de texte}{4}{section.1.6}%
+\contentsline {section}{\numberline {1.7}R\'esum\'e du chapitre}{4}{section.1.7}%
+\contentsline {chapter}{\numberline {2}L'architecture Transformer}{5}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Des RNN aux Transformers}{5}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Attention par produit scalaire \`a l'\'echelle}{5}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Attention multi-t\^etes}{6}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Encodage positionnel}{6}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Architecture encodeur-d\'ecodeur}{7}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Variantes en pratique}{7}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Visualiser l'attention avec DistilBERT}{7}{section.2.7}%
+\contentsline {section}{\numberline {2.8}R\'esum\'e du chapitre}{8}{section.2.8}%
+\contentsline {chapter}{\numberline {3}GPT et g\'en\'eration de texte}{9}{chapter.3}%
+\contentsline {section}{\numberline {3.1}La famille GPT}{9}{section.3.1}%
+\contentsline {section}{\numberline {3.2}G\'en\'eration autor\'egressive}{10}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Strat\'egies de d\'ecodage}{10}{section.3.3}%
+\contentsline {subsection}{\numberline {3.3.1}D\'ecodage glouton (greedy)}{10}{subsection.3.3.1}%
+\contentsline {subsection}{\numberline {3.3.2}\'Echantillonnage par temp\'erature}{10}{subsection.3.3.2}%
+\contentsline {subsection}{\numberline {3.3.3}\'Echantillonnage top-k}{10}{subsection.3.3.3}%
+\contentsline {subsection}{\numberline {3.3.4}\'Echantillonnage top-p (nucleus)}{10}{subsection.3.3.4}%
+\contentsline {subsection}{\numberline {3.3.5}Beam search}{11}{subsection.3.3.5}%
+\contentsline {section}{\numberline {3.4}API \texttt {generate()} de HuggingFace}{11}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Contr\^oler la r\'ep\'etition}{11}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Comparer les mod\`eles : GPT-2 vs TinyLlama}{11}{section.3.6}%
+\contentsline {section}{\numberline {3.7}R\'esum\'e du chapitre}{12}{section.3.7}%
+\contentsline {chapter}{\numberline {4}Prompt engineering}{13}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Pourquoi le prompt compte}{13}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Mise en place : acc\`es API gratuit}{13}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Prompt zero-shot}{14}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Prompt few-shot}{14}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Chain-of-thought (CoT)}{14}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Prompt par r\^ole}{14}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Sortie structur\'ee}{14}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Templates de prompts}{14}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Patterns de prompts courants}{15}{section.4.9}%
+\contentsline {section}{\numberline {4.10}R\'esum\'e du chapitre}{16}{section.4.10}%
+\contentsline {chapter}{\numberline {5}Fine-tuning des LLM}{17}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Pourquoi fine-tuner ?}{17}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Fine-tuning complet vs m\'ethodes \`a param\`etres efficaces}{17}{section.5.2}%
+\contentsline {section}{\numberline {5.3}LoRA : Low-Rank Adaptation}{18}{section.5.3}%
+\contentsline {section}{\numberline {5.4}QLoRA : LoRA quantifi\'e}{18}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Jeux de donn\'ees pour fine-tuning}{18}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Fine-tuning avec HuggingFace Trainer}{19}{section.5.6}%
+\contentsline {section}{\numberline {5.7}\'Evaluation apr\`es fine-tuning}{19}{section.5.7}%
+\contentsline {section}{\numberline {5.8}R\'esum\'e du chapitre}{19}{section.5.8}%
+\contentsline {chapter}{\numberline {6}G\'en\'eration augment\'ee par r\'ecup\'eration (RAG)}{21}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Pourquoi le RAG ?}{21}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Plongements pour la r\'ecup\'eration}{22}{section.6.2}%
+\contentsline {section}{\numberline {6.3}Bases de donn\'ees vectorielles : ChromaDB}{22}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Bases de donn\'ees vectorielles : FAISS}{22}{section.6.4}%
+\contentsline {section}{\numberline {6.5}D\'ecoupage de documents}{22}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Pipeline RAG complet avec LangChain}{22}{section.6.6}%
+\contentsline {section}{\numberline {6.7}\'Evaluer la qualit\'e d'un RAG}{23}{section.6.7}%
+\contentsline {section}{\numberline {6.8}R\'esum\'e du chapitre}{23}{section.6.8}%
+\contentsline {chapter}{\numberline {7}Mod\`eles de diffusion et g\'en\'eration d'images}{25}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Le processus de diffusion}{25}{section.7.1}%
+\contentsline {subsection}{\numberline {7.1.1}Processus avant (ajout de bruit)}{25}{subsection.7.1.1}%
+\contentsline {subsection}{\numberline {7.1.2}Processus inverse (d\'ebruitage)}{25}{subsection.7.1.2}%
+\contentsline {subsection}{\numberline {7.1.3}Objectif d'entra\^inement}{26}{subsection.7.1.3}%
+\contentsline {section}{\numberline {7.2}Sch\'emas de bruit}{26}{section.7.2}%
+\contentsline {section}{\numberline {7.3}L'architecture U-Net}{26}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Stable Diffusion}{26}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Prompts n\'egatifs et param\`etres}{27}{section.7.5}%
+\contentsline {section}{\numberline {7.6}G\'en\'eration image-vers-image}{27}{section.7.6}%
+\contentsline {section}{\numberline {7.7}ControlNet : g\'en\'eration guid\'ee}{27}{section.7.7}%
+\contentsline {section}{\numberline {7.8}G\'en\'eration par lots et contr\^ole de seed}{27}{section.7.8}%
+\contentsline {section}{\numberline {7.9}R\'esum\'e du chapitre}{28}{section.7.9}%
+\contentsline {chapter}{\numberline {8}\'Evaluation, s\^uret\'e et alignement}{29}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Pourquoi l'\'evaluation est difficile pour les mod\`eles g\'en\'eratifs}{29}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Perplexit\'e (rappel)}{29}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Score BLEU}{29}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Score ROUGE}{30}{section.8.4}%
+\contentsline {section}{\numberline {8.5}\'Evaluation humaine}{30}{section.8.5}%
+\contentsline {section}{\numberline {8.6}D\'etection d'hallucinations}{30}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Alignement et RLHF}{31}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Red-teaming}{31}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Checklist IA responsable}{31}{section.8.9}%
+\contentsline {section}{\numberline {8.10}R\'esum\'e du chapitre}{32}{section.8.10}%
+\contentsline {chapter}{\numberline {9}Agents LLM et utilisation d'outils}{35}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Qu'est-ce qu'un agent LLM ?}{35}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Le pattern ReAct}{35}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Function calling avec Groq}{36}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Agents LangChain}{36}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Agents \`a raisonnement multi-\'etapes}{36}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Bases de LangGraph}{36}{section.9.6}%
+\contentsline {section}{\numberline {9.7}R\'esum\'e du chapitre}{37}{section.9.7}%
+\contentsline {chapter}{\numberline {10}Projets de fin de cours}{39}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Projet 1 : Application RAG sur un corpus de PDF}{39}{section.10.1}%
+\contentsline {subsection}{\numberline {10.1.1}Sp\'ecification}{39}{subsection.10.1.1}%
+\contentsline {subsection}{\numberline {10.1.2}Livrables}{40}{subsection.10.1.2}%
+\contentsline {section}{\numberline {10.2}Projet 2 : Fine-tuner un chatbot de domaine}{40}{section.10.2}%
+\contentsline {subsection}{\numberline {10.2.1}Sp\'ecification}{40}{subsection.10.2.1}%
+\contentsline {section}{\numberline {10.3}Projet 3 : Pipeline de g\'en\'eration d'images}{40}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Sp\'ecification}{41}{subsection.10.3.1}%
+\contentsline {section}{\numberline {10.4}Projet 4 : Assistant de recherche multi-agents}{41}{section.10.4}%
+\contentsline {subsection}{\numberline {10.4.1}Sp\'ecification}{41}{subsection.10.4.1}%
+\contentsline {section}{\numberline {10.5}Projet 5 : Benchmark d'\'evaluation}{41}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Sp\'ecification}{42}{subsection.10.5.1}%
+\contentsline {section}{\numberline {10.6}Grille de notation des projets}{42}{section.10.6}%
+\contentsline {section}{\numberline {10.7}R\'esum\'e du chapitre}{43}{section.10.7}%
+\contentsline {chapter}{Annexe A : Mise en place de l'environnement}{45}{chapter*.7}%
+\contentsline {chapter}{Annexe B : Mise en place des API gratuites}{47}{chapter*.11}%
+\contentsline {chapter}{Annexe C : Ressources cl\'es}{49}{chapter*.12}%

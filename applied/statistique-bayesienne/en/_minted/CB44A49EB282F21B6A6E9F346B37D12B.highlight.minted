@@ -1,0 +1,24 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Two competing models}
+\PYG{k}{with} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Model}\PYG{p}{()} \PYG{k}{as} \PYG{n}{model\PYGZus{}linear}\PYG{p}{:}
+    \PYG{n}{a} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}a\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{)}
+    \PYG{n}{b} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}b\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{)}
+    \PYG{n}{sigma\PYGZus{}m} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{HalfNormal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}sigma\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{)}
+    \PYG{n}{x\PYGZus{}pred} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{linspace}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+    \PYG{n}{mu\PYGZus{}pred} \PYG{o}{=} \PYG{n}{a} \PYG{o}{+} \PYG{n}{b} \PYG{o}{*} \PYG{n}{x\PYGZus{}pred}
+    \PYG{n}{y\PYGZus{}obs} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}y\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu}\PYG{o}{=}\PYG{n}{mu\PYGZus{}pred}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{n}{sigma\PYGZus{}m}\PYG{p}{,}
+                      \PYG{n}{observed}\PYG{o}{=}\PYG{n}{data}\PYG{p}{)}
+    \PYG{n}{trace\PYGZus{}lin} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{l+m+mi}{2000}\PYG{p}{,} \PYG{n}{random\PYGZus{}seed}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{k}{with} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Model}\PYG{p}{()} \PYG{k}{as} \PYG{n}{model\PYGZus{}null}\PYG{p}{:}
+    \PYG{n}{a} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}a\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{)}
+    \PYG{n}{sigma\PYGZus{}m} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{HalfNormal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}sigma\PYGZdq{}}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{)}
+    \PYG{n}{y\PYGZus{}obs} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{Normal}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}y\PYGZdq{}}\PYG{p}{,} \PYG{n}{mu}\PYG{o}{=}\PYG{n}{a}\PYG{p}{,} \PYG{n}{sigma}\PYG{o}{=}\PYG{n}{sigma\PYGZus{}m}\PYG{p}{,}
+                      \PYG{n}{observed}\PYG{o}{=}\PYG{n}{data}\PYG{p}{)}
+    \PYG{n}{trace\PYGZus{}null} \PYG{o}{=} \PYG{n}{pm}\PYG{o}{.}\PYG{n}{sample}\PYG{p}{(}\PYG{l+m+mi}{2000}\PYG{p}{,} \PYG{n}{random\PYGZus{}seed}\PYG{o}{=}\PYG{l+m+mi}{42}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} WAIC comparison}
+\PYG{n}{comp} \PYG{o}{=} \PYG{n}{az}\PYG{o}{.}\PYG{n}{compare}\PYG{p}{(\PYGZob{}}\PYG{l+s+s2}{\PYGZdq{}linear\PYGZdq{}}\PYG{p}{:} \PYG{n}{trace\PYGZus{}lin}\PYG{p}{,}
+                    \PYG{l+s+s2}{\PYGZdq{}null\PYGZdq{}}\PYG{p}{:} \PYG{n}{trace\PYGZus{}null}\PYG{p}{\PYGZcb{})}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{comp}\PYG{p}{)}
+\end{MintedVerbatim}

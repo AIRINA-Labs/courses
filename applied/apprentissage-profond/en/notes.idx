@@ -1,0 +1,193 @@
+\indexentry{formal neuron|hyperpage}{1}
+\indexentry{activation function|hyperpage}{1}
+\indexentry{activation function!sigmoid|hyperpage}{2}
+\indexentry{activation function!ReLU|hyperpage}{2}
+\indexentry{activation function!tanh|hyperpage}{2}
+\indexentry{vanishing gradient|hyperpage}{2}
+\indexentry{multilayer perceptron|hyperpage}{3}
+\indexentry{MLP|hyperxindexformat{\see{multilayer perceptron}}}{3}
+\indexentry{loss function|hyperpage}{3}
+\indexentry{MSE|hyperxindexformat{\see{mean squared error}}}{3}
+\indexentry{cross-entropy|hyperpage}{4}
+\indexentry{cross-entropy!binary|hyperpage}{4}
+\indexentry{universal approximation|hyperpage}{4}
+\indexentry{weight initialization|hyperpage}{5}
+\indexentry{Xavier|hyperxindexformat{\see{weight initialization}}}{5}
+\indexentry{He|hyperxindexformat{\see{weight initialization}}}{5}
+\indexentry{gradient descent|hyperpage}{9}
+\indexentry{learning rate|hyperpage}{9}
+\indexentry{SGD|hyperpage}{10}
+\indexentry{mini-batch|hyperpage}{10}
+\indexentry{backpropagation|hyperpage}{10}
+\indexentry{chain rule|hyperpage}{10}
+\indexentry{automatic differentiation|hyperpage}{11}
+\indexentry{computation graph|hyperpage}{11}
+\indexentry{autograd|hyperpage}{11}
+\indexentry{momentum|hyperpage}{12}
+\indexentry{RMSProp|hyperpage}{12}
+\indexentry{Adam|hyperpage}{12}
+\indexentry{AdamW|hyperpage}{13}
+\indexentry{learning rate!scheduling|hyperpage}{13}
+\indexentry{cosine annealing|hyperpage}{13}
+\indexentry{warmup|hyperpage}{13}
+\indexentry{vanishing gradient|hyperpage}{14}
+\indexentry{exploding gradient|hyperpage}{14}
+\indexentry{gradient clipping|hyperpage}{14}
+\indexentry{overfitting|hyperpage}{19}
+\indexentry{underfitting|hyperpage}{19}
+\indexentry{bias-variance|hyperpage}{19}
+\indexentry{regularization!L2|hyperpage}{20}
+\indexentry{Ridge|hyperpage}{20}
+\indexentry{weight decay|hyperpage}{20}
+\indexentry{regularization!L1|hyperpage}{21}
+\indexentry{Lasso|hyperpage}{21}
+\indexentry{Dropout|hyperpage}{22}
+\indexentry{Dropout!inverted|hyperpage}{22}
+\indexentry{Batch Normalization|hyperpage}{23}
+\indexentry{internal covariate shift|hyperpage}{23}
+\indexentry{Layer Normalization|hyperpage}{24}
+\indexentry{data augmentation|hyperpage}{25}
+\indexentry{Mixup|hyperpage}{25}
+\indexentry{CutMix|hyperpage}{25}
+\indexentry{early stopping|hyperpage}{25}
+\indexentry{weight decay!Adam|hyperpage}{26}
+\indexentry{AdamW|hyperpage}{26}
+\indexentry{Stochastic Depth|hyperpage}{30}
+\indexentry{DropPath|hyperpage}{30}
+\indexentry{Label Smoothing|hyperpage}{30}
+\indexentry{R-Drop|hyperpage}{30}
+\indexentry{CNN!motivations|hyperpage}{33}
+\indexentry{locality|hyperpage}{33}
+\indexentry{translation invariance|hyperpage}{33}
+\indexentry{parameter sharing|hyperpage}{33}
+\indexentry{convolution|hyperpage}{33}
+\indexentry{pooling|hyperpage}{34}
+\indexentry{Global Average Pooling|hyperpage}{35}
+\indexentry{LeNet-5|hyperpage}{35}
+\indexentry{AlexNet|hyperpage}{35}
+\indexentry{VGGNet|hyperpage}{35}
+\indexentry{ResNet|hyperpage}{36}
+\indexentry{transfer learning|hyperpage}{37}
+\indexentry{fine-tuning|hyperpage}{37}
+\indexentry{convolution!depthwise separable|hyperpage}{42}
+\indexentry{EfficientNet|hyperpage}{43}
+\indexentry{ConvNeXt|hyperpage}{43}
+\indexentry{convolution!deformable|hyperpage}{43}
+\indexentry{sequential data|hyperpage}{45}
+\indexentry{RNN|hyperpage}{45}
+\indexentry{BPTT|hyperpage}{46}
+\indexentry{backpropagation!through time|hyperpage}{46}
+\indexentry{vanishing gradients|hyperpage}{47}
+\indexentry{exploding gradients|hyperpage}{47}
+\indexentry{gradient clipping|hyperpage}{47}
+\indexentry{LSTM|hyperpage}{48}
+\indexentry{GRU|hyperpage}{49}
+\indexentry{RNN!bidirectional|hyperpage}{49}
+\indexentry{Transformer|hyperpage}{55}
+\indexentry{state space models|hyperpage}{55}
+\indexentry{Mamba|hyperpage}{55}
+\indexentry{xLSTM|hyperpage}{55}
+\indexentry{attention!motivation|hyperpage}{57}
+\indexentry{attention!Bahdanau|hyperpage}{58}
+\indexentry{attention!additive|hyperpage}{58}
+\indexentry{attention!Luong|hyperpage}{58}
+\indexentry{attention!scaled dot-product|hyperpage}{59}
+\indexentry{attention!multi-head|hyperpage}{60}
+\indexentry{self-attention|hyperpage}{61}
+\indexentry{cross-attention|hyperpage}{61}
+\indexentry{complexity!attention|hyperpage}{61}
+\indexentry{causal mask|hyperpage}{66}
+\indexentry{Flash Attention|hyperpage}{68}
+\indexentry{attention!linear|hyperpage}{68}
+\indexentry{attention!sparse|hyperpage}{68}
+\indexentry{Multi-Query Attention|hyperpage}{69}
+\indexentry{Grouped-Query Attention|hyperpage}{69}
+\indexentry{Differential Attention|hyperpage}{69}
+\indexentry{Attention Is All You Need|hyperpage}{71}
+\indexentry{Transformer|hyperpage}{71}
+\indexentry{attention|hyperpage}{71}
+\indexentry{sequence-to-sequence|hyperpage}{71}
+\indexentry{scaled dot-product attention|hyperpage}{72}
+\indexentry{multi-head attention|hyperpage}{72}
+\indexentry{positional encoding|hyperpage}{72}
+\indexentry{masked attention|hyperpage}{73}
+\indexentry{cross-attention|hyperpage}{73}
+\indexentry{Vision Transformer|hyperpage}{74}
+\indexentry{ViT|hyperpage}{74}
+\indexentry{CLS token|hyperpage}{74}
+\indexentry{BERT|hyperpage}{74}
+\indexentry{Masked Language Modeling|hyperpage}{75}
+\indexentry{GPT|hyperpage}{75}
+\indexentry{causal mask|hyperpage}{75}
+\indexentry{AdamW|hyperpage}{78}
+\indexentry{LLM|hyperpage}{80}
+\indexentry{large language model|hyperpage}{80}
+\indexentry{scaling laws|hyperpage}{80}
+\indexentry{GPT-4|hyperpage}{80}
+\indexentry{Mixture of Experts|hyperpage}{80}
+\indexentry{Claude|hyperpage}{80}
+\indexentry{RLHF|hyperpage}{80}
+\indexentry{LLaMA|hyperpage}{80}
+\indexentry{RMSNorm|hyperpage}{80}
+\indexentry{RoPE|hyperpage}{80}
+\indexentry{SwiGLU|hyperpage}{80}
+\indexentry{GQA|hyperpage}{80}
+\indexentry{MoE|hyperpage}{80}
+\indexentry{discriminative model|hyperpage}{83}
+\indexentry{generative model|hyperpage}{83}
+\indexentry{GAN|hyperpage}{83}
+\indexentry{minimax objective|hyperpage}{84}
+\indexentry{optimal discriminator|hyperpage}{84}
+\indexentry{Jensen-Shannon divergence|hyperpage}{84}
+\indexentry{mode collapse|hyperpage}{85}
+\indexentry{non-saturating loss|hyperpage}{86}
+\indexentry{Wasserstein distance|hyperpage}{86}
+\indexentry{Earth Mover's distance|hyperpage}{86}
+\indexentry{Lipschitz|hyperpage}{86}
+\indexentry{WGAN|hyperpage}{86}
+\indexentry{gradient penalty|hyperpage}{86}
+\indexentry{WGAN-GP|hyperpage}{86}
+\indexentry{conditional GAN|hyperpage}{87}
+\indexentry{cGAN|hyperpage}{87}
+\indexentry{DCGAN|hyperpage}{87}
+\indexentry{Batch Normalization|hyperpage}{87}
+\indexentry{Inception Score|hyperpage}{90}
+\indexentry{IS|hyperpage}{90}
+\indexentry{FID|hyperpage}{91}
+\indexentry{Fr\'echet Inception Distance|hyperpage}{91}
+\indexentry{TTUR|hyperpage}{91}
+\indexentry{StyleGAN|hyperpage}{91}
+\indexentry{diffusion models|hyperpage}{91}
+\indexentry{Consistency Models|hyperpage}{92}
+\indexentry{cGAN|hyperpage}{92}
+\indexentry{latent variable|hyperpage}{95}
+\indexentry{autoencoder|hyperpage}{95}
+\indexentry{ELBO|hyperpage}{96}
+\indexentry{ELBO|hyperpage}{97}
+\indexentry{reparameterization trick|hyperpage}{97}
+\indexentry{KL divergence!Gaussians|hyperpage}{98}
+\indexentry{beta-VAE@$\beta $-VAE|hyperpage}{99}
+\indexentry{disentangled representations|hyperpage}{99}
+\indexentry{VQ-VAE|hyperpage}{99}
+\indexentry{stop-gradient|hyperpage}{99}
+\indexentry{straight-through estimator|hyperpage}{99}
+\indexentry{straight-through estimator|hyperpage}{99}
+\indexentry{posterior collapse|hyperpage}{103}
+\indexentry{posterior collapse|hyperpage}{103}
+\indexentry{KL annealing|hyperpage}{103}
+\indexentry{NVAE|hyperpage}{104}
+\indexentry{VQ-VAE-2|hyperpage}{104}
+\indexentry{diffusion models|hyperpage}{104}
+\indexentry{Latent Diffusion|hyperpage}{104}
+\indexentry{diffusion!forward process|hyperpage}{107}
+\indexentry{noise schedule|hyperpage}{107}
+\indexentry{diffusion!closed form|hyperpage}{107}
+\indexentry{diffusion!reverse process|hyperpage}{108}
+\indexentry{ELBO|hyperpage}{109}
+\indexentry{diffusion!simplified objective|hyperpage}{109}
+\indexentry{noise schedule!linear|hyperpage}{109}
+\indexentry{noise schedule!cosine|hyperpage}{109}
+\indexentry{U-Net|hyperpage}{110}
+\indexentry{diffusion!architecture|hyperpage}{110}
+\indexentry{skip connections|hyperpage}{110}
+\indexentry{time emb

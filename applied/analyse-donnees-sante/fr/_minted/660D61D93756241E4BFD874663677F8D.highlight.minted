@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{statsmodels.stats.multitest}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{multipletests}
+
+\PYG{c+c1}{\PYGZsh{} Correction de Bonferroni}
+\PYG{n}{rejected\PYGZus{}bonf}\PYG{p}{,} \PYG{n}{pvals\PYGZus{}corrected\PYGZus{}bonf}\PYG{p}{,} \PYG{n}{\PYGZus{}}\PYG{p}{,} \PYG{n}{\PYGZus{}} \PYG{o}{=} \PYG{n}{multipletests}\PYG{p}{(}
+    \PYG{n}{p\PYGZus{}values}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.05}\PYG{p}{,} \PYG{n}{method}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}bonferroni\PYGZdq{}}
+\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Bonferroni : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{rejected\PYGZus{}bonf}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ resultats significatifs\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

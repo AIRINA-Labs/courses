@@ -1,0 +1,59 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{simplex\PYGZus{}tableau}\PYG{p}{(}\PYG{n}{c}\PYG{p}{,} \PYG{n}{A}\PYG{p}{,} \PYG{n}{b}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Solve max c\PYGZca{}T x  s.t.  Ax \PYGZlt{}= b, x \PYGZgt{}= 0.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{m}\PYG{p}{,} \PYG{n}{n} \PYG{o}{=} \PYG{n}{A}\PYG{o}{.}\PYG{n}{shape}
+    \PYG{c+c1}{\PYGZsh{} Add slack variables}
+    \PYG{n}{tableau} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{((}\PYG{n}{m} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{n}{n} \PYG{o}{+} \PYG{n}{m} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{))}
+    \PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{p}{:}\PYG{n}{n}\PYG{p}{]} \PYG{o}{=} \PYG{o}{\PYGZhy{}}\PYG{n}{c}          \PYG{c+c1}{\PYGZsh{} objective row (min \PYGZhy{}c\PYGZca{}T x)}
+    \PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{:,} \PYG{p}{:}\PYG{n}{n}\PYG{p}{]} \PYG{o}{=} \PYG{n}{A}
+    \PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{:,} \PYG{n}{n}\PYG{p}{:}\PYG{n}{n}\PYG{o}{+}\PYG{n}{m}\PYG{p}{]} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{eye}\PYG{p}{(}\PYG{n}{m}\PYG{p}{)}
+    \PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{:,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{=} \PYG{n}{b}
+
+    \PYG{n}{basis} \PYG{o}{=} \PYG{n+nb}{list}\PYG{p}{(}\PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{n}\PYG{p}{,} \PYG{n}{n} \PYG{o}{+} \PYG{n}{m}\PYG{p}{))}
+
+    \PYG{k}{while} \PYG{k+kc}{True}\PYG{p}{:}
+        \PYG{c+c1}{\PYGZsh{} Entering variable: most negative reduced cost}
+        \PYG{n}{pivot\PYGZus{}col} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argmin}\PYG{p}{(}\PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{p}{:}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{])}
+        \PYG{k}{if} \PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{pivot\PYGZus{}col}\PYG{p}{]} \PYG{o}{\PYGZgt{}=} \PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{:}
+            \PYG{k}{break}  \PYG{c+c1}{\PYGZsh{} optimal}
+
+        \PYG{c+c1}{\PYGZsh{} Ratios}
+        \PYG{n}{col} \PYG{o}{=} \PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{:,} \PYG{n}{pivot\PYGZus{}col}\PYG{p}{]}
+        \PYG{n}{rhs} \PYG{o}{=} \PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{p}{:,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}
+        \PYG{n}{ratios} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{full}\PYG{p}{(}\PYG{n}{m}\PYG{p}{,} \PYG{n}{np}\PYG{o}{.}\PYG{n}{inf}\PYG{p}{)}
+        \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{m}\PYG{p}{):}
+            \PYG{k}{if} \PYG{n}{col}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{\PYGZgt{}} \PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{p}{:}
+                \PYG{n}{ratios}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{=} \PYG{n}{rhs}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{/} \PYG{n}{col}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]}
+
+        \PYG{n}{pivot\PYGZus{}row} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{argmin}\PYG{p}{(}\PYG{n}{ratios}\PYG{p}{)} \PYG{o}{+} \PYG{l+m+mi}{1}
+        \PYG{k}{if} \PYG{n}{ratios}\PYG{p}{[}\PYG{n}{pivot\PYGZus{}row} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{==} \PYG{n}{np}\PYG{o}{.}\PYG{n}{inf}\PYG{p}{:}
+            \PYG{k}{raise} \PYG{n+ne}{ValueError}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Problem is unbounded\PYGZdq{}}\PYG{p}{)}
+
+        \PYG{c+c1}{\PYGZsh{} Gauss\PYGZhy{}Jordan pivot}
+        \PYG{n}{pivot\PYGZus{}val} \PYG{o}{=} \PYG{n}{tableau}\PYG{p}{[}\PYG{n}{pivot\PYGZus{}row}\PYG{p}{,} \PYG{n}{pivot\PYGZus{}col}\PYG{p}{]}
+        \PYG{n}{tableau}\PYG{p}{[}\PYG{n}{pivot\PYGZus{}row}\PYG{p}{]} \PYG{o}{/=} \PYG{n}{pivot\PYGZus{}val}
+        \PYG{k}{for} \PYG{n}{i} \PYG{o+ow}{in} \PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{m} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{):}
+            \PYG{k}{if} \PYG{n}{i} \PYG{o}{!=} \PYG{n}{pivot\PYGZus{}row}\PYG{p}{:}
+                \PYG{n}{tableau}\PYG{p}{[}\PYG{n}{i}\PYG{p}{]} \PYG{o}{\PYGZhy{}=} \PYG{p}{(}\PYG{n}{tableau}\PYG{p}{[}\PYG{n}{i}\PYG{p}{,} \PYG{n}{pivot\PYGZus{}col}\PYG{p}{]}
+                               \PYG{o}{*} \PYG{n}{tableau}\PYG{p}{[}\PYG{n}{pivot\PYGZus{}row}\PYG{p}{])}
+        \PYG{n}{basis}\PYG{p}{[}\PYG{n}{pivot\PYGZus{}row} \PYG{o}{\PYGZhy{}} \PYG{l+m+mi}{1}\PYG{p}{]} \PYG{o}{=} \PYG{n}{pivot\PYGZus{}col}
+
+    \PYG{c+c1}{\PYGZsh{} Extract solution}
+    \PYG{n}{x} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{zeros}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+    \PYG{k}{for} \PYG{n}{i}\PYG{p}{,} \PYG{n}{var} \PYG{o+ow}{in} \PYG{n+nb}{enumerate}\PYG{p}{(}\PYG{n}{basis}\PYG{p}{):}
+        \PYG{k}{if} \PYG{n}{var} \PYG{o}{\PYGZlt{}} \PYG{n}{n}\PYG{p}{:}
+            \PYG{n}{x}\PYG{p}{[}\PYG{n}{var}\PYG{p}{]} \PYG{o}{=} \PYG{n}{tableau}\PYG{p}{[}\PYG{n}{i} \PYG{o}{+} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}
+
+    \PYG{k}{return} \PYG{n}{x}\PYG{p}{,} \PYG{n}{tableau}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{]}  \PYG{c+c1}{\PYGZsh{} (solution, \PYGZhy{}z\PYGZus{}max)}
+
+\PYG{c+c1}{\PYGZsh{} Test}
+\PYG{n}{c} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mf}{5.}\PYG{p}{,} \PYG{l+m+mf}{4.}\PYG{p}{])}
+\PYG{n}{A} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([[}\PYG{l+m+mf}{6.}\PYG{p}{,} \PYG{l+m+mf}{4.}\PYG{p}{],} \PYG{p}{[}\PYG{l+m+mf}{1.}\PYG{p}{,} \PYG{l+m+mf}{2.}\PYG{p}{]])}
+\PYG{n}{b} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{l+m+mf}{24.}\PYG{p}{,} \PYG{l+m+mf}{6.}\PYG{p}{])}
+
+\PYG{n}{x\PYGZus{}opt}\PYG{p}{,} \PYG{n}{neg\PYGZus{}z} \PYG{o}{=} \PYG{n}{simplex\PYGZus{}tableau}\PYG{p}{(}\PYG{n}{c}\PYG{p}{,} \PYG{n}{A}\PYG{p}{,} \PYG{n}{b}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}x* = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{x\PYGZus{}opt}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}z* = }\PYG{l+s+si}{\PYGZob{}}\PYG{o}{\PYGZhy{}}\PYG{n}{neg\PYGZus{}z}\PYG{l+s+si}{:}\PYG{l+s+s2}{.2f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

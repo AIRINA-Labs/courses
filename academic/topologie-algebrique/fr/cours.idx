@@ -1,0 +1,555 @@
+\indexentry{groupe fondamental|hyperpage}{8}
+\indexentry{homologie singulière|hyperpage}{8}
+\indexentry{cohomologie singulière|hyperpage}{8}
+\indexentry{opérateur bord|hyperpage}{8}
+\indexentry{simplexe standard|hyperpage}{8}
+\indexentry{simplexe singulier|hyperpage}{8}
+\indexentry{produit cup|hyperpage}{8}
+\indexentry{produit cap|hyperpage}{8}
+\indexentry{caractéristique d'Euler|hyperpage}{8}
+\indexentry{sphère|hyperpage}{8}
+\indexentry{tore|hyperpage}{8}
+\indexentry{espace projectif réel|hyperpage}{8}
+\indexentry{espace projectif complexe|hyperpage}{8}
+\indexentry{bouquet|hyperpage}{8}
+\indexentry{espace quotient|hyperpage}{8}
+\indexentry{revêtement universel|hyperpage}{9}
+\indexentry{Poincaré, Henri|hyperpage}{10}
+\indexentry{Noether, Emmy|hyperpage}{10}
+\indexentry{Eilenberg, Samuel|hyperpage}{10}
+\indexentry{Steenrod, Norman|hyperpage}{10}
+\indexentry{groupe fondamental|hyperpage}{10}
+\indexentry{revêtement|hyperpage}{10}
+\indexentry{homologie singulière|hyperpage}{10}
+\indexentry{cohomologie|hyperpage}{10}
+\indexentry{espace topologique|hyperpage}{12}
+\indexentry{ouvert|hyperpage}{12}
+\indexentry{application continue|hyperpage}{12}
+\indexentry{homéomorphisme|hyperpage}{12}
+\indexentry{topologie quotient|hyperpage}{13}
+\indexentry{plongement|hyperpage}{13}
+\indexentry{connexité|hyperpage}{13}
+\indexentry{connexité par arcs|hyperpage}{13}
+\indexentry{peigne du topologiste|hyperpage}{14}
+\indexentry{composantes connexes par arcs|hyperpage}{14}
+\indexentry{$\pi_0(X)$|hyperpage}{14}
+\indexentry{compacité|hyperpage}{14}
+\indexentry{espace de Hausdorff|hyperpage}{14}
+\indexentry{théorème de Tychonov|hyperpage}{15}
+\indexentry{homotopie|hyperpage}{15}
+\indexentry{$\simeq$|hyperpage}{15}
+\indexentry{$[X,Y]$|hyperpage}{15}
+\indexentry{équivalence d'homotopie|hyperpage}{16}
+\indexentry{type d'homotopie|hyperpage}{16}
+\indexentry{espace contractile|hyperpage}{16}
+\indexentry{homotopie!et composition|hyperpage}{16}
+\indexentry{rétraction|hyperpage}{16}
+\indexentry{rétracte|hyperpage}{16}
+\indexentry{rétracte par déformation|hyperpage}{16}
+\indexentry{CW-complexe|hyperpage}{17}
+\indexentry{Whitehead, J.H.C.|hyperpage}{17}
+\indexentry{squelette|hyperpage}{17}
+\indexentry{cellule|hyperpage}{17}
+\indexentry{application caractéristique|hyperpage}{17}
+\indexentry{sphère!CW-structure|hyperpage}{17}
+\indexentry{tore!CW-structure|hyperpage}{18}
+\indexentry{espace projectif réel!CW-structure|hyperpage}{18}
+\indexentry{espace projectif complexe!CW-structure|hyperpage}{19}
+\indexentry{homologie cellulaire|hyperpage}{19}
+\indexentry{sous-complexe|hyperpage}{19}
+\indexentry{catégorie homotopique|hyperpage}{19}
+\indexentry{$\mathbf{hTop}$|hyperpage}{19}
+\indexentry{catégorie homotopique pointée|hyperpage}{20}
+\indexentry{bande de Möbius|hyperpage}{20}
+\indexentry{cylindre|hyperpage}{20}
+\indexentry{sphère|hyperpage}{21}
+\indexentry{cône|hyperpage}{21}
+\indexentry{suspension|hyperpage}{21}
+\indexentry{chemin|hyperpage}{22}
+\indexentry{lacet|hyperpage}{22}
+\indexentry{$\Omega(X,x_0)$|hyperpage}{22}
+\indexentry{chemin!inverse|hyperpage}{22}
+\indexentry{chemin!constant|hyperpage}{22}
+\indexentry{concaténation de chemins|hyperpage}{22}
+\indexentry{lemme de recollement|hyperpage}{23}
+\indexentry{homotopie de chemins|hyperpage}{23}
+\indexentry{associativité des chemins|hyperpage}{24}
+\indexentry{chemin constant|hyperpage}{24}
+\indexentry{chemin inverse|hyperpage}{24}
+\indexentry{groupe fondamental!structure de groupe|hyperpage}{25}
+\indexentry{$\pi_1(X,x_0)$|hyperpage}{25}
+\indexentry{morphisme induit!groupe fondamental|hyperpage}{26}
+\indexentry{foncteur!$\pi_1$|hyperpage}{26}
+\indexentry{changement de point base|hyperpage}{27}
+\indexentry{invariance homotopique!$\pi_1$|hyperpage}{28}
+\indexentry{simplement connexe|hyperpage}{29}
+\indexentry{van Kampen|hyperpage}{29}
+\indexentry{cercle!groupe fondamental|hyperpage}{29}
+\indexentry{$\pi_1(S^1)$|hyperpage}{29}
+\indexentry{revêtement|hyperpage}{30}
+\indexentry{relèvement des chemins|hyperpage}{30}
+\indexentry{relèvement des homotopies|hyperpage}{30}
+\indexentry{nombre d'enroulement|hyperpage}{31}
+\indexentry{rétraction!$D^2$ sur $S^1$|hyperpage}{31}
+\indexentry{théorème du point fixe de Brouwer|hyperpage}{32}
+\indexentry{théorème de Borsuk--Ulam|hyperpage}{32}
+\indexentry{théorème fondamental de l'algèbre|hyperpage}{33}
+\indexentry{groupe fondamental!produit|hyperpage}{33}
+\indexentry{tore!groupe fondamental|hyperpage}{33}
+\indexentry{bouteille de Klein|hyperpage}{34}
+\indexentry{simplement connexe!critère|hyperpage}{34}
+\indexentry{nombre d'enroulement|hyperpage}{35}
+\indexentry{bouquet|hyperpage}{36}
+\indexentry{groupe libre|hyperpage}{36}
+\indexentry{surface de genre $g$|hyperpage}{36}
+\indexentry{espace projectif réel!groupe fondamental|hyperpage}{36}
+\indexentry{degré|hyperpage}{36}
+\indexentry{théorème!de Van Kampen|hyperpage}{37}
+\indexentry{produit libre!de groupes|hyperpage}{37}
+\indexentry{produit libre!existence|hyperpage}{38}
+\indexentry{mot réduit|hyperpage}{38}
+\indexentry{produit libre!notation|hyperpage}{38}
+\indexentry{produit libre!exemples|hyperpage}{38}
+\indexentry{groupe libre|hyperpage}{38}
+\indexentry{groupe modulaire|hyperpage}{38}
+\indexentry{produit libre amalgamé|hyperpage}{38}
+\indexentry{pushout!de groupes|hyperpage}{39}
+\indexentry{présentation!de groupe|hyperpage}{39}
+\indexentry{théorème!de Van Kampen|hyperpage}{39}
+\indexentry{théorème!de Van Kampen!version groupoïde|hyperpage}{40}
+\indexentry{groupoïde fondamental|hyperpage}{40}
+\indexentry{lemme!du nombre de Lebesgue|hyperpage}{40}
+\indexentry{bouquet!de cercles|hyperpage}{41}
+\indexentry{wedge sum|hyperpage}{41}
+\indexentry{groupe fondamental!du bouquet de cercles|hyperpage}{41}
+\indexentry{groupe fondamental!du plan projectif réel|hyperpage}{42}
+\indexentry{plan projectif réel|hyperpage}{42}
+\indexentry{surface!orientable de genre $g$|hyperpage}{42}
+\indexentry{groupe fondamental!des surfaces orientables|hyperpage}{43}
+\indexentry{bouteille de Klein|hyperpage}{43}
+\indexentry{groupe fondamental!de la bouteille de Klein|hyperpage}{44}
+\indexentry{CW-complexe!attachement de cellule|hyperpage}{44}
+\indexentry{attachement de cellule|hyperpage}{44}
+\indexentry{CW-complexe!groupe fondamental|hyperpage}{45}
+\indexentry{groupe!de présentation finie|hyperpage}{45}
+\indexentry{surface!non orientable|hyperpage}{46}
+\indexentry{dunce hat|hyperpage}{46}
+\indexentry{espace lenticulaire|hyperpage}{46}
+\indexentry{revêtement|hyperpage}{47}
+\indexentry{revêtement!définition|hyperpage}{47}
+\indexentry{voisinage trivialisé|hyperpage}{48}
+\indexentry{fibre d'un revêtement|hyperpage}{48}
+\indexentry{revêtement!degré|hyperpage}{48}
+\indexentry{revêtement!exponentiel|hyperpage}{48}
+\indexentry{revêtement!de l'espace projectif|hyperpage}{48}
+\indexentry{revêtement!du tore|hyperpage}{48}
+\indexentry{revêtement!cyclique|hyperpage}{49}
+\indexentry{relèvement!des chemins|hyperpage}{49}
+\indexentry{lemme!du nombre de Lebesgue|hyperpage}{49}
+\indexentry{relèvement!des homotopies|hyperpage}{49}
+\indexentry{relèvement!invariance homotopique|hyperpage}{50}
+\indexentry{revêtement!morphisme induit|hyperpage}{50}
+\indexentry{monodromie!action de|hyperpage}{50}
+\indexentry{monodromie!transitivité|hyperpage}{51}
+\indexentry{monodromie!stabilisateur|hyperpage}{51}
+\indexentry{monodromie!exemple|hyperpage}{51}
+\indexentry{revêtement!morphisme de|hyperpage}{52}
+\indexentry{relèvement!critère de|hyperpage}{52}
+\indexentry{correspondance de Galois!des revêtements|hyperpage}{52}
+\indexentry{classification!des revêtements|hyperpage}{52}
+\indexentry{correspondance de Galois!analogie avec la théorie de Galois|hyperpage}{53}
+\indexentry{foncteur fibre|hyperpage}{54}
+\indexentry{semi-localement simplement connexe|hyperpage}{54}
+\indexentry{peigne hawaïen|hyperpage}{54}
+\indexentry{revêtement!universel|hyperpage}{54}
+\indexentry{revêtement!universel!existence|hyperpage}{54}
+\indexentry{revêtement!universel!propriété universelle|hyperpage}{54}
+\indexentry{revêtement!universel!exemples|hyperpage}{55}
+\indexentry{arbre de Cayley|hyperpage}{55}
+\indexentry{transformation de revêtement|hyperpage}{55}
+\indexentry{deck transformation|hyperxindexformat{\see{transformation de revêtement}}}{55}
+\indexentry{transformation de revêtement!action libre|hyperpage}{55}
+\indexentry{transformation de revêtement!et sous-groupes|hyperpage}{56}
+\indexentry{revêtement!régulier (normal)|hyperpage}{56}
+\indexentry{revêtement!régulier!caractérisations|hyperpage}{56}
+\indexentry{revêtement!universel!et groupe fondamental|hyperpage}{57}
+\indexentry{action de groupe!et revêtement|hyperpage}{57}
+\indexentry{revêtement!intermédiaire|hyperpage}{57}
+\indexentry{revêtement!du cercle|hyperpage}{58}
+\indexentry{revêtement!du tore|hyperpage}{58}
+\indexentry{théorème!de Borsuk--Ulam|hyperpage}{58}
+\indexentry{action!proprement discontinue|hyperpage}{59}
+\indexentry{fonctorialité!des revêtements|hyperpage}{59}
+\indexentry{homologie singulière|hyperpage}{61}
+\indexentry{simplexe standard|hyperpage}{62}
+\indexentry{coordonnées barycentriques|hyperpage}{62}
+\indexentry{application face!relations|hyperpage}{62}
+\indexentry{relations cosimpliciales|hyperpage}{62}
+\indexentry{application face|hyperpage}{62}
+\indexentry{simplexe singulier|hyperpage}{63}
+\indexentry{application de dégénérescence|hyperpage}{63}
+\indexentry{simplexe dégénéré|hyperpage}{63}
+\indexentry{chaîne singulière|hyperpage}{63}
+\indexentry{groupe des chaînes|hyperpage}{63}
+\indexentry{opérateur bord|hyperpage}{64}
+\indexentry{bord!opérateur|hyperpage}{64}
+\indexentry{bord!carré nul|hyperpage}{64}
+\indexentry{complexe de chaînes|hyperpage}{65}
+\indexentry{cycle|hyperpage}{65}
+\indexentry{bord|hyperpage}{65}
+\indexentry{homologie singulière!groupes|hyperpage}{65}
+\indexentry{classe d'homologie|hyperpage}{65}
+\indexentry{homologue|hyperpage}{65}
+\indexentry{nombre de Betti|hyperpage}{66}
+\indexentry{morphisme induit|hyperpage}{66}
+\indexentry{morphisme de complexes de chaînes|hyperpage}{66}
+\indexentry{fonctorialité!homologie|hyperpage}{67}
+\indexentry{invariance homotopique|hyperpage}{67}
+\indexentry{homologie singulière!invariance homotopique|hyperpage}{67}
+\indexentry{opérateur de prisme|hyperpage}{67}
+\indexentry{homotopie de chaînes|hyperpage}{67}
+\indexentry{relation du prisme|hyperpage}{68}
+\indexentry{espace contractile|hyperpage}{68}
+\indexentry{espace contractile!exemples|hyperpage}{68}
+\indexentry{homotopie de chaînes|hyperpage}{69}
+\indexentry{morphismes homotopes|hyperpage}{69}
+\indexentry{augmentation|hyperpage}{69}
+\indexentry{morphisme d'augmentation|hyperpage}{69}
+\indexentry{homologie réduite|hyperpage}{69}
+\indexentry{complexe augmenté|hyperpage}{69}
+\indexentry{composantes connexes par arcs|hyperpage}{69}
+\indexentry{homologie!d'un point|hyperpage}{70}
+\indexentry{homologie!des sphères|hyperpage}{70}
+\indexentry{sphère!homologie|hyperpage}{70}
+\indexentry{Mayer--Vietoris|hyperpage}{70}
+\indexentry{homologie relative|hyperpage}{71}
+\indexentry{chaînes relatives|hyperpage}{71}
+\indexentry{homologie relative!groupes|hyperpage}{71}
+\indexentry{fonctorialité!homologie relative|hyperpage}{71}
+\indexentry{orientation locale|hyperpage}{72}
+\indexentry{homologie!histoire|hyperpage}{72}
+\indexentry{Eilenberg--Steenrod|hyperpage}{72}
+\indexentry{homologie!à coefficients|hyperpage}{72}
+\indexentry{suite exacte longue|hyperpage}{74}
+\indexentry{excision|hyperpage}{74}
+\indexentry{suite exacte courte!de complexes de chaînes|hyperpage}{74}
+\indexentry{morphisme de connexion|hyperpage}{75}
+\indexentry{opérateur de connexion|hyperpage}{75}
+\indexentry{chasse au diagramme|hyperpage}{75}
+\indexentry{suite exacte longue!en homologie|hyperpage}{76}
+\indexentry{lemme du serpent|hyperpage}{76}
+\indexentry{suite exacte longue!de la paire|hyperpage}{77}
+\indexentry{naturalité|hyperpage}{77}
+\indexentry{excision!théorème|hyperpage}{78}
+\indexentry{théorème d'excision|hyperpage}{78}
+\indexentry{excision!formes équivalentes|hyperpage}{78}
+\indexentry{barycentre|hyperpage}{79}
+\indexentry{subdivision barycentrique|hyperpage}{79}
+\indexentry{subdivision barycentrique!opérateur|hyperpage}{79}
+\indexentry{opérateur cône|hyperpage}{79}
+\indexentry{lemme de Lebesgue|hyperpage}{80}
+\indexentry{lemme de Lebesgue|hyperpage}{80}
+\indexentry{Mayer--Vietoris!théorème|hyperpage}{80}
+\indexentry{Mayer--Vietoris!homologie réduite|hyperpage}{80}
+\indexentry{suspension!homologie|hyperpage}{81}
+\indexentry{bonne paire|hyperpage}{81}
+\indexentry{homologie relative!et quotient|hyperpage}{81}
+\indexentry{degré!d'une application|hyperpage}{82}
+\indexentry{degré!propriétés|hyperpage}{82}
+\indexentry{Brouwer!théorème du point fixe|hyperpage}{83}
+\indexentry{théorème du point fixe|hyperpage}{83}
+\indexentry{rétraction!inexistence|hyperpage}{83}
+\indexentry{Brouwer!invariance du domaine|hyperpage}{83}
+\indexentry{invariance du domaine|hyperpage}{83}
+\indexentry{invariance de la dimension|hyperpage}{84}
+\indexentry{Borsuk--Ulam!théorème|hyperpage}{84}
+\indexentry{Lusternik--Schnirelmann|hyperpage}{85}
+\indexentry{théorème de la boule chevelue|hyperpage}{85}
+\indexentry{Borsuk--Ulam|hyperpage}{85}
+\indexentry{degré!et suspension|hyperpage}{86}
+\indexentry{espace projectif!homologie|hyperpage}{86}
+\indexentry{faisceau|hyperpage}{86}
+\indexentry{Eilenberg--Steenrod!axiomes|hyperpage}{86}
+\indexentry{Mayer-Vietoris, théorème de|hyperpage}{88}
+\indexentry{suite exacte!de Mayer-Vietoris|hyperpage}{88}
+\indexentry{Seifert--van Kampen, théorème de|hyperpage}{88}
+\indexentry{excision, théorème d'|hyperpage}{88}
+\indexentry{excision, théorème d'|hyperpage}{88}
+\indexentry{suite exacte!longue d'une paire|hyperpage}{88}
+\indexentry{opérateur bord|hyperpage}{88}
+\indexentry{paire excisive|hyperpage}{89}
+\indexentry{Mayer-Vietoris, suite exacte de|hyperpage}{89}
+\indexentry{opérateur de connexion!de Mayer-Vietoris|hyperpage}{89}
+\indexentry{opérateur de connexion!description explicite|hyperpage}{89}
+\indexentry{Mayer-Vietoris!naturalité|hyperpage}{90}
+\indexentry{suite exacte courte!de complexes de chaînes|hyperpage}{90}
+\indexentry{théorème du serpent|hyperpage}{90}
+\indexentry{petites chaînes, théorème des|hyperpage}{91}
+\indexentry{subdivision barycentrique|hyperpage}{91}
+\indexentry{Mayer-Vietoris!version réduite|hyperpage}{91}
+\indexentry{homologie réduite!Mayer-Vietoris|hyperpage}{91}
+\indexentry{homologie réduite|hyperpage}{91}
+\indexentry{sphère!homologie de la|hyperpage}{91}
+\indexentry{tore!homologie du|hyperpage}{92}
+\indexentry{bouquet|hyperpage}{92}
+\indexentry{surface!orientable!homologie|hyperpage}{93}
+\indexentry{surface de genre~$g$|hyperpage}{93}
+\indexentry{$\Sigma_g$|hyperpage}{93}
+\indexentry{polygone fondamental|hyperpage}{93}
+\indexentry{espace projectif réel!homologie|hyperpage}{94}
+\indexentry{$\RP^n$!homologie|hyperpage}{94}
+\indexentry{structure CW|hyperpage}{94}
+\indexentry{$\RP^n$!homologie|hyperpage}{94}
+\indexentry{homologie cellulaire|hyperpage}{94}
+\indexentry{bouteille de Klein!homologie|hyperpage}{94}
+\indexentry{$K$, bouteille de Klein|hyperpage}{94}
+\indexentry{mot d'attachement|hyperpage}{95}
+\indexentry{non orientable|hyperpage}{95}
+\indexentry{Künneth, formule de|hyperpage}{95}
+\indexentry{produit d'espaces!formule de Künneth|hyperpage}{95}
+\indexentry{produit tensoriel!de complexes de chaînes|hyperpage}{95}
+\indexentry{Eilenberg--Zilber, théorème d'|hyperpage}{95}
+\indexentry{shuffle map|hyperpage}{95}
+\indexentry{Alexander--Whitney|hyperpage}{95}
+\indexentry{terme de torsion de Künneth|hyperpage}{96}
+\indexentry{tore!via Künneth|hyperpage}{96}
+\indexentry{tore!$n$-dimensionnel|hyperpage}{96}
+\indexentry{caractéristique d'Euler|hyperpage}{96}
+\indexentry{caractéristique d'Euler!additivité|hyperpage}{96}
+\indexentry{Euler--Poincaré|hyperpage}{97}
+\indexentry{caractéristique d'Euler!multiplicativité|hyperpage}{97}
+\indexentry{caractéristique d'Euler!des surfaces|hyperpage}{97}
+\indexentry{caractéristique d'Euler!vérification|hyperpage}{97}
+\indexentry{caractéristique d'Euler!et décomposition cellulaire|hyperpage}{98}
+\indexentry{formule de Euler!$V-E+F$|hyperpage}{98}
+\indexentry{sphère!$S^2$|hyperpage}{98}
+\indexentry{bouquet|hyperpage}{98}
+\indexentry{bien pointé|hyperpage}{98}
+\indexentry{suspension|hyperpage}{98}
+\indexentry{suspension!homologie|hyperpage}{98}
+\indexentry{surface!de genre~2|hyperpage}{98}
+\indexentry{tore plein|hyperpage}{98}
+\indexentry{revêtement double|hyperpage}{98}
+\indexentry{tore d'application|hyperpage}{98}
+\indexentry{tore d'application|hyperpage}{98}
+\indexentry{cohomologie singulière|hyperpage}{100}
+\indexentry{cup-produit|hyperpage}{100}
+\indexentry{cup-produit|hyperpage}{100}
+\indexentry{cochaîne singulière|hyperpage}{100}
+\indexentry{cobord, opérateur|hyperpage}{100}
+\indexentry{chaîne singulière|hyperpage}{100}
+\indexentry{cobord, opérateur!définition|hyperpage}{100}
+\indexentry{coface|hyperpage}{101}
+\indexentry{complexe de cochaînes|hyperpage}{101}
+\indexentry{cohomologie singulière!groupes de|hyperpage}{101}
+\indexentry{cocycle|hyperpage}{101}
+\indexentry{cobord|hyperpage}{101}
+\indexentry{fonctorialité!de la cohomologie|hyperpage}{101}
+\indexentry{invariance par homotopie!cohomologie|hyperpage}{101}
+\indexentry{coefficients universels, théorème des!pour la cohomologie|hyperpage}{102}
+\indexentry{Ext@$\operatorname{Ext}$|hyperpage}{102}
+\indexentry{cohomologie!à coefficients entiers|hyperpage}{102}
+\indexentry{$\RP^2$!cohomologie|hyperpage}{102}
+\indexentry{cup-produit!définition|hyperpage}{103}
+\indexentry{cup-produit!formule de Leibniz|hyperpage}{103}
+\indexentry{cup-produit!propriétés|hyperpage}{104}
+\indexentry{associativité du cup-produit|hyperpage}{104}
+\indexentry{cup-produit!élément unité|hyperpage}{104}
+\indexentry{anti-commutativité graduée|hyperpage}{104}
+\indexentry{cup-produit!fonctorialité|hyperpage}{104}
+\indexentry{Eilenberg--Zilber, approximation d'|hyperpage}{104}
+\indexentry{modèles acycliques|hyperpage}{104}
+\indexentry{anneau de cohomologie|hyperpage}{104}
+\indexentry{algèbre graduée anti-commutative|hyperpage}{105}
+\indexentry{sphère!cohomologie de la|hyperpage}{105}
+\indexentry{tore!cohomologie du|hyperpage}{105}
+\indexentry{algèbre extérieure|hyperpage}{105}
+\indexentry{$\RP^n$!cohomologie|hyperpage}{106}
+\indexentry{anneau de polynômes tronqué|hyperpage}{106}
+\indexentry{Gysin, suite de|hyperpage}{106}
+\indexentry{$\RP^n$!structure CW|hyperpage}{106}
+\indexentry{$\CP^n$!cohomologie|hyperpage}{106}
+\indexentry{espace projectif complexe!cohomologie|hyperpage}{106}
+\indexentry{Gysin, suite de|hyperpage}{107}
+\indexentry{classe d'Euler|hyperpage}{107}
+\indexentry{cross-product|hyperpage}{107}
+\indexentry{Künneth, formule de!en cohomologie|hyperpage}{107}
+\indexentry{cross-product!définition|hyperpage}{107}
+\indexentry{Künneth, formule de!en cohomologie|hyperpage}{108}
+\indexentry{produit tensoriel gradué|hyperpage}{108}
+\indexentry{tore!$n$-dimensionnel!cohomologie|hyperpage}{108}
+\indexentry{cup-produit!applications|hyperpage}{108}
+\indexentry{$\CP^2$!vs bouquet|hyperpage}{109}
+\indexentry{surface!orientable!cohomologie|hyperpage}{109}
+\indexentry{forme d'intersection|hyperpage}{109}
+\indexentry{de Rham, cohomologie de|hyperpage}{109}
+\indexentry{théorème de de Rham|hyperpage}{109}
+\indexentry{intégration des formes|hyperpage}{109}
+\indexentry{Stokes, théorème de|hyperpage}{109}
+\indexentry{de Rham!compatibilité des produits|hyperpage}{109}
+\indexentry{produit extérieur de formes|hyperpage}{109}
+\indexentry{de Rham!cohomologie du tore|hyperpage}{110}
+\indexentry{bouteille de Klein!cohomologie|hyperpage}{110}
+\indexentry{$\RP^\infty$!cohomologie|hyperpage}{110}
+\indexentry{$\CP^\infty$!cohomologie|hyperpage}{110}
+\indexentry{espace lenticulaire|hyperpage}{111}
+\indexentry{fibration de Hopf|hyperpage}{111}
+\indexentry{Hopf, fibration de|hyperpage}{111}
+\indexentry{dualité de Poincaré|(hyperpage}{112}
+\indexentry{variété topologique|hyperpage}{112}
+\indexentry{variété topologique!de dimension $n$|hyperpage}{112}
+\indexentry{carte|hyperpage}{112}
+\indexentry{sphère|hyperpage}{112}
+\indexentry{tore|hyperpage}{112}
+\indexentry{espace projectif réel|hyperpage}{112}
+\indexentry{espace projectif complexe|hyperpage}{112}
+\indexentry{orientabilité|(hyperpage}{113}
+\indexentry{orientation locale|hyperpage}{113}
+\indexentry{orientation|hyperpage}{113}
+\indexentry{variété!orientable|hyperpage}{113}
+\indexentry{bouteille de Klein|hyperpage}{113}
+\indexentry{classe fondamentale|hyperpage}{113}
+\indexentry{classe fondamentale|hyperpage}{113}
+\indexentry{orientabilité!critère|hyperpage}{114}
+\indexentry{orientabilité|)hyperpage}{114}
+\indexentry{cup-produit|hyperpage}{114}
+\indexentry{cup-produit|hyperpage}{114}
+\indexentry{anneau de cohomologie|hyperpage}{115}
+\indexentry{cap-produit|(hyperpage}{115}
+\indexentry{cap-produit|(hyperpage}{115}
+\indexentry{cap-produit!associativité|hyperpage}{115}
+\indexentry{cap-produit|)hyperpage}{115}
+\indexentry{dualité de Poincaré!théorème|hyperpage}{116}
+\indexentry{dualité de Poincaré!pour les sphères|hyperpage}{117}
+\indexentry{dualité de Poincaré!pour les tores|hyperpage}{117}
+\indexentry{dualité de Poincaré!pour $\RP^n$|hyperpage}{117}
+\indexentry{caractéristique d'Euler!dimension impaire|hyperpage}{117}
+\indexentry{forme d'intersection|(hyperpage}{117}
+\indexentry{forme d'intersection!unimodularité|hyperpage}{118}
+\indexentry{Donaldson, théorème de|hyperpage}{118}
+\indexentry{Freedman, théorème de|hyperpage}{118}
+\indexentry{forme d'intersection|)hyperpage}{118}
+\indexentry{dualité de Poincaré--Lefschetz|hyperpage}{118}
+\indexentry{dualité de Hodge|hyperpage}{119}
+\indexentry{bouteille de Klein!dualité|hyperpage}{119}
+\indexentry{dualité de Poincaré|)hyperpage}{120}
+\indexentry{groupes d'homotopie supérieurs|(hyperpage}{121}
+\indexentry{groupes d'homotopie!définition|hyperpage}{121}
+\indexentry{groupes d'homotopie!structure de groupe|hyperpage}{121}
+\indexentry{groupes d'homotopie!commutativité|hyperpage}{122}
+\indexentry{argument d'Eckmann--Hilton|hyperpage}{122}
+\indexentry{Eckmann--Hilton, argument|hyperpage}{122}
+\indexentry{groupes d'homotopie!fonctorialité|hyperpage}{122}
+\indexentry{groupes d'homotopie!invariance homotopique|hyperpage}{122}
+\indexentry{suite exacte longue!d'une paire (homotopie)|hyperpage}{123}
+\indexentry{groupes d'homotopie!relatifs|hyperpage}{123}
+\indexentry{suite exacte longue!homotopie|hyperpage}{123}
+\indexentry{suite exacte longue!d'une fibration|hyperpage}{124}
+\indexentry{fibration|(hyperpage}{124}
+\indexentry{fibration!de Serre|hyperpage}{124}
+\indexentry{fibration de Hopf|hyperpage}{124}
+\indexentry{fibration de Hopf!quaternionique|hyperpage}{124}
+\indexentry{fibration|)hyperpage}{124}
+\indexentry{groupes d'homotopie!des sphères|hyperpage}{124}
+\indexentry{approximation cellulaire|hyperpage}{124}
+\indexentry{Hurewicz, théorème de!pour les sphères|hyperpage}{125}
+\indexentry{degré d'une application|hyperpage}{125}
+\indexentry{degré d'une application!et homotopie|hyperpage}{125}
+\indexentry{Hurewicz, théorème de|(hyperpage}{126}
+\indexentry{morphisme de Hurewicz|hyperpage}{126}
+\indexentry{Hurewicz, théorème de!cas général|hyperpage}{126}
+\indexentry{espace $(n-1)$-connexe|hyperpage}{126}
+\indexentry{Hurewicz, théorème de|)hyperpage}{127}
+\indexentry{Whitehead, théorème de|hyperpage}{127}
+\indexentry{peigne de Varsovie|hyperpage}{127}
+\indexentry{espace de lacets|hyperpage}{128}
+\indexentry{espace de lacets|hyperpage}{128}
+\indexentry{suspension de Freudenthal|hyperpage}{128}
+\indexentry{groupes d'homotopie supérieurs|)hyperpage}{129}
+\indexentry{théorie de l'obstruction|(hyperpage}{130}
+\indexentry{problème d'extension|hyperpage}{130}
+\indexentry{classes d'obstruction|hyperpage}{131}
+\indexentry{théorème d'obstruction principal|hyperpage}{131}
+\indexentry{problème d'extension!unicité|hyperpage}{132}
+\indexentry{Borsuk--Ulam, théorème de|hyperpage}{132}
+\indexentry{Lusternik--Schnirelman, théorème de|hyperpage}{133}
+\indexentry{classes caractéristiques|(hyperpage}{133}
+\indexentry{classes de Stiefel--Whitney|hyperpage}{133}
+\indexentry{classes de Chern|hyperpage}{133}
+\indexentry{classes de Pontriaguine|hyperpage}{133}
+\indexentry{classe d'Euler|hyperpage}{133}
+\indexentry{classes de Chern!axiomes|hyperpage}{133}
+\indexentry{formule de Whitney|hyperpage}{133}
+\indexentry{fibré vectoriel!classification|hyperpage}{134}
+\indexentry{espace classifiant|hyperpage}{134}
+\indexentry{classes caractéristiques|)hyperpage}{134}
+\indexentry{Eilenberg--MacLane, espaces d'|(hyperpage}{134}
+\indexentry{Eilenberg--MacLane, espaces d'!existence et unicité|hyperpage}{134}
+\indexentry{$K(\Z,1)$|hyperpage}{134}
+\indexentry{$K(\Z,2)$|hyperpage}{134}
+\indexentry{$K(\Z/2\Z,1)$|hyperpage}{134}
+\indexentry{espace de lentilles|hyperpage}{134}
+\indexentry{espace de lacets!et $K(G,n)$|hyperpage}{135}
+\indexentry{représentabilité de la cohomologie|hyperpage}{135}
+\indexentry{Brown, théorème de représentabilité de|hyperpage}{135}
+\indexentry{classe fondamentale!d'un espace $K(G,n)$|hyperpage}{135}
+\indexentry{Brown, théorème de   représentabilité de|hyperpage}{135}
+\indexentry{opérations cohomologiques|hyperpage}{135}
+\indexentry{carrés de Steenrod|hyperpage}{135}
+\indexentry{homotopie stable|hyperpage}{136}
+\indexentry{spectre (topologie)|hyperpage}{136}
+\indexentry{spectre de sphères|hyperpage}{136}
+\indexentry{spectre d'Eilenberg--MacLane|hyperpage}{136}
+\indexentry{spectre de Thom|hyperpage}{136}
+\indexentry{physique mathématique|hyperpage}{136}
+\indexentry{théorie de jauge|hyperpage}{136}
+\indexentry{instanton|hyperpage}{136}
+\indexentry{anomalie (physique)|hyperpage}{136}
+\indexentry{K-théorie|hyperpage}{136}
+\indexentry{catégorie de Lusternik--Schnirelman|hyperpage}{137}
+\indexentry{tour de Postnikov|hyperpage}{137}
+\indexentry{théorie de l'obstruction|)hyperpage}{137}
+\indexentry{algèbre homologique|(hyperpage}{138}
+\indexentry{complexe de chaînes|hyperpage}{138}
+\indexentry{complexe de cochaînes|hyperpage}{138}
+\indexentry{homologie!d'un complexe|hyperpage}{138}
+\indexentry{cycle|hyperpage}{138}
+\indexentry{bord|hyperpage}{138}
+\indexentry{homotopie de chaînes|hyperpage}{138}
+\indexentry{suite exacte|hyperpage}{139}
+\indexentry{suite exacte!courte|hyperpage}{139}
+\indexentry{suite exacte longue!en homologie|hyperpage}{139}
+\indexentry{morphisme connectant|hyperpage}{139}
+\indexentry{lemme du serpent|hyperpage}{139}
+\indexentry{lemme des cinq|hyperpage}{139}
+\indexentry{formule de Künneth|hyperpage}{139}
+\indexentry{foncteurs dérivés|(hyperpage}{140}
+\indexentry{module projectif|hyperpage}{140}
+\indexentry{module injectif|hyperpage}{140}
+\indexentry{résolution projective|hyperpage}{140}
+\indexentry{Ext|hyperpage}{140}
+\indexentry{Tor|hyperpage}{140}
+\indexentry{théorème des coefficients universels|hyperpage}{140}
+\indexentry{suites spectrales|hyperpage}{140}
+\indexentry{suite spectrale!de Serre|hyperpage}{140}
+\indexentry{suite spectrale!de Mayer--Vietoris|hyperpage}{141}
+\indexentry{foncteurs dérivés|)hyperpage}{141}
+\indexentry{algèbre homologique|)hyperpage}{141}
+\indexentry{Hatcher|hyperpage}{142}
+\indexentry{Spanier|hyperpage}{142}
+\indexentry{Bredon|hyperpage}{142}
+\indexentry{May|hyperpage}{142}
+\indexentry{tom Dieck|hyperpage}{142}
+\indexentry{Eilenberg|hyperpage}{142}
+\indexentry{Steenrod|hyperpage}{142}
+\indexentry{Godement|hyperpage}{142}
+\indexentry{Serre|hyperpage}{142}
+\indexentry{Bott|hyperpage}{142}
+\indexentry{Tu|hyperpage}{142}
+\indexentry{Milnor|hyperpage}{142}
+\indexentry{Stasheff|hyperpage}{142}
+\indexentry{Weibel|hyperpage}{142}
+\indexentry{Cartan|hyperpage}{142}
+\indexentry{Whitehead, G.\,W.|hyperpage}{142}
+\indexentry{Switzer|hyperpage}{142}
+\indexentry{Dold|hyperpage}{142}

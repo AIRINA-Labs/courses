@@ -1,0 +1,23 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{kmapper}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{km}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{make\PYGZus{}swiss\PYGZus{}roll}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.cluster}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DBSCAN}
+
+\PYG{c+c1}{\PYGZsh{} Données: Swiss roll}
+\PYG{n}{X}\PYG{p}{,} \PYG{n}{color} \PYG{o}{=} \PYG{n}{make\PYGZus{}swiss\PYGZus{}roll}\PYG{p}{(}\PYG{n}{n\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{1000}\PYG{p}{,} \PYG{n}{noise}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{)}
+
+\PYG{n}{mapper} \PYG{o}{=} \PYG{n}{km}\PYG{o}{.}\PYG{n}{KeplerMapper}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Filtre 2D: deux premières coordonnées}
+\PYG{n}{lens} \PYG{o}{=} \PYG{n}{mapper}\PYG{o}{.}\PYG{n}{fit\PYGZus{}transform}\PYG{p}{(}\PYG{n}{X}\PYG{p}{,} \PYG{n}{projection}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{])}
+
+\PYG{n}{graph} \PYG{o}{=} \PYG{n}{mapper}\PYG{o}{.}\PYG{n}{map}\PYG{p}{(}
+    \PYG{n}{lens}\PYG{p}{,} \PYG{n}{X}\PYG{p}{,}
+    \PYG{n}{cover}\PYG{o}{=}\PYG{n}{km}\PYG{o}{.}\PYG{n}{Cover}\PYG{p}{(}\PYG{n}{n\PYGZus{}cubes}\PYG{o}{=}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{n}{perc\PYGZus{}overlap}\PYG{o}{=}\PYG{l+m+mf}{0.3}\PYG{p}{),}
+    \PYG{n}{clusterer}\PYG{o}{=}\PYG{n}{DBSCAN}\PYG{p}{(}\PYG{n}{eps}\PYG{o}{=}\PYG{l+m+mf}{2.0}\PYG{p}{,} \PYG{n}{min\PYGZus{}samples}\PYG{o}{=}\PYG{l+m+mi}{5}\PYG{p}{)}
+\PYG{p}{)}
+
+\PYG{n}{mapper}\PYG{o}{.}\PYG{n}{visualize}\PYG{p}{(}\PYG{n}{graph}\PYG{p}{,} \PYG{n}{path\PYGZus{}html}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}mapper\PYGZus{}swiss\PYGZus{}roll.html\PYGZdq{}}\PYG{p}{,}
+                 \PYG{n}{color\PYGZus{}values}\PYG{o}{=}\PYG{n}{color}\PYG{p}{,} \PYG{n}{title}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Swiss Roll Mapper\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

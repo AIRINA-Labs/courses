@@ -1,0 +1,44 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Drift detection using Evidently AI.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pandas}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pd}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{ColumnMapping}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.report}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{Report}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.metric\PYGZus{}preset}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DataDriftPreset}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{evidently.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{p}{(}
+    \PYG{n}{DatasetDriftMetric}\PYG{p}{,}
+    \PYG{n}{DataDriftTable}\PYG{p}{,}
+    \PYG{n}{ColumnDriftMetric}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Load reference (training) and current (production) data}
+\PYG{n}{reference} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}data/train.csv\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{current} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{read\PYGZus{}csv}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}data/production\PYGZus{}batch.csv\PYGZdq{}}\PYG{p}{)}
+
+\PYG{n}{column\PYGZus{}mapping} \PYG{o}{=} \PYG{n}{ColumnMapping}\PYG{p}{(}
+    \PYG{n}{target}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}target\PYGZdq{}}\PYG{p}{,}
+    \PYG{n}{numerical\PYGZus{}features}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}1\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}2\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}3\PYGZdq{}}\PYG{p}{],}
+    \PYG{n}{categorical\PYGZus{}features}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}category\PYGZus{}a\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}category\PYGZus{}b\PYGZdq{}}\PYG{p}{],}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Generate drift report}
+\PYG{n}{report} \PYG{o}{=} \PYG{n}{Report}\PYG{p}{(}\PYG{n}{metrics}\PYG{o}{=}\PYG{p}{[}
+    \PYG{n}{DataDriftPreset}\PYG{p}{(),}
+    \PYG{n}{DatasetDriftMetric}\PYG{p}{(),}
+    \PYG{n}{DataDriftTable}\PYG{p}{(),}
+    \PYG{n}{ColumnDriftMetric}\PYG{p}{(}\PYG{n}{column\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}feature\PYGZus{}1\PYGZdq{}}\PYG{p}{),}
+\PYG{p}{])}
+
+\PYG{n}{report}\PYG{o}{.}\PYG{n}{run}\PYG{p}{(}
+    \PYG{n}{reference\PYGZus{}data}\PYG{o}{=}\PYG{n}{reference}\PYG{p}{,}
+    \PYG{n}{current\PYGZus{}data}\PYG{o}{=}\PYG{n}{current}\PYG{p}{,}
+    \PYG{n}{column\PYGZus{}mapping}\PYG{o}{=}\PYG{n}{column\PYGZus{}mapping}\PYG{p}{,}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Save as HTML dashboard}
+\PYG{n}{report}\PYG{o}{.}\PYG{n}{save\PYGZus{}html}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}drift\PYGZus{}report.html\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Get results programmatically}
+\PYG{n}{result} \PYG{o}{=} \PYG{n}{report}\PYG{o}{.}\PYG{n}{as\PYGZus{}dict}\PYG{p}{()}
+\PYG{n}{dataset\PYGZus{}drift} \PYG{o}{=} \PYG{n}{result}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}metrics\PYGZdq{}}\PYG{p}{][}\PYG{l+m+mi}{1}\PYG{p}{][}\PYG{l+s+s2}{\PYGZdq{}result\PYGZdq{}}\PYG{p}{][}\PYG{l+s+s2}{\PYGZdq{}dataset\PYGZus{}drift\PYGZdq{}}\PYG{p}{]}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Dataset drift detected: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{dataset\PYGZus{}drift}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

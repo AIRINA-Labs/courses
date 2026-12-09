@@ -1,0 +1,12 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} One\PYGZhy{}way frequency table}
+\PYG{n}{freq} \PYG{o}{=} \PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}le\PYGZus{}cat\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{value\PYGZus{}counts}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sort\PYGZus{}index}\PYG{p}{()}
+
+\PYG{c+c1}{\PYGZsh{} Two\PYGZhy{}way cross\PYGZhy{}tabulation (the \PYGZdq{}Table 1\PYGZdq{} of papers)}
+\PYG{n}{ct} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{crosstab}\PYG{p}{(}\PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{],} \PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}le\PYGZus{}cat\PYGZdq{}}\PYG{p}{],}
+                 \PYG{n}{margins}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} With row percentages}
+\PYG{n}{ct\PYGZus{}pct} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{crosstab}\PYG{p}{(}\PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}continent\PYGZdq{}}\PYG{p}{],} \PYG{n}{recent}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}le\PYGZus{}cat\PYGZdq{}}\PYG{p}{],}
+                     \PYG{n}{normalize}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}index\PYGZdq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{)} \PYG{o}{*} \PYG{l+m+mi}{100}
+\end{MintedVerbatim}

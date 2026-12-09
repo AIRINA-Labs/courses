@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{dates} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{([}\PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}15\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}01/15/2023\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}15\PYGZhy{}Jan\PYGZhy{}2023\PYGZdq{}}\PYG{p}{,}
+                   \PYG{l+s+s2}{\PYGZdq{}Jan 15, 2023\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}20230115\PYGZdq{}}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} pd.to\PYGZus{}datetime gere plusieurs formats automatiquement}
+\PYG{n}{parsed} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{to\PYGZus{}datetime}\PYG{p}{(}\PYG{n}{dates}\PYG{p}{,} \PYG{n+nb}{format}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}mixed\PYGZdq{}}\PYG{p}{,} \PYG{n}{dayfirst}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{parsed}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Standardiser au format ISO}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{parsed}\PYG{o}{.}\PYG{n}{dt}\PYG{o}{.}\PYG{n}{strftime}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZpc{}Y\PYGZhy{}\PYGZpc{}m\PYGZhy{}}\PYG{l+s+si}{\PYGZpc{}d}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{))}
+\end{MintedVerbatim}

@@ -1,0 +1,26 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{gensim.models}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{KeyedVectors}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{weat\PYGZus{}score}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{n}{X}\PYG{p}{,} \PYG{n}{Y}\PYG{p}{,} \PYG{n}{A}\PYG{p}{,} \PYG{n}{B}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Compute WEAT effect size.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{s}\PYG{p}{(}\PYG{n}{w}\PYG{p}{,} \PYG{n}{A\PYGZus{}set}\PYG{p}{,} \PYG{n}{B\PYGZus{}set}\PYG{p}{):}
+        \PYG{n}{a\PYGZus{}sims} \PYG{o}{=} \PYG{p}{[}\PYG{n}{model}\PYG{o}{.}\PYG{n}{similarity}\PYG{p}{(}\PYG{n}{w}\PYG{p}{,} \PYG{n}{a}\PYG{p}{)} \PYG{k}{for} \PYG{n}{a} \PYG{o+ow}{in} \PYG{n}{A\PYGZus{}set}
+                  \PYG{k}{if} \PYG{n}{a} \PYG{o+ow}{in} \PYG{n}{model}\PYG{p}{]}
+        \PYG{n}{b\PYGZus{}sims} \PYG{o}{=} \PYG{p}{[}\PYG{n}{model}\PYG{o}{.}\PYG{n}{similarity}\PYG{p}{(}\PYG{n}{w}\PYG{p}{,} \PYG{n}{b}\PYG{p}{)} \PYG{k}{for} \PYG{n}{b} \PYG{o+ow}{in} \PYG{n}{B\PYGZus{}set}
+                  \PYG{k}{if} \PYG{n}{b} \PYG{o+ow}{in} \PYG{n}{model}\PYG{p}{]}
+        \PYG{k}{return} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{a\PYGZus{}sims}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{b\PYGZus{}sims}\PYG{p}{)}
+
+    \PYG{n}{x\PYGZus{}scores} \PYG{o}{=} \PYG{p}{[}\PYG{n}{s}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,} \PYG{n}{A}\PYG{p}{,} \PYG{n}{B}\PYG{p}{)} \PYG{k}{for} \PYG{n}{x} \PYG{o+ow}{in} \PYG{n}{X} \PYG{k}{if} \PYG{n}{x} \PYG{o+ow}{in} \PYG{n}{model}\PYG{p}{]}
+    \PYG{n}{y\PYGZus{}scores} \PYG{o}{=} \PYG{p}{[}\PYG{n}{s}\PYG{p}{(}\PYG{n}{y}\PYG{p}{,} \PYG{n}{A}\PYG{p}{,} \PYG{n}{B}\PYG{p}{)} \PYG{k}{for} \PYG{n}{y} \PYG{o+ow}{in} \PYG{n}{Y} \PYG{k}{if} \PYG{n}{y} \PYG{o+ow}{in} \PYG{n}{model}\PYG{p}{]}
+    \PYG{n}{d} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{x\PYGZus{}scores}\PYG{p}{)} \PYG{o}{\PYGZhy{}} \PYG{n}{np}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{(}\PYG{n}{y\PYGZus{}scores}\PYG{p}{)}
+    \PYG{n}{std} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{std}\PYG{p}{(}\PYG{n}{x\PYGZus{}scores} \PYG{o}{+} \PYG{n}{y\PYGZus{}scores}\PYG{p}{)}
+    \PYG{k}{return} \PYG{n}{d} \PYG{o}{/} \PYG{n}{std} \PYG{k}{if} \PYG{n}{std} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{0} \PYG{k}{else} \PYG{l+m+mf}{0.0}
+
+\PYG{c+c1}{\PYGZsh{} Example: gender bias in professions}
+\PYG{n}{X} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}programmer\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}engineer\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}scientist\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{Y} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}nurse\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}teacher\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}librarian\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{A} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}man\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}male\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}boy\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}he\PYGZdq{}}\PYG{p}{]}
+\PYG{n}{B} \PYG{o}{=} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}woman\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}female\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}girl\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}she\PYGZdq{}}\PYG{p}{]}
+\PYG{c+c1}{\PYGZsh{} score = weat\PYGZus{}score(model, X, Y, A, B)}
+\end{MintedVerbatim}

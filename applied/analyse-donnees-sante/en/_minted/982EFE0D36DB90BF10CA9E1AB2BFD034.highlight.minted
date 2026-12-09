@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Kaplan\PYGZhy{}Meier curves}
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{))}
+
+\PYG{k}{for} \PYG{n}{label}\PYG{p}{,} \PYG{n}{group\PYGZus{}df} \PYG{o+ow}{in} \PYG{n}{surv\PYGZus{}df}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}treatment\PYGZdq{}}\PYG{p}{):}
+    \PYG{n}{kmf} \PYG{o}{=} \PYG{n}{KaplanMeierFitter}\PYG{p}{()}
+    \PYG{n}{kmf}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{group\PYGZus{}df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}time\PYGZdq{}}\PYG{p}{],} \PYG{n}{event\PYGZus{}observed}\PYG{o}{=}\PYG{n}{group\PYGZus{}df}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}event\PYGZdq{}}\PYG{p}{],}
+            \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Treatment\PYGZdq{}} \PYG{k}{if} \PYG{n}{label} \PYG{o}{==} \PYG{l+m+mi}{1} \PYG{k}{else} \PYG{l+s+s2}{\PYGZdq{}Control\PYGZdq{}}\PYG{p}{)}
+    \PYG{n}{kmf}\PYG{o}{.}\PYG{n}{plot\PYGZus{}survival\PYGZus{}function}\PYG{p}{(}\PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{)}
+
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xlabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Time (months)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}ylabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Survival probability\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Kaplan\PYGZhy{}Meier survival curves\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{show}\PYG{p}{()}
+\end{MintedVerbatim}

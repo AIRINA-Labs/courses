@@ -1,0 +1,203 @@
+\documentclass[12pt,a4paper,twoside]{book}
+
+% --- Encoding and language (XeLaTeX) ---
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}
+
+% --- Layout ---
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhead[LE]{\leftmark}
+\fancyhead[RO]{\rightmark}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14.5pt}
+
+% --- Mathematics ---
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+
+% --- Graphics ---
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns,arrows.meta,calc,positioning,shapes,fit,backgrounds,
+  chains,decorations.pathreplacing,matrix,shapes.geometric,cd}
+
+% --- Code ---
+\usepackage{minted}
+\setminted{fontsize=\small,frame=lines,framesep=2mm,breaklines=true}
+\setminted[python]{python3=true}
+
+% --- Tables ---
+\usepackage{booktabs,array,multirow,longtable,tabularx}
+
+% --- Colors and boxes ---
+\usepackage[dvipsnames,svgnames]{xcolor}
+\definecolor{steelblue}{RGB}{70,130,180}
+\definecolor{deepblue}{RGB}{0,51,102}
+\definecolor{deepred}{RGB}{153,0,0}
+\definecolor{deepgreen}{RGB}{0,102,51}
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems,breakable,skins}
+
+% --- Links ---
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=NavyBlue,citecolor=ForestGreen,urlcolor=Maroon}
+
+% --- Bibliography and index ---
+\usepackage[numbers]{natbib}
+\usepackage{makeidx}
+\makeindex
+
+
+% ============================================================
+% Theorem environments
+% ============================================================
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[chapter]
+\newtheorem{example}[definition]{Example}
+\newtheorem{exercise}{Exercise}[chapter]
+\newtheorem{proposition}[definition]{Proposition}
+
+\theoremstyle{plain}
+\newtheorem{theorem}[definition]{Theorem}
+\newtheorem{lemma}[definition]{Lemma}
+\newtheorem{corollary}[definition]{Corollary}
+
+\theoremstyle{remark}
+\newtheorem{remark}[definition]{Remark}
+
+
+% ============================================================
+% Colored boxes
+% ============================================================
+\newtcolorbox{keyformulas}[1][]{colback=blue!5,colframe=NavyBlue,
+  title=\textbf{Key Formulas},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{warning}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Warning},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{bestpractice}[1][]{colback=green!5,colframe=ForestGreen,
+  title=\textbf{Best Practice},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeblock}[1][]{colback=gray!5,colframe=gray!80,
+  title=\textbf{Code},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{codeoutput}[1][]{colback=Apricot!5,colframe=Apricot!80!black,
+  title=\textbf{Output},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{intuition}[1][]{colback=yellow!5,colframe=Goldenrod,
+  title=\textbf{Intuition},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{algorithme}[1][]{colback=Cyan!5,colframe=MidnightBlue,
+  title=\textbf{Algorithm},fonttitle=\bfseries,breakable,#1}
+\newtcolorbox{antipattern}[1][]{colback=red!3,colframe=BrickRed!70,
+  title=\textbf{Anti-pattern},fonttitle=\bfseries,breakable,#1}
+
+
+% ============================================================
+% Math commands
+% ============================================================
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\Var}{\mathrm{Var}}
+\newcommand{\Cov}{\mathrm{Cov}}
+\newcommand{\Bias}{\mathrm{Bias}}
+\newcommand{\sign}{\mathrm{sign}}
+\newcommand{\KL}{\mathrm{KL}}
+\newcommand{\tr}{\mathrm{tr}}
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\ind}{\mathbb{1}}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\langle #1, #2 \rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+\newcommand{\cli}[1]{\texttt{#1}}
+\newcommand{\file}[1]{\texttt{#1}}
+
+
+% ============================================================
+\newtcolorbox{attention}[1][]{colback=red!5,colframe=BrickRed,
+  title=\textbf{Attention},fonttitle=\bfseries,breakable,#1}
+\newcommand{\indep}{\perp\!\!\!\perp}
+\newcommand{\og}{\guillemotleft{}~}
+\newcommand{\fg}{~\guillemotright{}}
+% --- Pas d'indentation, espace inter-paragraphe (sweep global) ---
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.5\baselineskip plus 0.1\baselineskip minus 0.1\baselineskip}
+% --- French guillemets fallback (polyglossia french does not define them) ---
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+\begin{document}
+
+\begin{titlepage}
+\begin{tikzpicture}[remember picture, overlay]
+  \definecolor{optred}{HTML}{8B1A1A}
+  \definecolor{optnavy}{HTML}{1B2A4A}
+  \definecolor{optgold}{HTML}{D4A843}
+  \definecolor{optbg}{HTML}{F5F0E5}
+  \fill[optbg] (current page.south west) rectangle (current page.north east);
+  \begin{scope}[shift={([yshift=1.0cm]current page.center)}, rotate=22]
+    \foreach \k/\a/\b/\op in
+      {6/4.6/3.0/0.08, 5/3.9/2.55/0.12, 4/3.2/2.1/0.18, 3/2.5/1.65/0.26, 2/1.8/1.2/0.38, 1/1.1/0.75/0.55}{
+      \fill[optred, opacity=\op] (0,0) ellipse ({\a} and {\b});
+      \draw[optnavy!50, line width=0.4pt] (0,0) ellipse ({\a} and {\b});
+    }
+    \fill[optgold] (0,0) circle (0.14);
+    \draw[optnavy, line width=0.6pt] (0,0) circle (0.14);
+    \node[text=optnavy, font=\scriptsize\itshape, right=2pt] at (0.15,0) {$x^\star$};
+    \draw[optnavy, line width=1.3pt, -{Latex[length=2mm]}]
+      (-4.0,2.2) -- (-2.7,-1.3) -- (-1.6,1.4) -- (-0.8,-0.75) -- (-0.35,0.55) -- (-0.1,-0.25) -- (0,0);
+    \foreach \p in {(-4.0,2.2), (-2.7,-1.3), (-1.6,1.4), (-0.8,-0.75), (-0.35,0.55), (-0.1,-0.25)}{
+      \fill[optnavy] \p circle (0.08);
+    }
+    \node[text=optnavy, font=\scriptsize\itshape, above left] at (-4.0,2.2) {$x_0$};
+  \end{scope}
+  \fill[optred] ([yshift=4.6cm]current page.south west) rectangle ([yshift=6.6cm]current page.south east);
+  \node[text=white, font=\Huge\bfseries, anchor=south]
+    at ([yshift=5.5cm]current page.south) {Convex Optimization};
+  \node[text=optgold, font=\large\scshape, anchor=south]
+    at ([yshift=4.75cm]current page.south) {Lecture Notes};
+  \node[text=optnavy, font=\Large\itshape, anchor=south]
+    at ([yshift=3.6cm]current page.south) {Yaé Ulrich Gaba};
+  \node[text=optnavy!70, font=\large, anchor=south]
+    at ([yshift=2.9cm]current page.south) {Master M1 --- 2025--2026};
+  \node[text=optred!70, font=\small\itshape, align=center, text width=12cm, anchor=south]
+    at ([yshift=1.9cm]current page.south)
+    {Convex functions, duality, first- and second-order methods};
+  \fill[optgold] ([yshift=1.3cm]current page.south west) rectangle ([yshift=1.35cm]current page.south east);
+  \node[text=gray, font=\small, anchor=south] at ([yshift=0.6cm]current page.south) {\today};
+\end{tikzpicture}
+\end{titlepage}
+
+\frontmatter
+\tableofcontents
+\mainmatter
+
+\input{chapters/preface}
+\input{chapters/ch01_convex_sets}
+\input{chapters/ch02_convex_functions}
+\input{chapters/ch03_subdifferentials}
+\input{chapters/ch04_fenchel}
+\input{chapters/ch05_kkt}
+\input{chapters/ch06_lagrangian}
+\input{chapters/ch07_gradient}
+\input{chapters/ch08_proximal}
+\input{chapters/ch09_interior_point}
+\input{chapters/ch10_applications}
+
+\backmatter
+\begin{thebibliography}{99}
+\bibitem{boyd} Boyd, S. and Vandenberghe, L., \emph{Convex Optimization}, Cambridge, 2004.
+\bibitem{rockafellar} Rockafellar, R.T., \emph{Convex Analysis}, Princeton, 1970.
+\bibitem{bauschke} Bauschke, H.H. and Combettes, P.L., \emph{Convex Analysis and Monotone Operator Theory in Hilbert Spaces}, 2nd ed., Springer, 2017.
+\bibitem{nesterov} Nesterov, Y., \emph{Introductory Lectures on Convex Optimization}, Springer, 2004.
+\bibitem{beck} Beck, A., \emph{First-Order Methods in Optimization}, SIAM, 2017.
+\bibitem{parikh-boyd} Parikh, N. and Boyd, S., \emph{Proximal Algorithms}, Foundations and Trends in Optimization, vol.~1, no.~3, pp.~127--239, 2014.
+\bibitem{bertsekas} Bertsekas, D.P., \emph{Convex Optimization Algorithms}, Athena Scientific, 2015.
+\end{thebibliography}
+\printindex
+\end{document}

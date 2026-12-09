@@ -1,0 +1,6 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{diagnoses} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{([}\PYG{l+s+s2}{\PYGZdq{}HTN\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}T2DM\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}HTN\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}None\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}HTN\PYGZdq{}}\PYG{p}{,}
+                       \PYG{l+s+s2}{\PYGZdq{}T2DM\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}None\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}HTN\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}COPD\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}HTN\PYGZdq{}}\PYG{p}{])}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Most common diagnosis: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{diagnoses}\PYG{o}{.}\PYG{n}{mode}\PYG{p}{()[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Frequency: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{diagnoses}\PYG{o}{.}\PYG{n}{value\PYGZus{}counts}\PYG{p}{()}\PYG{o}{.}\PYG{n}{iloc}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{/}\PYG{l+s+si}{\PYGZob{}}\PYG{n+nb}{len}\PYG{p}{(}\PYG{n}{diagnoses}\PYG{p}{)}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} MAUVAIS STYLE}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{f}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,}\PYG{n}{y}\PYG{p}{,}\PYG{n}{z}\PYG{p}{):}
+    \PYG{n}{A}\PYG{o}{=}\PYG{n}{x}\PYG{o}{*}\PYG{n}{y}\PYG{o}{+}\PYG{n}{z}
+    \PYG{k}{if}\PYG{p}{(}\PYG{n}{A}\PYG{o}{\PYGZgt{}}\PYG{l+m+mi}{10}\PYG{p}{):}
+        \PYG{k}{return} \PYG{n}{A}
+    \PYG{k}{else}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n}{A}\PYG{o}{*}\PYG{l+m+mi}{2}
+
+\PYG{c+c1}{\PYGZsh{} BON STYLE (PEP 8)}
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{calculer\PYGZus{}score}\PYG{p}{(}\PYG{n}{longueur}\PYG{p}{,} \PYG{n}{largeur}\PYG{p}{,} \PYG{n}{bonus}\PYG{p}{):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Calcule le score en fonction des dimensions et du bonus.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{score} \PYG{o}{=} \PYG{n}{longueur} \PYG{o}{*} \PYG{n}{largeur} \PYG{o}{+} \PYG{n}{bonus}
+    \PYG{k}{if} \PYG{n}{score} \PYG{o}{\PYGZgt{}} \PYG{l+m+mi}{10}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n}{score}
+    \PYG{k}{else}\PYG{p}{:}
+        \PYG{k}{return} \PYG{n}{score} \PYG{o}{*} \PYG{l+m+mi}{2}
+\end{MintedVerbatim}

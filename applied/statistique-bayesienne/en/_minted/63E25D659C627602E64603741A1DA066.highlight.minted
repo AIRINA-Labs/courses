@@ -1,0 +1,35 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{pymc}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{pm}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{arviz}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{az}
+
+\PYG{c+c1}{\PYGZsh{} Simulation: J groups, simultaneous estimation}
+\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{seed}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{)}
+\PYG{n}{J} \PYG{o}{=} \PYG{l+m+mi}{8}
+\PYG{n}{true\PYGZus{}mu} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{2}\PYG{p}{,} \PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mf}{0.5}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mf}{1.5}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{l+m+mi}{3}\PYG{p}{])}
+\PYG{n}{sigma} \PYG{o}{=} \PYG{l+m+mf}{1.0}
+\PYG{n}{n\PYGZus{}per\PYGZus{}group} \PYG{o}{=} \PYG{l+m+mi}{5}
+
+\PYG{n}{data} \PYG{o}{=} \PYG{p}{[}\PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{normal}\PYG{p}{(}\PYG{n}{mu}\PYG{p}{,} \PYG{n}{sigma}\PYG{p}{,} \PYG{n}{n\PYGZus{}per\PYGZus{}group}\PYG{p}{)}
+        \PYG{k}{for} \PYG{n}{mu} \PYG{o+ow}{in} \PYG{n}{true\PYGZus{}mu}\PYG{p}{]}
+\PYG{n}{x\PYGZus{}bar} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{array}\PYG{p}{([}\PYG{n}{d}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()} \PYG{k}{for} \PYG{n}{d} \PYG{o+ow}{in} \PYG{n}{data}\PYG{p}{])}
+
+\PYG{c+c1}{\PYGZsh{} MLE vs Bayes estimators (prior N(0, 4))}
+\PYG{n}{tau0} \PYG{o}{=} \PYG{l+m+mf}{2.0}
+\PYG{n}{B} \PYG{o}{=} \PYG{p}{(}\PYG{n}{sigma}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{o}{/} \PYG{n}{n\PYGZus{}per\PYGZus{}group}\PYG{p}{)} \PYG{o}{/} \PYG{p}{(}\PYG{n}{tau0}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{o}{+} \PYG{n}{sigma}\PYG{o}{**}\PYG{l+m+mi}{2} \PYG{o}{/} \PYG{n}{n\PYGZus{}per\PYGZus{}group}\PYG{p}{)}
+\PYG{n}{bayes\PYGZus{}est} \PYG{o}{=} \PYG{p}{(}\PYG{l+m+mi}{1} \PYG{o}{\PYGZhy{}} \PYG{n}{B}\PYG{p}{)} \PYG{o}{*} \PYG{n}{x\PYGZus{}bar} \PYG{o}{+} \PYG{n}{B} \PYG{o}{*} \PYG{l+m+mi}{0}  \PYG{c+c1}{\PYGZsh{} mu\PYGZus{}0 = 0}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{ax} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{8}\PYG{p}{,} \PYG{l+m+mi}{6}\PYG{p}{))}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{J}\PYG{p}{),} \PYG{n}{true\PYGZus{}mu}\PYG{p}{,} \PYG{n}{marker}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}*\PYGZdq{}}\PYG{p}{,} \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{150}\PYG{p}{,}
+           \PYG{n}{label}\PYG{o}{=}\PYG{l+s+sa}{r}\PYG{l+s+s2}{\PYGZdq{}True \PYGZdl{}\PYGZbs{}mu\PYGZus{}j\PYGZdl{}\PYGZdq{}}\PYG{p}{,} \PYG{n}{zorder}\PYG{o}{=}\PYG{l+m+mi}{3}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{J}\PYG{p}{),} \PYG{n}{x\PYGZus{}bar}\PYG{p}{,} \PYG{n}{marker}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}o\PYGZdq{}}\PYG{p}{,}
+           \PYG{n}{label}\PYG{o}{=}\PYG{l+s+sa}{r}\PYG{l+s+s2}{\PYGZdq{}MLE \PYGZdl{}\PYGZbs{}bar}\PYG{l+s+si}{\PYGZob{}x\PYGZcb{}}\PYG{l+s+s2}{\PYGZus{}j\PYGZdl{}\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n+nb}{range}\PYG{p}{(}\PYG{n}{J}\PYG{p}{),} \PYG{n}{bayes\PYGZus{}est}\PYG{p}{,} \PYG{n}{marker}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}s\PYGZdq{}}\PYG{p}{,}
+           \PYG{n}{label}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}Bayes (shrinkage)\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{axhline}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{n}{color}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}gray\PYGZdq{}}\PYG{p}{,} \PYG{n}{linestyle}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}:\PYGZdq{}}\PYG{p}{,} \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}xlabel}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Group \PYGZdl{}j\PYGZdl{}\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}ylabel}\PYG{p}{(}\PYG{l+s+sa}{r}\PYG{l+s+s2}{\PYGZdq{}\PYGZdl{}\PYGZbs{}mu\PYGZus{}j\PYGZdl{}\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{legend}\PYG{p}{()}
+\PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Bayesian shrinkage\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}shrinkage.pdf\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

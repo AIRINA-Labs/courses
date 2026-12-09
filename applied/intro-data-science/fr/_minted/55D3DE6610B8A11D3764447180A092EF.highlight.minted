@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Moyenne par jour}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}\PYGZhy{} Moyenne par jour \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tips}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}day\PYGZsq{}}\PYG{p}{)[[}\PYG{l+s+s1}{\PYGZsq{}total\PYGZus{}bill\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{]]}\PYG{o}{.}\PYG{n}{mean}\PYG{p}{()}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{))}
+
+\PYG{c+c1}{\PYGZsh{} Plusieurs agrégations}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{\PYGZhy{}\PYGZhy{}\PYGZhy{} Agrégations multiples \PYGZhy{}\PYGZhy{}\PYGZhy{}\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{agg} \PYG{o}{=} \PYG{n}{tips}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{([}\PYG{l+s+s1}{\PYGZsq{}day\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}time\PYGZsq{}}\PYG{p}{])}\PYG{o}{.}\PYG{n}{agg}\PYG{p}{(}
+    \PYG{n}{nb\PYGZus{}repas}\PYG{o}{=}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}total\PYGZus{}bill\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}count\PYGZsq{}}\PYG{p}{),}
+    \PYG{n}{addition\PYGZus{}moy}\PYG{o}{=}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}total\PYGZus{}bill\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}mean\PYGZsq{}}\PYG{p}{),}
+    \PYG{n}{pourboire\PYGZus{}moy}\PYG{o}{=}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}mean\PYGZsq{}}\PYG{p}{)}
+\PYG{p}{)}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{agg}\PYG{p}{)}
+\end{MintedVerbatim}

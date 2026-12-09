@@ -1,0 +1,20 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.inspection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{DecisionBoundaryDisplay}
+
+\PYG{n}{fig}\PYG{p}{,} \PYG{n}{axes} \PYG{o}{=} \PYG{n}{plt}\PYG{o}{.}\PYG{n}{subplots}\PYG{p}{(}\PYG{l+m+mi}{1}\PYG{p}{,} \PYG{l+m+mi}{2}\PYG{p}{,} \PYG{n}{figsize}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{12}\PYG{p}{,} \PYG{l+m+mi}{5}\PYG{p}{))}
+\PYG{k}{for} \PYG{n}{ax}\PYG{p}{,} \PYG{n}{model}\PYG{p}{,} \PYG{n}{title} \PYG{o+ow}{in} \PYG{n+nb}{zip}\PYG{p}{(}\PYG{n}{axes}\PYG{p}{,} \PYG{p}{[}\PYG{n}{svm\PYGZus{}lin}\PYG{p}{,} \PYG{n}{svm\PYGZus{}rbf}\PYG{p}{],}
+                              \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}SVM lineaire\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}SVM RBF\PYGZdq{}}\PYG{p}{]):}
+    \PYG{n}{DecisionBoundaryDisplay}\PYG{o}{.}\PYG{n}{from\PYGZus{}estimator}\PYG{p}{(}
+        \PYG{n}{model}\PYG{p}{,} \PYG{n}{X\PYGZus{}train\PYGZus{}sc}\PYG{p}{,} \PYG{n}{ax}\PYG{o}{=}\PYG{n}{ax}\PYG{p}{,} \PYG{n}{response\PYGZus{}method}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}decision\PYGZus{}function\PYGZdq{}}\PYG{p}{,}
+        \PYG{n}{alpha}\PYG{o}{=}\PYG{l+m+mf}{0.3}\PYG{p}{,} \PYG{n}{cmap}\PYG{o}{=}\PYG{n}{plt}\PYG{o}{.}\PYG{n}{cm}\PYG{o}{.}\PYG{n}{RdBu}
+    \PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{X\PYGZus{}train\PYGZus{}sc}\PYG{p}{[:,} \PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{X\PYGZus{}train\PYGZus{}sc}\PYG{p}{[:,} \PYG{l+m+mi}{1}\PYG{p}{],} \PYG{n}{c}\PYG{o}{=}\PYG{n}{y\PYGZus{}train}\PYG{p}{,}
+               \PYG{n}{cmap}\PYG{o}{=}\PYG{n}{plt}\PYG{o}{.}\PYG{n}{cm}\PYG{o}{.}\PYG{n}{RdBu}\PYG{p}{,} \PYG{n}{edgecolors}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}k\PYGZdq{}}\PYG{p}{,} \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{30}\PYG{p}{)}
+    \PYG{c+c1}{\PYGZsh{} Marquer les vecteurs de support}
+    \PYG{n}{sv\PYGZus{}idx} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{support\PYGZus{}}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{scatter}\PYG{p}{(}\PYG{n}{X\PYGZus{}train\PYGZus{}sc}\PYG{p}{[}\PYG{n}{sv\PYGZus{}idx}\PYG{p}{,} \PYG{l+m+mi}{0}\PYG{p}{],} \PYG{n}{X\PYGZus{}train\PYGZus{}sc}\PYG{p}{[}\PYG{n}{sv\PYGZus{}idx}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{],}
+               \PYG{n}{s}\PYG{o}{=}\PYG{l+m+mi}{100}\PYG{p}{,} \PYG{n}{facecolors}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}none\PYGZdq{}}\PYG{p}{,} \PYG{n}{edgecolors}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}k\PYGZdq{}}\PYG{p}{,} \PYG{n}{linewidths}\PYG{o}{=}\PYG{l+m+mf}{1.5}\PYG{p}{)}
+    \PYG{n}{ax}\PYG{o}{.}\PYG{n}{set\PYGZus{}title}\PYG{p}{(}\PYG{n}{title}\PYG{p}{)}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{tight\PYGZus{}layout}\PYG{p}{()}
+\PYG{n}{plt}\PYG{o}{.}\PYG{n}{savefig}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}svm\PYGZus{}decision\PYGZus{}boundaries.pdf\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

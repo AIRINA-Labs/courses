@@ -1,0 +1,9 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+deck           688
+age            177
+embarked         2
+embark\PYGZus{}town      2
+survived         0
+
+Manquants restants : 0
+\end{MintedVerbatim}

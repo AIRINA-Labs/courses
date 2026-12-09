@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Identity card: Carbon}
+\PYG{n}{element} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}Carbon\PYGZdq{}}
+\PYG{n}{symbol} \PYG{o}{=} \PYG{l+s+s2}{\PYGZdq{}C\PYGZdq{}}
+\PYG{n}{atomic\PYGZus{}number} \PYG{o}{=} \PYG{l+m+mi}{6}
+\PYG{n}{atomic\PYGZus{}mass} \PYG{o}{=} \PYG{l+m+mf}{12.011}  \PYG{c+c1}{\PYGZsh{} u}
+\PYG{n}{electronegativity} \PYG{o}{=} \PYG{l+m+mf}{2.55}  \PYG{c+c1}{\PYGZsh{} Pauling}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}=\PYGZdq{}} \PYG{o}{*} \PYG{l+m+mi}{35}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  IDENTITY CARD: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{element}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}=\PYGZdq{}} \PYG{o}{*} \PYG{l+m+mi}{35}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Symbol            : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{symbol}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Atomic number     : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{atomic\PYGZus{}number}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Atomic mass       : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{atomic\PYGZus{}mass}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ u\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Electronegativity : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{electronegativity}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Number of protons : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{atomic\PYGZus{}number}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}  Number of electrons: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{atomic\PYGZus{}number}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}=\PYGZdq{}} \PYG{o}{*} \PYG{l+m+mi}{35}\PYG{p}{)}
+\end{MintedVerbatim}

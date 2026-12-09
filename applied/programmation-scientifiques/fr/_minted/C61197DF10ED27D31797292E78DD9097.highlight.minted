@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Cr\PYGZbs{}\PYGZsq{}eer un environnement virtuel}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} python \PYGZhy{}m venv mon\PYGZus{}env}
+
+\PYG{c+c1}{\PYGZsh{} L\PYGZsq{}activer}
+\PYG{c+c1}{\PYGZsh{} Linux/Mac :   \PYGZdl{} source mon\PYGZus{}env/bin/activate}
+\PYG{c+c1}{\PYGZsh{} Windows :     \PYGZdl{} mon\PYGZus{}env\PYGZbs{}Scripts\PYGZbs{}activate}
+
+\PYG{c+c1}{\PYGZsh{} Installer des paquets}
+\PYG{c+c1}{\PYGZsh{} (mon\PYGZus{}env) \PYGZdl{} pip install numpy scipy matplotlib}
+
+\PYG{c+c1}{\PYGZsh{} Sauvegarder les d\PYGZbs{}\PYGZsq{}ependances}
+\PYG{c+c1}{\PYGZsh{} (mon\PYGZus{}env) \PYGZdl{} pip freeze \PYGZgt{} requirements.txt}
+
+\PYG{c+c1}{\PYGZsh{} Reproduire l\PYGZsq{}environnement ailleurs}
+\PYG{c+c1}{\PYGZsh{} \PYGZdl{} pip install \PYGZhy{}r requirements.txt}
+\end{MintedVerbatim}

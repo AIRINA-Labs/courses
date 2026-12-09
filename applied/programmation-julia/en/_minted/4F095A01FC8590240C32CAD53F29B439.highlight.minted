@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{AlgebraOfGraphics}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{CairoMakie}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{RDatasets}
+\PYG{n}{iris}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{dataset}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}datasets\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}iris\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Scatter with color mapping + linear fit per group}
+\PYG{n}{plt}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{data}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{*}
+\PYG{+w}{    }\PYG{n}{mapping}\PYG{p}{(}\PYG{l+s+ss}{:SepalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:PetalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{color}\PYG{o}{=}\PYG{l+s+ss}{:Species}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{*}
+\PYG{+w}{    }\PYG{p}{(}\PYG{n}{visual}\PYG{p}{(}\PYG{n}{Scatter}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{n}{linear}\PYG{p}{())}
+\PYG{n}{draw}\PYG{p}{(}\PYG{n}{plt}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{axis}\PYG{o}{=}\PYG{p}{(;}\PYG{+w}{ }\PYG{n}{title}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}Iris dataset\PYGZdq{}}\PYG{p}{))}
+
+\PYG{c}{\PYGZsh{} Faceted plot}
+\PYG{n}{plt}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{data}\PYG{p}{(}\PYG{n}{iris}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{*}
+\PYG{+w}{    }\PYG{n}{mapping}\PYG{p}{(}\PYG{l+s+ss}{:SepalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:PetalLength}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{layout}\PYG{o}{=}\PYG{l+s+ss}{:Species}\PYG{p}{)}\PYG{+w}{ }\PYG{o}{*}
+\PYG{+w}{    }\PYG{n}{visual}\PYG{p}{(}\PYG{n}{Scatter}\PYG{p}{)}
+\PYG{n}{draw}\PYG{p}{(}\PYG{n}{plt}\PYG{p}{)}
+\end{MintedVerbatim}

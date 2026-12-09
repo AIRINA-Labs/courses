@@ -1,0 +1,16 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Installer uv}
+curl\PYG{+w}{ }\PYGZhy{}LsSf\PYG{+w}{ }https://astral.sh/uv/install.sh\PYG{+w}{ }\PYG{p}{|}\PYG{+w}{ }sh
+
+\PYG{c+c1}{\PYGZsh{} Creer un environnement et installer}
+uv\PYG{+w}{ }venv
+\PYG{n+nb}{source}\PYG{+w}{ }.venv/bin/activate
+uv\PYG{+w}{ }pip\PYG{+w}{ }install\PYG{+w}{ }numpy\PYG{+w}{ }pandas\PYG{+w}{ }scikit\PYGZhy{}learn
+
+\PYG{c+c1}{\PYGZsh{} Ou tout en un}
+uv\PYG{+w}{ }pip\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}r\PYG{+w}{ }requirements.txt
+
+\PYG{c+c1}{\PYGZsh{} Verrouillage}
+uv\PYG{+w}{ }pip\PYG{+w}{ }compile\PYG{+w}{ }requirements.in\PYG{+w}{ }\PYGZhy{}o\PYG{+w}{ }requirements.txt
+uv\PYG{+w}{ }pip\PYG{+w}{ }sync\PYG{+w}{ }requirements.txt
+\end{MintedVerbatim}

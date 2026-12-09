@@ -1,0 +1,7 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Cox proportional hazards}
+\PYG{n}{cph} \PYG{o}{=} \PYG{n}{CoxPHFitter}\PYG{p}{()}
+\PYG{n}{cph}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{surv\PYGZus{}df}\PYG{p}{,} \PYG{n}{duration\PYGZus{}col}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}time\PYGZdq{}}\PYG{p}{,} \PYG{n}{event\PYGZus{}col}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}event\PYGZdq{}}\PYG{p}{,}
+        \PYG{n}{formula}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}treatment\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{cph}\PYG{o}{.}\PYG{n}{print\PYGZus{}summary}\PYG{p}{()}
+\end{MintedVerbatim}

@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Select a column}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}bill\PYGZdq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{))}
+
+\PYG{c+c1}{\PYGZsh{} Select by position (row 0, column 1)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tips}\PYG{o}{.}\PYG{n}{iloc}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+m+mi}{1}\PYG{p}{])}      \PYG{c+c1}{\PYGZsh{} 1.01}
+
+\PYG{c+c1}{\PYGZsh{} Select by label}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tips}\PYG{o}{.}\PYG{n}{loc}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}tip\PYGZdq{}}\PYG{p}{])}    \PYG{c+c1}{\PYGZsh{} 1.01}
+
+\PYG{c+c1}{\PYGZsh{} Multiple columns}
+\PYG{n}{subset} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[[}\PYG{l+s+s2}{\PYGZdq{}total\PYGZus{}bill\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}tip\PYGZdq{}}\PYG{p}{]]}\PYG{o}{.}\PYG{n}{head}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{subset}\PYG{p}{)}
+\end{MintedVerbatim}

@@ -1,0 +1,128 @@
+\xpg@aux {}{french}
+\contentsline {chapter}{Pr\'eface}{1}{chapter*.2}%
+\contentsline {paragraph}{Notations principales.}{2}{section*.7}%
+\contentsline {chapter}{\numberline {1}Espaces Probabilis\'es}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Exp\'erience al\'eatoire et univers}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Tribus et \'ev\'enements}{6}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Axiomes de Kolmogorov}{7}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Propri\'et\'es de la mesure de probabilit\'e}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Continuit\'e de la mesure de probabilit\'e}{8}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Construction de probabilit\'es}{9}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Probabilit\'e uniforme sur un ensemble fini}{9}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Probabilit\'e d\'efinie par une densit\'e discr\`ete}{9}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}Construction sur $\mathbb {R}$~: densit\'e continue}{9}{subsection.1.6.3}%
+\contentsline {section}{\numberline {1.7}Lemme de Borel--Cantelli (premi\`ere partie)}{10}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exercices}{10}{section.1.8}%
+\contentsline {chapter}{\numberline {2}Probabilit\'e Conditionnelle et Ind\'ependance}{13}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Probabilit\'e conditionnelle}{13}{section.2.1}%
+\contentsline {section}{\numberline {2.2}R\`egle de la cha\^ine et formule de Bayes}{14}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Ind\'ependance d'\'ev\'enements}{15}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Second lemme de Borel--Cantelli}{16}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Ind\'ependance de tribus et de variables al\'eatoires}{16}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Applications classiques}{17}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Exercices}{17}{section.2.7}%
+\contentsline {chapter}{\numberline {3}Variables Al\'eatoires Discr\`etes}{19}{chapter.3}%
+\contentsline {section}{\numberline {3.1}D\'efinition et loi d'une variable al\'eatoire}{19}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Lois discr\`etes classiques}{20}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Loi de Bernoulli}{20}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Loi binomiale}{20}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Loi g\'eom\'etrique}{20}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Loi de Poisson}{21}{subsection.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.5}Loi hyperg\'eom\'etrique}{21}{subsection.3.2.5}%
+\contentsline {section}{\numberline {3.3}Tableau r\'ecapitulatif}{21}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Fonction g\'en\'eratrice}{22}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Exercices}{22}{section.3.5}%
+\contentsline {chapter}{\numberline {4}Variables Al\'eatoires Continues}{25}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Densit\'e de probabilit\'e}{25}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Fonction de r\'epartition}{26}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Lois continues classiques}{26}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Loi uniforme continue}{26}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Loi exponentielle}{26}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Loi normale (gaussienne)}{27}{subsection.4.3.3}%
+\contentsline {subsection}{\numberline {4.3.4}Loi gamma}{28}{subsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.3.5}Loi b\^eta}{28}{subsection.4.3.5}%
+\contentsline {section}{\numberline {4.4}Quantiles et m\'ediane}{28}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Simulation par inversion}{28}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Exercices}{29}{section.4.6}%
+\contentsline {chapter}{\numberline {5}Esp\'erance, Variance, Moments}{31}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Esp\'erance}{31}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Variance}{32}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Moments d'ordre sup\'erieur}{33}{section.5.3}%
+\contentsline {section}{\numberline {5.4}In\'egalit\'es fondamentales}{33}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Esp\'erance conditionnelle (introduction)}{34}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Exercices}{34}{section.5.6}%
+\contentsline {chapter}{\numberline {6}Lois Usuelles et leurs Propri\'et\'es}{35}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Panorama des lois discr\`etes}{35}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Loi binomiale n\'egative}{35}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Loi uniforme discr\`ete}{35}{subsection.6.1.2}%
+\contentsline {subsection}{\numberline {6.1.3}Loi de Poisson --- compl\'ements}{36}{subsection.6.1.3}%
+\contentsline {section}{\numberline {6.2}Panorama des lois continues}{36}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Loi log-normale}{36}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Loi de Cauchy}{36}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Loi de Weibull}{36}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}Loi chi-deux}{37}{subsection.6.2.4}%
+\contentsline {subsection}{\numberline {6.2.5}Loi de Student}{37}{subsection.6.2.5}%
+\contentsline {subsection}{\numberline {6.2.6}Loi de Fisher}{37}{subsection.6.2.6}%
+\contentsline {section}{\numberline {6.3}Relations entre les lois}{37}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Tableau r\'ecapitulatif g\'en\'eral}{37}{section.6.4}%
+\contentsline {section}{\numberline {6.5}M\'ethodes de reconnaissance}{38}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Exercices}{38}{section.6.6}%
+\contentsline {chapter}{\numberline {7}Fonctions de Variables Al\'eatoires}{39}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Cas discret}{39}{section.7.1}%
+\contentsline {section}{\numberline {7.2}M\'ethode de la fonction de r\'epartition}{39}{section.7.2}%
+\contentsline {section}{\numberline {7.3}M\'ethode du changement de variable}{40}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Cas non monotone}{41}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Fonction g\'en\'eratrice de moments}{41}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Transformation de probabilit\'e int\'egrale}{41}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Exercices}{42}{section.7.7}%
+\contentsline {chapter}{\numberline {8}Couples de Variables Al\'eatoires}{43}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Loi conjointe}{43}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Cas discret}{43}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Cas continu}{43}{subsection.8.1.2}%
+\contentsline {section}{\numberline {8.2}Lois marginales}{44}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Loi conditionnelle}{44}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Ind\'ependance}{44}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Covariance et corr\'elation}{45}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Loi normale bivari\'ee}{46}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Somme de variables al\'eatoires}{46}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercices}{46}{section.8.8}%
+\contentsline {chapter}{\numberline {9}Lois des Grands Nombres}{49}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Modes de convergence}{49}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Loi faible des grands nombres}{50}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Loi forte des grands nombres}{50}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Applications}{51}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Interpr\'etation fr\'equentiste}{51}{subsection.9.4.1}%
+\contentsline {subsection}{\numberline {9.4.2}M\'ethode de Monte Carlo}{51}{subsection.9.4.2}%
+\contentsline {subsection}{\numberline {9.4.3}Th\'eor\`eme de Glivenko--Cantelli}{51}{subsection.9.4.3}%
+\contentsline {section}{\numberline {9.5}Convergence en loi (introduction)}{51}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Exercices}{52}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Th\'eor\`eme Central Limite}{53}{chapter.10}%
+\contentsline {section}{\numberline {10.1}\'Enonc\'e du th\'eor\`eme}{53}{section.10.1}%
+\contentsline {section}{\numberline {10.2}D\'emonstration par les fonctions caract\'eristiques}{54}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Applications pratiques}{54}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Approximation de la loi binomiale}{54}{subsection.10.3.1}%
+\contentsline {subsection}{\numberline {10.3.2}Intervalles de confiance}{55}{subsection.10.3.2}%
+\contentsline {subsection}{\numberline {10.3.3}Approximation de la loi de Poisson}{55}{subsection.10.3.3}%
+\contentsline {section}{\numberline {10.4}TCL multidimensionnel}{55}{section.10.4}%
+\contentsline {section}{\numberline {10.5}M\'ethode delta}{56}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Vitesse de convergence : th\'eor\`eme de Berry--Esseen}{56}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercices}{56}{section.10.7}%
+\contentsline {chapter}{\numberline {11}Fonctions Caract\'eristiques}{57}{chapter.11}%
+\contentsline {section}{\numberline {11.1}D\'efinition et premi\`eres propri\'et\'es}{57}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Calcul des moments}{58}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Fonctions caract\'eristiques des lois classiques}{58}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Th\'eor\`emes d'unicit\'e et d'inversion}{58}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Th\'eor\`eme de continuit\'e de L\'evy}{59}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Application : preuve de stabilit\'e de la loi normale}{59}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Application : stabilit\'e de la loi de Poisson}{59}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Fonction caract\'eristique et convergence en loi}{60}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Exercices}{60}{section.11.9}%
+\contentsline {chapter}{\numberline {12}Introduction aux Cha\^ines de Markov}{61}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Introduction}{61}{section.12.1}%
+\contentsline {section}{\numberline {12.2}D\'efinitions}{62}{section.12.2}%
+\contentsline {section}{\numberline {12.3}Probabilit\'es de transition en $n$ pas}{62}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Classification des \'etats}{63}{section.12.4}%
+\contentsline {section}{\numberline {12.5}Distributions stationnaires}{63}{section.12.5}%
+\contentsline {section}{\numberline {12.6}Th\'eor\`eme ergodique}{64}{section.12.6}%
+\contentsline {section}{\numberline {12.7}R\'eversibilit\'e et \'equations de bilan d\'etaill\'e}{64}{section.12.7}%
+\contentsline {section}{\numberline {12.8}Exercices}{65}{section.12.8}%

@@ -1,0 +1,210 @@
+% ============================================================================
+% courses/_preamble.tex — Shared LaTeX preamble for the full course catalogue
+% ============================================================================
+%
+% Drop-in replacement for the per-course preambles in points-fixes/{en,fr}/,
+% topologie-ponctuelle-avancee/{en,fr}/, tda/{en,fr}/, etc.
+%
+% REQUIRES:
+%   - XeLaTeX or LuaLaTeX (for fontspec / polyglossia / unicode-math)
+%   - TeX Live 2020+ or MiKTeX current (for Libertinus + unicode-math)
+%   - biber (not bibtex) for bibliography — use `-pdf -xelatex -bibtex=biber`
+%     or latexmk's default biber backend
+%
+% USAGE (per-course notes.tex or cours.tex):
+%
+% EN side:
+%     \documentclass[12pt,a4paper,twoside]{book}
+%     \input{../../_preamble}            % language-neutral infra (fonts, layout, bib, math, boxes)
+%     \input{../../_preamble_en}         % EN theorem + box labels
+%     \addbibresource{../../_refs.bib}
+%     ... document body ...
+%
+% FR side:
+%     \documentclass[12pt,a4paper,twoside]{book}
+%     \input{../../_preamble}
+%     \input{../../_preamble_fr}         % FR theorem + box labels
+%     \setmainlanguage{french}
+%     \addbibresource{../../_refs.bib}
+%     ... document body ...
+%
+% Two-volume courses (e.g. analyse-reelle/I/en/) use `../../../_preamble`.
+%
+% MIGRATION NOTES:
+%   - Theorem numbering switches from a shared counter (Theorem 2.5 and
+%     Definition 2.5 collided in the old setup) to per-type per-chapter
+%     counters (Theorem 2.5 and Definition 2.5 are now independent). This
+%     changes visible numbers on the first recompile. Internal \label/\ref
+%     still works; any cross-publication number references need re-checking.
+%   - The 9 tcolorbox environments from the old preamble are all preserved
+%     by name for backward compatibility, but visually consolidated into 5
+%     weight categories (see Section 8 below).
+%   - Fonts switch from Latin Modern default → Libertinus Serif/Math.
+%     Install: `tlmgr install libertinus-fonts` (TeX Live) or MiKTeX package manager.
+%
+% ============================================================================
+
+
+% ─── 1. Encoding, language, micro-typography ────────────────────────────────
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setmainlanguage{english}        % FR courses override with \setmainlanguage{french}
+\setotherlanguage{french}
+\setotherlanguage{english}
+
+\usepackage{microtype}           % protrusion + font expansion; one-line visual win
+
+
+% ─── 2. Page layout (asymmetric margins, ~15 cm text block) ──────────────────
+\usepackage[
+  inner=2.2cm,                   % narrow inner (bound) margin
+  outer=3.2cm,                   % wider outer margin, acts as a marginal-notes zone
+  top=2.5cm,
+  bottom=3cm,
+  headheight=15pt,
+  marginparwidth=2cm,
+  marginparsep=4mm
+]{geometry}
+
+
+% ─── 3. Running headers ─────────────────────────────────────────────────────
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE]{\small\scshape\leftmark}
+\fancyhead[RO]{\small\scshape\rightmark}
+\fancyfoot[LE,RO]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\chaptermark}[1]{\markboth{\chaptername\ \thechapter.\ #1}{}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\ #1}}
+
+
+% ─── 4. Fonts (Libertinus text + math; JetBrains Mono for code) ──────────────
+\usepackage[
+  mathrm=sym, mathit=sym, mathsf=sym, mathtt=sym,
+  warnings-off={mathtools-colon,mathtools-overbracket}
+]{unicode-math}
+\setmainfont{Libertinus Serif}[Ligatures=TeX, Numbers=OldStyle]
+\setsansfont{Libertinus Sans}[Ligatures=TeX, Scale=MatchLowercase]
+\setmonofont{JetBrainsMono Nerd Font Mono}[Scale=MatchLowercase]  % fallback: FiraCode / inconsolata
+\setmathfont{Libertinus Math}
+
+
+% ─── 5. Mathematics ─────────────────────────────────────────────────────────
+% unicode-math already pulls in amsmath; keep mathtools for extensions
+\usepackage{mathtools}
+\usepackage{amsthm}
+
+
+% ─── 6. Graphics & diagrams ─────────────────────────────────────────────────
+\usepackage{tikz, pgfplots}
+\pgfplotsset{compat=1.18}
+\usepgfplotslibrary{fillbetween}
+\usetikzlibrary{patterns, arrows.meta, calc, positioning, shapes, fit,
+  backgrounds, chains, decorations.pathreplacing, matrix,
+  shapes.geometric, cd}
+
+
+% ─── 7. Code listings (minted) ──────────────────────────────────────────────
+\usepackage{minted}
+\setminted{
+  fontsize=\small,
+  frame=leftline,                % thin left rule, no top/bottom bar
+  framesep=2mm,
+  breaklines=true,
+  breakanywhere=true,
+  linenos=false,
+  bgcolor=gray!4
+}
+\setminted[python]{python3=true}
+
+
+% ─── 8. Tables ──────────────────────────────────────────────────────────────
+\usepackage{booktabs, array, multirow, longtable, tabularx}
+
+
+% ─── 9. Colors ──────────────────────────────────────────────────────────────
+\usepackage[dvipsnames, svgnames]{xcolor}
+\definecolor{PFsteelblue}{RGB}{70,110,165}     % keyformulas (deep calm blue)
+\definecolor{PFdeepblue}{RGB}{0,51,102}
+\definecolor{PFmaroon}{RGB}{150,45,55}         % warning family (restrained red)
+\definecolor{PFgoldenrod}{RGB}{185,145,55}     % intuition family (warm gold)
+\definecolor{PFteal}{RGB}{35,110,110}          % algorithm (cool teal)
+\definecolor{PFgray}{RGB}{95,100,110}          % code frames (neutral slate)
+
+
+% ─── 10. tcolorbox infrastructure (envs defined in _preamble_en.tex / _preamble_fr.tex) ─
+\usepackage{tcolorbox}
+\tcbuselibrary{theorems, breakable, skins}
+
+
+% ─── 11. Theorem environments: defined per-language in _preamble_en.tex / _preamble_fr.tex
+
+
+% ─── 12. Hyperref + cleveref ────────────────────────────────────────────────
+\usepackage[hidelinks, breaklinks=true]{hyperref}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=PFdeepblue,
+  citecolor=PFteal,
+  urlcolor=PFmaroon,
+  pdfauthor={Yaé Ulrich Gaba},
+  pdfkeywords={mathematics, lecture notes}
+}
+\usepackage[capitalize, noabbrev]{cleveref}
+
+
+% ─── 13. Bibliography (biblatex + biber) ────────────────────────────────────
+\usepackage[
+  style=alphabetic,
+  backend=biber,
+  sorting=nyt,
+  maxbibnames=10,
+  maxcitenames=2,
+  doi=true, isbn=false, url=false
+]{biblatex}
+% \addbibresource{...} is called in the per-course notes.tex
+
+
+% ─── 14. Index ──────────────────────────────────────────────────────────────
+\usepackage{imakeidx}
+\makeindex[intoc]
+
+
+% ─── 15. Math shorthands ────────────────────────────────────────────────────
+% Kept from the existing catalogue preamble, trimmed of probability macros
+% that go unused in pure-math courses. Re-add on a per-course basis if needed.
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+
+\DeclareMathOperator*{\argmin}{arg\,min}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\norm}[1]{\left\| #1 \right\|}
+\newcommand{\abs}[1]{\left| #1 \right|}
+\newcommand{\inner}[2]{\left\langle #1,\, #2 \right\rangle}
+\newcommand{\pkg}[1]{\texttt{#1}}
+
+
+% ─── 16. Paragraph style ────────────────────────────────────────────────────
+% Book convention: indent first line, no inter-paragraph skip.
+% (Override in per-course file if you prefer the "handout" look with blank lines.)
+\setlength{\parindent}{1em}
+\setlength{\parskip}{0pt}
+
+
+% ─── 17. French guillemets fallback ─────────────────────────────────────────
+% polyglossia's french mode defines these in recent versions; this is a safety net.
+\providecommand{\og}{\guillemotleft\,}
+\providecommand{\fg}{\,\guillemotright}
+
+
+% ─── 18. Author / institution macros (used by the title page) ───────────────
+\providecommand{\courselevel}{}
+\providecommand{\courseyear}{}
+\providecommand{\courseinstitution}{AIMS \textbullet\ IMSP \textbullet\ ACAS}
+
+
+% End of _preamble.tex ───────────────────────────────────────────────────────

@@ -1,0 +1,105 @@
+\indexentry{apprentissage automatique|hyperpage}{3}
+\indexentry{apprentissage!types|hyperpage}{4}
+\indexentry{apprentissage!supervis\'e|hyperpage}{4}
+\indexentry{apprentissage!non supervis\'e|hyperpage}{4}
+\indexentry{apprentissage!par renforcement|hyperpage}{4}
+\indexentry{espace des hypoth\`eses|hyperpage}{4}
+\indexentry{fonction de perte|hyperpage}{4}
+\indexentry{risque|hyperpage}{5}
+\indexentry{risque!empirique|hyperpage}{5}
+\indexentry{biais-variance|hyperpage}{5}
+\indexentry{\'evaluation|hyperpage}{6}
+\indexentry{validation crois\'ee|hyperpage}{6}
+\indexentry{SVM|hyperpage}{37}
+\indexentry{marge g\'eom\'etrique|hyperpage}{37}
+\indexentry{SVM!marge dure|hyperpage}{38}
+\indexentry{KKT|hyperpage}{39}
+\indexentry{vecteurs de support|hyperpage}{39}
+\indexentry{SVM!marge souple|hyperpage}{39}
+\indexentry{SVM!param\`etre $C$|hyperpage}{39}
+\indexentry{perte hinge|hyperpage}{40}
+\indexentry{noyau!astuce|hyperpage}{40}
+\indexentry{noyau!fonction|hyperpage}{40}
+\indexentry{Mercer|hyperpage}{41}
+\indexentry{arbre de d\'ecision|hyperpage}{47}
+\indexentry{arbre de d\'ecision|hyperpage}{47}
+\indexentry{crit\`ere de s\'eparation|hyperpage}{48}
+\indexentry{entropie|hyperpage}{48}
+\indexentry{gain d'information|hyperpage}{48}
+\indexentry{Gini|hyperpage}{49}
+\indexentry{CART|hyperpage}{49}
+\indexentry{arbre de d\'ecision!r\'egression|hyperpage}{50}
+\indexentry{\'elagage|hyperpage}{50}
+\indexentry{\'elagage!pr\'e-\'elagage|hyperpage}{50}
+\indexentry{\'elagage!co\^ut-complexit\'e|hyperpage}{50}
+\indexentry{importance des variables|hyperpage}{51}
+\indexentry{m\'ethodes d'ensemble|hyperpage}{57}
+\indexentry{bagging|hyperpage}{58}
+\indexentry{bootstrap|hyperpage}{58}
+\indexentry{for\^ets al\'eatoires|hyperpage}{59}
+\indexentry{erreur OOB|hyperpage}{59}
+\indexentry{boosting|hyperpage}{60}
+\indexentry{AdaBoost|hyperpage}{60}
+\indexentry{AdaBoost!d\'erivation|hyperpage}{61}
+\indexentry{gradient boosting|hyperpage}{61}
+\indexentry{XGBoost|hyperpage}{62}
+\indexentry{LightGBM|hyperpage}{62}
+\indexentry{apprentissage!non supervis\'e|hyperpage}{67}
+\indexentry{clustering|hyperpage}{67}
+\indexentry{k-Means|hyperpage}{68}
+\indexentry{k-Means++|hyperpage}{69}
+\indexentry{GMM|hyperpage}{70}
+\indexentry{m\'elange gaussien|hyperpage}{70}
+\indexentry{algorithme EM|hyperpage}{70}
+\indexentry{DBSCAN|hyperpage}{71}
+\indexentry{clustering!hi\'erarchique|hyperpage}{72}
+\indexentry{dendrogramme|hyperpage}{72}
+\indexentry{silhouette|hyperpage}{73}
+\indexentry{Calinski-Harabasz|hyperpage}{73}
+\indexentry{r\'eduction de dimensionnalit\'e|hyperpage}{77}
+\indexentry{fl\'eau de la dimension|hyperpage}{77}
+\indexentry{PCA|hyperpage}{78}
+\indexentry{analyse en composantes principales|hyperpage}{78}
+\indexentry{SVD|hyperpage}{78}
+\indexentry{Kernel PCA|hyperpage}{80}
+\indexentry{t-SNE|hyperpage}{80}
+\indexentry{UMAP|hyperpage}{81}
+\indexentry{apprentissage bay\'esien|hyperpage}{87}
+\indexentry{inf\'erence bay\'esienne|hyperpage}{87}
+\indexentry{MAP|hyperpage}{88}
+\indexentry{MLE|hyperpage}{88}
+\indexentry{prior conjugu\'e|hyperpage}{89}
+\indexentry{r\'egression lin\'eaire bay\'esienne|hyperpage}{89}
+\indexentry{processus gaussien|hyperpage}{91}
+\indexentry{noyau!fonction|hyperpage}{91}
+\indexentry{r\'egression!processus gaussien|hyperpage}{92}
+\indexentry{s\'election de mod\`eles|hyperpage}{97}
+\indexentry{crit\`eres d'information|hyperpage}{97}
+\indexentry{AIC|hyperpage}{97}
+\indexentry{BIC|hyperpage}{97}
+\indexentry{validation crois\'ee!s\'election de mod\`eles|hyperpage}{98}
+\indexentry{hyperparam\`etres|hyperpage}{98}
+\indexentry{grid search|hyperpage}{98}
+\indexentry{random search|hyperpage}{99}
+\indexentry{optimisation bay\'esienne|hyperpage}{99}
+\indexentry{PAC learning|hyperpage}{100}
+\indexentry{dimension VC|hyperpage}{100}
+\indexentry{pulv\'erisation|hyperpage}{100}
+\indexentry{dimension VC|hyperpage}{100}
+\indexentry{bornes de g\'en\'eralisation|hyperpage}{101}
+\indexentry{no free lunch|hyperpage}{102}
+\indexentry{courbes d'apprentissage|hyperpage}{102}
+\indexentry{m\'ethodes \`a noyaux|hyperpage}{107}
+\indexentry{kernel trick|hyperpage}{107}
+\indexentry{astuce du noyau|hyperpage}{107}
+\indexentry{application de features|hyperpage}{107}
+\indexentry{noyau|hyperpage}{107}
+\indexentry{th\'eor\`eme de Mercer|hyperpage}{108}
+\indexentry{r\'egression Ridge!noyau|hyperpage}{109}
+\indexentry{ACP!noyau|hyperpage}{110}
+\indexentry{kernel PCA|hyperpage}{110}
+\indexentry{k-means!noyau|hyperpage}{110}
+\indexentry{RKHS|hyperpage}{111}
+\indexentry{espace de Hilbert \`a noyau reproduisant|hyperpage}{111}
+\indexentry{th\'eor\`eme du repr\'esentant|hyperpage}{112}
+\indexentry{processus gaussiens|hyperpage}{112}

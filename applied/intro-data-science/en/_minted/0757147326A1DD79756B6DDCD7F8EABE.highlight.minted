@@ -1,0 +1,11 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYGZhy{}\PYGZhy{}\PYGZhy{} Binomial distribution B(20, 0.5) \PYGZhy{}\PYGZhy{}\PYGZhy{}
+P(X = 10) = 0.1762
+P(X \PYGZlt{}= 10) = 0.5881
+Expected value = 10.0
+Variance = 5.0
+
+\PYGZhy{}\PYGZhy{}\PYGZhy{} Poisson distribution P(5) \PYGZhy{}\PYGZhy{}\PYGZhy{}
+P(X = 3) = 0.1404
+P(X \PYGZlt{}= 3) = 0.2650
+\end{MintedVerbatim}

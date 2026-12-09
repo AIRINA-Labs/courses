@@ -1,0 +1,17 @@
+\frametitle{Importing libraries}
+\begin{minted}{python}
+import pandas as pd          # data tables
+import numpy as np           # numbers
+import matplotlib.pyplot as plt  # plots
+import seaborn as sns        # statistical plots
+from scipy import stats      # tests
+\end{minted}
+
+\vspace{6pt}
+These five lines start \textbf{every} health data analysis notebook.
+
+\vspace{6pt}
+\begin{exampleblock}{Install if missing}
+\texttt{pip install pandas matplotlib seaborn scipy}\\
+In Colab: \texttt{!pip install lifelines}
+\end{exampleblock}

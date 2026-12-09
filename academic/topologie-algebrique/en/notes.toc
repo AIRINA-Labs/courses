@@ -1,0 +1,147 @@
+\contentsline {chapter}{Notation}{7}{chapter*.2}%
+\contentsline {chapter}{Preface}{9}{chapter*.3}%
+\contentsline {chapter}{\numberline {1}Topology Review and Motivations}{10}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Topological Spaces and Continuous Maps}{10}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Connectedness and Path-Connectedness}{11}{section.1.2}%
+\contentsline {section}{\numberline {1.3}Compactness and the Hausdorff Property}{12}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Homotopy and Homotopy Equivalence}{13}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Retracts and Deformation Retracts}{14}{section.1.5}%
+\contentsline {section}{\numberline {1.6}CW Complexes}{15}{section.1.6}%
+\contentsline {section}{\numberline {1.7}The Homotopy Category}{16}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Motivations for Algebraic Topology}{17}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercises}{18}{section.1.9}%
+\contentsline {chapter}{\numberline {2}The Fundamental Group --- Definition and First Properties}{20}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Paths and Loops}{20}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Path Homotopy}{21}{section.2.2}%
+\contentsline {section}{\numberline {2.3}The Fundamental Group}{22}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Functoriality of $\pi _1$}{23}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Change of Basepoint}{24}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Homotopy Invariance}{25}{section.2.6}%
+\contentsline {section}{\numberline {2.7}The Fundamental Group of the Circle}{26}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Applications: Brouwer Fixed-Point Theorem in Dimension 2}{28}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Further First Computations}{30}{section.2.9}%
+\contentsline {section}{\numberline {2.10}Topological Consequences of Functoriality}{30}{section.2.10}%
+\contentsline {section}{\numberline {2.11}Summary and Outlook}{33}{section.2.11}%
+\contentsline {section}{\numberline {2.12}Exercises}{33}{section.2.12}%
+\contentsline {chapter}{\numberline {3}The Seifert--Van Kampen Theorem}{35}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Free groups and free products}{35}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Amalgamated free products}{36}{section.3.2}%
+\contentsline {section}{\numberline {3.3}Statement and proof of the Seifert--Van Kampen theorem}{37}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Applications}{39}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Fundamental group of the wedge sum}{39}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}The real projective plane}{40}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}The Klein bottle}{40}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}Orientable surfaces}{41}{subsection.3.4.4}%
+\contentsline {subsection}{\numberline {3.4.5}Cell attachments}{42}{subsection.3.4.5}%
+\contentsline {section}{\numberline {3.5}Exercises}{43}{section.3.5}%
+\contentsline {chapter}{\numberline {4}Covering Spaces and the Fundamental Group}{45}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Definitions and first examples}{45}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Lifting properties}{47}{section.4.2}%
+\contentsline {section}{\numberline {4.3}The monodromy action}{49}{section.4.3}%
+\contentsline {section}{\numberline {4.4}The induced homomorphism and the lifting criterion}{49}{section.4.4}%
+\contentsline {section}{\numberline {4.5}The universal covering space}{50}{section.4.5}%
+\contentsline {section}{\numberline {4.6}The Galois correspondence}{51}{section.4.6}%
+\contentsline {section}{\numberline {4.7}Deck transformations}{53}{section.4.7}%
+\contentsline {section}{\numberline {4.8}Normal (regular) coverings}{54}{section.4.8}%
+\contentsline {section}{\numberline {4.9}Applications and constructions}{55}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Summary: the covering space dictionary}{56}{section.4.10}%
+\contentsline {section}{\numberline {4.11}Exercises}{57}{section.4.11}%
+\contentsline {chapter}{\numberline {5}Singular Homology --- Definition and Properties}{60}{chapter.5}%
+\contentsline {section}{\numberline {5.1}The standard simplex and singular simplices}{60}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Chain groups and the boundary operator}{61}{section.5.2}%
+\contentsline {section}{\numberline {5.3}The chain complex and homology groups}{62}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Functoriality}{63}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Homotopy invariance}{63}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Reduced homology}{65}{section.5.6}%
+\contentsline {section}{\numberline {5.7}First computations}{65}{section.5.7}%
+\contentsline {section}{\numberline {5.8}Relative homology}{67}{section.5.8}%
+\contentsline {section}{\numberline {5.9}Exercises}{68}{section.5.9}%
+\contentsline {chapter}{\numberline {6}Long Exact Sequences and Excision}{69}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Short exact sequences of chain complexes}{69}{section.6.1}%
+\contentsline {section}{\numberline {6.2}The connecting homomorphism}{69}{section.6.2}%
+\contentsline {section}{\numberline {6.3}The Snake Lemma}{70}{section.6.3}%
+\contentsline {section}{\numberline {6.4}The long exact sequence in homology}{71}{section.6.4}%
+\contentsline {section}{\numberline {6.5}The long exact sequence of a pair}{72}{section.6.5}%
+\contentsline {section}{\numberline {6.6}The excision theorem}{73}{section.6.6}%
+\contentsline {section}{\numberline {6.7}Relative homology and quotient spaces}{74}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Applications}{75}{section.6.8}%
+\contentsline {subsection}{\numberline {6.8.1}Degree of maps between spheres}{75}{subsection.6.8.1}%
+\contentsline {subsection}{\numberline {6.8.2}Brouwer fixed point theorem}{76}{subsection.6.8.2}%
+\contentsline {subsection}{\numberline {6.8.3}Invariance of domain}{76}{subsection.6.8.3}%
+\contentsline {section}{\numberline {6.9}The Mayer--Vietoris sequence}{77}{section.6.9}%
+\contentsline {section}{\numberline {6.10}Exercises}{79}{section.6.10}%
+\contentsline {chapter}{\numberline {7}The Mayer--Vietoris Theorem}{81}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Statement of the Mayer--Vietoris sequence}{81}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Proof from excision}{82}{section.7.2}%
+\contentsline {section}{\numberline {7.3}The reduced Mayer--Vietoris sequence}{83}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Homology of spheres by induction}{83}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Homology of surfaces}{84}{section.7.5}%
+\contentsline {subsection}{\numberline {7.5.1}The torus}{84}{subsection.7.5.1}%
+\contentsline {subsection}{\numberline {7.5.2}Orientable surfaces of genus $g$}{85}{subsection.7.5.2}%
+\contentsline {subsection}{\numberline {7.5.3}The real projective plane}{85}{subsection.7.5.3}%
+\contentsline {subsection}{\numberline {7.5.4}The Klein bottle}{86}{subsection.7.5.4}%
+\contentsline {section}{\numberline {7.6}Homology of wedge sums}{86}{section.7.6}%
+\contentsline {section}{\numberline {7.7}The K\"unneth formula (simplified)}{87}{section.7.7}%
+\contentsline {section}{\numberline {7.8}The Euler characteristic}{89}{section.7.8}%
+\contentsline {section}{\numberline {7.9}Summary of homology computations}{89}{section.7.9}%
+\contentsline {section}{\numberline {7.10}Exercises}{90}{section.7.10}%
+\contentsline {chapter}{\numberline {8}Singular Cohomology and the Cup Product}{91}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Cochains and the coboundary operator}{91}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Singular cohomology groups}{92}{section.8.2}%
+\contentsline {section}{\numberline {8.3}The Universal Coefficient Theorem}{92}{section.8.3}%
+\contentsline {section}{\numberline {8.4}The cup product}{94}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Properties of the cup product}{95}{section.8.5}%
+\contentsline {section}{\numberline {8.6}The cohomology ring}{95}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Computations of cohomology rings}{96}{section.8.7}%
+\contentsline {subsection}{\numberline {8.7.1}Cohomology ring of $S^n$}{96}{subsection.8.7.1}%
+\contentsline {subsection}{\numberline {8.7.2}Cohomology ring of the torus $T^2$}{96}{subsection.8.7.2}%
+\contentsline {subsection}{\numberline {8.7.3}Cohomology ring of $\mathbb {R}\mathrm {P}^n$}{97}{subsection.8.7.3}%
+\contentsline {subsection}{\numberline {8.7.4}Cohomology ring of $\mathbb {C}\mathrm {P}^n$}{97}{subsection.8.7.4}%
+\contentsline {section}{\numberline {8.8}The K\"unneth formula in cohomology}{98}{section.8.8}%
+\contentsline {section}{\numberline {8.9}Applications of the cohomology ring}{99}{section.8.9}%
+\contentsline {subsection}{\numberline {8.9.1}Distinguishing spaces with the same cohomology groups}{99}{subsection.8.9.1}%
+\contentsline {subsection}{\numberline {8.9.2}The Hopf invariant}{99}{subsection.8.9.2}%
+\contentsline {section}{\numberline {8.10}Connection to de Rham cohomology}{99}{section.8.10}%
+\contentsline {section}{\numberline {8.11}Relative cohomology and the long exact sequence}{101}{section.8.11}%
+\contentsline {section}{\numberline {8.12}The Mayer--Vietoris sequence in cohomology}{101}{section.8.12}%
+\contentsline {section}{\numberline {8.13}Exercises}{101}{section.8.13}%
+\contentsline {chapter}{\numberline {9}Poincar\'e Duality}{103}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Orientability and the fundamental class}{103}{section.9.1}%
+\contentsline {section}{\numberline {9.2}The cap product}{104}{section.9.2}%
+\contentsline {section}{\numberline {9.3}The Poincar\'e Duality Theorem}{106}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Applications of Poincar\'e duality}{106}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Betti numbers and symmetry}{106}{subsection.9.4.1}%
+\contentsline {subsection}{\numberline {9.4.2}Cohomology of spheres and tori}{107}{subsection.9.4.2}%
+\contentsline {subsection}{\numberline {9.4.3}Projective spaces}{107}{subsection.9.4.3}%
+\contentsline {subsection}{\numberline {9.4.4}The intersection form}{108}{subsection.9.4.4}%
+\contentsline {subsection}{\numberline {9.4.5}Poincar\'e--Lefschetz duality}{108}{subsection.9.4.5}%
+\contentsline {section}{\numberline {9.5}Exercises}{109}{section.9.5}%
+\contentsline {chapter}{\numberline {10}Higher Homotopy Groups --- Introduction}{110}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Definition and group structure}{111}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Functoriality}{112}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Long exact sequence of a pair}{112}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Fibrations and the homotopy exact sequence}{113}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Computations of homotopy groups}{113}{section.10.5}%
+\contentsline {subsection}{\numberline {10.5.1}Cellular approximation and vanishing results}{113}{subsection.10.5.1}%
+\contentsline {subsection}{\numberline {10.5.2}The Hurewicz theorem}{113}{subsection.10.5.2}%
+\contentsline {subsection}{\numberline {10.5.3}The Hopf fibration}{114}{subsection.10.5.3}%
+\contentsline {section}{\numberline {10.6}The Whitehead theorem}{115}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercises}{116}{section.10.7}%
+\contentsline {chapter}{\numberline {11}Obstruction Theory and Applications}{117}{chapter.11}%
+\contentsline {section}{\numberline {11.1}The extension problem}{117}{section.11.1}%
+\contentsline {section}{\numberline {11.2}The obstruction cocycle}{118}{section.11.2}%
+\contentsline {section}{\numberline {11.3}The main obstruction theorem}{119}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Applications}{120}{section.11.4}%
+\contentsline {subsection}{\numberline {11.4.1}The Borsuk--Ulam theorem revisited}{120}{subsection.11.4.1}%
+\contentsline {subsection}{\numberline {11.4.2}The Lusternik--Schnirelmann theorem}{120}{subsection.11.4.2}%
+\contentsline {subsection}{\numberline {11.4.3}Vector bundle classification}{121}{subsection.11.4.3}%
+\contentsline {section}{\numberline {11.5}Eilenberg--MacLane spaces}{121}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Representability of cohomology}{121}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Stable homotopy --- a preview}{123}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Connections to mathematical physics}{123}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Exercises}{124}{section.11.9}%
+\contentsline {chapter}{\numberline {A}Homological Algebra Review}{125}{appendix.A}%
+\contentsline {section}{\numberline {A.1}Chain complexes}{125}{section.A.1}%
+\contentsline {section}{\numberline {A.2}Exact sequences}{126}{section.A.2}%
+\contentsline {section}{\numberline {A.3}Universal coefficient theorems}{127}{section.A.3}%
+\contentsline {section}{\numberline {A.4}Derived functors}{128}{section.A.4}%

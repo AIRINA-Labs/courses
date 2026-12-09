@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Drop rows with missing values for simplicity}
+\PYG{n}{fram\PYGZus{}clean} \PYG{o}{=} \PYG{n}{fram}\PYG{o}{.}\PYG{n}{dropna}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Clean dataset: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{fram\PYGZus{}clean}\PYG{o}{.}\PYG{n}{shape}\PYG{p}{[}\PYG{l+m+mi}{0}\PYG{p}{]}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ patients\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

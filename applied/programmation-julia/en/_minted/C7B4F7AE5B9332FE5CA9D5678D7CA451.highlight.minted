@@ -1,0 +1,18 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{n}{x}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{range}\PYG{p}{(}\PYG{l+m+mi}{0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{4}\PYG{n+nb}{π}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{length}\PYG{o}{=}\PYG{l+m+mi}{200}\PYG{p}{)}
+\PYG{n}{plot}\PYG{p}{(}\PYG{n}{x}\PYG{p}{,}\PYG{+w}{ }\PYG{p}{[}\PYG{n}{sin}\PYG{o}{.}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{+w}{ }\PYG{n}{sin}\PYG{o}{.}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}\PYG{o}{.*}\PYG{n}{exp}\PYG{o}{.}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{n}{x}\PYG{o}{/}\PYG{l+m+mi}{8}\PYG{p}{)],}
+\PYG{+w}{    }\PYG{n}{label}\PYG{o}{=}\PYG{p}{[}\PYG{l+s}{\PYGZdq{}sin(x)\PYGZdq{}}\PYG{+w}{ }\PYG{l+s}{\PYGZdq{}damped\PYGZdq{}}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{linewidth}\PYG{o}{=}\PYG{p}{[}\PYG{l+m+mi}{1}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{linestyle}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+ss}{:dash}\PYG{+w}{ }\PYG{l+s+ss}{:solid}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{color}\PYG{o}{=}\PYG{p}{[}\PYG{l+s+ss}{:blue}\PYG{+w}{ }\PYG{l+s+ss}{:red}\PYG{p}{],}
+\PYG{+w}{    }\PYG{n}{title}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}Damped oscillation\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{xlabel}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}Time (s)\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{ylabel}\PYG{o}{=}\PYG{l+s}{\PYGZdq{}Amplitude\PYGZdq{}}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{legend}\PYG{o}{=}\PYG{l+s+ss}{:topright}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{size}\PYG{o}{=}\PYG{p}{(}\PYG{l+m+mi}{800}\PYG{p}{,}\PYG{l+m+mi}{400}\PYG{p}{),}\PYG{+w}{ }\PYG{n}{dpi}\PYG{o}{=}\PYG{l+m+mi}{300}\PYG{p}{)}
+
+\PYG{c}{\PYGZsh{} Themes change the overall look}
+\PYG{n}{theme}\PYG{p}{(}\PYG{l+s+ss}{:ggplot2}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} ggplot2 style (gray background, white grid)}
+\PYG{n}{theme}\PYG{p}{(}\PYG{l+s+ss}{:dark}\PYG{p}{)}\PYG{+w}{       }\PYG{c}{\PYGZsh{} dark background}
+\PYG{n}{theme}\PYG{p}{(}\PYG{l+s+ss}{:default}\PYG{p}{)}\PYG{+w}{    }\PYG{c}{\PYGZsh{} reset to default}
+
+\PYG{c}{\PYGZsh{} Annotations and reference lines}
+\PYG{n}{annotate!}\PYG{p}{(}\PYG{l+m+mf}{5.0}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mf}{0.6}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{text}\PYG{p}{(}\PYG{l+s}{\PYGZdq{}Peak\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{10}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+ss}{:red}\PYG{p}{))}
+\PYG{n}{vline!}\PYG{p}{([}\PYG{n+nb}{π}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{2}\PYG{n+nb}{π}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{linestyle}\PYG{o}{=}\PYG{l+s+ss}{:dot}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{color}\PYG{o}{=}\PYG{l+s+ss}{:gray}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{label}\PYG{o}{=}\PYG{n+nb}{false}\PYG{p}{)}
+\PYG{n}{hline!}\PYG{p}{([}\PYG{l+m+mi}{0}\PYG{p}{],}\PYG{+w}{ }\PYG{n}{color}\PYG{o}{=}\PYG{l+s+ss}{:black}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{linewidth}\PYG{o}{=}\PYG{l+m+mf}{0.5}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{label}\PYG{o}{=}\PYG{n+nb}{false}\PYG{p}{)}
+\end{MintedVerbatim}

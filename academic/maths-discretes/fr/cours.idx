@@ -1,0 +1,403 @@
+\indexentry{mathematiques discretes@math\'ematiques discr\`etes|hyperpage}{2}
+\indexentry{logique propositionnelle|hyperpage}{11}
+\indexentry{logique des predicats@logique des pr\'edicats|hyperpage}{11}
+\indexentry{logique mathematique@logique math\'ematique|hyperpage}{11}
+\indexentry{logique propositionnelle|hyperpage}{11}
+\indexentry{logique des predicats@logique des pr\'edicats|hyperpage}{11}
+\indexentry{proposition|hyperpage}{11}
+\indexentry{proposition|hyperpage}{11}
+\indexentry{valeur de verite@valeur de v\'erit\'e|hyperpage}{11}
+\indexentry{variable propositionnelle|hyperpage}{11}
+\indexentry{connecteur logique|hyperpage}{12}
+\indexentry{connecteur logique|hyperpage}{12}
+\indexentry{negation@n\'egation|hyperpage}{12}
+\indexentry{$\neg$|hyperpage}{12}
+\indexentry{conjonction|hyperpage}{12}
+\indexentry{$\land$|hyperpage}{12}
+\indexentry{disjonction|hyperpage}{12}
+\indexentry{$\lor$|hyperpage}{12}
+\indexentry{implication|hyperpage}{12}
+\indexentry{$\to$|hyperpage}{12}
+\indexentry{hypothese@hypoth\`ese|hyperpage}{13}
+\indexentry{conclusion|hyperpage}{13}
+\indexentry{implication materielle@implication mat\'erielle|hyperpage}{13}
+\indexentry{equivalence logique@\'equivalence logique|hyperpage}{13}
+\indexentry{biconditionnelle|hyperpage}{13}
+\indexentry{$\leftrightarrow$|hyperpage}{13}
+\indexentry{$\equiv$|hyperpage}{13}
+\indexentry{table de verite@table de v\'erit\'e|hyperpage}{13}
+\indexentry{table de verite@table de v\'erit\'e|hyperpage}{13}
+\indexentry{contraposee@contrapos\'ee|hyperpage}{13}
+\indexentry{tautologie|hyperpage}{14}
+\indexentry{contradiction|hyperpage}{14}
+\indexentry{contingence|hyperpage}{14}
+\indexentry{tiers exclu|hyperpage}{14}
+\indexentry{equivalence logique@\'equivalence logique|hyperpage}{14}
+\indexentry{double negation@double n\'egation|hyperpage}{14}
+\indexentry{commutativite@commutativit\'e|hyperpage}{14}
+\indexentry{associativite@associativit\'e|hyperpage}{14}
+\indexentry{distributivite@distributivit\'e|hyperpage}{14}
+\indexentry{idempotence|hyperpage}{14}
+\indexentry{absorption|hyperpage}{14}
+\indexentry{implication|hyperpage}{14}
+\indexentry{lois de De Morgan|hyperpage}{15}
+\indexentry{De Morgan|hyperpage}{15}
+\indexentry{porte logique|hyperpage}{15}
+\indexentry{porte logique|hyperpage}{15}
+\indexentry{NAND|hyperpage}{16}
+\indexentry{porte universelle|hyperpage}{16}
+\indexentry{NOR|hyperpage}{16}
+\indexentry{predicat@pr\'edicat|hyperpage}{16}
+\indexentry{predicat@pr\'edicat|hyperpage}{16}
+\indexentry{domaine de discours|hyperpage}{16}
+\indexentry{quantificateur|hyperpage}{16}
+\indexentry{quantificateur d'unicite@quantificateur d'unicit\'e|hyperpage}{17}
+\indexentry{negation des quantificateurs@n\'egation des quantificateurs|hyperpage}{17}
+\indexentry{quantificateurs emboites@quantificateurs embo\^it\'es|hyperpage}{17}
+\indexentry{demonstration@d\'emonstration|hyperpage}{20}
+\indexentry{preuve@preuve|hyperxindexformat{\see{d\'emonstration}}}{20}
+\indexentry{demonstration directe@d\'emonstration directe|hyperpage}{20}
+\indexentry{demonstration directe@d\'emonstration directe|hyperpage}{20}
+\indexentry{nombre pair|hyperpage}{20}
+\indexentry{nombre impair|hyperpage}{21}
+\indexentry{divisibilite@divisibilit\'e|hyperpage}{21}
+\indexentry{demonstration par l'absurde@d\'emonstration par l'absurde|hyperpage}{21}
+\indexentry{reductio ad absurdum@\textit{reductio ad absurdum}|hyperxindexformat{\see{d\'emonstration par l'absurde}}}{21}
+\indexentry{demonstration par l'absurde@d\'emonstration par l'absurde|hyperpage}{21}
+\indexentry{$\sqrt{2}$, irrationalite@$\sqrt{2}$, irrationalit\'e|hyperpage}{21}
+\indexentry{nombre premier|hyperpage}{22}
+\indexentry{nombres premiers, infinitude|hyperpage}{22}
+\indexentry{demonstration par contraposee@d\'emonstration par contrapos\'ee|hyperpage}{22}
+\indexentry{contraposee@contrapos\'ee|hyperpage}{22}
+\indexentry{contraposee@contrapos\'ee|hyperpage}{22}
+\indexentry{lemme d'Euclide|hyperpage}{23}
+\indexentry{recurrence@r\'ecurrence|hyperpage}{23}
+\indexentry{induction|hyperxindexformat{\see{r\'ecurrence}}}{23}
+\indexentry{recurrence simple@r\'ecurrence simple|hyperpage}{23}
+\indexentry{base de recurrence@base de r\'ecurrence|hyperpage}{23}
+\indexentry{heredite@h\'er\'edit\'e|hyperpage}{23}
+\indexentry{hypothese de recurrence@hypoth\`ese de r\'ecurrence|hyperpage}{24}
+\indexentry{recurrence forte@r\'ecurrence forte|hyperpage}{25}
+\indexentry{decomposition en facteurs premiers@d\'ecomposition en facteurs premiers|hyperpage}{25}
+\indexentry{Fibonacci, suite de|hyperpage}{26}
+\indexentry{recurrence structurelle@r\'ecurrence structurelle|hyperpage}{26}
+\indexentry{recurrence structurelle@r\'ecurrence structurelle|hyperpage}{26}
+\indexentry{principe des tiroirs|hyperpage}{26}
+\indexentry{pigeonhole principle|hyperxindexformat{\see{principe des tiroirs}}}{26}
+\indexentry{Dirichlet, principe de|hyperpage}{26}
+\indexentry{sommes partielles|hyperpage}{27}
+\indexentry{principe du bon ordre|hyperpage}{28}
+\indexentry{bon ordre|hyperpage}{28}
+\indexentry{principe du bon ordre|hyperpage}{28}
+\indexentry{inegalite arithmetico-geometrique@in\'egalit\'e arithm\'etico-g\'eom\'etrique|hyperpage}{29}
+\indexentry{ensemble|hyperpage}{31}
+\indexentry{relation|hyperpage}{31}
+\indexentry{fonction|hyperpage}{31}
+\indexentry{ensemble!définition|hyperpage}{31}
+\indexentry{inclusion|hyperpage}{31}
+\indexentry{sous-ensemble|hyperpage}{31}
+\indexentry{ensemble des parties|hyperpage}{32}
+\indexentry{powerset@$\powerset$|hyperpage}{32}
+\indexentry{produit cartésien|hyperpage}{32}
+\indexentry{union|hyperpage}{32}
+\indexentry{intersection|hyperpage}{32}
+\indexentry{complément|hyperpage}{32}
+\indexentry{différence!ensembliste|hyperpage}{32}
+\indexentry{différence symétrique|hyperpage}{32}
+\indexentry{De Morgan!lois (ensembles)|hyperpage}{32}
+\indexentry{Russell!paradoxe de|hyperpage}{33}
+\indexentry{relation!binaire|hyperpage}{33}
+\indexentry{relation!réflexive|hyperpage}{33}
+\indexentry{relation!symétrique|hyperpage}{33}
+\indexentry{relation!antisymétrique|hyperpage}{33}
+\indexentry{relation!transitive|hyperpage}{33}
+\indexentry{relation!d'équivalence|hyperpage}{33}
+\indexentry{équivalence|hyperpage}{33}
+\indexentry{classe d'équivalence|hyperpage}{33}
+\indexentry{ensemble quotient|hyperpage}{33}
+\indexentry{partition|hyperpage}{34}
+\indexentry{partition!et équivalence|hyperpage}{34}
+\indexentry{ordre partiel|hyperpage}{34}
+\indexentry{chaîne|hyperpage}{34}
+\indexentry{antichaîne|hyperpage}{34}
+\indexentry{minimum|hyperpage}{35}
+\indexentry{maximum|hyperpage}{35}
+\indexentry{borne supérieure|hyperpage}{35}
+\indexentry{borne inférieure|hyperpage}{35}
+\indexentry{Dilworth!théorème de|hyperpage}{35}
+\indexentry{fonction!définition|hyperpage}{36}
+\indexentry{injection|hyperpage}{36}
+\indexentry{surjection|hyperpage}{36}
+\indexentry{bijection|hyperpage}{36}
+\indexentry{composition de fonctions|hyperpage}{36}
+\indexentry{composition!et injectivité|hyperpage}{36}
+\indexentry{fonction!inverse|hyperpage}{36}
+\indexentry{cardinalité|hyperpage}{37}
+\indexentry{équipotence|hyperpage}{37}
+\indexentry{ensemble!dénombrable|hyperpage}{37}
+\indexentry{dénombrable|hyperpage}{37}
+\indexentry{indénombrable|hyperpage}{37}
+\indexentry{Cantor!argument diagonal|hyperpage}{37}
+\indexentry{argument diagonal|hyperpage}{37}
+\indexentry{Cantor!théorème général|hyperpage}{37}
+\indexentry{cardinalité!propriétés|hyperpage}{38}
+\indexentry{nombre algébrique|hyperpage}{38}
+\indexentry{nombre transcendant|hyperpage}{38}
+\indexentry{Schröder--Bernstein|hyperpage}{38}
+\indexentry{combinatoire|hyperpage}{40}
+\indexentry{dénombrement|hyperpage}{40}
+\indexentry{principe d'addition|hyperpage}{40}
+\indexentry{principe de multiplication|hyperpage}{40}
+\indexentry{factorielle|hyperpage}{41}
+\indexentry{permutation|hyperpage}{41}
+\indexentry{arrangement|hyperpage}{41}
+\indexentry{combinaison|hyperpage}{41}
+\indexentry{coefficient binomial|hyperpage}{41}
+\indexentry{binomial!coefficient|hyperpage}{41}
+\indexentry{Pascal!formule de|hyperpage}{42}
+\indexentry{binôme de Newton|hyperpage}{42}
+\indexentry{théorème binomial|hyperpage}{42}
+\indexentry{Vandermonde!identité de|hyperpage}{43}
+\indexentry{combinaison!avec répétition|hyperpage}{44}
+\indexentry{multiensemble|hyperpage}{44}
+\indexentry{coefficient multiensemble|hyperpage}{44}
+\indexentry{permutation!avec répétition|hyperpage}{44}
+\indexentry{coefficient multinomial|hyperpage}{44}
+\indexentry{inclusion-exclusion!principe|hyperpage}{44}
+\indexentry{boules et barres|hyperpage}{45}
+\indexentry{stars and bars|hyperpage}{45}
+\indexentry{dérangement|hyperpage}{46}
+\indexentry{sous-factorielle|hyperpage}{46}
+\indexentry{dérangement!formule|hyperpage}{46}
+\indexentry{inclusion-exclusion|hyperpage}{46}
+\indexentry{dérangement!récurrence|hyperpage}{46}
+\indexentry{diagonales d'un polygone|hyperpage}{47}
+\indexentry{chemins sur une grille|hyperpage}{47}
+\indexentry{problème des lettres et enveloppes|hyperpage}{48}
+\indexentry{surjection!dénombrement|hyperpage}{48}
+\indexentry{chemins!avec obstacles|hyperpage}{49}
+\indexentry{Vandermonde!identité généralisée|hyperpage}{49}
+\indexentry{problème des ménages|hyperpage}{49}
+\indexentry{problème du chapelier|hyperpage}{49}
+\indexentry{inclusion-exclusion|hyperpage}{51}
+\indexentry{inclusion-exclusion!principe|hyperpage}{51}
+\indexentry{inclusion-exclusion!formule générale|hyperpage}{53}
+\indexentry{surjection!dénombrement|hyperpage}{53}
+\indexentry{Euler!indicatrice|hyperpage}{54}
+\indexentry{fonction d'Euler|hyperxindexformat{\see{Euler, indicatrice}}}{54}
+\indexentry{indicatrice d'Euler|hyperpage}{54}
+\indexentry{dérangement|hyperpage}{55}
+\indexentry{$D_n$|hyperpage}{55}
+\indexentry{dérangement!formule|hyperpage}{55}
+\indexentry{problème des ménages|hyperpage}{56}
+\indexentry{Touchard, formule de|hyperpage}{56}
+\indexentry{Stirling!nombres de seconde espèce|hyperpage}{56}
+\indexentry{$S(n,k)$|hyperxindexformat{\see{Stirling}}}{56}
+\indexentry{Stirling!récurrence|hyperpage}{56}
+\indexentry{Bell, nombre de|hyperpage}{57}
+\indexentry{$B_n$|hyperpage}{57}
+\indexentry{Dobinski, formule de|hyperpage}{58}
+\indexentry{partition!d'un entier|hyperpage}{58}
+\indexentry{$p(n)$|hyperpage}{58}
+\indexentry{Euler!théorème sur les partitions|hyperpage}{59}
+\indexentry{crible d'Ératosthène|hyperpage}{59}
+\indexentry{Bell!triangle de|hyperpage}{59}
+\indexentry{série génératrice|hyperpage}{61}
+\indexentry{série génératrice!ordinaire|hyperpage}{61}
+\indexentry{convolution!produit de Cauchy|hyperpage}{62}
+\indexentry{série génératrice!décalage|hyperpage}{62}
+\indexentry{série génératrice!dérivation|hyperpage}{62}
+\indexentry{Fibonacci!série génératrice|hyperpage}{63}
+\indexentry{Binet, formule de|hyperpage}{63}
+\indexentry{Catalan, nombre de|hyperpage}{63}
+\indexentry{$C_n$|hyperpage}{63}
+\indexentry{Catalan!série génératrice|hyperpage}{63}
+\indexentry{binôme généralisé|hyperpage}{64}
+\indexentry{Catalan!interprétations|hyperpage}{64}
+\indexentry{chemin de Dyck|hyperpage}{64}
+\indexentry{série génératrice!exponentielle|hyperpage}{64}
+\indexentry{série génératrice!exponentielle!produit|hyperpage}{65}
+\indexentry{convolution!binomiale|hyperpage}{65}
+\indexentry{permutation!série génératrice|hyperpage}{66}
+\indexentry{involution|hyperpage}{66}
+\indexentry{dérangement!série génératrice|hyperpage}{66}
+\indexentry{Bell, nombre de!série génératrice|hyperpage}{67}
+\indexentry{Dobinski, formule de|hyperpage}{67}
+\indexentry{série formelle!anneau|hyperpage}{67}
+\indexentry{$\R[[x]]$|hyperpage}{67}
+\indexentry{série formelle!inverse|hyperpage}{68}
+\indexentry{série formelle!composition|hyperpage}{68}
+\indexentry{série de Laurent|hyperpage}{68}
+\indexentry{Fibonacci!résolution complète par SGO|hyperpage}{68}
+\indexentry{nombre d'or|hyperpage}{68}
+\indexentry{dérangement!extraction de coefficients|hyperpage}{69}
+\indexentry{Catalan!récurrence|hyperpage}{69}
+\indexentry{chemin de réseau|hyperpage}{69}
+\indexentry{binôme généralisé|hyperpage}{70}
+\indexentry{méthode du serpent|hyperpage}{70}
+\indexentry{Vandermonde, identité de|hyperpage}{70}
+\indexentry{tribonacci|hyperpage}{70}
+\indexentry{problème de la monnaie|hyperpage}{70}
+\indexentry{Bell, nombre de!congruence|hyperpage}{70}
+\indexentry{arbre binaire|hyperpage}{71}
+\indexentry{partition!en parts distinctes|hyperpage}{71}
+\indexentry{equation de recurrence@équation de récurrence|hyperpage}{72}
+\indexentry{forme close|hyperpage}{72}
+\indexentry{recurrence lineaire@récurrence linéaire|hyperpage}{73}
+\indexentry{recurrence homogene@récurrence homogène|hyperpage}{73}
+\indexentry{equation caracteristique@équation caractéristique|hyperpage}{73}
+\indexentry{racines distinctes (récurrence)|hyperpage}{73}
+\indexentry{racines repetees@racines répétées (récurrence)|hyperpage}{74}
+\indexentry{recurrence non homogene@récurrence non homogène|hyperpage}{75}
+\indexentry{coefficients indetermines@coefficients indéterminés (méthode)|hyperpage}{75}
+\indexentry{Fibonacci (suite de)|hyperpage}{77}
+\indexentry{Binet (formule de)|hyperpage}{77}
+\indexentry{nombre d'or|hyperpage}{77}
+\indexentry{Cassini (identite de)@Cassini (identité de)|hyperpage}{77}
+\indexentry{tours de Hanoi@tours de Hanoï|hyperpage}{78}
+\indexentry{Catalan (nombres de)|hyperpage}{78}
+\indexentry{diviser pour regner@diviser pour régner|hyperpage}{79}
+\indexentry{recurrence diviser pour regner@récurrence diviser pour régner|hyperpage}{79}
+\indexentry{theoreme maitre@théorème maître|hyperpage}{79}
+\indexentry{tri par fusion|hyperpage}{80}
+\indexentry{recherche binaire|hyperpage}{80}
+\indexentry{Karatsuba|hyperpage}{80}
+\indexentry{Strassen|hyperpage}{80}
+\indexentry{fonctions generatrices@fonctions génératrices!résolution de récurrences|hyperpage}{80}
+\indexentry{Lucas (suite de)|hyperpage}{82}
+\indexentry{graphe|hyperpage}{83}
+\indexentry{Konigsberg (ponts de)@Königsberg (ponts de)|hyperpage}{84}
+\indexentry{Euler|hyperpage}{84}
+\indexentry{circuit eulerien@circuit eulérien|hyperpage}{84}
+\indexentry{graphe!simple|hyperpage}{84}
+\indexentry{sommet|hyperpage}{84}
+\indexentry{noeud@nœud|hyperpage}{84}
+\indexentry{arete@arête|hyperpage}{84}
+\indexentry{ordre (graphe)|hyperpage}{84}
+\indexentry{taille (graphe)|hyperpage}{84}
+\indexentry{adjacence|hyperpage}{84}
+\indexentry{incidence|hyperpage}{84}
+\indexentry{voisinage|hyperpage}{84}
+\indexentry{multigraphe|hyperpage}{85}
+\indexentry{arete multiple@arête multiple|hyperpage}{85}
+\indexentry{boucle|hyperpage}{85}
+\indexentry{graphe!oriente@orienté|hyperpage}{85}
+\indexentry{digraphe|hyperpage}{85}
+\indexentry{arc|hyperpage}{85}
+\indexentry{graphe!pondere@pondéré|hyperpage}{85}
+\indexentry{representation d'un graphe@représentation d'un graphe|hyperpage}{85}
+\indexentry{matrice d'adjacence|hyperpage}{85}
+\indexentry{liste d'adjacence|hyperpage}{86}
+\indexentry{matrice d'incidence|hyperpage}{86}
+\indexentry{degre@degré|hyperpage}{86}
+\indexentry{deg@$\deg$|hyperpage}{86}
+\indexentry{sommet!isole@isolé|hyperpage}{86}
+\indexentry{feuille|hyperpage}{86}
+\indexentry{degre entrant@degré entrant|hyperpage}{86}
+\indexentry{degre sortant@degré sortant|hyperpage}{86}
+\indexentry{lemme des poignees de main@lemme des poignées de main|hyperpage}{86}
+\indexentry{handshaking lemma|hyperpage}{86}
+\indexentry{marche|hyperpage}{87}
+\indexentry{chemin|hyperpage}{87}
+\indexentry{cycle|hyperpage}{87}
+\indexentry{connexite@connexité|hyperpage}{87}
+\indexentry{graphe!connexe|hyperpage}{87}
+\indexentry{composante connexe|hyperpage}{88}
+\indexentry{distance (graphe)|hyperpage}{88}
+\indexentry{isomorphisme de graphes|hyperpage}{88}
+\indexentry{isomorphisme|hyperpage}{88}
+\indexentry{graphe!complet|hyperpage}{89}
+\indexentry{Kn@$K_n$|hyperpage}{89}
+\indexentry{graphe!biparti|hyperpage}{89}
+\indexentry{Kmn@$K_{m,n}$|hyperpage}{89}
+\indexentry{graphe!biparti!caractérisation|hyperpage}{90}
+\indexentry{Cn@$C_n$|hyperpage}{90}
+\indexentry{Pn@$P_n$|hyperpage}{90}
+\indexentry{sous-graphe|hyperpage}{90}
+\indexentry{sous-graphe!induit|hyperpage}{90}
+\indexentry{sous-graphe!couvrant|hyperpage}{91}
+\indexentry{Petersen (graphe de)|hyperpage}{91}
+\indexentry{suite de degres@suite de degrés|hyperpage}{93}
+\indexentry{Erdos-Gallai@Erd\H{o}s--Gallai (théorème)|hyperpage}{93}
+\indexentry{pont|hyperpage}{94}
+\indexentry{complement d'un graphe@complément d'un graphe|hyperpage}{94}
+\indexentry{arbre|hyperpage}{95}
+\indexentry{graphe eulérien|hyperpage}{95}
+\indexentry{graphe hamiltonien|hyperpage}{95}
+\indexentry{arbre!définition|hyperpage}{95}
+\indexentry{arbre!caractérisation|hyperpage}{95}
+\indexentry{arbre couvrant|hyperpage}{96}
+\indexentry{formule de Cayley|hyperpage}{97}
+\indexentry{arbre couvrant!de poids minimum|hyperpage}{97}
+\indexentry{algorithme de Kruskal|hyperpage}{97}
+\indexentry{algorithme de Prim|hyperpage}{97}
+\indexentry{circuit eulérien|hyperpage}{98}
+\indexentry{chemin eulérien|hyperpage}{98}
+\indexentry{circuit eulérien!condition|hyperpage}{98}
+\indexentry{algorithme de Fleury|hyperpage}{98}
+\indexentry{circuit hamiltonien|hyperpage}{99}
+\indexentry{chemin hamiltonien|hyperpage}{99}
+\indexentry{théorème de Dirac|hyperpage}{99}
+\indexentry{théorème d'Ore|hyperpage}{100}
+\indexentry{coloration|hyperpage}{102}
+\indexentry{graphe planaire|hyperpage}{102}
+\indexentry{graphe biparti|hyperpage}{102}
+\indexentry{coloration!propre|hyperpage}{102}
+\indexentry{nombre chromatique|hyperpage}{102}
+\indexentry{coloration!algorithme glouton|hyperpage}{102}
+\indexentry{théorème de Brooks|hyperpage}{103}
+\indexentry{théorème des quatre couleurs|hyperpage}{103}
+\indexentry{polynôme chromatique|hyperpage}{103}
+\indexentry{suppression-contraction|hyperpage}{103}
+\indexentry{graphe planaire|hyperpage}{104}
+\indexentry{formule d'Euler (graphes planaires)|hyperpage}{104}
+\indexentry{$K_5$!non-planarité|hyperpage}{105}
+\indexentry{$K_{3,3}$!non-planarité|hyperpage}{105}
+\indexentry{théorème de Kuratowski|hyperpage}{105}
+\indexentry{graphe biparti|hyperpage}{105}
+\indexentry{graphe biparti!caractérisation|hyperpage}{105}
+\indexentry{couplage|hyperpage}{106}
+\indexentry{couverture par sommets|hyperpage}{106}
+\indexentry{théorème de König|hyperpage}{106}
+\indexentry{théorème de Hall|hyperpage}{106}
+\indexentry{théorie des codes|hyperpage}{109}
+\indexentry{distance de Hamming|hyperpage}{109}
+\indexentry{poids de Hamming|hyperpage}{109}
+\indexentry{distance de Hamming!définition|hyperpage}{109}
+\indexentry{code détecteur|hyperpage}{110}
+\indexentry{code correcteur|hyperpage}{110}
+\indexentry{borne de Hamming|hyperpage}{110}
+\indexentry{code parfait|hyperpage}{111}
+\indexentry{code linéaire|hyperpage}{111}
+\indexentry{matrice génératrice|hyperpage}{111}
+\indexentry{matrice de contrôle|hyperpage}{111}
+\indexentry{syndrome|hyperpage}{112}
+\indexentry{code de Hamming|hyperpage}{112}
+\indexentry{code de Hamming!$[7{,}4{,}3]$|hyperpage}{113}
+\indexentry{code de répétition|hyperpage}{113}
+\indexentry{code de parité|hyperpage}{113}
+\indexentry{code de Reed-Solomon|hyperpage}{114}
+\indexentry{identités combinatoires|hyperpage}{116}
+\indexentry{coefficient binomial!identités|hyperpage}{116}
+\indexentry{formule de Pascal|hyperpage}{116}
+\indexentry{théorème binomial|hyperpage}{116}
+\indexentry{identité de Vandermonde|hyperpage}{116}
+\indexentry{identité du bâton de hockey|hyperpage}{116}
+\indexentry{nombre de Stirling!de seconde espèce|hyperpage}{117}
+\indexentry{nombre de Stirling!de première espèce|hyperpage}{117}
+\indexentry{nombre de Bell|hyperpage}{117}
+\indexentry{inclusion-exclusion|hyperpage}{118}
+\indexentry{surjection|hyperpage}{118}
+\indexentry{dérangement|hyperpage}{118}
+\indexentry{nombre de Catalan|hyperpage}{118}
+\indexentry{formule de Cayley|hyperpage}{118}
+\indexentry{coefficient multinomial|hyperpage}{118}
+\indexentry{Rosen|hyperpage}{119}
+\indexentry{Graham, Knuth, Patashnik|hyperpage}{119}
+\indexentry{Lovász|hyperpage}{119}
+\indexentry{Diestel|hyperpage}{119}
+\indexentry{Cameron|hyperpage}{119}
+\indexentry{van Lint|hyperpage}{119}
+\indexentry{Wilson|hyperpage}{119}
+\indexentry{Bondy|hyperpage}{119}
+\indexentry{Murty|hyperpage}{119}

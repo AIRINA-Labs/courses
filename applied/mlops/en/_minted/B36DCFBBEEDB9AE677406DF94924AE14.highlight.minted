@@ -1,0 +1,52 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{mlflow.sklearn}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.ensemble}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{RandomForestClassifier}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.datasets}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{load\PYGZus{}iris}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.model\PYGZus{}selection}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{train\PYGZus{}test\PYGZus{}split}
+\PYG{k+kn}{from}\PYG{+w}{ }\PYG{n+nn}{sklearn.metrics}\PYG{+w}{ }\PYG{k+kn}{import} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{,} \PYG{n}{f1\PYGZus{}score}
+
+\PYG{c+c1}{\PYGZsh{} Set the tracking URI (local or remote server)}
+\PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{set\PYGZus{}tracking\PYGZus{}uri}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}http://localhost:5000\PYGZdq{}}\PYG{p}{)}
+\PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{set\PYGZus{}experiment}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}iris\PYGZhy{}classification\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Load data}
+\PYG{n}{X}\PYG{p}{,} \PYG{n}{y} \PYG{o}{=} \PYG{n}{load\PYGZus{}iris}\PYG{p}{(}\PYG{n}{return\PYGZus{}X\PYGZus{}y}\PYG{o}{=}\PYG{k+kc}{True}\PYG{p}{)}
+\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{X\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}test} \PYG{o}{=} \PYG{n}{train\PYGZus{}test\PYGZus{}split}\PYG{p}{(}
+    \PYG{n}{X}\PYG{p}{,} \PYG{n}{y}\PYG{p}{,} \PYG{n}{test\PYGZus{}size}\PYG{o}{=}\PYG{l+m+mf}{0.2}\PYG{p}{,} \PYG{n}{random\PYGZus{}state}\PYG{o}{=}\PYG{l+m+mi}{42}
+\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Experiment parameters}
+\PYG{n}{params} \PYG{o}{=} \PYG{p}{\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}n\PYGZus{}estimators\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{200}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}max\PYGZus{}depth\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{10}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}min\PYGZus{}samples\PYGZus{}split\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{5}\PYG{p}{,}
+    \PYG{l+s+s2}{\PYGZdq{}random\PYGZus{}state\PYGZdq{}}\PYG{p}{:} \PYG{l+m+mi}{42}\PYG{p}{,}
+\PYG{p}{\PYGZcb{}}
+
+\PYG{k}{with} \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{start\PYGZus{}run}\PYG{p}{(}\PYG{n}{run\PYGZus{}name}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}rf\PYGZhy{}baseline\PYGZdq{}}\PYG{p}{):}
+    \PYG{c+c1}{\PYGZsh{} Log parameters}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}params}\PYG{p}{(}\PYG{n}{params}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Train}
+    \PYG{n}{model} \PYG{o}{=} \PYG{n}{RandomForestClassifier}\PYG{p}{(}\PYG{o}{**}\PYG{n}{params}\PYG{p}{)}
+    \PYG{n}{model}\PYG{o}{.}\PYG{n}{fit}\PYG{p}{(}\PYG{n}{X\PYGZus{}train}\PYG{p}{,} \PYG{n}{y\PYGZus{}train}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Evaluate}
+    \PYG{n}{y\PYGZus{}pred} \PYG{o}{=} \PYG{n}{model}\PYG{o}{.}\PYG{n}{predict}\PYG{p}{(}\PYG{n}{X\PYGZus{}test}\PYG{p}{)}
+    \PYG{n}{acc} \PYG{o}{=} \PYG{n}{accuracy\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{)}
+    \PYG{n}{f1} \PYG{o}{=} \PYG{n}{f1\PYGZus{}score}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}pred}\PYG{p}{,} \PYG{n}{average}\PYG{o}{=}\PYG{l+s+s2}{\PYGZdq{}weighted\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Log metrics}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}metric}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}accuracy\PYGZdq{}}\PYG{p}{,} \PYG{n}{acc}\PYG{p}{)}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}metric}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}f1\PYGZus{}weighted\PYGZdq{}}\PYG{p}{,} \PYG{n}{f1}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Log the model as an artefact}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{sklearn}\PYG{o}{.}\PYG{n}{log\PYGZus{}model}\PYG{p}{(}\PYG{n}{model}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}random\PYGZhy{}forest\PYGZhy{}model\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{c+c1}{\PYGZsh{} Log additional artefacts (plots, configs, etc.)}
+    \PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{log\PYGZus{}artifact}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}configs/config.yaml\PYGZdq{}}\PYG{p}{)}
+
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Run ID: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{mlflow}\PYG{o}{.}\PYG{n}{active\PYGZus{}run}\PYG{p}{()}\PYG{o}{.}\PYG{n}{info}\PYG{o}{.}\PYG{n}{run\PYGZus{}id}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+    \PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Accuracy: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{acc}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{, F1: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f1}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

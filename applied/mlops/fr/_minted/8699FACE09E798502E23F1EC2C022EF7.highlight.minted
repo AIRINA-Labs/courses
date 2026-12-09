@@ -1,0 +1,21 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} === API FastAPI ===}
+\PYG{k}{FROM}\PYG{+w}{ }\PYG{l+s}{python:3.11\PYGZhy{}slim}\PYG{+w}{ }\PYG{k}{AS}\PYG{+w}{ }\PYG{l+s}{api}
+
+\PYG{k}{WORKDIR}\PYG{+w}{ }\PYG{l+s}{/app}
+\PYG{k}{COPY}\PYG{+w}{ }requirements\PYGZhy{}api.txt\PYG{+w}{ }.
+\PYG{k}{RUN}\PYG{+w}{ }pip\PYG{+w}{ }install\PYG{+w}{ }\PYGZhy{}\PYGZhy{}no\PYGZhy{}cache\PYGZhy{}dir\PYG{+w}{ }\PYGZhy{}r\PYG{+w}{ }requirements\PYGZhy{}api.txt
+
+\PYG{k}{COPY}\PYG{+w}{ }src/\PYG{+w}{ }./src/
+\PYG{k}{COPY}\PYG{+w}{ }models/\PYG{+w}{ }./models/
+\PYG{k}{COPY}\PYG{+w}{ }schemas.py\PYG{+w}{ }app.py\PYG{+w}{ }./
+
+\PYG{k}{RUN}\PYG{+w}{ }useradd\PYG{+w}{ }\PYGZhy{}\PYGZhy{}create\PYGZhy{}home\PYG{+w}{ }mluser\PYG{+w}{ }\PYG{o}{\PYGZam{}\PYGZam{}}\PYG{+w}{ }chown\PYG{+w}{ }\PYGZhy{}R\PYG{+w}{ }mluser:mluser\PYG{+w}{ }/app
+\PYG{k}{USER}\PYG{+w}{ }\PYG{l+s}{mluser}
+
+\PYG{k}{EXPOSE}\PYG{+w}{ }\PYG{l+s}{8000}
+\PYG{k}{HEALTHCHECK}\PYG{+w}{ }\PYGZhy{}\PYGZhy{}interval\PYG{o}{=}30s\PYG{+w}{ }\PYGZhy{}\PYGZhy{}timeout\PYG{o}{=}5s\PYG{+w}{ }\PYGZhy{}\PYGZhy{}retries\PYG{o}{=}\PYG{l+m}{3}\PYG{+w}{ }\PYG{l+s+se}{\PYGZbs{}}
+\PYG{+w}{  }\PYG{k}{CMD}\PYG{+w}{ }curl\PYG{+w}{ }\PYGZhy{}f\PYG{+w}{ }http://localhost:8000/health\PYG{+w}{ }\PYG{o}{||}\PYG{+w}{ }\PYG{n+nb}{exit}\PYG{+w}{ }\PYG{l+m}{1}
+
+\PYG{k}{CMD}\PYG{+w}{ }\PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}uvicorn\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}app:app\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}host\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}0.0.0.0\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}\PYGZhy{}\PYGZhy{}port\PYGZdq{}}\PYG{p}{,}\PYG{+w}{ }\PYG{l+s+s2}{\PYGZdq{}8000\PYGZdq{}}\PYG{p}{]}
+\end{MintedVerbatim}

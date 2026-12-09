@@ -1,0 +1,5 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+Logistic         Accuracy: 0.967
+k\PYGZhy{}NN (k=5)      Accuracy: 0.933
+Gaussian NB      Accuracy: 0.967
+\end{MintedVerbatim}

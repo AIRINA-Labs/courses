@@ -1,0 +1,17 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Charger un jeu de donnees avec des doublons deliberes}
+\PYG{n}{patients} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{DataFrame}\PYG{p}{(\PYGZob{}}
+    \PYG{l+s+s2}{\PYGZdq{}patient\PYGZus{}id\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}P001\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P002\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P003\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P002\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P004\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}P003\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}visit\PYGZus{}date\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}15\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}16\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}17\PYGZdq{}}\PYG{p}{,}
+                   \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}16\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}01\PYGZhy{}18\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}2023\PYGZhy{}02\PYGZhy{}20\PYGZdq{}}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}systolic\PYGZus{}bp\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+m+mi}{128}\PYG{p}{,} \PYG{l+m+mi}{158}\PYG{p}{,} \PYG{l+m+mi}{112}\PYG{p}{,} \PYG{l+m+mi}{158}\PYG{p}{,} \PYG{l+m+mi}{145}\PYG{p}{,} \PYG{l+m+mi}{118}\PYG{p}{],}
+    \PYG{l+s+s2}{\PYGZdq{}diagnosis\PYGZdq{}}\PYG{p}{:} \PYG{p}{[}\PYG{l+s+s2}{\PYGZdq{}HTN\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}T2DM\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}None\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}T2DM\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}HTN\PYGZdq{}}\PYG{p}{,} \PYG{l+s+s2}{\PYGZdq{}None\PYGZdq{}}\PYG{p}{]}
+\PYG{p}{\PYGZcb{})}
+
+\PYG{c+c1}{\PYGZsh{} Doublons exacts (toutes les colonnes identiques)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Doublons exacts : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{patients}\PYG{o}{.}\PYG{n}{duplicated}\PYG{p}{()}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{patients}\PYG{p}{[}\PYG{n}{patients}\PYG{o}{.}\PYG{n}{duplicated}\PYG{p}{(}\PYG{n}{keep}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)])}  \PYG{c+c1}{\PYGZsh{} afficher toutes les copies}
+
+\PYG{c+c1}{\PYGZsh{} Doublons bases sur patient\PYGZus{}id uniquement}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Identifiants patients en double : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{patients}\PYG{o}{.}\PYG{n}{duplicated}\PYG{p}{(}\PYG{n}{subset}\PYG{o}{=}\PYG{l+s+s1}{\PYGZsq{}patient\PYGZus{}id\PYGZsq{}}\PYG{p}{)}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{()}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

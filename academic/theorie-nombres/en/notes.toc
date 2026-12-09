@@ -1,0 +1,127 @@
+\contentsline {chapter}{Preface}{i}{chapter*.1}%
+\contentsline {chapter}{Notation and Conventions}{ii}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Divisibility and the Euclidean Algorithm}{1}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Historical context: Euclid's \textit {Elements}}{1}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Divisibility: definition and elementary properties}{1}{section.1.2}%
+\contentsline {section}{\numberline {1.3}The division algorithm}{2}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Greatest common divisor and the Euclidean algorithm}{3}{section.1.4}%
+\contentsline {section}{\numberline {1.5}B\'{e}zout's identity and the extended Euclidean algorithm}{5}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Coprime integers, Gauss's lemma, and the LCM}{6}{section.1.6}%
+\contentsline {section}{\numberline {1.7}Divisibility lattice}{7}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Connections to cryptography}{8}{section.1.8}%
+\contentsline {section}{\numberline {1.9}Exercises}{8}{section.1.9}%
+\contentsline {section}{Chapter summary}{9}{section*.5}%
+\contentsline {chapter}{\numberline {2}Prime Numbers: Infinity, Arithmetic, and Distribution}{10}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Primes and the fundamental dichotomy}{10}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Infinitude of primes}{11}{section.2.2}%
+\contentsline {subsection}{\numberline {2.2.1}Euclid's proof}{11}{subsection.2.2.1}%
+\contentsline {subsection}{\numberline {2.2.2}Euler's analytic proof}{11}{subsection.2.2.2}%
+\contentsline {subsection}{\numberline {2.2.3}A proof via Fermat numbers}{12}{subsection.2.2.3}%
+\contentsline {section}{\numberline {2.3}The Fundamental Theorem of Arithmetic}{12}{section.2.3}%
+\contentsline {section}{\numberline {2.4}The Sieve of Eratosthenes}{13}{section.2.4}%
+\contentsline {section}{\numberline {2.5}The prime counting function and the Prime Number Theorem}{14}{section.2.5}%
+\contentsline {subsection}{\numberline {2.5.1}Chebyshev's bounds}{14}{subsection.2.5.1}%
+\contentsline {subsection}{\numberline {2.5.2}The Prime Number Theorem}{15}{subsection.2.5.2}%
+\contentsline {section}{\numberline {2.6}Special primes and open problems}{15}{section.2.6}%
+\contentsline {subsection}{\numberline {2.6.1}Mersenne primes}{15}{subsection.2.6.1}%
+\contentsline {subsection}{\numberline {2.6.2}Fermat primes}{16}{subsection.2.6.2}%
+\contentsline {subsection}{\numberline {2.6.3}Twin primes and the Goldbach conjecture}{16}{subsection.2.6.3}%
+\contentsline {section}{\numberline {2.7}Prime spirals: Ulam and Sacks}{16}{section.2.7}%
+\contentsline {section}{\numberline {2.8}Why large primes matter: RSA revisited}{17}{section.2.8}%
+\contentsline {section}{\numberline {2.9}Exercises}{17}{section.2.9}%
+\contentsline {section}{Chapter summary}{18}{section*.9}%
+\contentsline {chapter}{\numberline {3}Congruences and Modular Arithmetic}{19}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Historical Context: Gauss's \textit {Disquisitiones Arithmeticae}}{19}{section.3.1}%
+\contentsline {section}{\numberline {3.2}The Congruence Relation}{19}{section.3.2}%
+\contentsline {section}{\numberline {3.3}The Ring $\mathbb {Z}/n\mathbb {Z}$}{21}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Linear Congruences}{23}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Divisibility Criteria via Congruences}{24}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Fast Modular Exponentiation}{24}{section.3.6}%
+\contentsline {section}{\numberline {3.7}Connections to Cryptography}{25}{section.3.7}%
+\contentsline {section}{\numberline {3.8}Exercises}{25}{section.3.8}%
+\contentsline {section}{\numberline {3.9}Chapter Summary}{26}{section.3.9}%
+\contentsline {chapter}{\numberline {4}Theorems of Fermat, Euler, and Wilson}{27}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Historical Context: Fermat's Letter to Frénicle}{27}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Euler's Totient Function}{27}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Euler's Theorem}{29}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Fermat's Little Theorem}{29}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Wilson's Theorem}{30}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Primitive Roots}{31}{section.4.6}%
+\contentsline {section}{\numberline {4.7}The RSA Cryptosystem}{33}{section.4.7}%
+\contentsline {subsection}{\numberline {4.7.1}Key Generation}{34}{subsection.4.7.1}%
+\contentsline {subsection}{\numberline {4.7.2}Encryption and Decryption}{34}{subsection.4.7.2}%
+\contentsline {subsection}{\numberline {4.7.3}Proof of Correctness}{34}{subsection.4.7.3}%
+\contentsline {section}{\numberline {4.8}Diffie--Hellman Key Exchange}{35}{section.4.8}%
+\contentsline {subsection}{\numberline {4.8.1}Protocol Description}{35}{subsection.4.8.1}%
+\contentsline {section}{\numberline {4.9}Exercises}{36}{section.4.9}%
+\contentsline {section}{\numberline {4.10}Chapter Summary}{37}{section.4.10}%
+\contentsline {chapter}{\numberline {5}Chinese Remainder Theorem and Applications}{38}{chapter.5}%
+\contentsline {section}{Historical Introduction}{38}{section*.15}%
+\contentsline {section}{\numberline {5.1}Systems of Linear Congruences}{38}{section.5.1}%
+\contentsline {section}{\numberline {5.2}The Chinese Remainder Theorem}{39}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Algebraic Formulation}{40}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Applications}{41}{section.5.4}%
+\contentsline {subsection}{\numberline {5.4.1}Solving simultaneous congruences}{41}{subsection.5.4.1}%
+\contentsline {subsection}{\numberline {5.4.2}Calendar computations}{42}{subsection.5.4.2}%
+\contentsline {subsection}{\numberline {5.4.3}Error detection and secret sharing}{42}{subsection.5.4.3}%
+\contentsline {subsection}{\numberline {5.4.4}RSA speed-up via CRT}{43}{subsection.5.4.4}%
+\contentsline {section}{\numberline {5.5}Exercises}{43}{section.5.5}%
+\contentsline {section}{Chapter Summary}{44}{section*.17}%
+\contentsline {chapter}{\numberline {6}Quadratic Residues and Quadratic Reciprocity}{45}{chapter.6}%
+\contentsline {section}{Historical Introduction}{45}{section*.18}%
+\contentsline {section}{\numberline {6.1}Quadratic Residues}{45}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Euler's Criterion}{46}{section.6.2}%
+\contentsline {section}{\numberline {6.3}The Legendre Symbol}{46}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Gauss's Lemma}{47}{section.6.4}%
+\contentsline {section}{\numberline {6.5}The First and Second Supplements}{48}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Quadratic Reciprocity}{49}{section.6.6}%
+\contentsline {section}{\numberline {6.7}The Jacobi Symbol}{52}{section.6.7}%
+\contentsline {section}{\numberline {6.8}Exercises}{54}{section.6.8}%
+\contentsline {section}{Chapter Summary}{55}{section*.21}%
+\contentsline {chapter}{\numberline {7}Representations by Quadratic Forms}{56}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Binary Quadratic Forms}{56}{section.7.1}%
+\contentsline {section}{\numberline {7.2}Sums of Two Squares: Preliminary Results}{57}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Fermat's Two-Square Theorem}{58}{section.7.3}%
+\contentsline {section}{\numberline {7.4}The Gaussian Integers Approach}{59}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Which Integers Are Sums of Two Squares?}{59}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Lagrange's Four-Square Theorem}{60}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Waring's Problem and Further Directions}{61}{section.7.7}%
+\contentsline {section}{\numberline {7.8}Exercises}{61}{section.7.8}%
+\contentsline {chapter}{\numberline {8}Arithmetic Functions}{63}{chapter.8}%
+\contentsline {section}{\numberline {8.1}The Main Arithmetic Functions}{63}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Euler's Totient Function}{63}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Divisor Functions}{64}{subsection.8.1.2}%
+\contentsline {subsection}{\numberline {8.1.3}The M\"obius Function}{64}{subsection.8.1.3}%
+\contentsline {subsection}{\numberline {8.1.4}The von Mangoldt Function}{65}{subsection.8.1.4}%
+\contentsline {section}{\numberline {8.2}The Identity $\DOTSB \sum@ \slimits@ _{d \mid n} \varphi (d) = n$}{66}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Dirichlet Convolution}{66}{section.8.3}%
+\contentsline {section}{\numberline {8.4}M\"obius Inversion}{68}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Dirichlet Series and Euler Products}{69}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Perfect Numbers and $\sigma (n)$}{70}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Summary Table of Arithmetic Functions}{71}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercises}{71}{section.8.8}%
+\contentsline {chapter}{\numberline {9}Introduction to $p$-adic Numbers}{73}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Historical Background: Hensel and $p$-adic Analysis}{73}{section.9.1}%
+\contentsline {section}{\numberline {9.2}The $p$-adic Valuation}{73}{section.9.2}%
+\contentsline {section}{\numberline {9.3}The $p$-adic Absolute Value and the Ultrametric Inequality}{74}{section.9.3}%
+\contentsline {section}{\numberline {9.4}The $p$-adic Integers and $p$-adic Numbers}{75}{section.9.4}%
+\contentsline {section}{\numberline {9.5}Hensel's Lemma}{76}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Applications of Hensel's Lemma}{77}{section.9.6}%
+\contentsline {section}{\numberline {9.7}The Local-Global Principle}{77}{section.9.7}%
+\contentsline {section}{\numberline {9.8}Ostrowski's Theorem}{78}{section.9.8}%
+\contentsline {section}{\numberline {9.9}Visualising $p$-adic Structure}{78}{section.9.9}%
+\contentsline {section}{\numberline {9.10}Exercises}{78}{section.9.10}%
+\contentsline {section}{\numberline {9.11}Chapter Summary}{79}{section.9.11}%
+\contentsline {chapter}{\numberline {10}Preview of Analytic Number Theory}{81}{chapter.10}%
+\contentsline {section}{\numberline {10.1}The Riemann Zeta Function}{81}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Euler Product}{81}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Special Value: $\zeta (2) = \pi ^2/6$}{82}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Dirichlet $L$-Functions}{83}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Dirichlet's Theorem on Primes in Arithmetic Progressions}{84}{section.10.5}%
+\contentsline {section}{\numberline {10.6}The Prime Number Theorem}{84}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Chebyshev Functions}{85}{section.10.7}%
+\contentsline {section}{\numberline {10.8}The Riemann Hypothesis}{86}{section.10.8}%
+\contentsline {section}{\numberline {10.9}Visualising Prime Distribution and the Critical Strip}{87}{section.10.9}%
+\contentsline {section}{\numberline {10.10}Open Problems in Number Theory}{87}{section.10.10}%
+\contentsline {section}{\numberline {10.11}Exercises}{88}{section.10.11}%
+\contentsline {section}{\numberline {10.12}Chapter Summary}{89}{section.10.12}%

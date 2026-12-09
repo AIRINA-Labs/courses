@@ -1,0 +1,29 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Rule 1: strong entity \PYGZhy{}\PYGZgt{} table}
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Students}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{student\PYGZus{}id}\PYG{+w}{  }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{last\PYGZus{}name}\PYG{+w}{   }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{first\PYGZus{}name}\PYG{+w}{  }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Courses}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{course\PYGZus{}id}\PYG{+w}{   }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{title}\PYG{+w}{       }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{credits}\PYG{+w}{     }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{DEFAULT}\PYG{+w}{ }\PYG{l+m+mi}{3}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{prof\PYGZus{}id}\PYG{+w}{     }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Professors}\PYG{p}{(}\PYG{n}{prof\PYGZus{}id}\PYG{p}{)}\PYG{+w}{  }\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Rule 3: 1:N}
+\PYG{p}{);}
+
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Professors}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{prof\PYGZus{}id}\PYG{+w}{     }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{last\PYGZus{}name}\PYG{+w}{   }\PYG{n+nb}{TEXT}\PYG{+w}{ }\PYG{k}{NOT}\PYG{+w}{ }\PYG{k}{NULL}\PYG{p}{,}
+\PYG{+w}{    }\PYG{n}{department}\PYG{+w}{  }\PYG{n+nb}{TEXT}
+\PYG{p}{);}
+
+\PYG{c+c1}{\PYGZhy{}\PYGZhy{} Rule 4: N:M relationship \PYGZhy{}\PYGZgt{} association table}
+\PYG{k}{CREATE}\PYG{+w}{ }\PYG{k}{TABLE}\PYG{+w}{ }\PYG{n}{Enrollments}\PYG{+w}{ }\PYG{p}{(}
+\PYG{+w}{    }\PYG{n}{student\PYGZus{}id}\PYG{+w}{  }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Students}\PYG{p}{(}\PYG{n}{student\PYGZus{}id}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{course\PYGZus{}id}\PYG{+w}{   }\PYG{n+nb}{INTEGER}\PYG{+w}{ }\PYG{k}{REFERENCES}\PYG{+w}{ }\PYG{n}{Courses}\PYG{p}{(}\PYG{n}{course\PYGZus{}id}\PYG{p}{),}
+\PYG{+w}{    }\PYG{n}{grade}\PYG{+w}{       }\PYG{n+nb}{REAL}\PYG{p}{,}\PYG{+w}{        }\PYG{c+c1}{\PYGZhy{}\PYGZhy{} relationship attribute}
+\PYG{+w}{    }\PYG{k}{PRIMARY}\PYG{+w}{ }\PYG{k}{KEY}\PYG{+w}{ }\PYG{p}{(}\PYG{n}{student\PYGZus{}id}\PYG{p}{,}\PYG{+w}{ }\PYG{n}{course\PYGZus{}id}\PYG{p}{)}
+\PYG{p}{);}
+\end{MintedVerbatim}

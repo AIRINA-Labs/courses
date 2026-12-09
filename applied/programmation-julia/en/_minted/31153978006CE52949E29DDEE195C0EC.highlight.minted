@@ -1,0 +1,19 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c}{\PYGZsh{} @time — run twice! First call includes compilation time.}
+\PYG{n+nd}{@time}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{(}\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{7}\PYG{p}{))}\PYG{+w}{   }\PYG{c}{\PYGZsh{} compilation}
+\PYG{n+nd}{@time}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{(}\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{10}\PYG{o}{\PYGZca{}}\PYG{l+m+mi}{7}\PYG{p}{))}\PYG{+w}{   }\PYG{c}{\PYGZsh{} true timing}
+
+\PYG{c}{\PYGZsh{} BenchmarkTools.jl — accurate benchmarks for fast functions}
+\PYG{k}{using}\PYG{+w}{ }\PYG{n}{BenchmarkTools}
+\PYG{n}{v}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{10\PYGZus{}000}\PYG{p}{)}
+
+\PYG{n+nd}{@btime}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{(}\PYG{o}{\PYGZdl{}}\PYG{n}{v}\PYG{p}{)}\PYG{+w}{          }\PYG{c}{\PYGZsh{} runs many times, reports minimum}
+\PYG{c}{\PYGZsh{}   1.256 μs (0 allocations: 0 bytes)}
+
+\PYG{n+nd}{@benchmark}\PYG{+w}{ }\PYG{n}{sum}\PYG{p}{(}\PYG{o}{\PYGZdl{}}\PYG{n}{v}\PYG{p}{)}\PYG{+w}{      }\PYG{c}{\PYGZsh{} full statistical report}
+
+\PYG{c}{\PYGZsh{} IMPORTANT: interpolate variables with \PYGZdl{} to avoid global access cost}
+\PYG{n}{A}\PYG{+w}{ }\PYG{o}{=}\PYG{+w}{ }\PYG{n}{rand}\PYG{p}{(}\PYG{l+m+mi}{100}\PYG{p}{,}\PYG{+w}{ }\PYG{l+m+mi}{100}\PYG{p}{)}
+\PYG{n+nd}{@btime}\PYG{+w}{ }\PYG{o}{\PYGZdl{}}\PYG{n}{A}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{o}{\PYGZdl{}}\PYG{n}{A}\PYG{+w}{          }\PYG{c}{\PYGZsh{} correct}
+\PYG{n+nd}{@btime}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{ }\PYG{o}{*}\PYG{+w}{ }\PYG{n}{A}\PYG{+w}{            }\PYG{c}{\PYGZsh{} wrong — includes global lookup overhead}
+\end{MintedVerbatim}

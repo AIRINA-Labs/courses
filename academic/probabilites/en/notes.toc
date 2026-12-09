@@ -1,0 +1,128 @@
+\xpg@aux {}{english}
+\contentsline {chapter}{Preface}{1}{chapter*.2}%
+\contentsline {paragraph}{Main notation.}{2}{section*.7}%
+\contentsline {chapter}{\numberline {1}Probability Spaces}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Random Experiments and Sample Spaces}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}$\sigma $-Algebras and Events}{6}{section.1.2}%
+\contentsline {section}{\numberline {1.3}The Kolmogorov Axioms}{7}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Properties of the Probability Measure}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Continuity of the Probability Measure}{8}{section.1.5}%
+\contentsline {section}{\numberline {1.6}Constructing Probability Measures}{8}{section.1.6}%
+\contentsline {subsection}{\numberline {1.6.1}Uniform probability on a finite set}{8}{subsection.1.6.1}%
+\contentsline {subsection}{\numberline {1.6.2}Probability defined by a discrete mass function}{9}{subsection.1.6.2}%
+\contentsline {subsection}{\numberline {1.6.3}Construction on $\mathbb {R}$: continuous densities}{9}{subsection.1.6.3}%
+\contentsline {section}{\numberline {1.7}The First Borel--Cantelli Lemma}{9}{section.1.7}%
+\contentsline {section}{\numberline {1.8}Exercises}{10}{section.1.8}%
+\contentsline {chapter}{\numberline {2}Conditional Probability and Independence}{11}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Conditional Probability}{11}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Chain Rule and Bayes' Theorem}{12}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Independence of Events}{13}{section.2.3}%
+\contentsline {section}{\numberline {2.4}The Second Borel--Cantelli Lemma}{14}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Independence of $\sigma $-Algebras and Random Variables}{14}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Classical Applications}{15}{section.2.6}%
+\contentsline {section}{\numberline {2.7}Exercises}{15}{section.2.7}%
+\contentsline {chapter}{\numberline {3}Discrete Random Variables}{17}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Definition and Distribution}{17}{section.3.1}%
+\contentsline {section}{\numberline {3.2}Classical Discrete Distributions}{18}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Bernoulli distribution}{18}{subsection.3.2.1}%
+\contentsline {subsection}{\numberline {3.2.2}Binomial distribution}{18}{subsection.3.2.2}%
+\contentsline {subsection}{\numberline {3.2.3}Geometric distribution}{18}{subsection.3.2.3}%
+\contentsline {subsection}{\numberline {3.2.4}Poisson distribution}{19}{subsection.3.2.4}%
+\contentsline {subsection}{\numberline {3.2.5}Hypergeometric distribution}{19}{subsection.3.2.5}%
+\contentsline {section}{\numberline {3.3}Summary Table}{20}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Probability Generating Functions}{20}{section.3.4}%
+\contentsline {section}{\numberline {3.5}Exercises}{20}{section.3.5}%
+\contentsline {chapter}{\numberline {4}Continuous Random Variables}{23}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Probability Density Functions}{23}{section.4.1}%
+\contentsline {section}{\numberline {4.2}Cumulative Distribution Function}{24}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Classical Continuous Distributions}{24}{section.4.3}%
+\contentsline {subsection}{\numberline {4.3.1}Continuous uniform distribution}{24}{subsection.4.3.1}%
+\contentsline {subsection}{\numberline {4.3.2}Exponential distribution}{24}{subsection.4.3.2}%
+\contentsline {subsection}{\numberline {4.3.3}Normal (Gaussian) distribution}{25}{subsection.4.3.3}%
+\contentsline {subsection}{\numberline {4.3.4}Gamma distribution}{26}{subsection.4.3.4}%
+\contentsline {subsection}{\numberline {4.3.5}Beta distribution}{26}{subsection.4.3.5}%
+\contentsline {section}{\numberline {4.4}Quantiles and Median}{26}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Simulation by Inversion}{26}{section.4.5}%
+\contentsline {section}{\numberline {4.6}Exercises}{27}{section.4.6}%
+\contentsline {chapter}{\numberline {5}Expectation, Variance, Moments}{29}{chapter.5}%
+\contentsline {section}{\numberline {5.1}Expectation}{29}{section.5.1}%
+\contentsline {section}{\numberline {5.2}Variance}{30}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Higher-Order Moments}{31}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Fundamental Inequalities}{31}{section.5.4}%
+\contentsline {section}{\numberline {5.5}Conditional Expectation (Introduction)}{32}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Exercises}{32}{section.5.6}%
+\contentsline {chapter}{\numberline {6}Standard Distributions and Properties}{33}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Discrete Distributions}{33}{section.6.1}%
+\contentsline {subsection}{\numberline {6.1.1}Negative binomial distribution}{33}{subsection.6.1.1}%
+\contentsline {subsection}{\numberline {6.1.2}Discrete uniform distribution}{33}{subsection.6.1.2}%
+\contentsline {subsection}{\numberline {6.1.3}Poisson distribution --- further properties}{34}{subsection.6.1.3}%
+\contentsline {section}{\numberline {6.2}Continuous Distributions}{34}{section.6.2}%
+\contentsline {subsection}{\numberline {6.2.1}Log-normal distribution}{34}{subsection.6.2.1}%
+\contentsline {subsection}{\numberline {6.2.2}Cauchy distribution}{34}{subsection.6.2.2}%
+\contentsline {subsection}{\numberline {6.2.3}Weibull distribution}{34}{subsection.6.2.3}%
+\contentsline {subsection}{\numberline {6.2.4}Chi-squared distribution}{35}{subsection.6.2.4}%
+\contentsline {subsection}{\numberline {6.2.5}Student's $t$-distribution}{35}{subsection.6.2.5}%
+\contentsline {subsection}{\numberline {6.2.6}Fisher's $F$-distribution}{35}{subsection.6.2.6}%
+\contentsline {section}{\numberline {6.3}Relationships Between Distributions}{35}{section.6.3}%
+\contentsline {section}{\numberline {6.4}General Summary Table}{36}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Identification Methods}{36}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Exercises}{36}{section.6.6}%
+\contentsline {chapter}{\numberline {7}Functions of Random Variables}{37}{chapter.7}%
+\contentsline {section}{\numberline {7.1}Discrete Case}{37}{section.7.1}%
+\contentsline {section}{\numberline {7.2}The CDF Method}{37}{section.7.2}%
+\contentsline {section}{\numberline {7.3}The Change-of-Variable Formula}{38}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Non-Monotone Transformations}{39}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Moment Generating Functions}{39}{section.7.5}%
+\contentsline {section}{\numberline {7.6}Probability Integral Transform}{39}{section.7.6}%
+\contentsline {section}{\numberline {7.7}Exercises}{40}{section.7.7}%
+\contentsline {chapter}{\numberline {8}Joint Distributions and Covariance}{41}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Joint Distributions}{41}{section.8.1}%
+\contentsline {subsection}{\numberline {8.1.1}Discrete case}{41}{subsection.8.1.1}%
+\contentsline {subsection}{\numberline {8.1.2}Continuous case}{41}{subsection.8.1.2}%
+\contentsline {section}{\numberline {8.2}Marginal Distributions}{42}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Conditional Distributions}{42}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Independence}{42}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Covariance and Correlation}{43}{section.8.5}%
+\contentsline {section}{\numberline {8.6}Bivariate Normal Distribution}{44}{section.8.6}%
+\contentsline {section}{\numberline {8.7}Sum of Random Variables}{44}{section.8.7}%
+\contentsline {section}{\numberline {8.8}Exercises}{44}{section.8.8}%
+\contentsline {chapter}{\numberline {9}Laws of Large Numbers}{47}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Modes of Convergence}{47}{section.9.1}%
+\contentsline {section}{\numberline {9.2}Weak Law of Large Numbers}{48}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Strong Law of Large Numbers}{48}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Applications}{49}{section.9.4}%
+\contentsline {subsection}{\numberline {9.4.1}Frequentist interpretation}{49}{subsection.9.4.1}%
+\contentsline {subsection}{\numberline {9.4.2}Monte Carlo method}{49}{subsection.9.4.2}%
+\contentsline {subsection}{\numberline {9.4.3}Glivenko--Cantelli theorem}{49}{subsection.9.4.3}%
+\contentsline {section}{\numberline {9.5}Convergence in Distribution (Introduction)}{49}{section.9.5}%
+\contentsline {section}{\numberline {9.6}Exercises}{50}{section.9.6}%
+\contentsline {chapter}{\numberline {10}Central Limit Theorem}{51}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Statement of the Theorem}{51}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Proof via Characteristic Functions}{51}{section.10.2}%
+\contentsline {section}{\numberline {10.3}Practical Applications}{52}{section.10.3}%
+\contentsline {subsection}{\numberline {10.3.1}Normal approximation to the binomial}{52}{subsection.10.3.1}%
+\contentsline {subsection}{\numberline {10.3.2}Confidence intervals}{53}{subsection.10.3.2}%
+\contentsline {subsection}{\numberline {10.3.3}Normal approximation to the Poisson}{53}{subsection.10.3.3}%
+\contentsline {section}{\numberline {10.4}Multivariate CLT}{53}{section.10.4}%
+\contentsline {section}{\numberline {10.5}The Delta Method}{53}{section.10.5}%
+\contentsline {section}{\numberline {10.6}Rate of Convergence: Berry--Esseen}{53}{section.10.6}%
+\contentsline {section}{\numberline {10.7}Exercises}{54}{section.10.7}%
+\contentsline {chapter}{\numberline {11}Characteristic Functions}{55}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Definition and Basic Properties}{55}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Moments from the Characteristic Function}{56}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Characteristic Functions of Standard Distributions}{56}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Uniqueness and Inversion Theorems}{56}{section.11.4}%
+\contentsline {section}{\numberline {11.5}L\'evy's Continuity Theorem}{57}{section.11.5}%
+\contentsline {section}{\numberline {11.6}Application: Stability of the Normal Distribution}{57}{section.11.6}%
+\contentsline {section}{\numberline {11.7}Application: Stability of the Poisson Distribution}{57}{section.11.7}%
+\contentsline {section}{\numberline {11.8}Characteristic Functions and Convergence in Distribution}{58}{section.11.8}%
+\contentsline {section}{\numberline {11.9}Exercises}{58}{section.11.9}%
+\contentsline {chapter}{\numberline {12}Introduction to Markov Chains}{59}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Introduction}{59}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Definitions}{59}{section.12.2}%
+\contentsline {section}{\numberline {12.3}$n$-step transition probabilities}{60}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Classification of states}{61}{section.12.4}%
+\contentsline {section}{\numberline {12.5}Stationary distributions}{61}{section.12.5}%
+\contentsline {section}{\numberline {12.6}Ergodic theorem}{62}{section.12.6}%
+\contentsline {section}{\numberline {12.7}Reversibility and detailed balance}{62}{section.12.7}%
+\contentsline {section}{\numberline {12.8}Exercises}{63}{section.12.8}%

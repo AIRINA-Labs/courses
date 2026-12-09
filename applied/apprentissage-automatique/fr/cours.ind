@@ -1,0 +1,173 @@
+\begin{theindex}
+
+  \item \'elagage, \hyperpage{50}
+    \subitem co\^ut-complexit\'e, \hyperpage{50}
+    \subitem pr\'e-\'elagage, \hyperpage{50}
+  \item \'evaluation, \hyperpage{6}
+
+  \indexspace
+
+  \item ACP
+    \subitem noyau, \hyperpage{110}
+  \item AdaBoost, \hyperpage{60}
+    \subitem d\'erivation, \hyperpage{61}
+  \item AIC, \hyperpage{97}
+  \item algorithme EM, \hyperpage{70}
+  \item analyse en composantes principales, \hyperpage{78}
+  \item application de features, \hyperpage{107}
+  \item apprentissage
+    \subitem non supervis\'e, \hyperpage{4}, \hyperpage{67}
+    \subitem par renforcement, \hyperpage{4}
+    \subitem supervis\'e, \hyperpage{4}
+    \subitem types, \hyperpage{4}
+  \item apprentissage automatique, \hyperpage{3}
+  \item apprentissage bay\'esien, \hyperpage{87}
+  \item arbre de d\'ecision, \hyperpage{47}
+    \subitem r\'egression, \hyperpage{50}
+  \item astuce du noyau, \hyperpage{107}
+
+  \indexspace
+
+  \item bagging, \hyperpage{58}
+  \item biais-variance, \hyperpage{5}
+  \item BIC, \hyperpage{97}
+  \item boosting, \hyperpage{60}
+  \item bootstrap, \hyperpage{58}
+  \item bornes de g\'en\'eralisation, \hyperpage{101}
+
+  \indexspace
+
+  \item Calinski-Harabasz, \hyperpage{73}
+  \item CART, \hyperpage{49}
+  \item clustering, \hyperpage{67}
+    \subitem hi\'erarchique, \hyperpage{72}
+  \item courbes d'apprentissage, \hyperpage{102}
+  \item crit\`ere de s\'eparation, \hyperpage{48}
+  \item crit\`eres d'information, \hyperpage{97}
+
+  \indexspace
+
+  \item DBSCAN, \hyperpage{71}
+  \item dendrogramme, \hyperpage{72}
+  \item dimension VC, \hyperpage{100}
+
+  \indexspace
+
+  \item entropie, \hyperpage{48}
+  \item erreur OOB, \hyperpage{59}
+  \item espace de Hilbert \`a noyau reproduisant, \hyperpage{111}
+  \item espace des hypoth\`eses, \hyperpage{4}
+
+  \indexspace
+
+  \item fl\'eau de la dimension, \hyperpage{77}
+  \item fonction de perte, \hyperpage{4}
+  \item for\^ets al\'eatoires, \hyperpage{59}
+
+  \indexspace
+
+  \item gain d'information, \hyperpage{48}
+  \item Gini, \hyperpage{49}
+  \item GMM, \hyperpage{70}
+  \item gradient boosting, \hyperpage{61}
+  \item grid search, \hyperpage{98}
+
+  \indexspace
+
+  \item hyperparam\`etres, \hyperpage{98}
+
+  \indexspace
+
+  \item importance des variables, \hyperpage{51}
+  \item inf\'erence bay\'esienne, \hyperpage{87}
+
+  \indexspace
+
+  \item k-Means, \hyperpage{68}
+  \item k-means
+    \subitem noyau, \hyperpage{110}
+  \item k-Means++, \hyperpage{69}
+  \item Kernel PCA, \hyperpage{80}
+  \item kernel PCA, \hyperpage{110}
+  \item kernel trick, \hyperpage{107}
+  \item KKT, \hyperpage{39}
+
+  \indexspace
+
+  \item LightGBM, \hyperpage{62}
+
+  \indexspace
+
+  \item m\'elange gaussien, \hyperpage{70}
+  \item m\'ethodes \`a noyaux, \hyperpage{107}
+  \item m\'ethodes d'ensemble, \hyperpage{57}
+  \item MAP, \hyperpage{88}
+  \item marge g\'eom\'etrique, \hyperpage{37}
+  \item Mercer, \hyperpage{41}
+  \item MLE, \hyperpage{88}
+
+  \indexspace
+
+  \item no free lunch, \hyperpage{102}
+  \item noyau, \hyperpage{107}
+    \subitem astuce, \hyperpage{40}
+    \subitem fonction, \hyperpage{40}, \hyperpage{91}
+
+  \indexspace
+
+  \item optimisation bay\'esienne, \hyperpage{99}
+
+  \indexspace
+
+  \item PAC learning, \hyperpage{100}
+  \item PCA, \hyperpage{78}
+  \item perte hinge, \hyperpage{40}
+  \item prior conjugu\'e, \hyperpage{89}
+  \item processus gaussien, \hyperpage{91}
+  \item processus gaussiens, \hyperpage{112}
+  \item pulv\'erisation, \hyperpage{100}
+
+  \indexspace
+
+  \item r\'eduction de dimensionnalit\'e, \hyperpage{77}
+  \item r\'egression
+    \subitem processus gaussien, \hyperpage{92}
+  \item r\'egression lin\'eaire bay\'esienne, \hyperpage{89}
+  \item r\'egression Ridge
+    \subitem noyau, \hyperpage{109}
+  \item random search, \hyperpage{99}
+  \item risque, \hyperpage{5}
+    \subitem empirique, \hyperpage{5}
+  \item RKHS, \hyperpage{111}
+
+  \indexspace
+
+  \item s\'election de mod\`eles, \hyperpage{97}
+  \item silhouette, \hyperpage{73}
+  \item SVD, \hyperpage{78}
+  \item SVM, \hyperpage{37}
+    \subitem marge dure, \hyperpage{38}
+    \subitem marge souple, \hyperpage{39}
+    \subitem param\`etre $C$, \hyperpage{39}
+
+  \indexspace
+
+  \item t-SNE, \hyperpage{80}
+  \item th\'eor\`eme de Mercer, \hyperpage{108}
+  \item th\'eor\`eme du repr\'esentant, \hyperpage{112}
+
+  \indexspace
+
+  \item UMAP, \hyperpage{81}
+
+  \indexspace
+
+  \item validation crois\'ee, \hyperpage{6}
+    \subitem s\'election de mod\`eles, \hyperpage{98}
+  \item vecteurs de support, \hyperpage{39}
+
+  \indexspace
+
+  \item XGBoost, \hyperpage{62}
+
+\end{theindex}

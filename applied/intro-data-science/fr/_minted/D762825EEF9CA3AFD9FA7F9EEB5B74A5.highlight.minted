@@ -1,0 +1,14 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Le pourboire diffère\PYGZhy{}t\PYGZhy{}il selon le jour ?}
+\PYG{n}{jours} \PYG{o}{=} \PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}day\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{unique}\PYG{p}{()}
+\PYG{n}{groupes} \PYG{o}{=} \PYG{p}{[}\PYG{n}{tips}\PYG{p}{[}\PYG{n}{tips}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}day\PYGZsq{}}\PYG{p}{]} \PYG{o}{==} \PYG{n}{j}\PYG{p}{][}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{]} \PYG{k}{for} \PYG{n}{j} \PYG{o+ow}{in} \PYG{n}{jours}\PYG{p}{]}
+
+\PYG{n}{f\PYGZus{}stat}\PYG{p}{,} \PYG{n}{p\PYGZus{}value} \PYG{o}{=} \PYG{n}{stats}\PYG{o}{.}\PYG{n}{f\PYGZus{}oneway}\PYG{p}{(}\PYG{o}{*}\PYG{n}{groupes}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}Statistique F : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f\PYGZus{}stat}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}p\PYGZhy{}valeur : }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{p\PYGZus{}value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Moyennes par jour}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{Moyenne du pourboire par jour :\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{tips}\PYG{o}{.}\PYG{n}{groupby}\PYG{p}{(}\PYG{l+s+s1}{\PYGZsq{}day\PYGZsq{}}\PYG{p}{)[}\PYG{l+s+s1}{\PYGZsq{}tip\PYGZsq{}}\PYG{p}{]}\PYG{o}{.}\PYG{n}{agg}\PYG{p}{([}\PYG{l+s+s1}{\PYGZsq{}mean\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}std\PYGZsq{}}\PYG{p}{,} \PYG{l+s+s1}{\PYGZsq{}count\PYGZsq{}}\PYG{p}{])}
+      \PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{3}\PYG{p}{))}
+\end{MintedVerbatim}

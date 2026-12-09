@@ -1,0 +1,10 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{c+c1}{\PYGZsh{} Importance des variables (for\PYGZbs{}\PYGZca{}et al\PYGZbs{}\PYGZsq{}eatoire)}
+\PYG{n}{rf\PYGZus{}model} \PYG{o}{=} \PYG{n}{modeles}\PYG{p}{[}\PYG{l+s+s1}{\PYGZsq{}For\PYGZbs{}\PYGZca{}et al}\PYG{l+s+se}{\PYGZbs{}\PYGZsq{}}\PYG{l+s+s1}{eatoire\PYGZsq{}}\PYG{p}{]}
+\PYG{n}{importance} \PYG{o}{=} \PYG{n}{pd}\PYG{o}{.}\PYG{n}{Series}\PYG{p}{(}
+    \PYG{n}{rf\PYGZus{}model}\PYG{o}{.}\PYG{n}{feature\PYGZus{}importances\PYGZus{}}\PYG{p}{,} \PYG{n}{index}\PYG{o}{=}\PYG{n}{X}\PYG{o}{.}\PYG{n}{columns}
+\PYG{p}{)}\PYG{o}{.}\PYG{n}{sort\PYGZus{}values}\PYG{p}{(}\PYG{n}{ascending}\PYG{o}{=}\PYG{k+kc}{False}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+s2}{\PYGZdq{}Importance des variables :\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{n}{importance}\PYG{o}{.}\PYG{n}{round}\PYG{p}{(}\PYG{l+m+mi}{4}\PYG{p}{))}
+\end{MintedVerbatim}

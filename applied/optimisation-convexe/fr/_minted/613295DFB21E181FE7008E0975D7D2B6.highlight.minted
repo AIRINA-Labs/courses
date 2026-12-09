@@ -1,0 +1,51 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{numpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{np}
+\PYG{k+kn}{import}\PYG{+w}{ }\PYG{n+nn}{cvxpy}\PYG{+w}{ }\PYG{k}{as}\PYG{+w}{ }\PYG{n+nn}{cp}
+
+\PYG{k}{def}\PYG{+w}{ }\PYG{n+nf}{fenchel\PYGZus{}conjugate\PYGZus{}numerical}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{n}{y}\PYG{p}{,} \PYG{n}{n}\PYG{p}{,} \PYG{n}{bounds}\PYG{o}{=}\PYG{p}{(}\PYG{o}{\PYGZhy{}}\PYG{l+m+mi}{10}\PYG{p}{,} \PYG{l+m+mi}{10}\PYG{p}{)):}
+\PYG{+w}{    }\PYG{l+s+sd}{\PYGZdq{}\PYGZdq{}\PYGZdq{}Calcul numerique de f*(y) = sup\PYGZus{}x \PYGZob{}\PYGZlt{}y,x\PYGZgt{} \PYGZhy{} f(x)\PYGZcb{}.\PYGZdq{}\PYGZdq{}\PYGZdq{}}
+    \PYG{n}{x} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Variable}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+    \PYG{n}{objective} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Maximize}\PYG{p}{(}\PYG{n}{y} \PYG{o}{@} \PYG{n}{x} \PYG{o}{\PYGZhy{}} \PYG{n}{f}\PYG{p}{(}\PYG{n}{x}\PYG{p}{))}
+    \PYG{n}{prob} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Problem}\PYG{p}{(}\PYG{n}{objective}\PYG{p}{)}
+    \PYG{n}{prob}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{()}
+    \PYG{k}{return} \PYG{n}{prob}\PYG{o}{.}\PYG{n}{value}
+
+\PYG{c+c1}{\PYGZsh{} Exemple: f(x) = ||x||\PYGZus{}2\PYGZca{}2 / 2}
+\PYG{n}{n} \PYG{o}{=} \PYG{l+m+mi}{5}
+\PYG{n}{y\PYGZus{}test} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+
+\PYG{n}{f} \PYG{o}{=} \PYG{k}{lambda} \PYG{n}{x}\PYG{p}{:} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{sum\PYGZus{}squares}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)}
+\PYG{n}{f\PYGZus{}star\PYGZus{}val} \PYG{o}{=} \PYG{n}{fenchel\PYGZus{}conjugate\PYGZus{}numerical}\PYG{p}{(}\PYG{n}{f}\PYG{p}{,} \PYG{n}{y\PYGZus{}test}\PYG{p}{,} \PYG{n}{n}\PYG{p}{)}
+\PYG{n}{f\PYGZus{}star\PYGZus{}exact} \PYG{o}{=} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{y\PYGZus{}test}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}
+
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}f*(y) numerique:  }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f\PYGZus{}star\PYGZus{}val}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}f*(y) analytique: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{f\PYGZus{}star\PYGZus{}exact}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Verification Fenchel\PYGZhy{}Young: f(x) + f*(y) \PYGZgt{}= \PYGZlt{}x,y\PYGZgt{}}
+\PYG{n}{x\PYGZus{}test} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{n}\PYG{p}{)}
+\PYG{n}{f\PYGZus{}x} \PYG{o}{=} \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{x\PYGZus{}test}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}
+\PYG{n}{lhs} \PYG{o}{=} \PYG{n}{f\PYGZus{}x} \PYG{o}{+} \PYG{n}{f\PYGZus{}star\PYGZus{}exact}
+\PYG{n}{rhs} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{dot}\PYG{p}{(}\PYG{n}{x\PYGZus{}test}\PYG{p}{,} \PYG{n}{y\PYGZus{}test}\PYG{p}{)}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}f(x) + f*(y) = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{lhs}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{ \PYGZgt{}= \PYGZlt{}x,y\PYGZgt{} = }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{rhs}\PYG{l+s+si}{:}\PYG{l+s+s2}{.4f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{lhs}\PYG{+w}{ }\PYG{o}{\PYGZgt{}=}\PYG{+w}{ }\PYG{n}{rhs}\PYG{+w}{ }\PYG{o}{\PYGZhy{}}\PYG{+w}{ }\PYG{l+m+mf}{1e\PYGZhy{}10}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Dualite de Fenchel pour le LASSO}
+\PYG{n}{m}\PYG{p}{,} \PYG{n}{nn} \PYG{o}{=} \PYG{l+m+mi}{50}\PYG{p}{,} \PYG{l+m+mi}{20}
+\PYG{n}{A} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{m}\PYG{p}{,} \PYG{n}{nn}\PYG{p}{)}
+\PYG{n}{b} \PYG{o}{=} \PYG{n}{np}\PYG{o}{.}\PYG{n}{random}\PYG{o}{.}\PYG{n}{randn}\PYG{p}{(}\PYG{n}{m}\PYG{p}{)}
+\PYG{n}{lam} \PYG{o}{=} \PYG{l+m+mf}{1.0}
+
+\PYG{c+c1}{\PYGZsh{} Primal}
+\PYG{n}{x} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Variable}\PYG{p}{(}\PYG{n}{nn}\PYG{p}{)}
+\PYG{n}{primal} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Problem}\PYG{p}{(}\PYG{n}{cp}\PYG{o}{.}\PYG{n}{Minimize}\PYG{p}{(}
+    \PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{sum\PYGZus{}squares}\PYG{p}{(}\PYG{n}{A} \PYG{o}{@} \PYG{n}{x} \PYG{o}{\PYGZhy{}} \PYG{n}{b}\PYG{p}{)} \PYG{o}{+} \PYG{n}{lam} \PYG{o}{*} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{norm1}\PYG{p}{(}\PYG{n}{x}\PYG{p}{)))}
+\PYG{n}{primal}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}}\PYG{l+s+se}{\PYGZbs{}n}\PYG{l+s+s2}{LASSO primal: }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{primal}\PYG{o}{.}\PYG{n}{value}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+
+\PYG{c+c1}{\PYGZsh{} Dual}
+\PYG{n}{nu} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Variable}\PYG{p}{(}\PYG{n}{m}\PYG{p}{)}
+\PYG{n}{dual} \PYG{o}{=} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{Problem}\PYG{p}{(}\PYG{n}{cp}\PYG{o}{.}\PYG{n}{Maximize}\PYG{p}{(}
+    \PYG{o}{\PYGZhy{}}\PYG{l+m+mf}{0.5} \PYG{o}{*} \PYG{n}{cp}\PYG{o}{.}\PYG{n}{sum\PYGZus{}squares}\PYG{p}{(}\PYG{n}{b} \PYG{o}{\PYGZhy{}} \PYG{n}{nu}\PYG{p}{)),}
+    \PYG{p}{[}\PYG{n}{cp}\PYG{o}{.}\PYG{n}{norm\PYGZus{}inf}\PYG{p}{(}\PYG{n}{A}\PYG{o}{.}\PYG{n}{T} \PYG{o}{@} \PYG{n}{nu}\PYG{p}{)} \PYG{o}{\PYGZlt{}=} \PYG{n}{lam}\PYG{p}{])}
+\PYG{n}{dual}\PYG{o}{.}\PYG{n}{solve}\PYG{p}{()}
+\PYG{n+nb}{print}\PYG{p}{(}\PYG{l+s+sa}{f}\PYG{l+s+s2}{\PYGZdq{}LASSO dual:   }\PYG{l+s+si}{\PYGZob{}}\PYG{n}{dual}\PYG{o}{.}\PYG{n}{value}\PYG{+w}{ }\PYG{o}{+}\PYG{+w}{ }\PYG{l+m+mf}{0.5}\PYG{o}{*}\PYG{n}{np}\PYG{o}{.}\PYG{n}{sum}\PYG{p}{(}\PYG{n}{b}\PYG{o}{**}\PYG{l+m+mi}{2}\PYG{p}{)}\PYG{l+s+si}{:}\PYG{l+s+s2}{.6f}\PYG{l+s+si}{\PYGZcb{}}\PYG{l+s+s2}{\PYGZdq{}}\PYG{p}{)}
+\end{MintedVerbatim}

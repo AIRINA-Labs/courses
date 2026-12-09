@@ -1,0 +1,8 @@
+\begin{MintedVerbatim}[commandchars=\\\{\}]
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{PostgreSQL} \PYG{p}{:} \PYG{n}{observer} \PYG{n}{le} \PYG{n}{MVCC}
+\PYG{n}{BEGIN}\PYG{p}{;}
+\PYG{n}{SELECT} \PYG{n}{xmin}\PYG{p}{,} \PYG{n}{xmax}\PYG{p}{,} \PYG{o}{*} \PYG{n}{FROM} \PYG{n}{comptes} \PYG{n}{WHERE} \PYG{n+nb}{id} \PYG{o}{=} \PYG{l+m+mi}{1}\PYG{p}{;}
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{xmin} \PYG{o}{=} \PYG{n}{ID} \PYG{n}{de} \PYG{n}{la} \PYG{n}{transaction} \PYG{n}{qui} \PYG{n}{a} \PYG{n}{cree} \PYG{n}{cette} \PYG{n}{version}
+\PYG{o}{\PYGZhy{}\PYGZhy{}} \PYG{n}{xmax} \PYG{o}{=} \PYG{n}{ID} \PYG{n}{de} \PYG{n}{la} \PYG{n}{transaction} \PYG{n}{qui} \PYG{n}{l}\PYG{l+s+s1}{\PYGZsq{}a supprimee (0 si active)}
+\PYG{n}{COMMIT}\PYG{p}{;}
+\end{MintedVerbatim}

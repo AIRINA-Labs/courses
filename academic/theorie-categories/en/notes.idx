@@ -1,0 +1,934 @@
+\indexentry{category|(hyperpage}{13}
+\indexentry{category!definition|hyperpage}{13}
+\indexentry{object|hyperpage}{13}
+\indexentry{morphism|hyperpage}{13}
+\indexentry{composition|hyperpage}{13}
+\indexentry{identity morphism|hyperpage}{13}
+\indexentry{associativity|hyperpage}{14}
+\indexentry{hom-set|hyperpage}{14}
+\indexentry{hom-set!notation|hyperpage}{14}
+\indexentry{category!Set@$\Set$|hyperpage}{14}
+\indexentry{category!Grp@$\Grp$|hyperpage}{14}
+\indexentry{category!Ab@$\Ab$|hyperpage}{14}
+\indexentry{category!Ring@$\Ring$|hyperpage}{14}
+\indexentry{category!Mod@$\Mod_R$|hyperpage}{14}
+\indexentry{category!Vect@$\Vect_\K$|hyperpage}{14}
+\indexentry{category!Top@$\Top$|hyperpage}{15}
+\indexentry{category!poset|hyperpage}{15}
+\indexentry{poset!as category|hyperpage}{15}
+\indexentry{preorder!as category|hyperpage}{15}
+\indexentry{monoid!as category|hyperpage}{15}
+\indexentry{category!one-object|hyperpage}{15}
+\indexentry{category!Cat@$\Cat$|hyperpage}{15}
+\indexentry{small category|hyperpage}{16}
+\indexentry{locally small category|hyperpage}{16}
+\indexentry{large category|hyperpage}{16}
+\indexentry{monomorphism|hyperpage}{16}
+\indexentry{monic|hyperxindexformat{\see{monomorphism}}}{16}
+\indexentry{epimorphism|hyperpage}{16}
+\indexentry{epic|hyperxindexformat{\see{epimorphism}}}{16}
+\indexentry{isomorphism|hyperpage}{16}
+\indexentry{inverse morphism|hyperpage}{16}
+\indexentry{isomorphic objects|hyperpage}{17}
+\indexentry{isomorphism!versus monomorphism and epimorphism|hyperpage}{17}
+\indexentry{epimorphism!not surjective|hyperpage}{17}
+\indexentry{monomorphism!in Set@in $\Set$|hyperpage}{17}
+\indexentry{epimorphism!in Set@in $\Set$|hyperpage}{17}
+\indexentry{monomorphism!composition|hyperpage}{17}
+\indexentry{epimorphism!composition|hyperpage}{17}
+\indexentry{initial object|hyperpage}{18}
+\indexentry{object!initial|hyperpage}{18}
+\indexentry{terminal object|hyperpage}{18}
+\indexentry{object!terminal|hyperpage}{18}
+\indexentry{zero object|hyperpage}{18}
+\indexentry{initial object!uniqueness|hyperpage}{18}
+\indexentry{terminal object!uniqueness|hyperpage}{18}
+\indexentry{empty set!as initial object|hyperpage}{18}
+\indexentry{zero morphism|hyperpage}{18}
+\indexentry{functor|(hyperpage}{19}
+\indexentry{functor!covariant|hyperpage}{19}
+\indexentry{covariant functor|hyperxindexformat{\see{functor}}}{19}
+\indexentry{functor!contravariant|hyperpage}{19}
+\indexentry{contravariant functor|hyperpage}{19}
+\indexentry{functor!forgetful|hyperpage}{19}
+\indexentry{forgetful functor|hyperpage}{19}
+\indexentry{functor!free|hyperpage}{19}
+\indexentry{free functor|hyperpage}{19}
+\indexentry{functor!power-set|hyperpage}{20}
+\indexentry{power-set functor|hyperpage}{20}
+\indexentry{functor!hom|hyperpage}{20}
+\indexentry{hom-functor|hyperpage}{20}
+\indexentry{functor!fundamental group|hyperpage}{20}
+\indexentry{fundamental group!functor|hyperpage}{20}
+\indexentry{functor!faithful|hyperpage}{20}
+\indexentry{functor!full|hyperpage}{20}
+\indexentry{functor!fully faithful|hyperpage}{20}
+\indexentry{faithful functor|hyperpage}{20}
+\indexentry{full functor|hyperpage}{20}
+\indexentry{functor!essentially surjective|hyperpage}{21}
+\indexentry{essentially surjective|hyperpage}{21}
+\indexentry{functor!fully faithful!reflects isomorphisms|hyperpage}{21}
+\indexentry{natural transformation|(hyperpage}{21}
+\indexentry{natural transformation!definition|hyperpage}{21}
+\indexentry{component!of a natural transformation|hyperpage}{21}
+\indexentry{natural isomorphism|hyperpage}{22}
+\indexentry{natural transformation!isomorphism|hyperpage}{22}
+\indexentry{natural transformation!double dual|hyperpage}{22}
+\indexentry{double dual|hyperpage}{22}
+\indexentry{natural transformation!determinant|hyperpage}{22}
+\indexentry{determinant!as natural transformation|hyperpage}{22}
+\indexentry{natural transformation!vertical composition|hyperpage}{22}
+\indexentry{vertical composition|hyperpage}{22}
+\indexentry{natural transformation!horizontal composition|hyperpage}{23}
+\indexentry{horizontal composition|hyperpage}{23}
+\indexentry{Godement product|hyperxindexformat{\see{horizontal composition}}}{23}
+\indexentry{functor category|hyperpage}{23}
+\indexentry{category!functor|hyperpage}{23}
+\indexentry{functor category!size|hyperpage}{24}
+\indexentry{presheaf|hyperpage}{24}
+\indexentry{presheaf category|hyperpage}{24}
+\indexentry{natural isomorphism!pointwise criterion|hyperpage}{24}
+\indexentry{equivalence of categories|hyperpage}{24}
+\indexentry{category!equivalence|hyperpage}{24}
+\indexentry{equivalence of categories!characterisation|hyperpage}{24}
+\indexentry{category!of relations|hyperpage}{25}
+\indexentry{groupoid|hyperpage}{25}
+\indexentry{slice category|hyperpage}{25}
+\indexentry{category!slice|hyperpage}{25}
+\indexentry{comma category|hyperpage}{26}
+\indexentry{endomorphism!monoid|hyperpage}{26}
+\indexentry{functor!composition|hyperpage}{26}
+\indexentry{natural transformation!from identity functor|hyperpage}{26}
+\indexentry{interchange law|hyperpage}{27}
+\indexentry{natural transformation!interchange law|hyperpage}{27}
+\indexentry{skeleton of a category|hyperpage}{27}
+\indexentry{functor|)hyperpage}{27}
+\indexentry{natural transformation|)hyperpage}{27}
+\indexentry{category|)hyperpage}{27}
+\indexentry{duality|(hyperpage}{29}
+\indexentry{opposite category|hyperpage}{29}
+\indexentry{category!opposite|hyperpage}{29}
+\indexentry{dual category|hyperxindexformat{\see{opposite category}}}{29}
+\indexentry{opposite category!involution|hyperpage}{29}
+\indexentry{poset!opposite|hyperpage}{30}
+\indexentry{group!opposite|hyperpage}{30}
+\indexentry{category!Set op@$\Set^{\op}$|hyperpage}{30}
+\indexentry{dual statement|hyperpage}{30}
+\indexentry{duality principle|hyperpage}{30}
+\indexentry{duality principle!statement|hyperpage}{30}
+\indexentry{duality principle!examples|hyperpage}{31}
+\indexentry{monomorphism!dual of epimorphism|hyperpage}{31}
+\indexentry{epimorphism!dual of monomorphism|hyperpage}{31}
+\indexentry{functor!contravariant!via opposite category|hyperpage}{31}
+\indexentry{opposite functor|hyperpage}{31}
+\indexentry{duality!concrete|(hyperpage}{32}
+\indexentry{Stone duality|hyperpage}{32}
+\indexentry{Boolean algebra|hyperpage}{32}
+\indexentry{Stone space|hyperpage}{32}
+\indexentry{Pontryagin duality|hyperpage}{32}
+\indexentry{locally compact abelian group|hyperpage}{32}
+\indexentry{Gelfand duality|hyperpage}{32}
+\indexentry{C*-algebra@$C^*$-algebra|hyperpage}{32}
+\indexentry{duality!finite-dimensional vector spaces|hyperpage}{32}
+\indexentry{vector space!duality|hyperpage}{32}
+\indexentry{duality!concrete|)hyperpage}{32}
+\indexentry{bifunctor|hyperpage}{33}
+\indexentry{functor!of two variables|hyperpage}{33}
+\indexentry{hom-functor!bifunctor|hyperpage}{33}
+\indexentry{hom-bifunctor|hyperpage}{33}
+\indexentry{hom-functor!covariant|hyperpage}{33}
+\indexentry{hom-functor!contravariant|hyperpage}{33}
+\indexentry{hom-functor!preserves limits|hyperpage}{34}
+\indexentry{representable functor!preview|hyperpage}{34}
+\indexentry{functor!representable|hyperpage}{34}
+\indexentry{initial object!dual of terminal|hyperpage}{34}
+\indexentry{functor category!opposite|hyperpage}{34}
+\indexentry{self-dual category|hyperpage}{35}
+\indexentry{product category|hyperpage}{35}
+\indexentry{hom-bifunctor!detailed verification|hyperpage}{35}
+\indexentry{natural transformation!between contravariant functors|hyperpage}{35}
+\indexentry{equivalence of categories!and opposite|hyperpage}{35}
+\indexentry{duality!in lattices|hyperpage}{35}
+\indexentry{slice category!opposite|hyperpage}{35}
+\indexentry{coslice category|hyperpage}{35}
+\indexentry{representable functor!and duality|hyperpage}{36}
+\indexentry{duality|)hyperpage}{36}
+\indexentry{limit|(hyperpage}{37}
+\indexentry{colimit|(hyperpage}{37}
+\indexentry{diagram|hyperpage}{38}
+\indexentry{index category|hyperpage}{38}
+\indexentry{functor!diagram|hyperpage}{38}
+\indexentry{discrete category|hyperpage}{38}
+\indexentry{parallel pair|hyperpage}{38}
+\indexentry{span|hyperpage}{38}
+\indexentry{cospan|hyperpage}{38}
+\indexentry{diagram!as functor|hyperpage}{38}
+\indexentry{cone|hyperpage}{38}
+\indexentry{cone!vertex|hyperpage}{38}
+\indexentry{cone!leg|hyperpage}{38}
+\indexentry{cone!morphism|hyperpage}{39}
+\indexentry{cone!category of cones|hyperpage}{39}
+\indexentry{cocone|hyperpage}{39}
+\indexentry{cocone!vertex|hyperpage}{39}
+\indexentry{cocone!leg|hyperpage}{39}
+\indexentry{constant functor|hyperpage}{39}
+\indexentry{natural transformation!and cones|hyperpage}{39}
+\indexentry{limit!definition|hyperpage}{40}
+\indexentry{universal cone|hyperpage}{40}
+\indexentry{limit!universal property|hyperpage}{40}
+\indexentry{projection morphisms|hyperpage}{40}
+\indexentry{limit!uniqueness|hyperpage}{40}
+\indexentry{colimit!definition|hyperpage}{41}
+\indexentry{universal cocone|hyperpage}{41}
+\indexentry{colimit!universal property|hyperpage}{41}
+\indexentry{coprojection morphisms|hyperpage}{41}
+\indexentry{duality!limits and colimits|hyperpage}{41}
+\indexentry{product|hyperpage}{41}
+\indexentry{product!universal property|hyperpage}{41}
+\indexentry{product!binary|hyperpage}{42}
+\indexentry{coproduct|hyperpage}{42}
+\indexentry{coproduct!universal property|hyperpage}{42}
+\indexentry{coproduct!binary|hyperpage}{42}
+\indexentry{product!in Set@in $\Set$|hyperpage}{42}
+\indexentry{product!in Grp@in $\Grp$|hyperpage}{42}
+\indexentry{product!in Top@in $\Top$|hyperpage}{42}
+\indexentry{product!in Ab@in $\Ab$|hyperpage}{42}
+\indexentry{coproduct!in Set@in $\Set$|hyperpage}{42}
+\indexentry{coproduct!in Grp@in $\Grp$|hyperpage}{42}
+\indexentry{coproduct!in Top@in $\Top$|hyperpage}{42}
+\indexentry{coproduct!in Ab@in $\Ab$|hyperpage}{42}
+\indexentry{free product|hyperpage}{42}
+\indexentry{direct sum|hyperpage}{42}
+\indexentry{product topology|hyperpage}{42}
+\indexentry{product!commutativity|hyperpage}{43}
+\indexentry{product!associativity|hyperpage}{43}
+\indexentry{equaliser|hyperpage}{43}
+\indexentry{equaliser!universal property|hyperpage}{43}
+\indexentry{equaliser!in Set@in $\Set$|hyperpage}{43}
+\indexentry{equaliser!is monic|hyperpage}{43}
+\indexentry{monomorphism!and equalisers|hyperpage}{43}
+\indexentry{coequaliser|hyperpage}{43}
+\indexentry{coequaliser!universal property|hyperpage}{43}
+\indexentry{coequaliser!in Set@in $\Set$|hyperpage}{44}
+\indexentry{coequaliser!is epic|hyperpage}{44}
+\indexentry{epimorphism!and coequalisers|hyperpage}{44}
+\indexentry{kernel!categorical|hyperpage}{44}
+\indexentry{zero morphism|hyperpage}{44}
+\indexentry{cokernel!categorical|hyperpage}{44}
+\indexentry{kernel!in Ab@in $\Ab$|hyperpage}{45}
+\indexentry{cokernel!in Ab@in $\Ab$|hyperpage}{45}
+\indexentry{kernel!is monic|hyperpage}{45}
+\indexentry{pullback|hyperpage}{45}
+\indexentry{pullback!universal property|hyperpage}{45}
+\indexentry{fibre product|hyperpage}{45}
+\indexentry{pullback!in Set@in $\Set$|hyperpage}{45}
+\indexentry{pullback!in Top@in $\Top$|hyperpage}{45}
+\indexentry{pullback!as inverse image|hyperpage}{45}
+\indexentry{pullback!of monomorphism|hyperpage}{46}
+\indexentry{monomorphism!stable under pullback|hyperpage}{46}
+\indexentry{pushout|hyperpage}{46}
+\indexentry{pushout!universal property|hyperpage}{46}
+\indexentry{amalgamated sum|hyperpage}{46}
+\indexentry{pushout!in Set@in $\Set$|hyperpage}{46}
+\indexentry{pushout!in Top@in $\Top$|hyperpage}{47}
+\indexentry{attaching space|hyperpage}{47}
+\indexentry{pushout!of epimorphism|hyperpage}{47}
+\indexentry{pullback!pasting lemma|hyperpage}{47}
+\indexentry{limit!existence theorem|hyperpage}{47}
+\indexentry{finite limits|hyperpage}{47}
+\indexentry{completeness!finite|hyperpage}{47}
+\indexentry{complete category|hyperpage}{48}
+\indexentry{cocomplete category|hyperpage}{48}
+\indexentry{complete category!examples|hyperpage}{49}
+\indexentry{limit!small|hyperpage}{49}
+\indexentry{limit!and Hom functor|hyperpage}{49}
+\indexentry{Hom functor!preserves limits|hyperpage}{49}
+\indexentry{representable functor!preserves limits|hyperpage}{49}
+\indexentry{colimit!and Hom functor|hyperpage}{49}
+\indexentry{functor!preserving limits|hyperpage}{50}
+\indexentry{limit!preservation|hyperpage}{50}
+\indexentry{continuous functor|hyperpage}{50}
+\indexentry{functor!reflecting limits|hyperpage}{50}
+\indexentry{functor!creating limits|hyperpage}{50}
+\indexentry{limit!reflection|hyperpage}{50}
+\indexentry{limit!creation|hyperpage}{50}
+\indexentry{forgetful functor!creates limits|hyperpage}{50}
+\indexentry{filtered category|hyperpage}{51}
+\indexentry{filtered colimit|hyperpage}{51}
+\indexentry{colimit!filtered|hyperpage}{51}
+\indexentry{directed system|hyperpage}{51}
+\indexentry{directed colimit|hyperpage}{51}
+\indexentry{filtered colimit!in Set@in $\Set$|hyperpage}{51}
+\indexentry{filtered colimit!of groups|hyperpage}{52}
+\indexentry{filtered colimit!of rings|hyperpage}{52}
+\indexentry{terminal object!as limit|hyperpage}{52}
+\indexentry{initial object!as colimit|hyperpage}{52}
+\indexentry{equaliser!from pullback|hyperpage}{52}
+\indexentry{product!from pullback|hyperpage}{52}
+\indexentry{colimit!in Set@in $\Set$|hyperpage}{52}
+\indexentry{limit!in functor category|hyperpage}{52}
+\indexentry{limit!preserves monomorphisms|hyperpage}{52}
+\indexentry{inverse limit!of abelian groups|hyperpage}{53}
+\indexentry{$p$-adic integers|hyperpage}{53}
+\indexentry{filtered colimit!and exactness|hyperpage}{53}
+\indexentry{limit|)hyperpage}{53}
+\indexentry{colimit|)hyperpage}{53}
+\indexentry{Mac Lane, Saunders|hyperpage}{55}
+\indexentry{adjunction|(hyperpage}{55}
+\indexentry{adjunction!definition|hyperpage}{56}
+\indexentry{left adjoint|hyperpage}{56}
+\indexentry{right adjoint|hyperpage}{56}
+\indexentry{adjunction!natural bijection|hyperpage}{56}
+\indexentry{adjunction!notation|hyperpage}{56}
+\indexentry{adjunction!naturality|hyperpage}{56}
+\indexentry{unit of adjunction|hyperpage}{57}
+\indexentry{counit of adjunction|hyperpage}{57}
+\indexentry{adjunction!unit|hyperpage}{57}
+\indexentry{adjunction!counit|hyperpage}{57}
+\indexentry{unit of adjunction!naturality|hyperpage}{57}
+\indexentry{counit of adjunction!naturality|hyperpage}{57}
+\indexentry{triangle identities|hyperpage}{58}
+\indexentry{zig-zag identities|hyperpage}{58}
+\indexentry{adjunction!triangle identities|hyperpage}{58}
+\indexentry{adjunction!equivalent definitions|hyperpage}{59}
+\indexentry{adjunction!free-forgetful|hyperpage}{60}
+\indexentry{free group|hyperpage}{60}
+\indexentry{free functor|hyperpage}{60}
+\indexentry{forgetful functor|hyperpage}{60}
+\indexentry{free abelian group|hyperpage}{61}
+\indexentry{free module|hyperpage}{61}
+\indexentry{abelianisation|hyperpage}{61}
+\indexentry{adjunction!tensor-Hom|hyperpage}{61}
+\indexentry{tensor product!as left adjoint|hyperpage}{61}
+\indexentry{Hom!as right adjoint|hyperpage}{61}
+\indexentry{adjunction!product-internal Hom|hyperpage}{62}
+\indexentry{Cartesian closed category|hyperpage}{62}
+\indexentry{exponential object|hyperpage}{62}
+\indexentry{currying|hyperpage}{62}
+\indexentry{adjunction!direct and inverse image|hyperpage}{62}
+\indexentry{sheaves!adjunction|hyperpage}{62}
+\indexentry{inverse image functor|hyperpage}{62}
+\indexentry{direct image functor|hyperpage}{62}
+\indexentry{adjunction!suspension-loops|hyperpage}{62}
+\indexentry{suspension functor|hyperpage}{62}
+\indexentry{loop space functor|hyperpage}{62}
+\indexentry{Galois connection|hyperpage}{62}
+\indexentry{adjunction!as Galois connection|hyperpage}{62}
+\indexentry{left adjoint!preserves colimits|hyperpage}{63}
+\indexentry{colimit!preserved by left adjoint|hyperpage}{63}
+\indexentry{adjunction!and colimits|hyperpage}{63}
+\indexentry{right adjoint!preserves limits|hyperpage}{64}
+\indexentry{limit!preserved by right adjoint|hyperpage}{64}
+\indexentry{adjunction!and limits|hyperpage}{64}
+\indexentry{adjunction!and preservation of (co)limits|hyperpage}{64}
+\indexentry{forgetful functor!preserves limits|hyperpage}{65}
+\indexentry{adjunction!uniqueness|hyperpage}{65}
+\indexentry{right adjoint!uniqueness|hyperpage}{65}
+\indexentry{left adjoint!uniqueness|hyperpage}{65}
+\indexentry{solution set condition|hyperpage}{65}
+\indexentry{General Adjoint Functor Theorem|hyperpage}{66}
+\indexentry{GAFT|hyperpage}{66}
+\indexentry{Freyd's Adjoint Functor Theorem|hyperpage}{66}
+\indexentry{adjoint functor theorem!general|hyperpage}{66}
+\indexentry{Special Adjoint Functor Theorem|hyperpage}{67}
+\indexentry{SAFT|hyperpage}{67}
+\indexentry{adjoint functor theorem!special|hyperpage}{67}
+\indexentry{cogenerating set|hyperpage}{67}
+\indexentry{well-powered category|hyperpage}{67}
+\indexentry{Special Adjoint Functor Theorem!applications|hyperpage}{67}
+\indexentry{General Adjoint Functor Theorem!application|hyperpage}{67}
+\indexentry{Stone--\v{C}ech compactification|hyperpage}{67}
+\indexentry{adjunction!composition|hyperpage}{67}
+\indexentry{equivalence of categories!and adjunctions|hyperpage}{68}
+\indexentry{adjunction!and equivalence|hyperpage}{68}
+\indexentry{adjoint equivalence|hyperpage}{68}
+\indexentry{comma category|hyperpage}{69}
+\indexentry{adjunction!via comma category|hyperpage}{69}
+\indexentry{triangle identities!verification|hyperpage}{69}
+\indexentry{Galois connection!examples|hyperpage}{69}
+\indexentry{adjunction!tensor-Hom!unit and counit|hyperpage}{69}
+\indexentry{left adjoint!preserves colimits!examples|hyperpage}{69}
+\indexentry{right adjoint!preserves limits!examples|hyperpage}{70}
+\indexentry{adjunction!and representability|hyperpage}{70}
+\indexentry{reflective subcategory|hyperpage}{70}
+\indexentry{adjunction!reflective subcategory|hyperpage}{70}
+\indexentry{adjunction!and fixed points|hyperpage}{70}
+\indexentry{General Adjoint Functor Theorem!exercises|hyperpage}{70}
+\indexentry{monad!from adjunction|hyperpage}{70}
+\indexentry{adjunction!associated monad|hyperpage}{70}
+\indexentry{adjunction|)hyperpage}{71}
+\indexentry{Yoneda lemma|(hyperpage}{74}
+\indexentry{representable functor|(hyperpage}{74}
+\indexentry{presheaf|(hyperpage}{74}
+\indexentry{presheaf!definition|hyperpage}{74}
+\indexentry{functor category!of presheaves|hyperpage}{74}
+\indexentry{$\widehat{\mathcal{C}}$|hyperpage}{74}
+\indexentry{copresheaf|hyperpage}{74}
+\indexentry{presheaf!on a topological space|hyperpage}{74}
+\indexentry{open sets!poset of|hyperpage}{74}
+\indexentry{simplicial set|hyperpage}{74}
+\indexentry{$\mathbf{\Delta}$|hyperpage}{74}
+\indexentry{representable functor!covariant|hyperpage}{75}
+\indexentry{$h_A$|hyperpage}{75}
+\indexentry{Hom functor!covariant|hyperpage}{75}
+\indexentry{representable functor!contravariant|hyperpage}{75}
+\indexentry{$h^A$|hyperpage}{75}
+\indexentry{Hom functor!contravariant|hyperpage}{75}
+\indexentry{representable functor!convention|hyperpage}{75}
+\indexentry{representable functor!definition|hyperpage}{75}
+\indexentry{representing object|hyperpage}{75}
+\indexentry{Hom functor!bifunctor|hyperpage}{75}
+\indexentry{bifunctor!Hom|hyperpage}{75}
+\indexentry{forgetful functor!as representable|hyperpage}{76}
+\indexentry{general linear group!as representable functor|hyperpage}{76}
+\indexentry{Yoneda embedding|hyperpage}{76}
+\indexentry{$\mathbf{y}$|hyperpage}{76}
+\indexentry{Yoneda embedding!well-defined|hyperpage}{76}
+\indexentry{Yoneda embedding!covariant (co-Yoneda)|hyperpage}{77}
+\indexentry{Yoneda lemma!statement|hyperpage}{77}
+\indexentry{Yoneda lemma!proof|hyperpage}{77}
+\indexentry{Yoneda lemma!key idea|hyperpage}{79}
+\indexentry{Yoneda lemma!dual|hyperpage}{79}
+\indexentry{Yoneda embedding!fully faithful|hyperpage}{80}
+\indexentry{representable functor!determines object|hyperpage}{80}
+\indexentry{representing object!uniqueness|hyperpage}{80}
+\indexentry{universal element|hyperpage}{81}
+\indexentry{category of elements|hyperpage}{81}
+\indexentry{$\int F$|hyperpage}{81}
+\indexentry{Grothendieck construction!for presheaves|hyperpage}{81}
+\indexentry{category of elements!of representable|hyperpage}{81}
+\indexentry{presheaf!as colimit of representables|hyperpage}{81}
+\indexentry{colimit!of representables|hyperpage}{81}
+\indexentry{representable functor!presheaf as colimit of|hyperpage}{81}
+\indexentry{density theorem|hyperpage}{82}
+\indexentry{Yoneda embedding!dense|hyperpage}{82}
+\indexentry{natural transformation!between representable functors|hyperpage}{82}
+\indexentry{limit!via representable functor|hyperpage}{83}
+\indexentry{fully faithful!reflects isomorphisms|hyperpage}{83}
+\indexentry{Yoneda lemma!explicit example|hyperpage}{83}
+\indexentry{group!as presheaf|hyperpage}{83}
+\indexentry{Yoneda lemma!for monoids|hyperpage}{84}
+\indexentry{subfunctor|hyperpage}{84}
+\indexentry{sieve|hyperpage}{84}
+\indexentry{Cayley's theorem!via Yoneda|hyperpage}{84}
+\indexentry{Yoneda lemma!Cayley's theorem as special case|hyperpage}{84}
+\indexentry{presheaf!as colimit of representables|hyperpage}{84}
+\indexentry{Yoneda lemma!enriched|hyperpage}{84}
+\indexentry{enriched category|hyperpage}{84}
+\indexentry{Yoneda lemma|)hyperpage}{84}
+\indexentry{representable functor|)hyperpage}{84}
+\indexentry{presheaf|)hyperpage}{84}
+\indexentry{monad|(hyperpage}{86}
+\indexentry{monad!definition|hyperpage}{86}
+\indexentry{unit!of a monad|hyperpage}{86}
+\indexentry{multiplication!of a monad|hyperpage}{86}
+\indexentry{monad!as monoid in endofunctor category|hyperpage}{86}
+\indexentry{monoid!in monoidal category|hyperpage}{86}
+\indexentry{monad!from adjunction|hyperpage}{87}
+\indexentry{adjunction!associated monad|hyperpage}{87}
+\indexentry{comonad|hyperpage}{87}
+\indexentry{comonad!from adjunction|hyperpage}{87}
+\indexentry{monad!free monoid|hyperpage}{87}
+\indexentry{free monoid|hyperpage}{87}
+\indexentry{monad!free group|hyperpage}{88}
+\indexentry{free group|hyperpage}{88}
+\indexentry{monad!free module|hyperpage}{88}
+\indexentry{free module|hyperpage}{88}
+\indexentry{monad!power set|hyperpage}{88}
+\indexentry{power set monad|hyperpage}{88}
+\indexentry{monad!maybe|hyperpage}{88}
+\indexentry{maybe monad|hyperpage}{88}
+\indexentry{monad!continuation|hyperpage}{88}
+\indexentry{continuation monad|hyperpage}{88}
+\indexentry{monad!closure operator|hyperpage}{88}
+\indexentry{closure operator|hyperpage}{88}
+\indexentry{Eilenberg--Moore algebra|hyperpage}{89}
+\indexentry{monad!algebra|hyperpage}{89}
+\indexentry{$T$-algebra|hyperpage}{89}
+\indexentry{Eilenberg--Moore algebra!morphism|hyperpage}{89}
+\indexentry{$T$-algebra!morphism|hyperpage}{89}
+\indexentry{Eilenberg--Moore category|hyperpage}{89}
+\indexentry{$\mathcal{C}^T$|hyperpage}{89}
+\indexentry{Eilenberg--Moore category!adjunction|hyperpage}{90}
+\indexentry{Eilenberg--Moore algebra!examples|hyperpage}{90}
+\indexentry{monoid!as Eilenberg--Moore algebra|hyperpage}{90}
+\indexentry{group!as Eilenberg--Moore algebra|hyperpage}{90}
+\indexentry{module!as Eilenberg--Moore algebra|hyperpage}{90}
+\indexentry{complete lattice!as Eilenberg--Moore algebra|hyperpage}{90}
+\indexentry{closed element|hyperpage}{90}
+\indexentry{free algebra|hyperpage}{91}
+\indexentry{$T$-algebra!free|hyperpage}{91}
+\indexentry{free algebra!universal property|hyperpage}{91}
+\indexentry{Kleisli category|hyperpage}{91}
+\indexentry{$\mathcal{C}_T$|hyperpage}{91}
+\indexentry{Kleisli category!well-defined|hyperpage}{91}
+\indexentry{Kleisli category!adjunction|hyperpage}{92}
+\indexentry{Kleisli category!as initial resolution|hyperpage}{93}
+\indexentry{Eilenberg--Moore category!as terminal resolution|hyperpage}{93}
+\indexentry{Kleisli category!power set monad|hyperpage}{93}
+\indexentry{relation!as Kleisli morphism|hyperpage}{93}
+\indexentry{Kleisli category!maybe monad|hyperpage}{93}
+\indexentry{comparison functor|hyperpage}{93}
+\indexentry{$K$|hyperpage}{93}
+\indexentry{monadic functor|hyperpage}{94}
+\indexentry{monadic adjunction|hyperpage}{94}
+\indexentry{coequaliser!$G$-split|hyperpage}{94}
+\indexentry{split coequaliser|hyperpage}{94}
+\indexentry{contractible coequaliser|hyperpage}{94}
+\indexentry{split coequaliser!absolute|hyperpage}{94}
+\indexentry{split coequaliser!is a coequaliser|hyperpage}{94}
+\indexentry{Beck's monadicity theorem|hyperpage}{95}
+\indexentry{monadicity theorem|hyperpage}{95}
+\indexentry{monadic functor!characterisation|hyperpage}{95}
+\indexentry{crude monadicity theorem|hyperpage}{98}
+\indexentry{monadic functor!reflects isomorphisms|hyperpage}{99}
+\indexentry{monadic functor!algebraic categories|hyperpage}{99}
+\indexentry{algebraic category|hyperpage}{99}
+\indexentry{monadic functor!compact Hausdorff spaces|hyperpage}{99}
+\indexentry{compact Hausdorff space|hyperpage}{99}
+\indexentry{ultrafilter monad|hyperpage}{99}
+\indexentry{Manes' theorem|hyperpage}{99}
+\indexentry{monadic functor!non-examples|hyperpage}{99}
+\indexentry{monadic functor!creates limits|hyperpage}{100}
+\indexentry{monad!from adjunction|hyperpage}{100}
+\indexentry{monad!list monad|hyperpage}{100}
+\indexentry{list monad|hyperpage}{100}
+\indexentry{Eilenberg--Moore category!forgetful-free adjunction|hyperpage}{100}
+\indexentry{Kleisli category!composition|hyperpage}{100}
+\indexentry{monad!idempotent|hyperpage}{101}
+\indexentry{idempotent monad|hyperpage}{101}
+\indexentry{monad!distributive law|hyperpage}{101}
+\indexentry{distributive law|hyperpage}{101}
+\indexentry{Beck's monadicity theorem!applied to groups|hyperpage}{101}
+\indexentry{monadic functor!$\Top$ is not monadic over $\Set$|hyperpage}{101}
+\indexentry{comonad!coalgebra|hyperpage}{101}
+\indexentry{coalgebra!over a comonad|hyperpage}{101}
+\indexentry{monad!morphism|hyperpage}{102}
+\indexentry{Beck's monadicity theorem!coequaliser construction|hyperpage}{102}
+\indexentry{monad|)hyperpage}{102}
+\indexentry{category!preadditive|hyperpage}{103}
+\indexentry{preadditive category|hyperpage}{103}
+\indexentry{zero morphism|hyperpage}{104}
+\indexentry{Ab@$\Ab$!as preadditive category|hyperpage}{104}
+\indexentry{Mod@$\Mod$!as preadditive category|hyperpage}{104}
+\indexentry{functor!additive|hyperpage}{104}
+\indexentry{additive functor|hyperpage}{104}
+\indexentry{biproduct|hyperpage}{104}
+\indexentry{direct sum!in additive category|hyperpage}{104}
+\indexentry{biproduct!universal property|hyperpage}{105}
+\indexentry{category!additive|hyperpage}{105}
+\indexentry{additive category|hyperpage}{105}
+\indexentry{additive category!characterization|hyperpage}{105}
+\indexentry{biproduct!matrix description|hyperpage}{106}
+\indexentry{kernel!in additive category|hyperpage}{106}
+\indexentry{cokernel|hyperpage}{106}
+\indexentry{image!categorical|hyperpage}{106}
+\indexentry{coimage|hyperpage}{106}
+\indexentry{abelian category|hyperpage}{107}
+\indexentry{category!abelian|hyperpage}{107}
+\indexentry{abelian category!equivalent formulations|hyperpage}{107}
+\indexentry{Ab@$\Ab$!as abelian category|hyperpage}{107}
+\indexentry{Mod@$\Mod$!as abelian category|hyperpage}{107}
+\indexentry{sheaf!category of sheaves|hyperpage}{107}
+\indexentry{category!not abelian|hyperpage}{107}
+\indexentry{Grothendieck axioms|hyperpage}{107}
+\indexentry{AB3|hyperpage}{107}
+\indexentry{AB4|hyperpage}{107}
+\indexentry{AB5|hyperpage}{107}
+\indexentry{AB3*|hyperpage}{107}
+\indexentry{AB4*|hyperpage}{107}
+\indexentry{AB5*|hyperpage}{107}
+\indexentry{Grothendieck category|hyperpage}{108}
+\indexentry{Freyd--Mitchell embedding theorem|hyperpage}{108}
+\indexentry{embedding theorem|hyperpage}{108}
+\indexentry{exact sequence|hyperpage}{108}
+\indexentry{sequence!exact|hyperpage}{108}
+\indexentry{short exact sequence|hyperpage}{108}
+\indexentry{exact sequence!short|hyperpage}{108}
+\indexentry{short exact sequence!examples|hyperpage}{109}
+\indexentry{split exact sequence|hyperpage}{109}
+\indexentry{splitting lemma|hyperpage}{109}
+\indexentry{functor!exact|hyperpage}{110}
+\indexentry{exact functor|hyperpage}{110}
+\indexentry{functor!left exact|hyperpage}{110}
+\indexentry{functor!right exact|hyperpage}{110}
+\indexentry{Hom@$\Hom$!left exactness|hyperpage}{110}
+\indexentry{tensor product!right exactness|hyperpage}{110}
+\indexentry{flat module|hyperpage}{110}
+\indexentry{exact functor!characterizations|hyperpage}{110}
+\indexentry{snake lemma|hyperpage}{110}
+\indexentry{connecting morphism|hyperpage}{110}
+\indexentry{connecting morphism!snake lemma|hyperpage}{111}
+\indexentry{five lemma|hyperpage}{113}
+\indexentry{five lemma!short|hyperpage}{114}
+\indexentry{projective object|hyperpage}{114}
+\indexentry{object!projective|hyperpage}{114}
+\indexentry{injective object|hyperpage}{114}
+\indexentry{object!injective|hyperpage}{114}
+\indexentry{projective module|hyperpage}{115}
+\indexentry{injective!abelian group|hyperpage}{115}
+\indexentry{enough projectives|hyperpage}{115}
+\indexentry{enough injectives|hyperpage}{115}
+\indexentry{Baer's criterion|hyperpage}{115}
+\indexentry{Grothendieck category!enough injectives|hyperpage}{115}
+\indexentry{projective resolution|hyperpage}{115}
+\indexentry{resolution!projective|hyperpage}{115}
+\indexentry{injective resolution|hyperpage}{115}
+\indexentry{resolution!injective|hyperpage}{115}
+\indexentry{comparison theorem!for resolutions|hyperpage}{116}
+\indexentry{zero object!in preadditive category|hyperpage}{116}
+\indexentry{idempotent|hyperpage}{117}
+\indexentry{Karoubi envelope|hyperpage}{117}
+\indexentry{nine lemma|hyperpage}{117}
+\indexentry{$3 \times 3$ lemma|hyperpage}{117}
+\indexentry{horseshoe lemma|hyperpage}{117}
+\indexentry{divisible group|hyperpage}{117}
+\indexentry{injective!abelian group|hyperpage}{117}
+\indexentry{projective module!characterization|hyperpage}{118}
+\indexentry{chain complex|hyperpage}{119}
+\indexentry{complex!chain|hyperpage}{119}
+\indexentry{differential|hyperpage}{119}
+\indexentry{cohomology!of a complex|hyperpage}{120}
+\indexentry{acyclic complex|hyperpage}{120}
+\indexentry{Ch(A)@$\operatorname{Ch}(\mathcal{A})$|hyperpage}{120}
+\indexentry{category!of complexes|hyperpage}{120}
+\indexentry{chain map|hyperpage}{120}
+\indexentry{Ch(A)@$\operatorname{Ch}(\mathcal{A})$!abelian structure|hyperpage}{120}
+\indexentry{shift functor|hyperpage}{120}
+\indexentry{translation functor|hyperpage}{120}
+\indexentry{mapping cone|hyperpage}{120}
+\indexentry{cone!of a morphism|hyperpage}{120}
+\indexentry{mapping cone!long exact sequence|hyperpage}{121}
+\indexentry{chain homotopy|hyperpage}{121}
+\indexentry{homotopy!of chain maps|hyperpage}{121}
+\indexentry{null-homotopic|hyperpage}{121}
+\indexentry{chain homotopy!and cohomology|hyperpage}{122}
+\indexentry{homotopy category|hyperpage}{122}
+\indexentry{K(A)@$K(\mathcal{A})$|hyperpage}{122}
+\indexentry{homotopy category!not abelian|hyperpage}{122}
+\indexentry{triangulated category|hyperpage}{122}
+\indexentry{homotopy equivalence|hyperpage}{122}
+\indexentry{quasi-isomorphism|hyperpage}{122}
+\indexentry{quasi-isomorphism!vs.\ homotopy equivalence|hyperpage}{123}
+\indexentry{localization!of categories|hyperpage}{123}
+\indexentry{category!localization|hyperpage}{123}
+\indexentry{localization!Gabriel--Zisman|hyperpage}{123}
+\indexentry{calculus of fractions|hyperpage}{123}
+\indexentry{roof|hyperpage}{123}
+\indexentry{calculus of fractions|hyperpage}{123}
+\indexentry{derived category|hyperpage}{124}
+\indexentry{D(A)@$D(\mathcal{A})$|hyperpage}{124}
+\indexentry{derived category!construction|hyperpage}{124}
+\indexentry{derived category!morphisms as roofs|hyperpage}{124}
+\indexentry{derived category!embedding of $\mathcal{A}$|hyperpage}{125}
+\indexentry{derived category!via injective resolutions|hyperpage}{125}
+\indexentry{triangulated category|hyperpage}{125}
+\indexentry{distinguished triangle|hyperpage}{125}
+\indexentry{rotation of triangles|hyperpage}{126}
+\indexentry{octahedron axiom|hyperpage}{126}
+\indexentry{homotopy category!triangulated structure|hyperpage}{126}
+\indexentry{derived category!triangulated structure|hyperpage}{126}
+\indexentry{short exact sequence!and distinguished triangles|hyperpage}{127}
+\indexentry{cohomological functor|hyperpage}{127}
+\indexentry{derived functor!right|hyperpage}{127}
+\indexentry{RF@$RF$|hyperpage}{127}
+\indexentry{derived functor!classical|hyperpage}{128}
+\indexentry{derived functor!left|hyperpage}{128}
+\indexentry{LF@$LF$|hyperpage}{128}
+\indexentry{derived functor!universal property|hyperpage}{128}
+\indexentry{Grothendieck spectral sequence|hyperpage}{128}
+\indexentry{spectral sequence!Grothendieck|hyperpage}{128}
+\indexentry{Ext|hyperpage}{129}
+\indexentry{Ext@$\operatorname{Ext}^n$|hyperpage}{129}
+\indexentry{Ext!properties|hyperpage}{129}
+\indexentry{Ext!balancing|hyperpage}{129}
+\indexentry{Yoneda Ext|hyperpage}{129}
+\indexentry{Ext!of abelian groups|hyperpage}{129}
+\indexentry{Tor|hyperpage}{129}
+\indexentry{Tor@$\operatorname{Tor}_n$|hyperpage}{129}
+\indexentry{Tor!properties|hyperpage}{130}
+\indexentry{Tor!of abelian groups|hyperpage}{130}
+\indexentry{long exact sequence!from derived functors|hyperpage}{130}
+\indexentry{Ext!long exact sequence|hyperpage}{131}
+\indexentry{Tor!long exact sequence|hyperpage}{131}
+\indexentry{long exact sequence!computation example|hyperpage}{131}
+\indexentry{RHom|hyperpage}{132}
+\indexentry{derived tensor product|hyperpage}{132}
+\indexentry{tensor product!derived|hyperpage}{132}
+\indexentry{adjunction!derived Hom--Tensor|hyperpage}{132}
+\indexentry{hereditary category|hyperpage}{132}
+\indexentry{derived category!hereditary case|hyperpage}{132}
+\indexentry{derived category!philosophy|hyperpage}{132}
+\indexentry{derived category!notation summary|hyperpage}{133}
+\indexentry{mapping cone!and quasi-isomorphism|hyperpage}{133}
+\indexentry{shift functor!exactness|hyperpage}{133}
+\indexentry{Ext!computation|hyperpage}{133}
+\indexentry{Tor!and flatness|hyperpage}{133}
+\indexentry{derived functor!long exact sequence|hyperpage}{134}
+\indexentry{global dimension|hyperpage}{134}
+\indexentry{projective dimension|hyperpage}{134}
+\indexentry{Hilbert syzygy theorem|hyperpage}{134}
+\indexentry{triangulated category!Hom long exact sequence|hyperpage}{134}
+\indexentry{derived category!Hom and Ext|hyperpage}{134}
+\indexentry{Verdier quotient|hyperpage}{134}
+\indexentry{triangulated category!Verdier quotient|hyperpage}{134}
+\indexentry{monoidal category|(hyperpage}{137}
+\indexentry{monoidal category!definition|hyperpage}{138}
+\indexentry{tensor product!in a monoidal category|hyperpage}{138}
+\indexentry{associator|hyperpage}{138}
+\indexentry{unitor!left|hyperpage}{138}
+\indexentry{unitor!right|hyperpage}{138}
+\indexentry{unit object|hyperpage}{138}
+\indexentry{pentagon axiom|hyperpage}{138}
+\indexentry{triangle axiom|hyperpage}{138}
+\indexentry{monoidal category!strict|hyperpage}{139}
+\indexentry{monoidal category!examples|hyperpage}{139}
+\indexentry{Set@$\Set$!monoidal structure|hyperpage}{139}
+\indexentry{Ab@$\Ab$!monoidal structure|hyperpage}{139}
+\indexentry{Vect@$\Vect$!monoidal structure|hyperpage}{139}
+\indexentry{Mod@$\Mod$!monoidal structure|hyperpage}{139}
+\indexentry{Cat@$\Cat$!monoidal structure|hyperpage}{139}
+\indexentry{endofunctor!monoidal category of|hyperpage}{139}
+\indexentry{chain complex!monoidal structure|hyperpage}{139}
+\indexentry{coherence theorem|(hyperpage}{139}
+\indexentry{Mac Lane!coherence theorem|hyperpage}{139}
+\indexentry{coherence theorem!Mac Lane|hyperpage}{139}
+\indexentry{coherence theorem!practical consequence|hyperpage}{140}
+\indexentry{coherence theorem|)hyperpage}{140}
+\indexentry{braided monoidal category|(hyperpage}{140}
+\indexentry{braided monoidal category!definition|hyperpage}{141}
+\indexentry{braiding|hyperpage}{141}
+\indexentry{symmetric monoidal category|hyperpage}{141}
+\indexentry{braiding!symmetric|hyperpage}{141}
+\indexentry{symmetric monoidal category!examples|hyperpage}{141}
+\indexentry{Koszul sign rule|hyperpage}{141}
+\indexentry{quantum group|hyperpage}{141}
+\indexentry{braided monoidal category|)hyperpage}{141}
+\indexentry{monoid object|(hyperpage}{142}
+\indexentry{monoid object!definition|hyperpage}{142}
+\indexentry{multiplication morphism|hyperpage}{142}
+\indexentry{unit morphism|hyperpage}{142}
+\indexentry{Mon@$\mathrm{Mon}(\mathcal{C})$|hyperpage}{142}
+\indexentry{monoid object!examples|hyperpage}{142}
+\indexentry{ring!as monoid object|hyperpage}{142}
+\indexentry{algebra!as monoid object|hyperpage}{142}
+\indexentry{monad!as monoid object|hyperpage}{142}
+\indexentry{monoid object!commutative|hyperpage}{142}
+\indexentry{comonoid object|hyperpage}{142}
+\indexentry{monoid object|)hyperpage}{142}
+\indexentry{enriched category|(hyperpage}{142}
+\indexentry{enriched category!definition|hyperpage}{143}
+\indexentry{V-category@$\mathcal{V}$-category|hyperpage}{143}
+\indexentry{enriched category!examples|hyperpage}{143}
+\indexentry{preadditive category|hyperpage}{143}
+\indexentry{Lawvere metric space|hyperpage}{143}
+\indexentry{metric space!as enriched category|hyperpage}{143}
+\indexentry{dg-category|hyperpage}{143}
+\indexentry{enriched category!functor|hyperpage}{143}
+\indexentry{V-functor@$\mathcal{V}$-functor|hyperpage}{143}
+\indexentry{enriched category!natural transformation|hyperpage}{144}
+\indexentry{enriched category|)hyperpage}{144}
+\indexentry{closed monoidal category|(hyperpage}{144}
+\indexentry{cartesian closed category|(hyperpage}{144}
+\indexentry{closed monoidal category!definition|hyperpage}{144}
+\indexentry{internal hom|hyperpage}{144}
+\indexentry{cartesian closed category!definition|hyperpage}{144}
+\indexentry{exponential object|hyperpage}{144}
+\indexentry{cartesian closed category!examples|hyperpage}{144}
+\indexentry{Set@$\Set$!cartesian closed|hyperpage}{144}
+\indexentry{Top@$\Top$!not cartesian closed|hyperpage}{144}
+\indexentry{evaluation morphism|hyperpage}{145}
+\indexentry{coevaluation morphism|hyperpage}{145}
+\indexentry{closed monoidal category|)hyperpage}{145}
+\indexentry{cartesian closed category|)hyperpage}{145}
+\indexentry{Curry--Howard--Lambek correspondence|(hyperpage}{145}
+\indexentry{lambda calculus|hyperpage}{145}
+\indexentry{intuitionistic logic|hyperpage}{145}
+\indexentry{Lambek!correspondence|hyperpage}{145}
+\indexentry{cartesian closed category!and lambda calculus|hyperpage}{145}
+\indexentry{Curry--Howard--Lambek correspondence!extensions|hyperpage}{146}
+\indexentry{linear logic|hyperpage}{146}
+\indexentry{*-autonomous category@$*$-autonomous category|hyperpage}{146}
+\indexentry{homotopy type theory|hyperpage}{146}
+\indexentry{Curry--Howard--Lambek correspondence|)hyperpage}{146}
+\indexentry{unit object!uniqueness|hyperpage}{146}
+\indexentry{comonoid object!in $\Set$|hyperpage}{146}
+\indexentry{underlying category|hyperpage}{146}
+\indexentry{Day convolution|hyperpage}{147}
+\indexentry{monoidal category|)hyperpage}{147}
+\indexentry{topos|(hyperpage}{150}
+\indexentry{Grothendieck topos|(hyperpage}{150}
+\indexentry{site|(hyperpage}{150}
+\indexentry{Grothendieck topology|(hyperpage}{150}
+\indexentry{sieve|hyperpage}{150}
+\indexentry{Grothendieck topology!definition|hyperpage}{150}
+\indexentry{covering sieve|hyperpage}{150}
+\indexentry{site!definition|hyperpage}{150}
+\indexentry{coverage|hyperpage}{150}
+\indexentry{covering family|hyperpage}{150}
+\indexentry{Grothendieck topology!examples|hyperpage}{150}
+\indexentry{trivial topology|hyperpage}{150}
+\indexentry{discrete topology|hyperpage}{151}
+\indexentry{canonical topology|hyperpage}{151}
+\indexentry{Zariski topology|hyperpage}{151}
+\indexentry{etale topology@\'etale topology|hyperpage}{151}
+\indexentry{fppf topology|hyperpage}{151}
+\indexentry{fpqc topology|hyperpage}{151}
+\indexentry{Grothendieck topology|)hyperpage}{151}
+\indexentry{site|)hyperpage}{151}
+\indexentry{sheaf|(hyperpage}{151}
+\indexentry{presheaf|hyperpage}{151}
+\indexentry{PSh@$\mathrm{PSh}(\mathcal{C})$|hyperpage}{151}
+\indexentry{sheaf!on a site|hyperpage}{151}
+\indexentry{sheaf condition|hyperpage}{151}
+\indexentry{Sh@$\mathrm{Sh}(\mathcal{C}, J)$|hyperpage}{152}
+\indexentry{topos!Grothendieck|hyperpage}{152}
+\indexentry{sheafification|hyperpage}{152}
+\indexentry{associated sheaf|hyperpage}{152}
+\indexentry{sheaf!on a topological space|hyperpage}{152}
+\indexentry{sheaf|)hyperpage}{152}
+\indexentry{elementary topos|(hyperpage}{152}
+\indexentry{elementary topos!definition|hyperpage}{152}
+\indexentry{subobject classifier|hyperpage}{152}
+\indexentry{subobject classifier!definition|hyperpage}{153}
+\indexentry{Omega@$\Omega$|hyperpage}{153}
+\indexentry{true morphism|hyperpage}{153}
+\indexentry{characteristic morphism|hyperpage}{153}
+\indexentry{classifying morphism|hyperpage}{153}
+\indexentry{subobject classifier!examples|hyperpage}{153}
+\indexentry{Set@$\Set$!subobject classifier|hyperpage}{153}
+\indexentry{presheaf topos!subobject classifier|hyperpage}{153}
+\indexentry{elementary topos!is cartesian closed|hyperpage}{153}
+\indexentry{elementary topos!properties|hyperpage}{153}
+\indexentry{elementary topos|)hyperpage}{154}
+\indexentry{internal logic|(hyperpage}{154}
+\indexentry{Mitchell--B\'enabou language|hyperpage}{154}
+\indexentry{internal logic!definition|hyperpage}{154}
+\indexentry{intuitionistic logic!in a topos|hyperpage}{154}
+\indexentry{law of excluded middle|hyperpage}{154}
+\indexentry{Boolean topos|hyperpage}{154}
+\indexentry{Kripke--Joyal semantics|hyperpage}{154}
+\indexentry{internal logic|)hyperpage}{154}
+\indexentry{geometric morphism|(hyperpage}{154}
+\indexentry{geometric morphism!definition|hyperpage}{154}
+\indexentry{direct image functor|hyperpage}{154}
+\indexentry{inverse image functor|hyperpage}{154}
+\indexentry{geometric morphism!examples|hyperpage}{155}
+\indexentry{global sections|hyperpage}{155}
+\indexentry{constant sheaf functor|hyperpage}{155}
+\indexentry{geometric morphism!natural transformation|hyperpage}{155}
+\indexentry{Top (2-category of toposes)@$\mathfrak{Top}$|hyperpage}{155}
+\indexentry{geometric morphism|)hyperpage}{155}
+\indexentry{Giraud's theorem|(hyperpage}{155}
+\indexentry{Giraud's theorem!statement|hyperpage}{155}
+\indexentry{universal colimit|hyperpage}{155}
+\indexentry{disjoint coproduct|hyperpage}{155}
+\indexentry{effective equivalence relation|hyperpage}{155}
+\indexentry{generator!small set of|hyperpage}{155}
+\indexentry{Giraud's theorem!consequences|hyperpage}{156}
+\indexentry{axiom of choice!in a topos|hyperpage}{156}
+\indexentry{Giraud's theorem|)hyperpage}{156}
+\indexentry{presheaf topos|hyperpage}{156}
+\indexentry{Heyting algebra|hyperpage}{156}
+\indexentry{subobject classifier!Heyting algebra structure|hyperpage}{156}
+\indexentry{sheaf condition!equaliser form|hyperpage}{156}
+\indexentry{Boolean topos|hyperpage}{157}
+\indexentry{etale topology@\'etale topology|hyperpage}{157}
+\indexentry{Grothendieck topos|)hyperpage}{157}
+\indexentry{topos|)hyperpage}{157}
+\indexentry{infinity-category@$\infty$-category|(hyperpage}{159}
+\indexentry{higher category theory|(hyperpage}{159}
+\indexentry{infinity-category@$\infty$-category!motivation|hyperpage}{160}
+\indexentry{homotopy theory|hyperpage}{160}
+\indexentry{derived category|hyperpage}{160}
+\indexentry{stack!higher|hyperpage}{160}
+\indexentry{topological quantum field theory|hyperpage}{160}
+\indexentry{quasi-category|(hyperpage}{160}
+\indexentry{Joyal|hyperpage}{160}
+\indexentry{Boardman--Vogt|hyperpage}{160}
+\indexentry{simplicial set|hyperpage}{160}
+\indexentry{simplex category|hyperpage}{160}
+\indexentry{sSet@$\mathrm{sSet}$|hyperpage}{160}
+\indexentry{horn|hyperpage}{160}
+\indexentry{horn!inner|hyperpage}{160}
+\indexentry{horn!outer|hyperpage}{160}
+\indexentry{quasi-category!definition|hyperpage}{161}
+\indexentry{inner horn!filler|hyperpage}{161}
+\indexentry{weak Kan complex|hyperpage}{161}
+\indexentry{Kan complex|hyperpage}{161}
+\indexentry{infinity-groupoid@$\infty$-groupoid|hyperpage}{161}
+\indexentry{quasi-category!examples|hyperpage}{161}
+\indexentry{nerve!as quasi-category|hyperpage}{161}
+\indexentry{singular simplicial set|hyperpage}{161}
+\indexentry{dg-nerve|hyperpage}{161}
+\indexentry{homotopy coherent nerve|hyperpage}{161}
+\indexentry{homotopy category!of a quasi-category|hyperpage}{161}
+\indexentry{quasi-category|)hyperpage}{161}
+\indexentry{(infinity,1)-category@$(\infty,1)$-category|(hyperpage}{162}
+\indexentry{(infinity,1)-category@$(\infty,1)$-category!informal definition|hyperpage}{162}
+\indexentry{(infinity,1)-category@$(\infty,1)$-category!models|hyperpage}{162}
+\indexentry{quasi-category|hyperpage}{162}
+\indexentry{complete Segal space|hyperpage}{162}
+\indexentry{Rezk|hyperpage}{162}
+\indexentry{Segal category|hyperpage}{162}
+\indexentry{simplicial category|hyperpage}{162}
+\indexentry{Bergner|hyperpage}{162}
+\indexentry{relative category|hyperpage}{162}
+\indexentry{comparison theorem|hyperpage}{162}
+\indexentry{(infinity,1)-category@$(\infty,1)$-category|)hyperpage}{162}
+\indexentry{Yoneda lemma!infinity version@$\infty$-version|(hyperpage}{162}
+\indexentry{infinity-presheaf@$\infty$-presheaf|hyperpage}{162}
+\indexentry{S@$\mathcal{S}$!infinity-category of spaces@$\infty$-category of spaces|hyperpage}{162}
+\indexentry{Yoneda lemma!infinity version@$\infty$-version|hyperpage}{162}
+\indexentry{Yoneda embedding!infinity version@$\infty$-version|hyperpage}{162}
+\indexentry{free cocompletion!infinity-categorical@$\infty$-categorical|hyperpage}{163}
+\indexentry{Yoneda lemma!infinity version@$\infty$-version|)hyperpage}{163}
+\indexentry{infinity-adjunction@$\infty$-adjunction|(hyperpage}{163}
+\indexentry{infinity-adjunction@$\infty$-adjunction!definition|hyperpage}{163}
+\indexentry{infinity-adjunction@$\infty$-adjunction!properties|hyperpage}{163}
+\indexentry{adjoint functor theorem!infinity version@$\infty$-version|hyperpage}{163}
+\indexentry{infinity-limit@$\infty$-limit|hyperpage}{163}
+\indexentry{homotopy limit|hyperpage}{163}
+\indexentry{infinity-adjunction@$\infty$-adjunction|)hyperpage}{163}
+\indexentry{infinity-topos@$\infty$-topos|(hyperpage}{164}
+\indexentry{infinity-topos@$\infty$-topos!definition|hyperpage}{164}
+\indexentry{infinity-topos@$\infty$-topos!Giraud-type characterisation|hyperpage}{164}
+\indexentry{infinity-topos@$\infty$-topos!examples|hyperpage}{164}
+\indexentry{infinity-sheaf@$\infty$-sheaf|hyperpage}{164}
+\indexentry{derived algebraic geometry|hyperpage}{164}
+\indexentry{homotopy type theory|hyperpage}{164}
+\indexentry{univalence axiom|hyperpage}{164}
+\indexentry{infinity-topos@$\infty$-topos|)hyperpage}{164}
+\indexentry{nerve!inner horn condition|hyperpage}{165}
+\indexentry{Kan complex!groupoid property|hyperpage}{165}
+\indexentry{homotopy category!of a nerve|hyperpage}{165}
+\indexentry{infinity-presheaf@$\infty$-presheaf!as colimit of representables|hyperpage}{165}
+\indexentry{infinity-topos@$\infty$-topos!slice|hyperpage}{165}
+\indexentry{descent|hyperpage}{165}
+\indexentry{infinity-topos@$\infty$-topos!descent|hyperpage}{165}
+\indexentry{infinity-category@$\infty$-category|)hyperpage}{165}
+\indexentry{higher category theory|)hyperpage}{165}
+\indexentry{group!definition|hyperpage}{167}
+\indexentry{ring!definition|hyperpage}{168}
+\indexentry{module!definition|hyperpage}{168}
+\indexentry{field!definition|hyperpage}{168}
+\indexentry{algebra!over a field|hyperpage}{168}
+\indexentry{topological space!definition|hyperpage}{168}
+\indexentry{continuous map|hyperpage}{168}
+\indexentry{Hausdorff space|hyperpage}{168}
+\indexentry{compact space|hyperpage}{168}
+\indexentry{connected space|hyperpage}{169}
+\indexentry{simplex category!definition|hyperpage}{169}
+\indexentry{simplicial set!definition|hyperpage}{169}
+\indexentry{geometric realisation|hyperpage}{169}
+\indexentry{chain complex!definition|hyperpage}{169}
+\indexentry{homology|hyperpage}{169}
+\indexentry{exact sequence|hyperpage}{170}
+\indexentry{tensor product!of modules|hyperpage}{170}
+\indexentry{projective module|hyperpage}{170}
+\indexentry{injective module|hyperpage}{170}
+\indexentry{partially ordered set|hyperpage}{170}
+\indexentry{poset|hyperxindexformat{\see{partially ordered set}}}{170}
+\indexentry{lattice|hyperpage}{170}
+\indexentry{complete lattice|hyperpage}{170}
+\indexentry{Heyting algebra!definition|hyperpage}{170}
