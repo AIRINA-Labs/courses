@@ -1,88 +1,1227 @@
 <!DOCTYPE html>
-<html lang="fr" data-theme="light">
+<html lang="en">
 <head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Cours — AIRINA Labs</title>
-<meta name="description" content="Catalogue des cours d'AIRINA Labs : 42 cours en deux pistes, piste académique (mathématiques pures) et piste appliquée (intelligence artificielle, science des données, optimisation), enseignés par Prof. Y.U. Gaba.">
-<link rel="icon" type="image/svg+xml" href="favicon.svg"/>
-<meta property="og:type" content="website"/>
-<meta property="og:url" content="https://airina-labs.github.io/courses/"/>
-<meta property="og:title" content="Cours — AIRINA Labs"/>
-<meta property="og:description" content="42 cours en deux pistes — piste académique (mathématiques pures) et piste appliquée (IA, science des données, optimisation)."/>
-<link rel="preconnect" href="https://fonts.googleapis.com"/>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet"/>
-<script>(function(){var t=localStorage.getItem('airina-theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
-<link rel="stylesheet" href="styles.css"/>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Courses / Cours — AIRINA Labs</title>
+<meta name="description" content="AIRINA Labs course catalogue — 42 courses in pure mathematics, applied mathematics, statistics, data science, and machine learning. Lecture notes, exercises, code. Bilingual FR/EN, open access.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg: #162240;
+  --bg-card: #1d2d4f;
+  --bg-card-hover: #243560;
+  --text: #EDE9E2;
+  --text-muted: #a8a196;
+  --gold: #E8C230;
+  --blue: #3B6FD4;
+  --blue-light: #5a8be6;
+  --border: rgba(237, 233, 226, 0.08);
+  --radius: 10px;
+  --font: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --mono: 'IBM Plex Mono', 'Fira Code', monospace;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+  text-indent: 0;
+}
+
+a { color: var(--blue-light); text-decoration: none; transition: color 0.2s; }
+a:hover { color: var(--gold); }
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+header {
+  padding: 48px 0 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+.header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.back-link {
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.back-link:hover { color: var(--gold); }
+.back-link svg { width: 16px; height: 16px; }
+
+.header-title h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--text);
+  margin-bottom: 8px;
+}
+
+.header-title h1 span { color: var(--gold); }
+
+.header-title p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  font-weight: 300;
+}
+
+.course-count {
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  color: var(--gold);
+  margin-top: 12px;
+  opacity: 0.85;
+}
+
+.search-box { margin-bottom: 12px; }
+
+.search-box input {
+  width: 100%;
+  padding: 12px 18px;
+  font-family: var(--font);
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.search-box input::placeholder {
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  opacity: 0.7;
+}
+
+.search-box input:focus {
+  border-color: var(--gold);
+  box-shadow: 0 0 0 2px rgba(232, 194, 48, 0.15);
+}
+
+.filter-group { margin-bottom: 8px; }
+.filter-label {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 16px 0 6px;
+}
+.filters {
+  padding: 4px 0 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-btn {
+  font-family: var(--font);
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 8px 18px;
+  border: 1px solid var(--border);
+  border-radius: 100px;
+  background: transparent;
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.filter-btn:hover {
+  border-color: var(--blue);
+  color: var(--text);
+}
+
+.filter-btn.active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.results-counter {
+  font-family: var(--mono);
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  padding: 12px 0 4px;
+}
+
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 8px 0 60px;
+}
+
+.course-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  opacity: 0;
+  transform: translateY(12px);
+  animation: fadeUp 0.4s ease forwards;
+}
+
+.course-card:nth-child(2)  { animation-delay: 0.03s; }
+.course-card:nth-child(3)  { animation-delay: 0.06s; }
+.course-card:nth-child(4)  { animation-delay: 0.09s; }
+.course-card:nth-child(5)  { animation-delay: 0.12s; }
+.course-card:nth-child(6)  { animation-delay: 0.15s; }
+.course-card:nth-child(7)  { animation-delay: 0.18s; }
+.course-card:nth-child(8)  { animation-delay: 0.21s; }
+.course-card:nth-child(9)  { animation-delay: 0.24s; }
+.course-card:nth-child(10) { animation-delay: 0.27s; }
+.course-card:nth-child(11) { animation-delay: 0.30s; }
+.course-card:nth-child(12) { animation-delay: 0.33s; }
+.course-card:nth-child(13) { animation-delay: 0.36s; }
+.course-card:nth-child(14) { animation-delay: 0.39s; }
+.course-card:nth-child(15) { animation-delay: 0.42s; }
+.course-card:nth-child(16) { animation-delay: 0.45s; }
+.course-card:nth-child(17) { animation-delay: 0.48s; }
+.course-card:nth-child(18) { animation-delay: 0.51s; }
+.course-card:nth-child(19) { animation-delay: 0.54s; }
+.course-card:nth-child(20) { animation-delay: 0.57s; }
+.course-card:nth-child(21) { animation-delay: 0.60s; }
+.course-card:nth-child(22) { animation-delay: 0.63s; }
+.course-card:nth-child(23) { animation-delay: 0.66s; }
+.course-card:nth-child(24) { animation-delay: 0.69s; }
+.course-card:nth-child(25) { animation-delay: 0.72s; }
+.course-card:nth-child(26) { animation-delay: 0.75s; }
+.course-card:nth-child(27) { animation-delay: 0.78s; }
+.course-card:nth-child(28) { animation-delay: 0.81s; }
+.course-card:nth-child(29) { animation-delay: 0.84s; }
+.course-card:nth-child(30) { animation-delay: 0.87s; }
+.course-card:nth-child(31) { animation-delay: 0.90s; }
+.course-card:nth-child(32) { animation-delay: 0.93s; }
+.course-card:nth-child(33) { animation-delay: 0.96s; }
+.course-card:nth-child(34) { animation-delay: 0.99s; }
+.course-card:nth-child(35) { animation-delay: 1.02s; }
+.course-card:nth-child(36) { animation-delay: 1.05s; }
+.course-card:nth-child(37) { animation-delay: 1.08s; }
+.course-card:nth-child(38) { animation-delay: 1.11s; }
+.course-card:nth-child(39) { animation-delay: 1.14s; }
+.course-card:nth-child(40) { animation-delay: 1.17s; }
+.course-card:nth-child(41) { animation-delay: 1.20s; }
+.course-card:nth-child(42) { animation-delay: 1.23s; }
+.course-card:nth-child(43) { animation-delay: 1.26s; }
+.course-card:nth-child(44) { animation-delay: 1.29s; }
+.course-card:nth-child(45) { animation-delay: 1.32s; }
+
+@keyframes fadeUp {
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.course-card:hover {
+  background: var(--bg-card-hover);
+  border-color: rgba(59, 111, 212, 0.3);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.level-badge {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: rgba(232, 194, 48, 0.12);
+  color: var(--gold);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.card-title-fr {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.card-title-fr a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.card-title-fr a:hover { color: var(--gold); }
+
+.card-title-en {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+  font-style: italic;
+}
+
+.card-desc {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+  line-height: 1.45;
+  opacity: 0.85;
+}
+
+.card-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  font-family: var(--mono);
+}
+
+.meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.lang-badge {
+  font-size: 0.7rem;
+  padding: 2px 7px;
+  border-radius: 3px;
+  background: rgba(59, 111, 212, 0.12);
+  color: var(--blue-light);
+}
+
+.card-links {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.card-link {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  font-weight: 500;
+  padding: 5px 12px;
+  border-radius: 5px;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.card-link.pdf-fr {
+  background: rgba(232, 194, 48, 0.1);
+  color: var(--gold);
+  border: 1px solid rgba(232, 194, 48, 0.2);
+}
+.card-link.pdf-fr:hover { background: rgba(232, 194, 48, 0.2); color: var(--gold); }
+
+.card-link.pdf-en {
+  background: rgba(59, 111, 212, 0.1);
+  color: var(--blue-light);
+  border: 1px solid rgba(59, 111, 212, 0.2);
+}
+.card-link.pdf-en:hover { background: rgba(59, 111, 212, 0.2); color: var(--blue-light); }
+
+.card-link.code-link {
+  background: rgba(237, 233, 226, 0.05);
+  color: var(--text-muted);
+  border: 1px solid rgba(237, 233, 226, 0.1);
+}
+.card-link.code-link:hover { background: rgba(237, 233, 226, 0.1); color: var(--text); }
+
+.category-label {
+  grid-column: 1 / -1;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 20px 0 4px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+.category-label:first-child { padding-top: 8px; }
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 0;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  font-family: var(--mono);
+}
+
+@media (max-width: 960px) {
+  .courses-grid { grid-template-columns: repeat(2, 1fr); }
+  header { padding: 36px 0 24px; }
+  .header-title h1 { font-size: 1.9rem; }
+}
+
+@media (max-width: 600px) {
+  .courses-grid { grid-template-columns: 1fr; gap: 14px; }
+  .header-title h1 { font-size: 1.5rem; }
+  .header-title p { font-size: 0.92rem; }
+  .filters { gap: 8px; }
+  .filter-btn { font-size: 0.8rem; padding: 6px 14px; }
+  .course-card { padding: 18px; }
+}
+
+.course-card.hidden { display: none; }
+.category-label.hidden { display: none; }
+</style>
 </head>
 <body>
-<nav class="site-nav">
-  <a class="brand" href="https://airina-labs.github.io/AIRINA-Labs/">
-    <svg class="brand-mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19V5a2 2 0 0 1 2-2h14v18H6a2 2 0 0 1 0-4h14"/></svg>
-    <span>AIRINA Labs <em>— Cours</em></span>
-  </a>
-  <ul class="nav-links">
-    <li><a href="./" class="active">Catalogue</a></li>
-    <li><a href="academic/">Académique</a></li>
-    <li><a href="applied/">Appliquée</a></li>
-  </ul>
-  <div class="nav-controls">
-    <a href="./" class="lang-link active">FR</a><span class="lang-sep">/</span><a href="en/" class="lang-link">EN</a>
-    <button class="theme-btn" id="theme-toggle" title="Thème sombre / clair" aria-label="Bascule thème">☾</button>
-  </div>
-</nav>
 
-<section class="hero">
-  <div class="wrap">
-    <div class="eyebrow">AIRINA Labs — Catalogue</div>
-    <h1>Cours de mathématiques,<br/>statistique et <em>intelligence artificielle</em>.</h1>
-    <p class="lede">Un catalogue vivant en deux registres. La piste <strong>académique</strong> couvre les mathématiques pures telles qu'elles sont enseignées à l'université — algèbre, analyse, topologie, mesure, équations, dynamiques. La piste <strong>appliquée</strong> couvre l'intelligence artificielle, la science des données, la statistique, l'optimisation et la modélisation.</p>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <div class="tracks">
-      <a class="track-card academic" href="academic/">
-        <div class="track-eyebrow">Piste 01</div>
-        <h2>Académique</h2>
-        <div class="count">21 cours · Mathématiques pures</div>
-        <p>Algèbre, analyse, topologie, géométrie, mesure et intégration, équations différentielles, probabilités, théorie du point fixe. L'ossature classique d'une formation en mathématiques, enseignée avec les standards des départements de maths des universités.</p>
-        <span class="arrow">→ Parcourir la piste</span>
+<header>
+  <div class="container">
+    <nav class="header-nav">
+      <a href="https://airina-labs.github.io/AIRINA-Labs/" class="back-link">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+        AIRINA Labs
       </a>
-      <a class="track-card applied" href="applied/">
-        <div class="track-eyebrow">Piste 02</div>
-        <h2>Appliquée</h2>
-        <div class="count">21 cours · IA · Données · Optimisation</div>
-        <p>Apprentissage automatique, apprentissage profond, apprentissage par renforcement, NLP, TDA, statistique bayésienne, optimisation convexe, MLOps, finance quantitative. Les mathématiques comme elles sont vécues par les praticiens.</p>
-        <span class="arrow">→ Parcourir la piste</span>
-      </a>
-    </div>
-
-    <div class="stats">
-      <div class="stat"><div class="stat-num">42</div><div class="stat-label">Cours</div></div>
-      <div class="stat"><div class="stat-num">2</div><div class="stat-label">Langues · FR + EN</div></div>
-      <div class="stat"><div class="stat-num">4</div><div class="stat-label">Groupes thématiques · piste</div></div>
-      <div class="stat"><div class="stat-num">∞</div><div class="stat-label">Accès libre</div></div>
+    </nav>
+    <div class="header-title">
+      <h1>Course <span>Materials</span> / Supports de <span>Cours</span></h1>
+      <p>AIRINA Labs &mdash; Lecture notes, exercises &amp; code / Notes de cours, exercices &amp; code</p>
+      <div class="course-count">42 courses &middot; FR + EN &middot; Open access</div>
     </div>
   </div>
+</header>
+
+<section class="container">
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search courses... / Rechercher un cours..." autocomplete="off">
+  </div>
+  <div class="filter-group">
+    <div class="filter-label">Domain / Domaine</div>
+    <div class="filters" id="catFilters">
+      <button class="filter-btn active" data-filter="all">All / Tous (42)</button>
+      <button class="filter-btn" data-filter="pure">Pure Mathematics / Maths pures (16)</button>
+      <button class="filter-btn" data-filter="applied">Applied Math / Maths appliqu&eacute;es (14)</button>
+      <button class="filter-btn" data-filter="ds">Data Science &amp; ML / Science des donn&eacute;es &amp; AA (12)</button>
+    </div>
+  </div>
+  <div class="filter-group">
+    <div class="filter-label">Level / Niveau</div>
+    <div class="filters" id="levelFilters">
+      <button class="filter-btn active" data-filter="all">All / Tous</button>
+      <button class="filter-btn" data-filter="L1">L1</button>
+      <button class="filter-btn" data-filter="L2">L2</button>
+      <button class="filter-btn" data-filter="L3">L3</button>
+      <button class="filter-btn" data-filter="M1">M1</button>
+      <button class="filter-btn" data-filter="M2">M2</button>
+      <button class="filter-btn" data-filter="PhD">PhD</button>
+    </div>
+  </div>
+  <div class="results-counter" id="resultsCounter">Showing 42 of 42 courses</div>
 </section>
+
+<main class="container">
+  <div class="courses-grid" id="coursesGrid">
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  PURE MATHEMATICS                                   -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="category-label" data-cat="pure">Pure Mathematics</div>
+
+    <div class="course-card" data-cat="pure" data-level="L1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/analyse-reelle/">Analyse R&eacute;elle I &amp; II</a></div>
+          <div class="card-title-en">Real Analysis</div>
+        </div>
+        <span class="level-badge">L1</span>
+      </div>
+      <div class="card-desc">Sequences, series, continuity, differentiation, and Riemann integration</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/analyse-reelle/I/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR (I)</a>
+        <a href="academic/analyse-reelle/II/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR (II)</a>
+        <a href="academic/analyse-reelle/I/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN (I)</a>
+        <a href="academic/analyse-reelle/II/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN (II)</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="L1 L2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/algebre-lineaire/">Alg&egrave;bre Lin&eacute;aire</a></div>
+          <div class="card-title-en">Linear Algebra</div>
+        </div>
+        <span class="level-badge">L1-L2</span>
+      </div>
+      <div class="card-desc">Vector spaces, linear maps, eigenvalues, and canonical forms</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/algebre-lineaire/linear-algebra/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/algebre-lineaire/linear-algebra/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="L1 L2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/maths-discretes/">Math&eacute;matiques Discr&egrave;tes</a></div>
+          <div class="card-title-en">Discrete Mathematics</div>
+        </div>
+        <span class="level-badge">L1-L2</span>
+      </div>
+      <div class="card-desc">Combinatorics, graph theory, logic, and proof techniques</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/maths-discretes/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/maths-discretes/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/algebre-abstraite/">Alg&egrave;bre Abstraite I &amp; II</a></div>
+          <div class="card-title-en">Abstract Algebra</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">Groups, rings, fields, and Galois theory</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/algebre-abstraite/I/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR (I)</a>
+        <a href="academic/algebre-abstraite/II/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR (II)</a>
+        <a href="academic/algebre-abstraite/I/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN (I)</a>
+        <a href="academic/algebre-abstraite/II/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN (II)</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/topologie-generale/">Topologie G&eacute;n&eacute;rale</a></div>
+          <div class="card-title-en">General Topology</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">Open sets, continuity, compactness, and connectedness</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/topologie-generale/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/topologie-generale/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/theorie-nombres/">Th&eacute;orie des Nombres</a></div>
+          <div class="card-title-en">Number Theory</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">Divisibility, primes, congruences, and quadratic reciprocity</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/theorie-nombres/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/theorie-nombres/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/edo/">&Eacute;quations Diff&eacute;rentielles Ordinaires</a></div>
+          <div class="card-title-en">ODEs</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">First and second order equations, systems, and stability</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/edo/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/edo/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/analyse-complexe/">Analyse Complexe</a></div>
+          <div class="card-title-en">Complex Analysis</div>
+        </div>
+        <span class="level-badge">L3</span>
+      </div>
+      <div class="card-desc">Holomorphic functions, Cauchy's theorem, and residues</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/analyse-complexe/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/analyse-complexe/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/mesure-integration/">Mesure et Int&eacute;gration</a></div>
+          <div class="card-title-en">Measure &amp; Integration</div>
+        </div>
+        <span class="level-badge">M1</span>
+      </div>
+      <div class="card-desc">Lebesgue measure, Lp spaces, and Radon-Nikodym theorem</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/mesure-integration/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/mesure-integration/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/geometrie-riemannienne/">G&eacute;om&eacute;trie Riemannienne</a></div>
+          <div class="card-title-en">Riemannian Geometry</div>
+        </div>
+        <span class="level-badge">M1</span>
+      </div>
+      <div class="card-desc">Connections, curvature, geodesics, and comparison theorems</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/geometrie-riemannienne/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/geometrie-riemannienne/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/topologie-algebrique/">Topologie Alg&eacute;brique</a></div>
+          <div class="card-title-en">Algebraic Topology</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">Fundamental group, homology, cohomology, and Poincar&eacute; duality</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/topologie-algebrique/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/topologie-algebrique/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/topologie-differentielle/">Topologie Diff&eacute;rentielle</a></div>
+          <div class="card-title-en">Differential Topology</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">Smooth manifolds, transversality, Morse theory, and degree</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/topologie-differentielle/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/topologie-differentielle/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/analyse-fonctionnelle/">Analyse Fonctionnelle</a></div>
+          <div class="card-title-en">Functional Analysis</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">Banach and Hilbert spaces, spectral theory, and duality</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/analyse-fonctionnelle/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/analyse-fonctionnelle/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="M1 M2 PhD">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/theorie-categories/">Th&eacute;orie des Cat&eacute;gories</a></div>
+          <div class="card-title-en">Category Theory</div>
+        </div>
+        <span class="level-badge">M1-PhD</span>
+      </div>
+      <div class="card-desc">Functors, adjunctions, Yoneda lemma, and derived categories</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/theorie-categories/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/theorie-categories/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="M1 M2 PhD">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/points-fixes/">Th&eacute;orie des Points Fixes</a></div>
+          <div class="card-title-en">Fixed Point Theory</div>
+        </div>
+        <span class="level-badge">M1-PhD</span>
+      </div>
+      <div class="card-desc">Banach, Brouwer, Schauder, and Caristi theorems with applications</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/points-fixes/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/points-fixes/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="pure" data-level="M2 PhD">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/topologie-ponctuelle-avancee/">Topologie Ponctuelle Avanc&eacute;e</a></div>
+          <div class="card-title-en">Advanced Point-set Topology</div>
+        </div>
+        <span class="level-badge">M2-PhD</span>
+      </div>
+      <div class="card-desc">Quasi-metrics, sober spaces, Scott topology, and locales</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/topologie-ponctuelle-avancee/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/topologie-ponctuelle-avancee/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  APPLIED MATHEMATICS & STATISTICS                   -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="category-label" data-cat="applied">Applied Mathematics &amp; Statistics</div>
+
+    <div class="course-card" data-cat="applied" data-level="L1 L2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/programmation-scientifiques/">Programmation pour Scientifiques</a></div>
+          <div class="card-title-en">Scientific Programming</div>
+        </div>
+        <span class="level-badge">L1-L2</span>
+      </div>
+      <div class="card-desc">Python, NumPy, Pandas, Matplotlib, and R fundamentals</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/programmation-scientifiques/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/programmation-scientifiques/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="L2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/probabilites/">Th&eacute;orie des Probabilit&eacute;s</a></div>
+          <div class="card-title-en">Probability Theory</div>
+        </div>
+        <span class="level-badge">L2</span>
+      </div>
+      <div class="card-desc">Probability spaces, distributions, law of large numbers, and CLT</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/probabilites/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/probabilites/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="L2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/bases-donnees/">Bases de Donn&eacute;es</a></div>
+          <div class="card-title-en">Database Systems</div>
+        </div>
+        <span class="level-badge">L2</span>
+      </div>
+      <div class="card-desc">Relational algebra, SQL, normalization, transactions, and NoSQL</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/bases-donnees/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/bases-donnees/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/analyse-numerique/">M&eacute;thodes Num&eacute;riques</a></div>
+          <div class="card-title-en">Numerical Methods</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">Root finding, interpolation, numerical integration, and ODEs</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/analyse-numerique/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/analyse-numerique/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/statistique/">Statistique Math&eacute;matique</a></div>
+          <div class="card-title-en">Mathematical Statistics</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">Estimation, hypothesis testing, regression, and nonparametric methods</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/statistique/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/statistique/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/modelisation/">Mod&eacute;lisation Math&eacute;matique</a></div>
+          <div class="card-title-en">Mathematical Modelling</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">Population dynamics, epidemiology, diffusion, and chaos</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/modelisation/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/modelisation/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/recherche-operationnelle/">Recherche Op&eacute;rationnelle</a></div>
+          <div class="card-title-en">Operations Research</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">Linear programming, simplex, graphs, and network flows</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/recherche-operationnelle/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/recherche-operationnelle/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/edp/">&Eacute;quations aux D&eacute;riv&eacute;es Partielles</a></div>
+          <div class="card-title-en">PDEs</div>
+        </div>
+        <span class="level-badge">L3</span>
+      </div>
+      <div class="card-desc">Heat, wave, and Laplace equations with Fourier and Sobolev methods</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/edp/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/edp/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/optimisation-convexe/">Optimisation Convexe</a></div>
+          <div class="card-title-en">Convex Optimization</div>
+        </div>
+        <span class="level-badge">M1</span>
+      </div>
+      <div class="card-desc">Convex sets, duality, gradient descent, and interior-point methods</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/optimisation-convexe/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/optimisation-convexe/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/processus-stochastiques/">Processus Stochastiques</a></div>
+          <div class="card-title-en">Stochastic Processes</div>
+        </div>
+        <span class="level-badge">M1</span>
+      </div>
+      <div class="card-desc">Markov chains, martingales, Brownian motion, and It&ocirc; calculus</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/processus-stochastiques/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/processus-stochastiques/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/series-temporelles/">Analyse des S&eacute;ries Temporelles</a></div>
+          <div class="card-title-en">Time Series Analysis</div>
+        </div>
+        <span class="level-badge">M1</span>
+      </div>
+      <div class="card-desc">ARIMA, GARCH, spectral analysis, and state-space models</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/series-temporelles/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/series-temporelles/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/statistique-bayesienne/">Statistique Bay&eacute;sienne</a></div>
+          <div class="card-title-en">Bayesian Statistics</div>
+        </div>
+        <span class="level-badge">M1</span>
+      </div>
+      <div class="card-desc">Conjugate families, MCMC, hierarchical models, and variational inference</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/statistique-bayesienne/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/statistique-bayesienne/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="academic/systemes-dynamiques/">Syst&egrave;mes Dynamiques et Chaos</a></div>
+          <div class="card-title-en">Dynamical Systems &amp; Chaos</div>
+        </div>
+        <span class="level-badge">M1</span>
+      </div>
+      <div class="card-desc">Stability, bifurcations, Lyapunov exponents, and strange attractors</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="academic/systemes-dynamiques/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="academic/systemes-dynamiques/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="applied" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/finance-quantitative/">Finance Quantitative</a></div>
+          <div class="card-title-en">Quantitative Finance</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">Black-Scholes, stochastic calculus, portfolio optimization, and risk</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/finance-quantitative/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/finance-quantitative/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════ -->
+    <!--  DATA SCIENCE & ML                                  -->
+    <!-- ═══════════════════════════════════════════════════ -->
+    <div class="category-label" data-cat="ds">Data Science &amp; ML</div>
+
+    <div class="course-card" data-cat="ds" data-level="L2 L3">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/intro-data-science/">Introduction &agrave; la Science des Donn&eacute;es</a></div>
+          <div class="card-title-en">Intro to Data Science</div>
+        </div>
+        <span class="level-badge">L2-L3</span>
+      </div>
+      <div class="card-desc">Data wrangling, visualization, EDA, and introductory ML</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/intro-data-science/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/intro-data-science/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="L3 M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/apprentissage-automatique/">Apprentissage Automatique</a></div>
+          <div class="card-title-en">Machine Learning</div>
+        </div>
+        <span class="level-badge">L3-M1</span>
+      </div>
+      <div class="card-desc">Regression, classification, SVM, ensembles, and Bayesian ML</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/apprentissage-automatique/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/apprentissage-automatique/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="L3 M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/pretraitement-donnees/">Pr&eacute;traitement des Donn&eacute;es</a></div>
+          <div class="card-title-en">Data Pre-processing</div>
+        </div>
+        <span class="level-badge">L3-M1</span>
+      </div>
+      <div class="card-desc">Missing data, outliers, encoding, feature engineering, pipelines</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/pretraitement-donnees/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/pretraitement-donnees/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="L3 M1">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/programmation-julia/">Programmation Julia</a></div>
+          <div class="card-title-en">Julia Programming</div>
+        </div>
+        <span class="level-badge">L3-M1</span>
+      </div>
+      <div class="card-desc">Types, multiple dispatch, DataFrames, visualization, performance, ML</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/programmation-julia/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/programmation-julia/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/tal-nlp/">Traitement Automatique du Langage</a></div>
+          <div class="card-title-en">NLP</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">Embeddings, attention, transformers, LLMs, and RAG pipelines</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/tal-nlp/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/tal-nlp/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/mlops/">MLOps</a></div>
+          <div class="card-title-en">MLOps</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">Experiment tracking, Docker, CI/CD, monitoring, and reproducibility</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/mlops/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/mlops/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/apprentissage-profond/">Apprentissage Profond</a></div>
+          <div class="card-title-en">Deep Learning</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">CNNs, RNNs, transformers, GANs, VAEs, and diffusion models</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/apprentissage-profond/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/apprentissage-profond/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/ia-generative/">IA G&eacute;n&eacute;rative</a></div>
+          <div class="card-title-en">Generative AI</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">Transformers, GPT, prompt engineering, fine-tuning (LoRA), RAG, diffusion, agents</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/ia-generative/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/ia-generative/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="M1 M2">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/analyse-donnees-sante/">Analyse de Donn&eacute;es pour la Sant&eacute;</a></div>
+          <div class="card-title-en">Data Analysis for Health</div>
+        </div>
+        <span class="level-badge">M1-M2</span>
+      </div>
+      <div class="card-desc">Pandas, epidemiology, hypothesis testing, regression, ML for clinical prediction</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/analyse-donnees-sante/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/analyse-donnees-sante/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="M1 M2 PhD">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/tda/">Analyse Topologique des Donn&eacute;es</a></div>
+          <div class="card-title-en">Topological Data Analysis</div>
+        </div>
+        <span class="level-badge">M1-PhD</span>
+      </div>
+      <div class="card-desc">Persistent homology, simplicial complexes, Mapper, and stability</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/tda/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/tda/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="M2 PhD">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/apprentissage-renforcement/">Apprentissage par Renforcement</a></div>
+          <div class="card-title-en">Deep RL</div>
+        </div>
+        <span class="level-badge">M2-PhD</span>
+      </div>
+      <div class="card-desc">MDPs, DQN, policy gradients, actor-critic, and multi-agent RL</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/apprentissage-renforcement/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/apprentissage-renforcement/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+    <div class="course-card" data-cat="ds" data-level="M2 PhD">
+      <div class="card-header">
+        <div>
+          <div class="card-title-fr"><a href="applied/apprentissage-geometrique/">Apprentissage G&eacute;om&eacute;trique</a></div>
+          <div class="card-title-en">Geometric Deep Learning</div>
+        </div>
+        <span class="level-badge">M2-PhD</span>
+      </div>
+      <div class="card-desc">Graph neural networks, equivariant architectures, and TDA</div>
+      <div class="card-meta"><span class="lang-badge">FR + EN</span></div>
+      <div class="card-links">
+        <a href="applied/apprentissage-geometrique/fr/cours.pdf" class="card-link pdf-fr" target="_blank">PDF FR</a>
+        <a href="applied/apprentissage-geometrique/en/notes.pdf" class="card-link pdf-en" target="_blank">PDF EN</a>
+      </div>
+    </div>
+
+  </div>
+</main>
 
 <footer>
-  <div class="wrap">
-    <div class="meta-line">Enseigné par <a href="https://gabayae.github.io/">Prof. Yaé Ulrich Gaba</a>. Hébergé par <a href="https://airina-labs.github.io/AIRINA-Labs/">AIRINA Labs</a>.</div>
-    <div class="meta-line"><a href="en/">English version</a></div>
+  <div class="container">
+    &copy; AIRINA Labs &mdash; <a href="https://airina-labs.github.io/AIRINA-Labs/">airina-labs.github.io/AIRINA-Labs</a>
   </div>
 </footer>
 
 <script>
-(function(){
-  var btn=document.getElementById('theme-toggle');
-  function set(t){document.documentElement.setAttribute('data-theme',t);localStorage.setItem('airina-theme',t);btn.textContent=t==='dark'?'☀':'☾';}
-  btn.textContent=(document.documentElement.getAttribute('data-theme')==='dark')?'☀':'☾';
-  btn.addEventListener('click',function(){set(document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark');});
+(function() {
+  var cards = document.querySelectorAll('.course-card');
+  var labels = document.querySelectorAll('.category-label');
+  var catBtns = document.querySelectorAll('#catFilters .filter-btn');
+  var lvlBtns = document.querySelectorAll('#levelFilters .filter-btn');
+  var searchInput = document.getElementById('searchInput');
+  var counter = document.getElementById('resultsCounter');
+  var activeCat = 'all';
+  var activeLevel = 'all';
+  var searchText = '';
+  var TOTAL = cards.length;
+
+  function applyFilters() {
+    var visibleCount = 0;
+    var query = searchText.toLowerCase();
+
+    cards.forEach(function(card) {
+      var catMatch = activeCat === 'all' || card.getAttribute('data-cat') === activeCat;
+      var lvlMatch = activeLevel === 'all' || (card.getAttribute('data-level') || '').indexOf(activeLevel) !== -1;
+      var searchMatch = true;
+      if (query) {
+        var titleFr = (card.querySelector('.card-title-fr') || {}).textContent || '';
+        var titleEn = (card.querySelector('.card-title-en') || {}).textContent || '';
+        var desc = (card.querySelector('.card-desc') || {}).textContent || '';
+        var haystack = (titleFr + ' ' + titleEn + ' ' + desc).toLowerCase();
+        searchMatch = haystack.indexOf(query) !== -1;
+      }
+      var visible = catMatch && lvlMatch && searchMatch;
+      card.classList.toggle('hidden', !visible);
+      if (visible) visibleCount++;
+    });
+
+    labels.forEach(function(label) {
+      var cat = label.getAttribute('data-cat');
+      var catMatch = activeCat === 'all' || cat === activeCat;
+      if (!catMatch) { label.classList.add('hidden'); return; }
+      var hasVisible = false;
+      cards.forEach(function(card) {
+        if (card.getAttribute('data-cat') === cat && !card.classList.contains('hidden')) hasVisible = true;
+      });
+      label.classList.toggle('hidden', !hasVisible);
+    });
+
+    counter.textContent = 'Showing ' + visibleCount + ' of ' + TOTAL + ' courses';
+  }
+
+  catBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      catBtns.forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeCat = btn.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  lvlBtns.forEach(function(btn) {
+    btn.addEventListener('click', function() {
+      lvlBtns.forEach(function(b) { b.classList.remove('active'); });
+      btn.classList.add('active');
+      activeLevel = btn.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', function() {
+    searchText = searchInput.value.trim();
+    applyFilters();
+  });
 })();
 </script>
+
 </body>
 </html>
